@@ -1,0 +1,8 @@
+{
+  "notebook_sha256": "56dd4466964c74d02f26eb1805c2a2063a50d1e97942d1cdf6fb674699297e90",
+  "local_copy": "C:\\Users\\leduc\\Downloads\\M3_NULL_PROMPT_PILOT500_V202_2GPU.ipynb",
+  "checks": "9 host static/NumPy/metadata/mock tests passed; no model/CUDA/API/scorer run",
+  "GPU_budget_reported": 30,
+  "wall_cap_hours": 2.5,
+  "review_zip": "m3_null_prompt_pilot500_run1_review.zip"
+}

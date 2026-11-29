@@ -1,0 +1,8 @@
+{
+  "tests": 9,
+  "failures": 0,
+  "errors": 0,
+  "passed": true,
+  "scope": "Host AST/syntax/hash, NumPy math and metadata mocks only",
+  "Torch_models_CUDA_Kaggle_or_metric_scorers_executed": false
+}
