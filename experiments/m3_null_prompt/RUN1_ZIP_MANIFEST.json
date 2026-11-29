@@ -1,0 +1,550 @@
+{
+  "zip_sha256": "1352e55ad97c44dc21255a9f483a33a2bfc3f5e38571f686fc4d24576d34e68e",
+  "inventory": [
+    {
+      "name": "checkpoint_source.json",
+      "size": 171,
+      "compressed": 139
+    },
+    {
+      "name": "cohort.json",
+      "size": 387049,
+      "compressed": 113089
+    },
+    {
+      "name": "comparison.json",
+      "size": 4113,
+      "compressed": 1450
+    },
+    {
+      "name": "control/after/caption_ptb.json",
+      "size": 67078,
+      "compressed": 14470
+    },
+    {
+      "name": "control/after/captions.json",
+      "size": 280894,
+      "compressed": 44006
+    },
+    {
+      "name": "control/after/captions_partial.json",
+      "size": 226497,
+      "compressed": 35887
+    },
+    {
+      "name": "control/after/chair_input.json",
+      "size": 92078,
+      "compressed": 15470
+    },
+    {
+      "name": "control/after/chair_output.json",
+      "size": 605385,
+      "compressed": 52798
+    },
+    {
+      "name": "control/after/cider_per_image.json",
+      "size": 63609,
+      "compressed": 14828
+    },
+    {
+      "name": "control/after/metrics.json",
+      "size": 891,
+      "compressed": 515
+    },
+    {
+      "name": "control/after/null_usage.json",
+      "size": 51,
+      "compressed": 41
+    },
+    {
+      "name": "control/after/reference_ptb.json",
+      "size": 316008,
+      "compressed": 85816
+    },
+    {
+      "name": "control/after/worker.json",
+      "size": 590,
+      "compressed": 368
+    },
+    {
+      "name": "control/before/caption_ptb.json",
+      "size": 66471,
+      "compressed": 14314
+    },
+    {
+      "name": "control/before/captions.json",
+      "size": 280723,
+      "compressed": 43618
+    },
+    {
+      "name": "control/before/captions_partial.json",
+      "size": 226756,
+      "compressed": 35539
+    },
+    {
+      "name": "control/before/chair_input.json",
+      "size": 91471,
+      "compressed": 15280
+    },
+    {
+      "name": "control/before/chair_output.json",
+      "size": 601307,
+      "compressed": 52447
+    },
+    {
+      "name": "control/before/cider_per_image.json",
+      "size": 63612,
+      "compressed": 14829
+    },
+    {
+      "name": "control/before/metrics.json",
+      "size": 889,
+      "compressed": 515
+    },
+    {
+      "name": "control/before/null_usage.json",
+      "size": 51,
+      "compressed": 41
+    },
+    {
+      "name": "control/before/reference_ptb.json",
+      "size": 316008,
+      "compressed": 85816
+    },
+    {
+      "name": "control/before/worker.json",
+      "size": 589,
+      "compressed": 368
+    },
+    {
+      "name": "control/checkpoint_receipt.json",
+      "size": 4309,
+      "compressed": 2321
+    },
+    {
+      "name": "control/complete.json",
+      "size": 711,
+      "compressed": 416
+    },
+    {
+      "name": "control/preflight.json",
+      "size": 5374,
+      "compressed": 2649
+    },
+    {
+      "name": "control/training.json",
+      "size": 1810,
+      "compressed": 523
+    },
+    {
+      "name": "cuda_runtime.json",
+      "size": 269,
+      "compressed": 170
+    },
+    {
+      "name": "cuda_runtime_rank0.json",
+      "size": 269,
+      "compressed": 170
+    },
+    {
+      "name": "cuda_runtime_rank1.json",
+      "size": 269,
+      "compressed": 170
+    },
+    {
+      "name": "environment.json",
+      "size": 109,
+      "compressed": 100
+    },
+    {
+      "name": "full_epoch_cache.json",
+      "size": 678,
+      "compressed": 351
+    },
+    {
+      "name": "input_source/notebook7bc83c4c76.log",
+      "size": 211525,
+      "compressed": 38245
+    },
+    {
+      "name": "notebook.log",
+      "size": 17860,
+      "compressed": 4122
+    },
+    {
+      "name": "null/after/caption_ptb.json",
+      "size": 67077,
+      "compressed": 14479
+    },
+    {
+      "name": "null/after/captions.json",
+      "size": 280239,
+      "compressed": 43929
+    },
+    {
+      "name": "null/after/captions_partial.json",
+      "size": 225721,
+      "compressed": 35780
+    },
+    {
+      "name": "null/after/chair_input.json",
+      "size": 92077,
+      "compressed": 15494
+    },
+    {
+      "name": "null/after/chair_output.json",
+      "size": 605302,
+      "compressed": 53059
+    },
+    {
+      "name": "null/after/cider_per_image.json",
+      "size": 63614,
+      "compressed": 14842
+    },
+    {
+      "name": "null/after/metrics.json",
+      "size": 890,
+      "compressed": 514
+    },
+    {
+      "name": "null/after/null_usage.json",
+      "size": 737,
+      "compressed": 239
+    },
+    {
+      "name": "null/after/reference_ptb.json",
+      "size": 316008,
+      "compressed": 85816
+    },
+    {
+      "name": "null/after/worker.json",
+      "size": 587,
+      "compressed": 366
+    },
+    {
+      "name": "null/before/caption_ptb.json",
+      "size": 66421,
+      "compressed": 14289
+    },
+    {
+      "name": "null/before/captions.json",
+      "size": 282735,
+      "compressed": 43714
+    },
+    {
+      "name": "null/before/captions_partial.json",
+      "size": 229019,
+      "compressed": 35629
+    },
+    {
+      "name": "null/before/chair_input.json",
+      "size": 91421,
+      "compressed": 15247
+    },
+    {
+      "name": "null/before/chair_output.json",
+      "size": 601284,
+      "compressed": 52343
+    },
+    {
+      "name": "null/before/cider_per_image.json",
+      "size": 63616,
+      "compressed": 14822
+    },
+    {
+      "name": "null/before/metrics.json",
+      "size": 889,
+      "compressed": 511
+    },
+    {
+      "name": "null/before/null_usage.json",
+      "size": 746,
+      "compressed": 249
+    },
+    {
+      "name": "null/before/reference_ptb.json",
+      "size": 316008,
+      "compressed": 85816
+    },
+    {
+      "name": "null/before/worker.json",
+      "size": 585,
+      "compressed": 365
+    },
+    {
+      "name": "null/checkpoint_receipt.json",
+      "size": 4306,
+      "compressed": 2319
+    },
+    {
+      "name": "null/complete.json",
+      "size": 704,
+      "compressed": 412
+    },
+    {
+      "name": "null/preflight.json",
+      "size": 5553,
+      "compressed": 2687
+    },
+    {
+      "name": "null/training.json",
+      "size": 1777,
+      "compressed": 508
+    },
+    {
+      "name": "pilot_cache_binding.json",
+      "size": 611,
+      "compressed": 402
+    },
+    {
+      "name": "protocol.json",
+      "size": 5218,
+      "compressed": 2637
+    },
+    {
+      "name": "run_status.json",
+      "size": 338,
+      "compressed": 231
+    },
+    {
+      "name": "scst_cache_receipt.json",
+      "size": 3938,
+      "compressed": 1858
+    },
+    {
+      "name": "source/BANK_PROMPT_TEST_PROTOCOL.md",
+      "size": 2813,
+      "compressed": 1600
+    },
+    {
+      "name": "source/CACHE_PARTS.json",
+      "size": 1865,
+      "compressed": 665
+    },
+    {
+      "name": "source/PROMPT_TEST_PREPARATION_RESULT.json",
+      "size": 5277,
+      "compressed": 2376
+    },
+    {
+      "name": "source/PROTOCOL.md",
+      "size": 6518,
+      "compressed": 3145
+    },
+    {
+      "name": "source/SMOKE_SOURCE.json",
+      "size": 21755,
+      "compressed": 11750
+    },
+    {
+      "name": "source/TEST199_BUILD_V2_PROTOCOL.md",
+      "size": 1947,
+      "compressed": 1131
+    },
+    {
+      "name": "source/TEST199_LOCK.json",
+      "size": 59672,
+      "compressed": 16175
+    },
+    {
+      "name": "source/TEST199_PROTOCOL.md",
+      "size": 2449,
+      "compressed": 1457
+    },
+    {
+      "name": "source/bank_layers.py",
+      "size": 10541,
+      "compressed": 3224
+    },
+    {
+      "name": "source/beam_policy.py",
+      "size": 5985,
+      "compressed": 2149
+    },
+    {
+      "name": "source/captioning/__init__.py",
+      "size": 0,
+      "compressed": 2
+    },
+    {
+      "name": "source/captioning/scst.py",
+      "size": 5728,
+      "compressed": 2173
+    },
+    {
+      "name": "source/checkpoint_input.py",
+      "size": 1697,
+      "compressed": 768
+    },
+    {
+      "name": "source/csa_patch_model.py",
+      "size": 2000,
+      "compressed": 762
+    },
+    {
+      "name": "source/csa_per_caption_test_data.py",
+      "size": 7912,
+      "compressed": 2892
+    },
+    {
+      "name": "source/cuda_runtime_guard.py",
+      "size": 1736,
+      "compressed": 815
+    },
+    {
+      "name": "source/data.py",
+      "size": 4004,
+      "compressed": 1671
+    },
+    {
+      "name": "source/full_data.py",
+      "size": 11187,
+      "compressed": 3925
+    },
+    {
+      "name": "source/full_epoch_data.py",
+      "size": 6460,
+      "compressed": 2200
+    },
+    {
+      "name": "source/make_test199_notebook.py",
+      "size": 17018,
+      "compressed": 6886
+    },
+    {
+      "name": "source/memory_fusion.py",
+      "size": 1492,
+      "compressed": 642
+    },
+    {
+      "name": "source/null_attention.py",
+      "size": 3980,
+      "compressed": 1467
+    },
+    {
+      "name": "source/patch_beam.py",
+      "size": 2355,
+      "compressed": 1040
+    },
+    {
+      "name": "source/patch_data.py",
+      "size": 6330,
+      "compressed": 2673
+    },
+    {
+      "name": "source/patch_model.py",
+      "size": 2690,
+      "compressed": 1089
+    },
+    {
+      "name": "source/pilot_data.py",
+      "size": 4018,
+      "compressed": 1671
+    },
+    {
+      "name": "source/real_bank_data.py",
+      "size": 4838,
+      "compressed": 1946
+    },
+    {
+      "name": "source/run_csa_per_caption_test.py",
+      "size": 12531,
+      "compressed": 4039
+    },
+    {
+      "name": "source/run_pilot.py",
+      "size": 15193,
+      "compressed": 5073
+    },
+    {
+      "name": "source/run_test199.py",
+      "size": 11703,
+      "compressed": 3830
+    },
+    {
+      "name": "source/saved_quality_data.py",
+      "size": 2986,
+      "compressed": 1066
+    },
+    {
+      "name": "source/score_pilot.py",
+      "size": 5726,
+      "compressed": 2284
+    },
+    {
+      "name": "source/score_prompt_test_extra.py",
+      "size": 12340,
+      "compressed": 4059
+    },
+    {
+      "name": "source/scst_cache.py",
+      "size": 5757,
+      "compressed": 1964
+    },
+    {
+      "name": "source/scst_dataset_mount.py",
+      "size": 2919,
+      "compressed": 1043
+    },
+    {
+      "name": "source/semantic_data.py",
+      "size": 9229,
+      "compressed": 3429
+    },
+    {
+      "name": "source/semantic_patch_model.py",
+      "size": 4227,
+      "compressed": 1383
+    },
+    {
+      "name": "source/semantic_test_data.py",
+      "size": 5452,
+      "compressed": 2376
+    },
+    {
+      "name": "source/speed_candidate.py",
+      "size": 3422,
+      "compressed": 1368
+    },
+    {
+      "name": "source/test199_data.py",
+      "size": 7613,
+      "compressed": 2961
+    },
+    {
+      "name": "source/test_semantic_test.py",
+      "size": 6981,
+      "compressed": 2583
+    },
+    {
+      "name": "source/test_test199.py",
+      "size": 6505,
+      "compressed": 2504
+    },
+    {
+      "name": "source_receipt.json",
+      "size": 3876,
+      "compressed": 2120
+    },
+    {
+      "name": "stage_receipt.json",
+      "size": 3507,
+      "compressed": 1635
+    },
+    {
+      "name": "test_lock.json",
+      "size": 60038,
+      "compressed": 16504
+    },
+    {
+      "name": "test_references.json",
+      "size": 1845124,
+      "compressed": 461756
+    },
+    {
+      "name": "vocabulary.json",
+      "size": 125642,
+      "compressed": 39373
+    }
+  ]
+}

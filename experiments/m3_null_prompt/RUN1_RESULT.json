@@ -1,0 +1,359 @@
+{
+  "status": "M3_NULL_PROMPT_PILOT500_AUDITED_NO_SCALEUP",
+  "date": "2026-11-29",
+  "output_version": null,
+  "output_version_status": "pending user confirmation",
+  "parent_source": {
+    "version": "ducanh3/notebook7bc83c4c76/202",
+    "sha256": "5373f5800109e8d24d56968a222f1b9424ceb119497a8e530212f76026de37cb",
+    "origin": "exact versioned API export"
+  },
+  "zip_sha256": "1352e55ad97c44dc21255a9f483a33a2bfc3f5e38571f686fc4d24576d34e68e",
+  "files": 109,
+  "source_files_checked": 42,
+  "checks_passed": 125,
+  "points": {
+    "control": {
+      "before": {
+        "metrics": {
+          "BLEU_1": 0.8189540007243774,
+          "BLEU_4": 0.4038882388117648,
+          "CIDEr": 1.347595343458221,
+          "ROUGE_L": 0.5984374410808835,
+          "CHAIRs": 0.057,
+          "CHAIRi": 0.03768844221105527,
+          "Recall": 0.46405228758169936,
+          "NLL": 4.000114597258564,
+          "mean_words": 8.804
+        },
+        "counts": {
+          "images": 1000,
+          "hallucinated_captions": 57,
+          "hallucinated_mentions": 60,
+          "object_mentions": 1592,
+          "recalled_unique": 1491,
+          "reference_unique": 3213
+        },
+        "images": 1000,
+        "captions_sha256": "f99b41d4c5970c849772298280cc2fb71eb6cfca1f918bb8150a3d8a5d61e0fb",
+        "cohort_sha256": "8cba6cd99844e05d60bc68706f97a74a697acd88e6374f5e6bd4553f50278921",
+        "metric_scope": "VALID1000 subset IDF, not directly comparable with published VALID/TEST5000 CIDEr",
+        "CHAIR_scope": "COCO object categories only; does not verify action/attribute/relation truth"
+      },
+      "after": {
+        "metrics": {
+          "BLEU_1": 0.8206087091009441,
+          "BLEU_4": 0.4009400984592506,
+          "CIDEr": 1.3477245684202084,
+          "ROUGE_L": 0.5973468692658044,
+          "CHAIRs": 0.063,
+          "CHAIRi": 0.040565457897971724,
+          "Recall": 0.4721444133208839,
+          "NLL": 3.7368267350724356,
+          "mean_words": 8.943
+        },
+        "counts": {
+          "images": 1000,
+          "hallucinated_captions": 63,
+          "hallucinated_mentions": 66,
+          "object_mentions": 1627,
+          "recalled_unique": 1517,
+          "reference_unique": 3213
+        },
+        "images": 1000,
+        "captions_sha256": "a118a4648819488f4a714397b17317aaacfd1772c005ec5c3165cd505c8fbefd",
+        "cohort_sha256": "8cba6cd99844e05d60bc68706f97a74a697acd88e6374f5e6bd4553f50278921",
+        "metric_scope": "VALID1000 subset IDF, not directly comparable with published VALID/TEST5000 CIDEr",
+        "CHAIR_scope": "COCO object categories only; does not verify action/attribute/relation truth"
+      }
+    },
+    "null": {
+      "before": {
+        "metrics": {
+          "BLEU_1": 0.8172222433582902,
+          "BLEU_4": 0.4015021894963558,
+          "CIDEr": 1.3420894195234478,
+          "ROUGE_L": 0.5972933483423826,
+          "CHAIRs": 0.059,
+          "CHAIRi": 0.038944723618090454,
+          "Recall": 0.4631185807656396,
+          "NLL": 3.995194436992666,
+          "mean_words": 8.79
+        },
+        "counts": {
+          "images": 1000,
+          "hallucinated_captions": 59,
+          "hallucinated_mentions": 62,
+          "object_mentions": 1592,
+          "recalled_unique": 1488,
+          "reference_unique": 3213
+        },
+        "images": 1000,
+        "captions_sha256": "c291c8283f928d0febf558245fd543879d943875f358d573886f68024dbcd9f2",
+        "cohort_sha256": "8cba6cd99844e05d60bc68706f97a74a697acd88e6374f5e6bd4553f50278921",
+        "metric_scope": "VALID1000 subset IDF, not directly comparable with published VALID/TEST5000 CIDEr",
+        "CHAIR_scope": "COCO object categories only; does not verify action/attribute/relation truth"
+      },
+      "after": {
+        "metrics": {
+          "BLEU_1": 0.8204540563865428,
+          "BLEU_4": 0.402649343538761,
+          "CIDEr": 1.3493385165224703,
+          "ROUGE_L": 0.5983067585362662,
+          "CHAIRs": 0.063,
+          "CHAIRi": 0.040565457897971724,
+          "Recall": 0.4718331777155307,
+          "NLL": 3.7405874798483736,
+          "mean_words": 8.938
+        },
+        "counts": {
+          "images": 1000,
+          "hallucinated_captions": 63,
+          "hallucinated_mentions": 66,
+          "object_mentions": 1627,
+          "recalled_unique": 1516,
+          "reference_unique": 3213
+        },
+        "images": 1000,
+        "captions_sha256": "8df48576a38f43b38e9109dd562e1b8f5134bf91eef1c54b6d74448ad60cde2e",
+        "cohort_sha256": "8cba6cd99844e05d60bc68706f97a74a697acd88e6374f5e6bd4553f50278921",
+        "metric_scope": "VALID1000 subset IDF, not directly comparable with published VALID/TEST5000 CIDEr",
+        "CHAIR_scope": "COCO object categories only; does not verify action/attribute/relation truth"
+      }
+    }
+  },
+  "comparison": {
+    "status": "M3_NULL_PROMPT_PILOT_COMPLETE",
+    "results": {
+      "control": {
+        "before": {
+          "BLEU_1": 0.8189540007243774,
+          "BLEU_4": 0.4038882388117648,
+          "CIDEr": 1.347595343458221,
+          "ROUGE_L": 0.5984374410808835,
+          "CHAIRs": 0.057,
+          "CHAIRi": 0.03768844221105527,
+          "Recall": 0.46405228758169936,
+          "NLL": 4.000114597258564,
+          "mean_words": 8.804
+        },
+        "after": {
+          "BLEU_1": 0.8206087091009441,
+          "BLEU_4": 0.4009400984592506,
+          "CIDEr": 1.3477245684202084,
+          "ROUGE_L": 0.5973468692658044,
+          "CHAIRs": 0.063,
+          "CHAIRi": 0.040565457897971724,
+          "Recall": 0.4721444133208839,
+          "NLL": 3.7368267350724356,
+          "mean_words": 8.943
+        }
+      },
+      "null": {
+        "before": {
+          "BLEU_1": 0.8172222433582902,
+          "BLEU_4": 0.4015021894963558,
+          "CIDEr": 1.3420894195234478,
+          "ROUGE_L": 0.5972933483423826,
+          "CHAIRs": 0.059,
+          "CHAIRi": 0.038944723618090454,
+          "Recall": 0.4631185807656396,
+          "NLL": 3.995194436992666,
+          "mean_words": 8.79
+        },
+        "after": {
+          "BLEU_1": 0.8204540563865428,
+          "BLEU_4": 0.402649343538761,
+          "CIDEr": 1.3493385165224703,
+          "ROUGE_L": 0.5983067585362662,
+          "CHAIRs": 0.063,
+          "CHAIRi": 0.040565457897971724,
+          "Recall": 0.4718331777155307,
+          "NLL": 3.7405874798483736,
+          "mean_words": 8.938
+        }
+      }
+    },
+    "candidate_minus_control": {
+      "before": {
+        "BLEU_1": -0.0017317573660872165,
+        "BLEU_4": -0.002386049315408978,
+        "CIDEr": -0.005505923934773227,
+        "ROUGE_L": -0.0011440927385009125,
+        "CHAIRs": 0.001999999999999995,
+        "CHAIRi": 0.0012562814070351813,
+        "Recall": -0.0009337068160597539,
+        "NLL": -0.004920160265898144,
+        "mean_words": -0.014000000000001123
+      },
+      "after": {
+        "BLEU_1": -0.00015465271440129325,
+        "BLEU_4": 0.0017092450795103686,
+        "CIDEr": 0.0016139481022618973,
+        "ROUGE_L": 0.0009598892704618667,
+        "CHAIRs": 0.0,
+        "CHAIRi": 0.0,
+        "Recall": -0.0003112356053532328,
+        "NLL": 0.0037607447759380186,
+        "mean_words": -0.004999999999999005
+      }
+    },
+    "difference_in_differences": {
+      "BLEU_1": 0.0015771046516859233,
+      "BLEU_4": 0.0040952943949193465,
+      "CIDEr": 0.007119872037035124,
+      "ROUGE_L": 0.002103982008962779,
+      "CHAIRs": -0.001999999999999995,
+      "CHAIRi": -0.0012562814070351813,
+      "Recall": 0.0006224712107065211,
+      "NLL": 0.008680905041836162,
+      "mean_words": 0.009000000000002117
+    },
+    "endpoint_paired_CI95": {
+      "CIDEr": [
+        -0.005084928982300542,
+        0.008564149231026342
+      ],
+      "CHAIRs": [
+        -0.004,
+        0.004
+      ]
+    },
+    "gates": {
+      "CIDEr_drop_at_most_half_point": true,
+      "CHAIRs_lower_at_least_half_percentage_point": false,
+      "Recall_drop_at_most_one_percentage_point": true,
+      "caption_length_at_least_95percent": true,
+      "no_near_total_null_collapse": true
+    },
+    "numerical_continue_gate": false,
+    "null_usage": {
+      "object_prompt": {
+        "active": {
+          "count": 88560,
+          "null_mass_sum": 2424.1102890968323,
+          "above_point9": 0
+        },
+        "singleton": {
+          "count": 70733,
+          "null_mass_sum": 2258.684679031372,
+          "above_point9": 0
+        },
+        "multiple": {
+          "count": 17827,
+          "null_mass_sum": 165.4256083443761,
+          "above_point9": 0
+        }
+      },
+      "relation_prompt": {
+        "active": {
+          "count": 21256,
+          "null_mass_sum": 1362.4815054759383,
+          "above_point9": 315
+        },
+        "singleton": {
+          "count": 9386,
+          "null_mass_sum": 610.4070214005187,
+          "above_point9": 81
+        },
+        "multiple": {
+          "count": 11870,
+          "null_mass_sum": 752.0744799301028,
+          "above_point9": 234
+        }
+      }
+    },
+    "decision": "Candidate requires paired-example review before any scale-up; no automatic full run.",
+    "scope": "One-seed M3-only CE adaptation from SCST2, reused VALID1000. No TEST/rerank or claim of new SOTA. Fixed subset IDF."
+  },
+  "pairs": {
+    "control/before -> control/after": {
+      "changed": 286,
+      "cleared": 7,
+      "newly_flagged": 13
+    },
+    "control/before -> null/after": {
+      "changed": 298,
+      "cleared": 7,
+      "newly_flagged": 13
+    },
+    "control/after -> null/after": {
+      "changed": 50,
+      "cleared": 2,
+      "newly_flagged": 2
+    }
+  },
+  "usage": {
+    "null": {
+      "before": {
+        "object_prompt": {
+          "mean_null": 0.13384853348391704,
+          "high_fraction": 0.0026874435411020775,
+          "active": 88560
+        },
+        "relation_prompt": {
+          "mean_null": 0.09168313867084775,
+          "high_fraction": 0.019853217914941663,
+          "active": 21256
+        }
+      },
+      "after": {
+        "object_prompt": {
+          "mean_null": 0.027372519072909128,
+          "high_fraction": 0.0,
+          "active": 88560
+        },
+        "relation_prompt": {
+          "mean_null": 0.06409867827794215,
+          "high_fraction": 0.014819345126082047,
+          "active": 21256
+        }
+      }
+    }
+  },
+  "workers": {
+    "control": {
+      "complete": true,
+      "arm": "control",
+      "updates": 500,
+      "train_image_events": 16000,
+      "cohort_sha256": "8cba6cd99844e05d60bc68706f97a74a697acd88e6374f5e6bd4553f50278921",
+      "frozen_before": "e94805890d0e78287551558ff5c8611ddf06952a3b6127b9b650762899df8fa0",
+      "frozen_after": "e94805890d0e78287551558ff5c8611ddf06952a3b6127b9b650762899df8fa0",
+      "original_tensor_sha256": "77f4ab13c7dfa005035a3b9504973e9cf2c38ae5af5760267ac8b16c79a6843f",
+      "added_parameters": 1040,
+      "trainable_parameters": 3944448,
+      "seconds": 1690.4490838329998,
+      "torch": "2.11.0+cu128",
+      "numpy": "2.1.3",
+      "recipe": "M3-only local CE adaptation from SCST2; each arm batch32, eval-mode frozen host; no DDP/SCST/rerank/TEST"
+    },
+    "null": {
+      "complete": true,
+      "arm": "null",
+      "updates": 500,
+      "train_image_events": 16000,
+      "cohort_sha256": "8cba6cd99844e05d60bc68706f97a74a697acd88e6374f5e6bd4553f50278921",
+      "frozen_before": "e94805890d0e78287551558ff5c8611ddf06952a3b6127b9b650762899df8fa0",
+      "frozen_after": "e94805890d0e78287551558ff5c8611ddf06952a3b6127b9b650762899df8fa0",
+      "original_tensor_sha256": "77f4ab13c7dfa005035a3b9504973e9cf2c38ae5af5760267ac8b16c79a6843f",
+      "added_parameters": 1040,
+      "trainable_parameters": 3945488,
+      "seconds": 1684.622283431,
+      "torch": "2.11.0+cu128",
+      "numpy": "2.1.3",
+      "recipe": "M3-only local CE adaptation from SCST2; each arm batch32, eval-mode frozen host; no DDP/SCST/rerank/TEST"
+    }
+  },
+  "original_parent_captions_match": true,
+  "recommendation": "Keep original v202. Do not scale this M3-only CE/null-option recipe; no demonstrated object-hallucination gain.",
+  "limits": [
+    "One seed,500-step M3-only CE adaptation from SCST2; not from-scratch architecture comparison.",
+    "VALID1000 subset IDF; do not compare absolute CIDEr to TEST/VALID5000.",
+    "New option perturbs initial captions; endpoint CIDEr gain CI includes0; no equivalence claim.",
+    "CHAIR flags are not human-reviewed visual truth; attribute/action/relation quality not established.",
+    "Checkpoint binaries and patch tensors absent; source/runtime receipts verified, binaries not independently loaded.",
+    "Worker duration includes before/after evaluation, hashing and adaptation, not isolated train time or GPU quota."
+  ],
+  "local_models_Torch_metric_scorers_or_Kaggle_executed": false
+}
