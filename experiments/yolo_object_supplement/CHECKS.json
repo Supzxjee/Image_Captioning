@@ -1,0 +1,13 @@
+{
+  "host_fixture_static_tests": 8,
+  "host_passed": 8,
+  "isolated_package_fixtures_passed": 7,
+  "isolated_host_packaging_check_skipped": 1,
+  "fixture_mount_uses_mock_patch_header": true,
+  "Windows_fixture_uses_hardlink_instead_of_privileged_symlink": true,
+  "metadata_import_proven_no_Torch": true,
+  "real_CUDA_model_scorer_API_Kaggle_executed": false,
+  "inherited_model_and_beam_sources_unchanged": true,
+  "source_payloads": 34,
+  "remaining": "Actual API access, Kaggle cache/header paths, CUDA beam parity and metrics await user run."
+}
