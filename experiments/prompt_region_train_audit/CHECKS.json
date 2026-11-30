@@ -1,0 +1,10 @@
+{
+  "tests": 8,
+  "passed": true,
+  "failures": 0,
+  "errors": 0,
+  "scope": "AST/hash/cohort/geometry, direct-annotation and synthetic JPEG/HTML fixtures only",
+  "actual_Kaggle_data_audit_models_downloads_or_scorers_executed": false,
+  "review_JS_syntax_compile_passed": true,
+  "review_JS_executed": false
+}

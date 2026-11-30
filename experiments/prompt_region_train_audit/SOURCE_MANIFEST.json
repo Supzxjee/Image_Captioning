@@ -1,0 +1,14 @@
+{
+  "source_sha256": {
+    "audit_data.py": "26f91d61e0cd6f2b70255e702c66973f9efc8da81f83dea959b084b8c2bb6ab8",
+    "coco_annotations.py": "bd053def380013ecd04c93dbaaba0108c30d5a1c2c5fc8727dc19f1ef64f7620",
+    "review_page.py": "12c9c6960b455f5ba9e9318f7f8b36078f4a0a03545cf0ff0a9c62591986f3e5",
+    "run_audit.py": "8cb47b0c53df4295d76b80b5ba6eb7394374267c5f38ba2234a7e66a6071a965",
+    "PROMPT175_LOCK.json": "189f021458d27f834311373281b25f3e4f21cdc1b5ae70c4bffa68971443521b",
+    "PROTOCOL.md": "ec538b3a7cd19a825876f46a00ed6ac3b6609e6f372b0f16b704184e04adb3d6"
+  },
+  "notebook_sha256": "5ca63689e1555ce2ded8e7c613b9bd5d1a08eb0c408a087a71f92295b581d20c",
+  "CPU_only": true,
+  "annotation_source": "Official COCO hashes inherited from experiments/csa_paper/run_grounding_audit.py",
+  "model_or_real_data_audit_executed": false
+}

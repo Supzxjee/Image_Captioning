@@ -1,0 +1,8 @@
+{
+  "cache_receipt_sha256": "72c532cd73b832c5cdf8f0ff747a882413e006fa84670f61a6a54abd272613cb",
+  "files": {
+    "prompt_links.jsonl": "e90c79b3b04540630b4bd2d279a4070ef05da7f4b65970c952851c37e2423bf0",
+    "cohort.json": "d97eaa8cecd07a4de825e3be99926f751f610e103ff9582c2b482e53d2c9980d",
+    "prompt_texts.json": "35f28b5f9f6cbbc2eaa6a0fc3ea816f8722013a5804814da6555edcfe97f04c2"
+  }
+}

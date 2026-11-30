@@ -1,0 +1,18 @@
+# Native TRAIN prompt–region audit — 30/11/2026
+
+User approved checking actual existing prompt/region inputs before developing a supervised compatibility module. This phase is CPU-only data/annotation/visual inspection, no checkpoint, Torch/model/scorer, feature extraction, training, synthetic negative construction, VALID/TEST evaluation or automatic next-stage run.
+
+## Question and sources
+Does current M3 receive incorrect object phrases, wrong linked regions/instances, or incorrect relation phrases often enough to justify a compatibility mechanism? A failed null-option pilot does not establish that noisy prompts caused its failure.
+
+Use exact native full prompt cache v175 (`ducanh2403/csa-prompt-full-karpathy-v175`), already used to construct the current full SCST cache. Check sealed prompt_links/cohort/source receipt; preserve original phrases and UPT and pooled-YOLO rectangles. Do not substitute TEST181, another detector or generated prompts. Use fixed Karpathy JSON SHA2fd999… and official COCO2014 instances_train/val annotations (including physical val2014 images that belong to Karpathy restval TRAIN). Physical val2014 files do NOT imply Karpathy VALID; filter by Karpathy TRAIN/restval IDs only.
+
+## Locked cohort and measurements
+Choose200 unique Karpathy TRAIN images uniformly by a seeded permutation of sorted native cache TRAIN IDs, PCG-independent SHA order with seed20261130. Include every native object/relation slot consumed by M3 in these images; keep empty-image coverage as well. Annotation comparisons: same-class noncrowd GT IoU>=.5 for UPT box and pooled ROI separately, best-any-class overlap and same-class instance agreement where unique. Categories absent from annotations, low IoU, crowd/ambiguous regions are UNCONFIRMED, not proven false objects or negative training labels. Never label action/relation truth from COCO object annotations.
+
+Make an annotation-assisted visual review of up to50 object slots stratified by annotation-support statuses (at most2/image) plus20 native relation slots (at most1/image). This is a diagnostic enrichment, not an unbiased precision estimate. Display exact native text, original image, UPT box, actual pooled ROI and relevant GT boxes; embed selected thumbnails so offline HTML has no broken image links. Review labels start unscored; no inferred human answers. Keep machine flags separate from manual judgments. Inspect class/region/instance errors independently; relation endpoints and predicate require image review. Exclude original caption references from review to avoid treating captions as visual truth.
+
+## Stop and decision
+Use CPU Kaggle, Internet on only for official missing annotation archive and selected COCO images; no API key, model download or GPU. Exact official annotation hashes are inherited from an existing audited source. Persist downloaded annotations for reuse but exclude that large archive from review ZIP. Metadata and image failures are explicit, preserve partial outputs, no automatic restart. Default whole-notebook cap1h, not ETA/quota.
+
+Before a gate/training proposal, review these native cases: if substantial confirmed prompt/region errors exist, define a narrow supervised correction goal and assess whether TRAIN labels can be built without annotation-absence shortcuts. If native pairs are mostly appropriate but captions are wrong, investigate downstream use rather than automatically adding a prompt filter. Even if a compatibility classifier later improves, caption quality must be independently tested. No model improvement, data sufficiency, novelty or paper-acceptance claim follows from this audit alone.

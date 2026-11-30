@@ -1,6 +1,6 @@
 # Trạng thái nghiên cứu — đọc trước khi tiếp tục
 
-Cập nhật: 29/11/2026, giờ Việt Nam. File này là bản tóm tắt để tiếp tục công việc; protocol và artifacts được dẫn bên dưới mới là nguồn chi tiết. Không cần đọc toàn bộ lịch sử chat.
+Cập nhật: 30/11/2026, giờ Việt Nam. File này là bản tóm tắt để tiếp tục công việc; protocol và artifacts được dẫn bên dưới mới là nguồn chi tiết. Không cần đọc toàn bộ lịch sử chat.
 
 ## Mục tiêu và cách làm việc
 
@@ -9,6 +9,8 @@ Cập nhật: 29/11/2026, giờ Việt Nam. File này là bản tóm tắt để
 - Không tự chạy mô hình/Torch/autograd local hoặc notebook Kaggle. Kiểm tra metadata/NumPy/static/mock được phép; ghi rõ giới hạn. Quy trình tại [AGENTS.md](AGENTS.md).
 
 ## Hiện đang ở đâu
+
+- **Native TRAIN prompt–region audit READY30/11, not run.** [Protocol](experiments/prompt_region_train_audit/PROTOCOL.md), [CPU notebook](experiments/prompt_region_train_audit/NATIVE_PROMPT_REGION_TRAIN_AUDIT_CPU.ipynb), [checks](experiments/prompt_region_train_audit/CHECKS.json). Exactnativev175 prompts/UPT boxes/pooledYOLO boxes on200randomTRAIN/restvalimages, allnative slots compared to officialCOCO GT; stratified up-to50object+20relation visual cases, embedded offlineHTML plusJPEGs. No caption refs shown, generated negatives, checkpoint/model/GPU or train. Missing class/IoU support is UNCONFIRMED, not false-object label; crowd/instance ambiguity separate; relation truth manual. SameofficialannotationSHA locks, reuse mountedJSON/archive elseofficialdownload, no fullCOCOimages/features copy. Inputs nativeprompt175+mscoco2014; noSecrets; AcceleratorNone/InternetOn; cap1h notETA. Eight host static/cohort/geometry/annotation/JPEG/HTML fixture checksPASS plusJSsyntaxcompile; actualKaggledata/network/native HTML rendering pending. Downloads notebookSHA verified; no real audit results/Sheetmetric rows yet. Next: user runs CPU notebook and sends reviewZIP, inspect actual image evidence before choosing a supervised compatibility mechanism.
 
 - **M3 null-option pilot COMPLETE29/11, no scale-up.** [Report](experiments/m3_null_prompt/RUN1_RESULT.md), [audit](experiments/m3_null_prompt/RUN1_RESULT.json). Outputversion pending; exactparentSCST2v202 export5373f580…, both500CEupdates/16000TRAIN M3-only, independentGPUarms and frozen-host hashes match. VALID1000/subsetIDF/top1: v202 C134.7595/CHAIRs5.70%; controlafter134.7725/6.30%; nullafter134.9339/6.30%, CHAIRi both4.0565%. Null−control C+.1614,CI95[-.5085,+.8564]; CHs0pp,CI[-.4,+.4],2flags cleared/2new,50captions differ. Vsparent C+.1743 but+6flags57→63; original1000captions match archivedv202VALID exactly. Nullbefore C134.2089; recovery afterCE not pure architecture gain. Null mass object13.38→2.74%,relation9.17→6.41%, not all-null collapse or prompt rejection accuracy. Pre-registeredCHAIR gateFAIL; retainoriginalv202, no autoextendedtrain/TEST.125host metadata/text/NumPy checksPASS,109ZIPfilescachedonce/42sourceSHA/CHAIRcounts/CIDErmeans/NLL/paired10000bootstrap replay. No localTorch/model/scorer/binaryload. One seed/partialM3adapt/reusedVALID/CHAIRobject-only limits; user outputversion pending. Sheet Kết quả mới!A522:E542 written105cells/exactreadback; scoped wrap/format metadata checked, native target opened but new-area screenshot failed, full visual fit unverified. No Word/LaTeX report edits.
 
