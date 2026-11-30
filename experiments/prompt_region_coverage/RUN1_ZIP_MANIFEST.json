@@ -1,0 +1,160 @@
+{
+  "zip_sha256": "385169e29316ac21c00506e20d46f2193a53db79d65132ca1d2e1e3ec57227d6",
+  "files": [
+    {
+      "name": "cohort.json",
+      "size": 2430,
+      "sha256": "483545d1aa4fa38f592a9e649de0d08176d2625f261b5f8faa672128b8cb521b"
+    },
+    {
+      "name": "coverage_table.csv",
+      "size": 261,
+      "sha256": "9c47ef90c38abc74d63ae712b9e78a4ee6542174ec04e5add822b38b6d6fc0df"
+    },
+    {
+      "name": "filtered_annotations.json",
+      "size": 292619,
+      "sha256": "ca6acb0864f739571e35d371ee28b1f33d0991cdf7e2f64d2a205ca8a2a05f8a"
+    },
+    {
+      "name": "lexicon.json",
+      "size": 2969,
+      "sha256": "5dc3decdec999b66acd8ab13f5182ff319b41adc19c1c19c09bcaa886ef5ad0c"
+    },
+    {
+      "name": "missing_caption_GT_classes.json",
+      "size": 16759,
+      "sha256": "18487ff120eca4e10edf10a44983bcf7bf781b333a2d21d229c613a007e64c4e"
+    },
+    {
+      "name": "native_records.json",
+      "size": 455758,
+      "sha256": "7356624b19d8ff813ce8e10158fd4625e7961ecde89cd856074a757da186401a"
+    },
+    {
+      "name": "notebook.log",
+      "size": 3846,
+      "sha256": "9e47436aeced117998582a411b34be1c751764e506e03f34184365686fde56fe"
+    },
+    {
+      "name": "notebook_source_receipt.json",
+      "size": 1427,
+      "sha256": "7cfe887440c76b9866e0f293a867a38257e49477a569ecfa26996a79745138a3"
+    },
+    {
+      "name": "phase.json",
+      "size": 46,
+      "sha256": "1fec1529a77207224fe6a2bb7568676cf6a363830bfc723a888b352a0c8d028b"
+    },
+    {
+      "name": "protocol.json",
+      "size": 549,
+      "sha256": "ee5b2c0df8e5044bf4a271405c1f85f9888d1dd94573e069ab27ccdfc3ed1fa7"
+    },
+    {
+      "name": "records.json",
+      "size": 2267465,
+      "sha256": "607cd16ecf923f81d3898221380a5cf6abd2087cea2c4bfac28c7817cbac0cd6"
+    },
+    {
+      "name": "run_status.json",
+      "size": 143,
+      "sha256": "75816971dad6d8db2e4b5fd3021cf728bbba8774c7c45f2d7594ee9ce73fd58f"
+    },
+    {
+      "name": "source/COHORT_LOCK.json",
+      "size": 2692,
+      "sha256": "8d2989b7a40d0d04653fcea933e56cbcbf8405b9423de9622333e64283dd81af"
+    },
+    {
+      "name": "source/PROMPT175_LOCK.json",
+      "size": 388,
+      "sha256": "189f021458d27f834311373281b25f3e4f21cdc1b5ae70c4bffa68971443521b"
+    },
+    {
+      "name": "source/PROTOCOL.md",
+      "size": 4170,
+      "sha256": "fb0c9cbb84cafbc358f56afee2939c298a01bad22c8393987cdce316125ccf9e"
+    },
+    {
+      "name": "source/audit_data.py",
+      "size": 9777,
+      "sha256": "26f91d61e0cd6f2b70255e702c66973f9efc8da81f83dea959b084b8c2bb6ab8"
+    },
+    {
+      "name": "source/captioning/__init__.py",
+      "size": 84,
+      "sha256": "ad259f50a32265d298d027a888f801d378c4669313b8dab06e0653978ce30633"
+    },
+    {
+      "name": "source/captioning/selected_relation_prompts.py",
+      "size": 4326,
+      "sha256": "de13dfbd80e4d4b8c08cd3e40407d5134cb1a5108c58f3eebfd4b74e237179d2"
+    },
+    {
+      "name": "source/captioning/supervised_relations.py",
+      "size": 9721,
+      "sha256": "3e29fd60bbf166ae078581fb9ad34da6ce4462ee287f1c4eb9bbda2abd91f984"
+    },
+    {
+      "name": "source/captioning/upt_action_text.py",
+      "size": 2423,
+      "sha256": "ca0d8f1dc75be3ccfd589fcddc962e87a43222751a4d1beb68098cfa213d526c"
+    },
+    {
+      "name": "source/captioning/upt_prompts.py",
+      "size": 6996,
+      "sha256": "25bb24346d2b2c649ee7091c72d5def060ddf2c290524a35ef3d301d274fb65c"
+    },
+    {
+      "name": "source/coco_annotations.py",
+      "size": 4331,
+      "sha256": "bd053def380013ecd04c93dbaaba0108c30d5a1c2c5fc8727dc19f1ef64f7620"
+    },
+    {
+      "name": "source/coverage_data.py",
+      "size": 12655,
+      "sha256": "99752a492d57fc1504b5c50e9528fa1352955ae3247cbf031e07830cd24b67bf"
+    },
+    {
+      "name": "source/grounding_labels.py",
+      "size": 4776,
+      "sha256": "9949320f8aa29220dd5d825ce6ee67a0a87b1a82422639ce5457ee736c2db86c"
+    },
+    {
+      "name": "source/prompt_adapter_data.py",
+      "size": 9719,
+      "sha256": "d8b8b61a518d9d4e2d413386d08e60963586bf3b17a16e5c96ee3f54eeaf36c0"
+    },
+    {
+      "name": "source/run_coverage.py",
+      "size": 5403,
+      "sha256": "f8d3b175c523d145e9aadd79797bca7d1ae04eb7e5ff0d2961cedf38d662fc45"
+    },
+    {
+      "name": "source/test_coverage.py",
+      "size": 9640,
+      "sha256": "802f7519495f8bc6072a7b06eaaf0978321c4d61ca5a79019d7993cf21740972"
+    },
+    {
+      "name": "source_receipt.json",
+      "size": 7750,
+      "sha256": "609d3aa682e725fdce857fb630236ccda40eb92354078f09c5f04daf1084376e"
+    },
+    {
+      "name": "summary.json",
+      "size": 29481,
+      "sha256": "8e55adc413d22ab4f34b81ec8cb4f7b698b949aa2dac2fe947d975836e44abea"
+    },
+    {
+      "name": "upt_selected200.json",
+      "size": 596995,
+      "sha256": "8b4a69a7bea91a8582d239c2432a50bd05a58b3392e7578922c9aeb4e2c8bf33"
+    },
+    {
+      "name": "yolo_selected200.json",
+      "size": 240659,
+      "sha256": "ad3c060863a2c9d6ba1115b724960628b2fffc8d45fab991dcef9a89b7e90826"
+    }
+  ]
+}

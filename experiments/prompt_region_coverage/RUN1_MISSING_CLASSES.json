@@ -1,0 +1,722 @@
+[
+  {
+    "coco_id": 245243,
+    "filename": "COCO_train2014_000000245243.jpg",
+    "label": "book",
+    "gt_instances": 4,
+    "caption_mentioned": true,
+    "class_present": {
+      "cached_UPT": false,
+      "YOLO_top150": true,
+      "native_M3_ROI": false
+    },
+    "matched_gt_instances": {
+      "cached_UPT": 0,
+      "YOLO_top150": 3,
+      "native_M3_ROI": 0
+    },
+    "YOLO_annotation_supported": true
+  },
+  {
+    "coco_id": 245243,
+    "filename": "COCO_train2014_000000245243.jpg",
+    "label": "sink",
+    "gt_instances": 1,
+    "caption_mentioned": true,
+    "class_present": {
+      "cached_UPT": false,
+      "YOLO_top150": true,
+      "native_M3_ROI": false
+    },
+    "matched_gt_instances": {
+      "cached_UPT": 0,
+      "YOLO_top150": 1,
+      "native_M3_ROI": 0
+    },
+    "YOLO_annotation_supported": true
+  },
+  {
+    "coco_id": 277984,
+    "filename": "COCO_val2014_000000277984.jpg",
+    "label": "dining table",
+    "gt_instances": 1,
+    "caption_mentioned": true,
+    "class_present": {
+      "cached_UPT": false,
+      "YOLO_top150": true,
+      "native_M3_ROI": false
+    },
+    "matched_gt_instances": {
+      "cached_UPT": 0,
+      "YOLO_top150": 1,
+      "native_M3_ROI": 0
+    },
+    "YOLO_annotation_supported": true
+  },
+  {
+    "coco_id": 186614,
+    "filename": "COCO_train2014_000000186614.jpg",
+    "label": "oven",
+    "gt_instances": 1,
+    "caption_mentioned": true,
+    "class_present": {
+      "cached_UPT": true,
+      "YOLO_top150": false,
+      "native_M3_ROI": false
+    },
+    "matched_gt_instances": {
+      "cached_UPT": 1,
+      "YOLO_top150": 0,
+      "native_M3_ROI": 0
+    },
+    "YOLO_annotation_supported": false
+  },
+  {
+    "coco_id": 574527,
+    "filename": "COCO_train2014_000000574527.jpg",
+    "label": "cup",
+    "gt_instances": 1,
+    "caption_mentioned": true,
+    "class_present": {
+      "cached_UPT": false,
+      "YOLO_top150": true,
+      "native_M3_ROI": false
+    },
+    "matched_gt_instances": {
+      "cached_UPT": 0,
+      "YOLO_top150": 1,
+      "native_M3_ROI": 0
+    },
+    "YOLO_annotation_supported": true
+  },
+  {
+    "coco_id": 449613,
+    "filename": "COCO_train2014_000000449613.jpg",
+    "label": "baseball bat",
+    "gt_instances": 8,
+    "caption_mentioned": true,
+    "class_present": {
+      "cached_UPT": true,
+      "YOLO_top150": true,
+      "native_M3_ROI": false
+    },
+    "matched_gt_instances": {
+      "cached_UPT": 1,
+      "YOLO_top150": 4,
+      "native_M3_ROI": 0
+    },
+    "YOLO_annotation_supported": true
+  },
+  {
+    "coco_id": 449613,
+    "filename": "COCO_train2014_000000449613.jpg",
+    "label": "bench",
+    "gt_instances": 2,
+    "caption_mentioned": true,
+    "class_present": {
+      "cached_UPT": false,
+      "YOLO_top150": true,
+      "native_M3_ROI": false
+    },
+    "matched_gt_instances": {
+      "cached_UPT": 0,
+      "YOLO_top150": 1,
+      "native_M3_ROI": 0
+    },
+    "YOLO_annotation_supported": true
+  },
+  {
+    "coco_id": 565853,
+    "filename": "COCO_val2014_000000565853.jpg",
+    "label": "remote",
+    "gt_instances": 1,
+    "caption_mentioned": true,
+    "class_present": {
+      "cached_UPT": false,
+      "YOLO_top150": false,
+      "native_M3_ROI": false
+    },
+    "matched_gt_instances": {
+      "cached_UPT": 0,
+      "YOLO_top150": 0,
+      "native_M3_ROI": 0
+    },
+    "YOLO_annotation_supported": false
+  },
+  {
+    "coco_id": 46251,
+    "filename": "COCO_train2014_000000046251.jpg",
+    "label": "bicycle",
+    "gt_instances": 6,
+    "caption_mentioned": true,
+    "class_present": {
+      "cached_UPT": false,
+      "YOLO_top150": true,
+      "native_M3_ROI": false
+    },
+    "matched_gt_instances": {
+      "cached_UPT": 0,
+      "YOLO_top150": 5,
+      "native_M3_ROI": 0
+    },
+    "YOLO_annotation_supported": true
+  },
+  {
+    "coco_id": 204805,
+    "filename": "COCO_val2014_000000204805.jpg",
+    "label": "boat",
+    "gt_instances": 1,
+    "caption_mentioned": true,
+    "class_present": {
+      "cached_UPT": false,
+      "YOLO_top150": true,
+      "native_M3_ROI": false
+    },
+    "matched_gt_instances": {
+      "cached_UPT": 0,
+      "YOLO_top150": 1,
+      "native_M3_ROI": 0
+    },
+    "YOLO_annotation_supported": true
+  },
+  {
+    "coco_id": 268213,
+    "filename": "COCO_train2014_000000268213.jpg",
+    "label": "bottle",
+    "gt_instances": 6,
+    "caption_mentioned": true,
+    "class_present": {
+      "cached_UPT": false,
+      "YOLO_top150": true,
+      "native_M3_ROI": false
+    },
+    "matched_gt_instances": {
+      "cached_UPT": 0,
+      "YOLO_top150": 6,
+      "native_M3_ROI": 0
+    },
+    "YOLO_annotation_supported": true
+  },
+  {
+    "coco_id": 268213,
+    "filename": "COCO_train2014_000000268213.jpg",
+    "label": "bowl",
+    "gt_instances": 5,
+    "caption_mentioned": true,
+    "class_present": {
+      "cached_UPT": false,
+      "YOLO_top150": true,
+      "native_M3_ROI": false
+    },
+    "matched_gt_instances": {
+      "cached_UPT": 0,
+      "YOLO_top150": 5,
+      "native_M3_ROI": 0
+    },
+    "YOLO_annotation_supported": true
+  },
+  {
+    "coco_id": 268213,
+    "filename": "COCO_train2014_000000268213.jpg",
+    "label": "knife",
+    "gt_instances": 7,
+    "caption_mentioned": true,
+    "class_present": {
+      "cached_UPT": false,
+      "YOLO_top150": true,
+      "native_M3_ROI": false
+    },
+    "matched_gt_instances": {
+      "cached_UPT": 0,
+      "YOLO_top150": 0,
+      "native_M3_ROI": 0
+    },
+    "YOLO_annotation_supported": false
+  },
+  {
+    "coco_id": 73730,
+    "filename": "COCO_train2014_000000073730.jpg",
+    "label": "book",
+    "gt_instances": 3,
+    "caption_mentioned": true,
+    "class_present": {
+      "cached_UPT": false,
+      "YOLO_top150": false,
+      "native_M3_ROI": false
+    },
+    "matched_gt_instances": {
+      "cached_UPT": 0,
+      "YOLO_top150": 0,
+      "native_M3_ROI": 0
+    },
+    "YOLO_annotation_supported": false
+  },
+  {
+    "coco_id": 73730,
+    "filename": "COCO_train2014_000000073730.jpg",
+    "label": "chair",
+    "gt_instances": 1,
+    "caption_mentioned": true,
+    "class_present": {
+      "cached_UPT": false,
+      "YOLO_top150": true,
+      "native_M3_ROI": false
+    },
+    "matched_gt_instances": {
+      "cached_UPT": 0,
+      "YOLO_top150": 1,
+      "native_M3_ROI": 0
+    },
+    "YOLO_annotation_supported": true
+  },
+  {
+    "coco_id": 73730,
+    "filename": "COCO_train2014_000000073730.jpg",
+    "label": "tv",
+    "gt_instances": 1,
+    "caption_mentioned": true,
+    "class_present": {
+      "cached_UPT": false,
+      "YOLO_top150": true,
+      "native_M3_ROI": false
+    },
+    "matched_gt_instances": {
+      "cached_UPT": 0,
+      "YOLO_top150": 1,
+      "native_M3_ROI": 0
+    },
+    "YOLO_annotation_supported": true
+  },
+  {
+    "coco_id": 557059,
+    "filename": "COCO_val2014_000000557059.jpg",
+    "label": "bowl",
+    "gt_instances": 1,
+    "caption_mentioned": true,
+    "class_present": {
+      "cached_UPT": false,
+      "YOLO_top150": true,
+      "native_M3_ROI": false
+    },
+    "matched_gt_instances": {
+      "cached_UPT": 0,
+      "YOLO_top150": 1,
+      "native_M3_ROI": 0
+    },
+    "YOLO_annotation_supported": true
+  },
+  {
+    "coco_id": 168331,
+    "filename": "COCO_train2014_000000168331.jpg",
+    "label": "book",
+    "gt_instances": 6,
+    "caption_mentioned": true,
+    "class_present": {
+      "cached_UPT": false,
+      "YOLO_top150": true,
+      "native_M3_ROI": false
+    },
+    "matched_gt_instances": {
+      "cached_UPT": 0,
+      "YOLO_top150": 3,
+      "native_M3_ROI": 0
+    },
+    "YOLO_annotation_supported": true
+  },
+  {
+    "coco_id": 98560,
+    "filename": "COCO_train2014_000000098560.jpg",
+    "label": "bench",
+    "gt_instances": 1,
+    "caption_mentioned": true,
+    "class_present": {
+      "cached_UPT": false,
+      "YOLO_top150": true,
+      "native_M3_ROI": false
+    },
+    "matched_gt_instances": {
+      "cached_UPT": 0,
+      "YOLO_top150": 1,
+      "native_M3_ROI": 0
+    },
+    "YOLO_annotation_supported": true
+  },
+  {
+    "coco_id": 98560,
+    "filename": "COCO_train2014_000000098560.jpg",
+    "label": "cake",
+    "gt_instances": 1,
+    "caption_mentioned": true,
+    "class_present": {
+      "cached_UPT": false,
+      "YOLO_top150": true,
+      "native_M3_ROI": false
+    },
+    "matched_gt_instances": {
+      "cached_UPT": 0,
+      "YOLO_top150": 1,
+      "native_M3_ROI": 0
+    },
+    "YOLO_annotation_supported": true
+  },
+  {
+    "coco_id": 277141,
+    "filename": "COCO_train2014_000000277141.jpg",
+    "label": "toilet",
+    "gt_instances": 1,
+    "caption_mentioned": true,
+    "class_present": {
+      "cached_UPT": true,
+      "YOLO_top150": true,
+      "native_M3_ROI": false
+    },
+    "matched_gt_instances": {
+      "cached_UPT": 0,
+      "YOLO_top150": 1,
+      "native_M3_ROI": 0
+    },
+    "YOLO_annotation_supported": true
+  },
+  {
+    "coco_id": 321539,
+    "filename": "COCO_train2014_000000321539.jpg",
+    "label": "book",
+    "gt_instances": 2,
+    "caption_mentioned": true,
+    "class_present": {
+      "cached_UPT": false,
+      "YOLO_top150": true,
+      "native_M3_ROI": false
+    },
+    "matched_gt_instances": {
+      "cached_UPT": 0,
+      "YOLO_top150": 0,
+      "native_M3_ROI": 0
+    },
+    "YOLO_annotation_supported": false
+  },
+  {
+    "coco_id": 275612,
+    "filename": "COCO_train2014_000000275612.jpg",
+    "label": "sink",
+    "gt_instances": 1,
+    "caption_mentioned": true,
+    "class_present": {
+      "cached_UPT": false,
+      "YOLO_top150": true,
+      "native_M3_ROI": false
+    },
+    "matched_gt_instances": {
+      "cached_UPT": 0,
+      "YOLO_top150": 1,
+      "native_M3_ROI": 0
+    },
+    "YOLO_annotation_supported": true
+  },
+  {
+    "coco_id": 563178,
+    "filename": "COCO_train2014_000000563178.jpg",
+    "label": "couch",
+    "gt_instances": 1,
+    "caption_mentioned": true,
+    "class_present": {
+      "cached_UPT": false,
+      "YOLO_top150": false,
+      "native_M3_ROI": false
+    },
+    "matched_gt_instances": {
+      "cached_UPT": 0,
+      "YOLO_top150": 0,
+      "native_M3_ROI": 0
+    },
+    "YOLO_annotation_supported": false
+  },
+  {
+    "coco_id": 134262,
+    "filename": "COCO_train2014_000000134262.jpg",
+    "label": "book",
+    "gt_instances": 11,
+    "caption_mentioned": true,
+    "class_present": {
+      "cached_UPT": false,
+      "YOLO_top150": true,
+      "native_M3_ROI": false
+    },
+    "matched_gt_instances": {
+      "cached_UPT": 0,
+      "YOLO_top150": 11,
+      "native_M3_ROI": 0
+    },
+    "YOLO_annotation_supported": true
+  },
+  {
+    "coco_id": 399465,
+    "filename": "COCO_train2014_000000399465.jpg",
+    "label": "dog",
+    "gt_instances": 1,
+    "caption_mentioned": true,
+    "class_present": {
+      "cached_UPT": false,
+      "YOLO_top150": true,
+      "native_M3_ROI": false
+    },
+    "matched_gt_instances": {
+      "cached_UPT": 0,
+      "YOLO_top150": 1,
+      "native_M3_ROI": 0
+    },
+    "YOLO_annotation_supported": true
+  },
+  {
+    "coco_id": 287330,
+    "filename": "COCO_train2014_000000287330.jpg",
+    "label": "banana",
+    "gt_instances": 1,
+    "caption_mentioned": true,
+    "class_present": {
+      "cached_UPT": false,
+      "YOLO_top150": true,
+      "native_M3_ROI": false
+    },
+    "matched_gt_instances": {
+      "cached_UPT": 0,
+      "YOLO_top150": 1,
+      "native_M3_ROI": 0
+    },
+    "YOLO_annotation_supported": true
+  },
+  {
+    "coco_id": 287330,
+    "filename": "COCO_train2014_000000287330.jpg",
+    "label": "car",
+    "gt_instances": 1,
+    "caption_mentioned": true,
+    "class_present": {
+      "cached_UPT": true,
+      "YOLO_top150": false,
+      "native_M3_ROI": false
+    },
+    "matched_gt_instances": {
+      "cached_UPT": 1,
+      "YOLO_top150": 0,
+      "native_M3_ROI": 0
+    },
+    "YOLO_annotation_supported": false
+  },
+  {
+    "coco_id": 25803,
+    "filename": "COCO_train2014_000000025803.jpg",
+    "label": "chair",
+    "gt_instances": 1,
+    "caption_mentioned": true,
+    "class_present": {
+      "cached_UPT": false,
+      "YOLO_top150": true,
+      "native_M3_ROI": false
+    },
+    "matched_gt_instances": {
+      "cached_UPT": 0,
+      "YOLO_top150": 1,
+      "native_M3_ROI": 0
+    },
+    "YOLO_annotation_supported": true
+  },
+  {
+    "coco_id": 543729,
+    "filename": "COCO_train2014_000000543729.jpg",
+    "label": "apple",
+    "gt_instances": 1,
+    "caption_mentioned": true,
+    "class_present": {
+      "cached_UPT": false,
+      "YOLO_top150": false,
+      "native_M3_ROI": false
+    },
+    "matched_gt_instances": {
+      "cached_UPT": 0,
+      "YOLO_top150": 0,
+      "native_M3_ROI": 0
+    },
+    "YOLO_annotation_supported": false
+  },
+  {
+    "coco_id": 227915,
+    "filename": "COCO_train2014_000000227915.jpg",
+    "label": "bus",
+    "gt_instances": 1,
+    "caption_mentioned": true,
+    "class_present": {
+      "cached_UPT": false,
+      "YOLO_top150": true,
+      "native_M3_ROI": false
+    },
+    "matched_gt_instances": {
+      "cached_UPT": 0,
+      "YOLO_top150": 1,
+      "native_M3_ROI": 0
+    },
+    "YOLO_annotation_supported": true
+  },
+  {
+    "coco_id": 140563,
+    "filename": "COCO_train2014_000000140563.jpg",
+    "label": "tie",
+    "gt_instances": 1,
+    "caption_mentioned": true,
+    "class_present": {
+      "cached_UPT": false,
+      "YOLO_top150": true,
+      "native_M3_ROI": false
+    },
+    "matched_gt_instances": {
+      "cached_UPT": 0,
+      "YOLO_top150": 1,
+      "native_M3_ROI": 0
+    },
+    "YOLO_annotation_supported": true
+  },
+  {
+    "coco_id": 195724,
+    "filename": "COCO_train2014_000000195724.jpg",
+    "label": "cup",
+    "gt_instances": 2,
+    "caption_mentioned": true,
+    "class_present": {
+      "cached_UPT": false,
+      "YOLO_top150": true,
+      "native_M3_ROI": false
+    },
+    "matched_gt_instances": {
+      "cached_UPT": 0,
+      "YOLO_top150": 2,
+      "native_M3_ROI": 0
+    },
+    "YOLO_annotation_supported": true
+  },
+  {
+    "coco_id": 20273,
+    "filename": "COCO_val2014_000000020273.jpg",
+    "label": "person",
+    "gt_instances": 1,
+    "caption_mentioned": true,
+    "class_present": {
+      "cached_UPT": true,
+      "YOLO_top150": true,
+      "native_M3_ROI": false
+    },
+    "matched_gt_instances": {
+      "cached_UPT": 1,
+      "YOLO_top150": 1,
+      "native_M3_ROI": 0
+    },
+    "YOLO_annotation_supported": true
+  },
+  {
+    "coco_id": 445338,
+    "filename": "COCO_train2014_000000445338.jpg",
+    "label": "oven",
+    "gt_instances": 1,
+    "caption_mentioned": true,
+    "class_present": {
+      "cached_UPT": false,
+      "YOLO_top150": true,
+      "native_M3_ROI": false
+    },
+    "matched_gt_instances": {
+      "cached_UPT": 0,
+      "YOLO_top150": 1,
+      "native_M3_ROI": 0
+    },
+    "YOLO_annotation_supported": true
+  },
+  {
+    "coco_id": 391518,
+    "filename": "COCO_train2014_000000391518.jpg",
+    "label": "backpack",
+    "gt_instances": 2,
+    "caption_mentioned": true,
+    "class_present": {
+      "cached_UPT": false,
+      "YOLO_top150": true,
+      "native_M3_ROI": false
+    },
+    "matched_gt_instances": {
+      "cached_UPT": 0,
+      "YOLO_top150": 1,
+      "native_M3_ROI": 0
+    },
+    "YOLO_annotation_supported": true
+  },
+  {
+    "coco_id": 391518,
+    "filename": "COCO_train2014_000000391518.jpg",
+    "label": "skateboard",
+    "gt_instances": 1,
+    "caption_mentioned": true,
+    "class_present": {
+      "cached_UPT": false,
+      "YOLO_top150": true,
+      "native_M3_ROI": false
+    },
+    "matched_gt_instances": {
+      "cached_UPT": 0,
+      "YOLO_top150": 1,
+      "native_M3_ROI": 0
+    },
+    "YOLO_annotation_supported": true
+  },
+  {
+    "coco_id": 45284,
+    "filename": "COCO_train2014_000000045284.jpg",
+    "label": "baseball bat",
+    "gt_instances": 1,
+    "caption_mentioned": true,
+    "class_present": {
+      "cached_UPT": true,
+      "YOLO_top150": true,
+      "native_M3_ROI": false
+    },
+    "matched_gt_instances": {
+      "cached_UPT": 1,
+      "YOLO_top150": 0,
+      "native_M3_ROI": 0
+    },
+    "YOLO_annotation_supported": false
+  },
+  {
+    "coco_id": 401041,
+    "filename": "COCO_train2014_000000401041.jpg",
+    "label": "skis",
+    "gt_instances": 1,
+    "caption_mentioned": true,
+    "class_present": {
+      "cached_UPT": true,
+      "YOLO_top150": true,
+      "native_M3_ROI": false
+    },
+    "matched_gt_instances": {
+      "cached_UPT": 0,
+      "YOLO_top150": 1,
+      "native_M3_ROI": 0
+    },
+    "YOLO_annotation_supported": true
+  },
+  {
+    "coco_id": 215201,
+    "filename": "COCO_train2014_000000215201.jpg",
+    "label": "car",
+    "gt_instances": 4,
+    "caption_mentioned": true,
+    "class_present": {
+      "cached_UPT": false,
+      "YOLO_top150": true,
+      "native_M3_ROI": false
+    },
+    "matched_gt_instances": {
+      "cached_UPT": 0,
+      "YOLO_top150": 3,
+      "native_M3_ROI": 0
+    },
+    "YOLO_annotation_supported": true
+  }
+]
