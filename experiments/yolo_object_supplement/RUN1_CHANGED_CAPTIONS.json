@@ -1,0 +1,326 @@
+[
+  {
+    "coco_id": 25551,
+    "added_classes": [
+      "bus"
+    ],
+    "native": "a couple of fire trucks and people on a road",
+    "supplement": "a group of fire trucks and people on a road",
+    "CIDEr_delta_points": 0.4491874263604534,
+    "native_hallucinated_words": [],
+    "supplement_hallucinated_words": []
+  },
+  {
+    "coco_id": 54092,
+    "added_classes": [
+      "sandwich",
+      "bowl"
+    ],
+    "native": "a lunch box with fruit and vegetables in it",
+    "supplement": "a lunch box with fruits and vegetables in it",
+    "CIDEr_delta_points": -3.5052704181105456,
+    "native_hallucinated_words": [],
+    "supplement_hallucinated_words": []
+  },
+  {
+    "coco_id": 54683,
+    "added_classes": [
+      "bowl",
+      "dining table"
+    ],
+    "native": "a man standing in front of two pizzas",
+    "supplement": "a man standing in a kitchen preparing pizzas",
+    "CIDEr_delta_points": 40.70193991037547,
+    "native_hallucinated_words": [],
+    "supplement_hallucinated_words": []
+  },
+  {
+    "coco_id": 58462,
+    "added_classes": [
+      "microwave"
+    ],
+    "native": "an image of a refrigerator with drinks in it",
+    "supplement": "a refrigerator with all kinds of soda in it",
+    "CIDEr_delta_points": -50.42886032569625,
+    "native_hallucinated_words": [],
+    "supplement_hallucinated_words": []
+  },
+  {
+    "coco_id": 71826,
+    "added_classes": [
+      "bottle",
+      "bowl"
+    ],
+    "native": "two men sitting at a table with plates of food",
+    "supplement": "a group of men sitting at a table with food",
+    "CIDEr_delta_points": 25.540346447224383,
+    "native_hallucinated_words": [],
+    "supplement_hallucinated_words": []
+  },
+  {
+    "coco_id": 89670,
+    "added_classes": [
+      "sandwich"
+    ],
+    "native": "a cake on a plate on a table",
+    "supplement": "a cake sitting on a plate on a table",
+    "CIDEr_delta_points": -9.554139825932673,
+    "native_hallucinated_words": [
+      [
+        "table",
+        "dining table"
+      ]
+    ],
+    "supplement_hallucinated_words": [
+      [
+        "table",
+        "dining table"
+      ]
+    ]
+  },
+  {
+    "coco_id": 143040,
+    "added_classes": [
+      "oven",
+      "knife"
+    ],
+    "native": "a kitchen with white cabinets and a black stove",
+    "supplement": "a kitchen with a stove and a sink",
+    "CIDEr_delta_points": 20.321928872100514,
+    "native_hallucinated_words": [],
+    "supplement_hallucinated_words": []
+  },
+  {
+    "coco_id": 163831,
+    "added_classes": [
+      "cell phone"
+    ],
+    "native": "a cat sitting on a bed with a cell phone",
+    "supplement": "a cat sitting on a bed next to a bag",
+    "CIDEr_delta_points": -70.27562721005376,
+    "native_hallucinated_words": [],
+    "supplement_hallucinated_words": []
+  },
+  {
+    "coco_id": 197880,
+    "added_classes": [
+      "teddy bear"
+    ],
+    "native": "a woman laying in bed with a teddy bear",
+    "supplement": "a little girl laying in bed with a teddy bear",
+    "CIDEr_delta_points": -7.531590242894026,
+    "native_hallucinated_words": [],
+    "supplement_hallucinated_words": []
+  },
+  {
+    "coco_id": 218012,
+    "added_classes": [
+      "cup"
+    ],
+    "native": "a plate of donuts with powdered sugar on it",
+    "supplement": "a white plate topped with donuts and donuts",
+    "CIDEr_delta_points": -62.86893167292933,
+    "native_hallucinated_words": [],
+    "supplement_hallucinated_words": []
+  },
+  {
+    "coco_id": 241876,
+    "added_classes": [
+      "cat"
+    ],
+    "native": "two cats sitting on a toilet in a bathroom",
+    "supplement": "two cats standing on a toilet in a bathroom",
+    "CIDEr_delta_points": 32.3879099908205,
+    "native_hallucinated_words": [],
+    "supplement_hallucinated_words": []
+  },
+  {
+    "coco_id": 317898,
+    "added_classes": [
+      "carrot"
+    ],
+    "native": "a cook is preparing food in a kitchen",
+    "supplement": "a person preparing food on a kitchen counter",
+    "CIDEr_delta_points": 25.958719055998603,
+    "native_hallucinated_words": [],
+    "supplement_hallucinated_words": []
+  },
+  {
+    "coco_id": 333412,
+    "added_classes": [
+      "couch"
+    ],
+    "native": "a living room with chairs and a fireplace",
+    "supplement": "a large stone patio with a fire place",
+    "CIDEr_delta_points": 7.644160763534114,
+    "native_hallucinated_words": [],
+    "supplement_hallucinated_words": []
+  },
+  {
+    "coco_id": 356570,
+    "added_classes": [
+      "chair"
+    ],
+    "native": "three people sitting at a kitchen counter with laptops",
+    "supplement": "a group of people working on their laptops on",
+    "CIDEr_delta_points": 79.20284468782283,
+    "native_hallucinated_words": [],
+    "supplement_hallucinated_words": []
+  },
+  {
+    "coco_id": 368349,
+    "added_classes": [
+      "sink",
+      "bottle"
+    ],
+    "native": "a bathroom with a toilet and a window",
+    "supplement": "a bathroom with a toilet and a sink",
+    "CIDEr_delta_points": -27.532332013221673,
+    "native_hallucinated_words": [],
+    "supplement_hallucinated_words": []
+  },
+  {
+    "coco_id": 379842,
+    "added_classes": [
+      "book"
+    ],
+    "native": "a wii remote control and a game controller",
+    "supplement": "two remote controls are laying next to each other",
+    "CIDEr_delta_points": -76.06205310191936,
+    "native_hallucinated_words": [],
+    "supplement_hallucinated_words": []
+  },
+  {
+    "coco_id": 382758,
+    "added_classes": [
+      "microwave"
+    ],
+    "native": "a toaster oven sitting on top of a table",
+    "supplement": "a microwave sitting on top of a table",
+    "CIDEr_delta_points": 3.5679814740939535,
+    "native_hallucinated_words": [
+      [
+        "toaster",
+        "toaster"
+      ],
+      [
+        "oven",
+        "oven"
+      ]
+    ],
+    "supplement_hallucinated_words": [
+      [
+        "microwave",
+        "microwave"
+      ]
+    ]
+  },
+  {
+    "coco_id": 389624,
+    "added_classes": [
+      "chair",
+      "dining table"
+    ],
+    "native": "a kitchen with white cabinets and white cabinets",
+    "supplement": "a kitchen with white cabinets and a table",
+    "CIDEr_delta_points": 32.17088154838298,
+    "native_hallucinated_words": [],
+    "supplement_hallucinated_words": []
+  },
+  {
+    "coco_id": 391539,
+    "added_classes": [
+      "cup"
+    ],
+    "native": "a woman sitting in a kitchen with a refrigerator",
+    "supplement": "a woman is sitting in front of a refrigerator",
+    "CIDEr_delta_points": -23.758790434086485,
+    "native_hallucinated_words": [],
+    "supplement_hallucinated_words": []
+  },
+  {
+    "coco_id": 420658,
+    "added_classes": [
+      "car",
+      "truck"
+    ],
+    "native": "a stop sign and two street signs on a street",
+    "supplement": "a stop sign and other street signs on a street",
+    "CIDEr_delta_points": -15.46899830767936,
+    "native_hallucinated_words": [],
+    "supplement_hallucinated_words": []
+  },
+  {
+    "coco_id": 433915,
+    "added_classes": [
+      "tie"
+    ],
+    "native": "a picture of a man on a television screen",
+    "supplement": "a picture of a man with a tie on",
+    "CIDEr_delta_points": -51.996282597817064,
+    "native_hallucinated_words": [],
+    "supplement_hallucinated_words": []
+  },
+  {
+    "coco_id": 493435,
+    "added_classes": [
+      "tv"
+    ],
+    "native": "a park bench with an umbrella on it",
+    "supplement": "a black and white photo of a park bench",
+    "CIDEr_delta_points": -91.04580458441045,
+    "native_hallucinated_words": [],
+    "supplement_hallucinated_words": []
+  },
+  {
+    "coco_id": 502737,
+    "added_classes": [
+      "cup"
+    ],
+    "native": "a person holding a chocolate covered donut and a drink",
+    "supplement": "a person holding a chocolate doughnut and a drink",
+    "CIDEr_delta_points": 25.908937159579047,
+    "native_hallucinated_words": [],
+    "supplement_hallucinated_words": []
+  },
+  {
+    "coco_id": 518188,
+    "added_classes": [
+      "dog"
+    ],
+    "native": "a window with a cat looking out of it",
+    "supplement": "two dogs looking out a window of a window",
+    "CIDEr_delta_points": 6.626736878295403,
+    "native_hallucinated_words": [
+      [
+        "cat",
+        "cat"
+      ]
+    ],
+    "supplement_hallucinated_words": []
+  },
+  {
+    "coco_id": 527260,
+    "added_classes": [
+      "oven",
+      "knife"
+    ],
+    "native": "a small kitchen with a sink in it",
+    "supplement": "a kitchen with a sink and a window",
+    "CIDEr_delta_points": 10.139657941184232,
+    "native_hallucinated_words": [],
+    "supplement_hallucinated_words": []
+  },
+  {
+    "coco_id": 575901,
+    "added_classes": [
+      "sports ball",
+      "baseball glove"
+    ],
+    "native": "a group of men playing a game of baseball",
+    "supplement": "a baseball player pitching a ball on a field",
+    "CIDEr_delta_points": -14.236141562365923,
+    "native_hallucinated_words": [],
+    "supplement_hallucinated_words": []
+  }
+]
