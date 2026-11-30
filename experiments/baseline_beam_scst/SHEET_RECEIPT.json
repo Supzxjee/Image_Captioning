@@ -1,0 +1,13 @@
+{
+  "date": "2026-11-30",
+  "spreadsheet_id": "1XZ5iuyCs5JP8VE6dT7AYdVTiY1_nK4C_QdXs5ppw6FA",
+  "sheet": "Kết quả mới",
+  "range": "A613:E621",
+  "written_cells": 45,
+  "exact_values_readback": true,
+  "status": "READY_NOT_RUN",
+  "format_metadata_checked": true,
+  "native_AX_target_range_confirmed": true,
+  "native_screenshot": "capture failed; visual fit not fully verified",
+  "initial_batch": "atomic failure due to merge across frozen boundary; metadata confirmed unchanged612rows; corrected merge scopes A:B and C:E"
+}

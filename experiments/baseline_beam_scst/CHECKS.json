@@ -1,0 +1,24 @@
+{
+  "date": "2026-11-30",
+  "status": "HOST_STATIC_METADATA_MOCK_PASS_USER_RUN_PENDING",
+  "command": "python experiments/baseline_beam_scst/test_notebook.py",
+  "tests_passed": 7,
+  "embedded_payloads": 40,
+  "valid_resume_boundary_cases": 7084,
+  "scope": [
+    "all notebook cells and Python payloads compile; clean outputs",
+    "source seals and local import closure",
+    "retained CE baseline architecture; unchanged TRAIN reward, beam policy and loss",
+    "two-epoch counters, tail7, foreign/misaligned resume rejection",
+    "CE source metadata acceptance/rejection and mock endpoint hash/recipe guard",
+    "mock original cache validation/rebinding and VALID to TEST split switch",
+    "fixed epoch2 TEST; no baseline rerank; checkpoint exports retained on resume"
+  ],
+  "models_executed_locally": false,
+  "real_torch_imported_by_host_checks": false,
+  "actual_API_CUDA_Java_scorers_executed": false,
+  "user_GPU_hours": 29,
+  "baseline_seed": 42,
+  "full_comparator_seed": 43,
+  "same_seed_comparison": false
+}
