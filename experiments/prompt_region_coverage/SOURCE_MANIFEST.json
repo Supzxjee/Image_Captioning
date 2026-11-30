@@ -1,0 +1,22 @@
+{
+  "source_sha256": {
+    "coverage_data.py": "99752a492d57fc1504b5c50e9528fa1352955ae3247cbf031e07830cd24b67bf",
+    "run_coverage.py": "f8d3b175c523d145e9aadd79797bca7d1ae04eb7e5ff0d2961cedf38d662fc45",
+    "test_coverage.py": "802f7519495f8bc6072a7b06eaaf0978321c4d61ca5a79019d7993cf21740972",
+    "COHORT_LOCK.json": "8d2989b7a40d0d04653fcea933e56cbcbf8405b9423de9622333e64283dd81af",
+    "PROTOCOL.md": "fb0c9cbb84cafbc358f56afee2939c298a01bad22c8393987cdce316125ccf9e",
+    "audit_data.py": "26f91d61e0cd6f2b70255e702c66973f9efc8da81f83dea959b084b8c2bb6ab8",
+    "coco_annotations.py": "bd053def380013ecd04c93dbaaba0108c30d5a1c2c5fc8727dc19f1ef64f7620",
+    "PROMPT175_LOCK.json": "189f021458d27f834311373281b25f3e4f21cdc1b5ae70c4bffa68971443521b",
+    "prompt_adapter_data.py": "d8b8b61a518d9d4e2d413386d08e60963586bf3b17a16e5c96ee3f54eeaf36c0",
+    "grounding_labels.py": "9949320f8aa29220dd5d825ce6ee67a0a87b1a82422639ce5457ee736c2db86c",
+    "captioning/__init__.py": "ad259f50a32265d298d027a888f801d378c4669313b8dab06e0653978ce30633",
+    "captioning/upt_prompts.py": "25bb24346d2b2c649ee7091c72d5def060ddf2c290524a35ef3d301d274fb65c",
+    "captioning/selected_relation_prompts.py": "de13dfbd80e4d4b8c08cd3e40407d5134cb1a5108c58f3eebfd4b74e237179d2",
+    "captioning/supervised_relations.py": "3e29fd60bbf166ae078581fb9ad34da6ce4462ee287f1c4eb9bbda2abd91f984",
+    "captioning/upt_action_text.py": "ca0d8f1dc75be3ccfd589fcddc962e87a43222751a4d1beb68098cfa213d526c"
+  },
+  "notebook_sha256": "b92f4591d7f233351e62a5dd87b1638d7dbda5988d4d44296793bdf40b3fbe83",
+  "real_data_or_model_run": false,
+  "CPU_only": true
+}

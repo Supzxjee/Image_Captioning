@@ -1,0 +1,18 @@
+{
+  "host_fixture_tests": 8,
+  "host_passed": 8,
+  "isolated_packaged_runtime_tests_passed": 7,
+  "isolated_host_only_packaging_check_skipped": 1,
+  "model_or_Torch_or_real_Kaggle_data_executed": false,
+  "actual_Kaggle_input_access_and_streaming_pending": true,
+  "checks": [
+    "class-specific maximum one-to-one matching including greedy counterexample",
+    "YOLO top150 FP32 clip/order",
+    "original join replay rejection/tie/collision/cap and corrupt native rejection",
+    "caption diagnostics cannot change input/matching",
+    "longest lexicon match/person plurals and GT exclusions",
+    "mock streaming wrapper/basename/duplicates/SHA",
+    "all15 embedded source hashes/import closure/no neural modules",
+    "notebook syntax/unexecuted CPU metadata/globals"
+  ]
+}
