@@ -1,0 +1,655 @@
+{
+  "schema": "native_prompt_region_train_labels_v1",
+  "cohort_sha256": "2920d91a8f599f75b65ff35db8b6fe90074fd2a023d5b3884e5ba15bb241083b",
+  "reviewer": "Codex visual draft",
+  "annotation_assisted": true,
+  "review_status": "assistant_draft_requires_user_confirmation",
+  "limits": [
+    "70 cases visually reviewed on18contact sheets and12close-ups; cropped views only enlarge original pixels.",
+    "No independent human adjudication or unbiased precision estimate. Ambiguous cases remain unresolved.",
+    "Do not use these assistant drafts automatically as supervised training labels."
+  ],
+  "labels": [
+    {
+      "case_id": "object/167152/0",
+      "coco_id": 167152,
+      "kind": "object",
+      "label": "correct",
+      "notes": "ROI chứa ngựa vằn ở phía phải đàn; box nhỏ, không phủ trọn con vật.",
+      "review_source": "assistant_visual_draft_not_user_confirmed",
+      "confidence": "medium"
+    },
+    {
+      "case_id": "object/368924/6",
+      "coco_id": 368924,
+      "kind": "object",
+      "label": "correct",
+      "notes": "ROI chứa phần quả chuối ở chùm bên phải; thấp IoU GT không làm sai tên đối tượng.",
+      "review_source": "assistant_visual_draft_not_user_confirmed",
+      "confidence": "high"
+    },
+    {
+      "case_id": "object/436802/1",
+      "coco_id": 436802,
+      "kind": "object",
+      "label": "correct",
+      "notes": "ROI bao chó đang nhảy bắt đĩa.",
+      "review_source": "assistant_visual_draft_not_user_confirmed",
+      "confidence": "high"
+    },
+    {
+      "case_id": "object/96568/3",
+      "coco_id": 96568,
+      "kind": "object",
+      "label": "ambiguous",
+      "notes": "ROI chỉ vào miếng nhân màu cam trong sushi; chưa đủ rõ là cà rốt hay nguyên liệu khác. Cờ khác GT instance chưa đủ để kết luận ghép sai.",
+      "review_source": "assistant_visual_draft_not_user_confirmed",
+      "confidence": "low"
+    },
+    {
+      "case_id": "object/132306/4",
+      "coco_id": 132306,
+      "kind": "object",
+      "label": "ambiguous",
+      "notes": "Xem cận cảnh thấy đồ trang trí thủy tinh hình bí ngô, không thấy miệng bình rõ. Có thể nhầm vase với vật trang trí; cần người dùng xác nhận cách gán lớp.",
+      "review_source": "assistant_visual_draft_not_user_confirmed",
+      "confidence": "low"
+    },
+    {
+      "case_id": "object/565853/1",
+      "coco_id": 565853,
+      "kind": "object",
+      "label": "correct",
+      "notes": "ROI bao màn hình TV; box UPT rộng hơn, gồm cả phần thân/nền.",
+      "review_source": "assistant_visual_draft_not_user_confirmed",
+      "confidence": "high"
+    },
+    {
+      "case_id": "object/276247/3",
+      "coco_id": 276247,
+      "kind": "object",
+      "label": "correct",
+      "notes": "ROI chứa lưỡi dao trên thớt; không bao hết phần cán, tên vật vẫn phù hợp.",
+      "review_source": "assistant_visual_draft_not_user_confirmed",
+      "confidence": "high"
+    },
+    {
+      "case_id": "object/449613/1",
+      "coco_id": 449613,
+      "kind": "object",
+      "label": "correct",
+      "notes": "ROI bao người mặc đồ trắng ở tiền cảnh.",
+      "review_source": "assistant_visual_draft_not_user_confirmed",
+      "confidence": "high"
+    },
+    {
+      "case_id": "object/568873/3",
+      "coco_id": 568873,
+      "kind": "object",
+      "label": "correct",
+      "notes": "ROI chứa phần ghế băng và người che khuất; ghế thực sự có trong vùng.",
+      "review_source": "assistant_visual_draft_not_user_confirmed",
+      "confidence": "high"
+    },
+    {
+      "case_id": "object/109231/3",
+      "coco_id": 109231,
+      "kind": "object",
+      "label": "correct",
+      "notes": "ROI chứa một phần người ở xa sau đuôi máy bay; kích thước nhỏ và che khuất.",
+      "review_source": "assistant_visual_draft_not_user_confirmed",
+      "confidence": "medium"
+    },
+    {
+      "case_id": "object/495753/4",
+      "coco_id": 495753,
+      "kind": "object",
+      "label": "correct",
+      "notes": "ROI chứa đầu/thân trên của người nhỏ ngồi trên voi; vùng không phủ toàn thân.",
+      "review_source": "assistant_visual_draft_not_user_confirmed",
+      "confidence": "medium"
+    },
+    {
+      "case_id": "object/325570/5",
+      "coco_id": 325570,
+      "kind": "object",
+      "label": "correct",
+      "notes": "ROI chứa một con voi sát bờ bên phải.",
+      "review_source": "assistant_visual_draft_not_user_confirmed",
+      "confidence": "high"
+    },
+    {
+      "case_id": "object/300138/0",
+      "coco_id": 300138,
+      "kind": "object",
+      "label": "ambiguous",
+      "notes": "ROI thiên về bình/hũ có nắp phía trước; bình cắm hoa được GT đánh dấu nằm phía sau. Cần xác nhận cách phân biệt vase/jar và đúng thực thể.",
+      "review_source": "assistant_visual_draft_not_user_confirmed",
+      "confidence": "low"
+    },
+    {
+      "case_id": "object/187442/2",
+      "coco_id": 187442,
+      "kind": "object",
+      "label": "correct",
+      "notes": "ROI chứa thiết bị nhỏ người bên phải cầm, phù hợp điện thoại.",
+      "review_source": "assistant_visual_draft_not_user_confirmed",
+      "confidence": "high"
+    },
+    {
+      "case_id": "object/372130/7",
+      "coco_id": 372130,
+      "kind": "object",
+      "label": "correct",
+      "notes": "ROI chứa một phần hành lý ở mép dưới phải; định vị nhỏ/không đầy đủ nhưng không thấy sai lớp rõ.",
+      "review_source": "assistant_visual_draft_not_user_confirmed",
+      "confidence": "medium"
+    },
+    {
+      "case_id": "object/69977/0",
+      "coco_id": 69977,
+      "kind": "object",
+      "label": "correct",
+      "notes": "ROI bao biển STOP.",
+      "review_source": "assistant_visual_draft_not_user_confirmed",
+      "confidence": "high"
+    },
+    {
+      "case_id": "object/132306/3",
+      "coco_id": 132306,
+      "kind": "object",
+      "label": "ambiguous",
+      "notes": "ROI bao vật trang trí màu tối trong cửa hàng; khó phân biệt bình trang trí với vật hình quả bí từ ảnh này. Annotation không đủ để quyết định sai lớp.",
+      "review_source": "assistant_visual_draft_not_user_confirmed",
+      "confidence": "low"
+    },
+    {
+      "case_id": "object/172492/3",
+      "coco_id": 172492,
+      "kind": "object",
+      "label": "correct",
+      "notes": "ROI chứa chiếc diều nhỏ màu đỏ giữa trời.",
+      "review_source": "assistant_visual_draft_not_user_confirmed",
+      "confidence": "high"
+    },
+    {
+      "case_id": "object/224958/3",
+      "coco_id": 224958,
+      "kind": "object",
+      "label": "correct",
+      "notes": "ROI chứa bàn tay/cẳng tay người đang giữ sách. Person có bằng chứng qua bộ phận cơ thể; sự khớp với người in trên bìa/GT là một vấn đề thực thể riêng chưa xác nhận.",
+      "review_source": "assistant_visual_draft_not_user_confirmed",
+      "confidence": "high"
+    },
+    {
+      "case_id": "object/352495/3",
+      "coco_id": 352495,
+      "kind": "object",
+      "label": "correct",
+      "notes": "ROI bao bình trang trí lớn trong sảnh.",
+      "review_source": "assistant_visual_draft_not_user_confirmed",
+      "confidence": "high"
+    },
+    {
+      "case_id": "object/557059/1",
+      "coco_id": 557059,
+      "kind": "object",
+      "label": "correct",
+      "notes": "ROI chứa cả nhóm cà rốt nhỏ; GT có thể chỉ đánh dấu từng củ nên IoU thấp.",
+      "review_source": "assistant_visual_draft_not_user_confirmed",
+      "confidence": "high"
+    },
+    {
+      "case_id": "object/568873/5",
+      "coco_id": 568873,
+      "kind": "object",
+      "label": "correct",
+      "notes": "ROI có hai người chồng lấp; tên person đúng nhưng tính duy nhất của thực thể không rõ.",
+      "review_source": "assistant_visual_draft_not_user_confirmed",
+      "confidence": "high"
+    },
+    {
+      "case_id": "object/310772/5",
+      "coco_id": 310772,
+      "kind": "object",
+      "label": "correct",
+      "notes": "ROI chứa phần đầu/tay của người ngồi trên xe ngựa; vùng chỉ phủ một phần cơ thể.",
+      "review_source": "assistant_visual_draft_not_user_confirmed",
+      "confidence": "medium"
+    },
+    {
+      "case_id": "object/227915/3",
+      "coco_id": 227915,
+      "kind": "object",
+      "label": "correct",
+      "notes": "ROI nhỏ chứa người ở xa phía phải cửa hàng; đối tượng bị che khuất, độ chi tiết hạn chế.",
+      "review_source": "assistant_visual_draft_not_user_confirmed",
+      "confidence": "medium"
+    },
+    {
+      "case_id": "object/167152/5",
+      "coco_id": 167152,
+      "kind": "object",
+      "label": "correct",
+      "notes": "Ảnh cận cảnh thấy rõ các sọc trên ngựa vằn ở mép trái; IoU thấp do nhiều con sát nhau/GT chọn thực thể khác.",
+      "review_source": "assistant_visual_draft_not_user_confirmed",
+      "confidence": "high"
+    },
+    {
+      "case_id": "object/572790/0",
+      "coco_id": 572790,
+      "kind": "object",
+      "label": "correct",
+      "notes": "ROI chứa bàn tay/cánh tay người cầm hot dog; person hiện diện qua bộ phận cơ thể, không có toàn thân.",
+      "review_source": "assistant_visual_draft_not_user_confirmed",
+      "confidence": "high"
+    },
+    {
+      "case_id": "object/421346/2",
+      "coco_id": 421346,
+      "kind": "object",
+      "label": "correct",
+      "notes": "ROI chứa một miếng bông cải xanh trên pizza.",
+      "review_source": "assistant_visual_draft_not_user_confirmed",
+      "confidence": "high"
+    },
+    {
+      "case_id": "object/195724/7",
+      "coco_id": 195724,
+      "kind": "object",
+      "label": "correct",
+      "notes": "ROI chứa phần bàn ở phía sau bên trái; bàn bị ghế/người che khuất.",
+      "review_source": "assistant_visual_draft_not_user_confirmed",
+      "confidence": "high"
+    },
+    {
+      "case_id": "object/75726/1",
+      "coco_id": 75726,
+      "kind": "object",
+      "label": "correct",
+      "notes": "ROI bao bánh nhỏ có nến trên bàn.",
+      "review_source": "assistant_visual_draft_not_user_confirmed",
+      "confidence": "high"
+    },
+    {
+      "case_id": "object/3764/0",
+      "coco_id": 3764,
+      "kind": "object",
+      "label": "correct",
+      "notes": "ROI bao cupcake gồm cả lớp kem/trang trí; GT chủ yếu phần thân bánh nên IoU dưới ngưỡng.",
+      "review_source": "assistant_visual_draft_not_user_confirmed",
+      "confidence": "high"
+    },
+    {
+      "case_id": "object/195163/1",
+      "coco_id": 195163,
+      "kind": "object",
+      "label": "correct",
+      "notes": "ROI bao giường trong phòng tối.",
+      "review_source": "assistant_visual_draft_not_user_confirmed",
+      "confidence": "high"
+    },
+    {
+      "case_id": "object/325570/6",
+      "coco_id": 325570,
+      "kind": "object",
+      "label": "correct",
+      "notes": "ROI chứa phần thân một con voi sát bờ, nằm phía sau con voi được GT gần đó đánh dấu; không thấy prompt sai lớp.",
+      "review_source": "assistant_visual_draft_not_user_confirmed",
+      "confidence": "medium"
+    },
+    {
+      "case_id": "object/327788/5",
+      "coco_id": 327788,
+      "kind": "object",
+      "label": "correct",
+      "notes": "ROI bao cà vạt của người đứng giữa.",
+      "review_source": "assistant_visual_draft_not_user_confirmed",
+      "confidence": "high"
+    },
+    {
+      "case_id": "object/267284/5",
+      "coco_id": 267284,
+      "kind": "object",
+      "label": "correct",
+      "notes": "ROI chứa gấu bông màu hồng, hơi lệch/phủ không hết con được GT đánh dấu.",
+      "review_source": "assistant_visual_draft_not_user_confirmed",
+      "confidence": "high"
+    },
+    {
+      "case_id": "object/288874/0",
+      "coco_id": 288874,
+      "kind": "object",
+      "label": "correct",
+      "notes": "ROI bao đồng hồ treo trên gương.",
+      "review_source": "assistant_visual_draft_not_user_confirmed",
+      "confidence": "high"
+    },
+    {
+      "case_id": "object/227915/2",
+      "coco_id": 227915,
+      "kind": "object",
+      "label": "ambiguous",
+      "notes": "Vật treo có dạng ô/parasols gấp nhưng giống hàng vải khi nhìn thumbnail; cần xác nhận thủ công, không dựa riêng nhãn GT để chốt.",
+      "review_source": "assistant_visual_draft_not_user_confirmed",
+      "confidence": "low"
+    },
+    {
+      "case_id": "object/544456/1",
+      "coco_id": 544456,
+      "kind": "object",
+      "label": "correct",
+      "notes": "ROI chứa ván trượt tuyết skis ở chân người ngã.",
+      "review_source": "assistant_visual_draft_not_user_confirmed",
+      "confidence": "high"
+    },
+    {
+      "case_id": "object/579491/2",
+      "coco_id": 579491,
+      "kind": "object",
+      "label": "correct",
+      "notes": "Ghế sofa hiện ở nền phải/dưới của ROI, nhưng vùng rộng chứa cả người và chó; không cô lập riêng sofa.",
+      "review_source": "assistant_visual_draft_not_user_confirmed",
+      "confidence": "high"
+    },
+    {
+      "case_id": "object/368924/4",
+      "coco_id": 368924,
+      "kind": "object",
+      "label": "correct",
+      "notes": "ROI chứa quả chuối trong chùm.",
+      "review_source": "assistant_visual_draft_not_user_confirmed",
+      "confidence": "high"
+    },
+    {
+      "case_id": "object/55514/1",
+      "coco_id": 55514,
+      "kind": "object",
+      "label": "wrong_label",
+      "notes": "Vùng chứa hai thanh skis hẹp và riêng biệt, không phải một tấm snowboard. Cần người dùng xác nhận bản nháp.",
+      "review_source": "assistant_visual_draft_not_user_confirmed",
+      "confidence": "high"
+    },
+    {
+      "case_id": "object/45284/3",
+      "coco_id": 45284,
+      "kind": "object",
+      "label": "correct",
+      "notes": "ROI bao người ngồi ngoài hàng rào sân bóng.",
+      "review_source": "assistant_visual_draft_not_user_confirmed",
+      "confidence": "high"
+    },
+    {
+      "case_id": "object/195724/2",
+      "coco_id": 195724,
+      "kind": "object",
+      "label": "correct",
+      "notes": "ROI chứa đầu/thân trên của người ở xa sau vách ghế; vùng không phủ toàn thân.",
+      "review_source": "assistant_visual_draft_not_user_confirmed",
+      "confidence": "medium"
+    },
+    {
+      "case_id": "object/428381/0",
+      "coco_id": 428381,
+      "kind": "object",
+      "label": "correct",
+      "notes": "ROI bao ghế sofa màu tối.",
+      "review_source": "assistant_visual_draft_not_user_confirmed",
+      "confidence": "high"
+    },
+    {
+      "case_id": "object/2664/4",
+      "coco_id": 2664,
+      "kind": "object",
+      "label": "correct",
+      "notes": "ROI chứa đầu người đàn ông trong đám đông phía sau xe đạp; phần thân bị che khuất.",
+      "review_source": "assistant_visual_draft_not_user_confirmed",
+      "confidence": "medium"
+    },
+    {
+      "case_id": "object/262561/0",
+      "coco_id": 262561,
+      "kind": "object",
+      "label": "correct",
+      "notes": "ROI bao ghế sofa sáng màu, có chó đứng trên ghế.",
+      "review_source": "assistant_visual_draft_not_user_confirmed",
+      "confidence": "high"
+    },
+    {
+      "case_id": "object/413141/1",
+      "coco_id": 413141,
+      "kind": "object",
+      "label": "wrong_label",
+      "notes": "Cận cảnh cho thấy thiết bị phẳng dạng máy quét/ngoại vi HP, không thấy cấu trúc laptop. Đề xuất sai lớp, cần người dùng kiểm lại.",
+      "review_source": "assistant_visual_draft_not_user_confirmed",
+      "confidence": "medium"
+    },
+    {
+      "case_id": "object/421346/0",
+      "coco_id": 421346,
+      "kind": "object",
+      "label": "correct",
+      "notes": "ROI bao pizza.",
+      "review_source": "assistant_visual_draft_not_user_confirmed",
+      "confidence": "high"
+    },
+    {
+      "case_id": "object/204805/3",
+      "coco_id": 204805,
+      "kind": "object",
+      "label": "correct",
+      "notes": "ROI chứa người trong ảnh đen trắng; chỉ phủ phần đầu/thân trên, GT có thể tính cả cơ thể.",
+      "review_source": "assistant_visual_draft_not_user_confirmed",
+      "confidence": "medium"
+    },
+    {
+      "case_id": "object/362676/0",
+      "coco_id": 362676,
+      "kind": "object",
+      "label": "correct",
+      "notes": "ROI bao mặt bàn lớn trong phòng.",
+      "review_source": "assistant_visual_draft_not_user_confirmed",
+      "confidence": "high"
+    },
+    {
+      "case_id": "object/141166/1",
+      "coco_id": 141166,
+      "kind": "object",
+      "label": "wrong_label",
+      "notes": "ROI chứa quả tím sẫm trông là mận/plum, không phải táo; cần người dùng xác nhận bản nháp.",
+      "review_source": "assistant_visual_draft_not_user_confirmed",
+      "confidence": "high"
+    },
+    {
+      "case_id": "relation/372230/0",
+      "coco_id": 372230,
+      "kind": "relation",
+      "label": "correct",
+      "notes": "Đúng người chơi tennis và vợt đang được cầm bằng tay.",
+      "review_source": "assistant_visual_draft_not_user_confirmed",
+      "confidence": "high"
+    },
+    {
+      "case_id": "relation/233588/0",
+      "coco_id": 233588,
+      "kind": "relation",
+      "label": "correct",
+      "notes": "Người nằm dưới chiếc ô và cầm ô; mô tả đứng dưới ô phù hợp cảnh.",
+      "review_source": "assistant_visual_draft_not_user_confirmed",
+      "confidence": "high"
+    },
+    {
+      "case_id": "relation/166556/1",
+      "coco_id": 166556,
+      "kind": "relation",
+      "label": "correct",
+      "notes": "Đúng người phía trái đang mang/tì ván lướt ngang thân trong nước.",
+      "review_source": "assistant_visual_draft_not_user_confirmed",
+      "confidence": "high"
+    },
+    {
+      "case_id": "relation/215201/0",
+      "coco_id": 215201,
+      "kind": "relation",
+      "label": "correct",
+      "notes": "Đúng người ngồi trên xe máy đang chạy.",
+      "review_source": "assistant_visual_draft_not_user_confirmed",
+      "confidence": "high"
+    },
+    {
+      "case_id": "relation/76257/1",
+      "coco_id": 76257,
+      "kind": "relation",
+      "label": "correct",
+      "notes": "Người mặc đồ đua đang điều khiển mô tô trên đường đua; racing được ngữ cảnh hỗ trợ.",
+      "review_source": "assistant_visual_draft_not_user_confirmed",
+      "confidence": "high"
+    },
+    {
+      "case_id": "relation/350174/0",
+      "coco_id": 350174,
+      "kind": "relation",
+      "label": "ambiguous",
+      "notes": "Bánh kẹp dạng lobster roll, không thấy xúc xích rõ; COCO còn gán cả sandwich và hot dog cho gần cùng box nên taxonomy/đối tượng chưa đủ chắc.",
+      "review_source": "assistant_visual_draft_not_user_confirmed",
+      "confidence": "low"
+    },
+    {
+      "case_id": "relation/574955/0",
+      "coco_id": 574955,
+      "kind": "relation",
+      "label": "correct",
+      "notes": "Bàn tay người đang cầm hot dog rõ: xúc xích và bánh dài hiện đầy đủ.",
+      "review_source": "assistant_visual_draft_not_user_confirmed",
+      "confidence": "high"
+    },
+    {
+      "case_id": "relation/371648/0",
+      "coco_id": 371648,
+      "kind": "relation",
+      "label": "correct",
+      "notes": "Người đàn ông cầm vợt tennis trong tay.",
+      "review_source": "assistant_visual_draft_not_user_confirmed",
+      "confidence": "high"
+    },
+    {
+      "case_id": "relation/483796/0",
+      "coco_id": 483796,
+      "kind": "relation",
+      "label": "correct",
+      "notes": "Đúng người chơi và chiếc vợt được hai tay giữ.",
+      "review_source": "assistant_visual_draft_not_user_confirmed",
+      "confidence": "high"
+    },
+    {
+      "case_id": "relation/75726/0",
+      "coco_id": 75726,
+      "kind": "relation",
+      "label": "ambiguous",
+      "notes": "Đúng người và bánh có nến, nhưng người đang cười; ảnh chưa cho bằng chứng rõ cho hành động blowing toward.",
+      "review_source": "assistant_visual_draft_not_user_confirmed",
+      "confidence": "low"
+    },
+    {
+      "case_id": "relation/431554/2",
+      "coco_id": 431554,
+      "kind": "relation",
+      "label": "correct",
+      "notes": "Người trượt đang ở trên/đeo skis, dù đang bật trên không.",
+      "review_source": "assistant_visual_draft_not_user_confirmed",
+      "confidence": "high"
+    },
+    {
+      "case_id": "relation/116951/0",
+      "coco_id": 116951,
+      "kind": "relation",
+      "label": "ambiguous",
+      "notes": "Người ở cạnh/trước đầu máy có thật nhưng không thấy rõ đang ở trên tàu hay đứng trên sân ga; riding chưa được xác nhận chắc.",
+      "review_source": "assistant_visual_draft_not_user_confirmed",
+      "confidence": "low"
+    },
+    {
+      "case_id": "relation/270708/0",
+      "coco_id": 270708,
+      "kind": "relation",
+      "label": "correct",
+      "notes": "Người cúi xuống vẫn đang cầm vợt tennis.",
+      "review_source": "assistant_visual_draft_not_user_confirmed",
+      "confidence": "high"
+    },
+    {
+      "case_id": "relation/520259/0",
+      "coco_id": 520259,
+      "kind": "relation",
+      "label": "correct",
+      "notes": "Người giơ tay điều khiển dây và có diều ở phía trên, phù hợp flying a kite.",
+      "review_source": "assistant_visual_draft_not_user_confirmed",
+      "confidence": "high"
+    },
+    {
+      "case_id": "relation/529772/1",
+      "coco_id": 529772,
+      "kind": "relation",
+      "label": "correct",
+      "notes": "Đúng người đánh bóng chày đang dùng/cầm gậy.",
+      "review_source": "assistant_visual_draft_not_user_confirmed",
+      "confidence": "high"
+    },
+    {
+      "case_id": "relation/531266/0",
+      "coco_id": 531266,
+      "kind": "relation",
+      "label": "ambiguous",
+      "notes": "Bóng sát thân; có vùng tay sát/đằng sau bóng bị che nên không thể khẳng định holding đúng hay sai từ ảnh tĩnh này.",
+      "review_source": "assistant_visual_draft_not_user_confirmed",
+      "confidence": "low"
+    },
+    {
+      "case_id": "relation/31562/0",
+      "coco_id": 31562,
+      "kind": "relation",
+      "label": "correct",
+      "notes": "Bàn tay đang giữ điều khiển Wii; người hiện diện qua tay.",
+      "review_source": "assistant_visual_draft_not_user_confirmed",
+      "confidence": "high"
+    },
+    {
+      "case_id": "relation/366326/1",
+      "coco_id": 366326,
+      "kind": "relation",
+      "label": "correct",
+      "notes": "Người ở mép trái đứng trên skis được ghép đúng vùng dưới chân.",
+      "review_source": "assistant_visual_draft_not_user_confirmed",
+      "confidence": "high"
+    },
+    {
+      "case_id": "relation/4490/1",
+      "coco_id": 4490,
+      "kind": "relation",
+      "label": "correct",
+      "notes": "Người đứng trên đôi skis, hai đầu ván và giày hiện rõ.",
+      "review_source": "assistant_visual_draft_not_user_confirmed",
+      "confidence": "high"
+    },
+    {
+      "case_id": "relation/68586/0",
+      "coco_id": 68586,
+      "kind": "relation",
+      "label": "correct",
+      "notes": "Người đứng trên một tấm snowboard; vùng vật và chủ thể phù hợp.",
+      "review_source": "assistant_visual_draft_not_user_confirmed",
+      "confidence": "high"
+    }
+  ],
+  "counts": {
+    "object": {
+      "correct": 42,
+      "ambiguous": 5,
+      "wrong_label": 3
+    },
+    "relation": {
+      "correct": 16,
+      "ambiguous": 4
+    }
+  }
+}

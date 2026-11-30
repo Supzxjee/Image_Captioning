@@ -1,0 +1,420 @@
+{
+  "zip_sha256": "b1ba5dcd093ab68d5a20689972d2f87c5ae0bf0d71b23ae0a36dc968f92633a1",
+  "files": [
+    {
+      "name": "cohort.json",
+      "size": 2507,
+      "sha256": "17ea6903421d243cd3ce00662352c8fb3e7ee458cb01dc3a13b1dcfcd10186ff"
+    },
+    {
+      "name": "filtered_annotations.json",
+      "size": 292619,
+      "sha256": "ca6acb0864f739571e35d371ee28b1f33d0991cdf7e2f64d2a205ca8a2a05f8a"
+    },
+    {
+      "name": "image_receipt.json",
+      "size": 29767,
+      "sha256": "afb1c53de25d40e046adb96d61f649f4a74c682fe3d4b8903c89dfef7d47076b"
+    },
+    {
+      "name": "images/COCO_train2014_000000002664.jpg",
+      "size": 104047,
+      "sha256": "b01da23cc95a246568d951f2688f02c0487b87834ec8a8d67b7fb8080a84d648"
+    },
+    {
+      "name": "images/COCO_train2014_000000003764.jpg",
+      "size": 48648,
+      "sha256": "a8e07d1dd2b426810ab21f5c5bd57848d2a249b5ca9cf98da26c652d1afeec08"
+    },
+    {
+      "name": "images/COCO_train2014_000000004490.jpg",
+      "size": 75173,
+      "sha256": "8514902904ba1433ea9e90835d82c12873948732c66350ebe4318190d83ed958"
+    },
+    {
+      "name": "images/COCO_train2014_000000031562.jpg",
+      "size": 39077,
+      "sha256": "2fff309410f2ea185248decac2648b848c27ee9fe104c70d290967bf725d87f6"
+    },
+    {
+      "name": "images/COCO_train2014_000000045284.jpg",
+      "size": 76452,
+      "sha256": "a248fd782f2ffa14e6c8e5022f8f729fc11dfdf4275473d09dd6283ab59a36e2"
+    },
+    {
+      "name": "images/COCO_train2014_000000055514.jpg",
+      "size": 70488,
+      "sha256": "aa58f2a9b61b12624cbe5af6b1d80ba02c949c68e46d1be66faaf3fcfc138ea8"
+    },
+    {
+      "name": "images/COCO_train2014_000000068586.jpg",
+      "size": 51168,
+      "sha256": "9acc7a0a10c0675acc0f31cdfb35a283f6db620a04d34aa2bf9e7695781d9f40"
+    },
+    {
+      "name": "images/COCO_train2014_000000069977.jpg",
+      "size": 82097,
+      "sha256": "f5cb21526e021c9c33a3cc5c23a4e6daa58ae36c48d162847b04ceac79cc35f1"
+    },
+    {
+      "name": "images/COCO_train2014_000000075726.jpg",
+      "size": 50356,
+      "sha256": "50aeb91627ab92cb63a000324648f2ac172a8cd008b48b6b5ae1fad6d17fdba0"
+    },
+    {
+      "name": "images/COCO_train2014_000000096568.jpg",
+      "size": 65643,
+      "sha256": "130b101f507ee5b94b1eefc979bb3a631a4bce8e79e0ce491c59c6dd83699213"
+    },
+    {
+      "name": "images/COCO_train2014_000000132306.jpg",
+      "size": 72229,
+      "sha256": "478274c05488244e91da57a3ec5a4a4a3badef995d4dcd9ae0c258ce163b1c0e"
+    },
+    {
+      "name": "images/COCO_train2014_000000141166.jpg",
+      "size": 52821,
+      "sha256": "541598bf66416005973f341ad10c9a604c4576b6890183b4716de9526ae18a91"
+    },
+    {
+      "name": "images/COCO_train2014_000000166556.jpg",
+      "size": 61003,
+      "sha256": "81653ade753c52919e42467313e48e092f819dc2a3a7696f7419ca9081f3d01c"
+    },
+    {
+      "name": "images/COCO_train2014_000000172492.jpg",
+      "size": 25725,
+      "sha256": "be3326ba8b68cf070d0d8c46eeb25aea78978bfb00540c6cb49ea50ff47aad6b"
+    },
+    {
+      "name": "images/COCO_train2014_000000187442.jpg",
+      "size": 111325,
+      "sha256": "9c25b2ed1b9cc77ecc0e999cbf6d8d8115a36ddb965ededc41fca40cebf39917"
+    },
+    {
+      "name": "images/COCO_train2014_000000195163.jpg",
+      "size": 26900,
+      "sha256": "0289abc5b4b767dd14681f62e30e952fb1cd56c5700572559517740b2ec95a0c"
+    },
+    {
+      "name": "images/COCO_train2014_000000195724.jpg",
+      "size": 40809,
+      "sha256": "77cc94be6dee41e69940884840368779382401bc6d2dc79c53bb64eae827dbd8"
+    },
+    {
+      "name": "images/COCO_train2014_000000215201.jpg",
+      "size": 38033,
+      "sha256": "8797bd8900e682b613bac1985d8f04f423218825710f0bd79e3006f10cfa8a7f"
+    },
+    {
+      "name": "images/COCO_train2014_000000224958.jpg",
+      "size": 73340,
+      "sha256": "1f20130bb88cb201c286bbd520561c959340125923db58048f789b1305524091"
+    },
+    {
+      "name": "images/COCO_train2014_000000227915.jpg",
+      "size": 114169,
+      "sha256": "63191a1f88b19cf80420bfd33e9ac94e751178bece470bbc2cde0eab0ea6bd68"
+    },
+    {
+      "name": "images/COCO_train2014_000000233588.jpg",
+      "size": 73737,
+      "sha256": "6e4adf7107c16418dae08ca3a70bd9ed47b6d29f16a7c75f3d518a7c42073ae6"
+    },
+    {
+      "name": "images/COCO_train2014_000000262561.jpg",
+      "size": 47277,
+      "sha256": "babbd676b32480424173723d105840078386ccc6c73c69188cc085beafe28fed"
+    },
+    {
+      "name": "images/COCO_train2014_000000267284.jpg",
+      "size": 81344,
+      "sha256": "5a70bc49870237a5f4bec54584646f24f7744a538b22669ba42fc85d9290db15"
+    },
+    {
+      "name": "images/COCO_train2014_000000276247.jpg",
+      "size": 59548,
+      "sha256": "90c6d83741ccd15bc128bd0469b7125b93499dd019177eee7fb7988964e1cac7"
+    },
+    {
+      "name": "images/COCO_train2014_000000310772.jpg",
+      "size": 87942,
+      "sha256": "c70357bff30ce5daa088bbc5179d6e8687305a68b7401140f26a76e4294349ec"
+    },
+    {
+      "name": "images/COCO_train2014_000000325570.jpg",
+      "size": 74986,
+      "sha256": "9fb1a96a109ffb450b59b40978eec89cfa5d710c58a52c6cd67b4c338a1c992d"
+    },
+    {
+      "name": "images/COCO_train2014_000000327788.jpg",
+      "size": 56357,
+      "sha256": "8439ccdea13ddfe2b9cdd204916d5ae91466ae7874d54d2ae8c6da8fe936963c"
+    },
+    {
+      "name": "images/COCO_train2014_000000350174.jpg",
+      "size": 60323,
+      "sha256": "12d350c266a6f313a54c8aee63c34307c4c3b1ab80471258c15f88ac49d897fc"
+    },
+    {
+      "name": "images/COCO_train2014_000000362676.jpg",
+      "size": 79435,
+      "sha256": "c45b6b0f21b261e267eee1246e71468dab0ce8cc53238bb25cc01862c2eda890"
+    },
+    {
+      "name": "images/COCO_train2014_000000366326.jpg",
+      "size": 28839,
+      "sha256": "1fe3906fb1acd35777a7c21b6499c8f14812f991057194e404ab15fd0c12bc6d"
+    },
+    {
+      "name": "images/COCO_train2014_000000368924.jpg",
+      "size": 63860,
+      "sha256": "c40a7f7eb3d17c4bd28de3fc9a4cf58fa25a2117b72c21b5a8774426f620cfc2"
+    },
+    {
+      "name": "images/COCO_train2014_000000371648.jpg",
+      "size": 14042,
+      "sha256": "a5a9d4b524b1c744c184d34b22ed962457fc540ec6feeb05ebd549bcc397a379"
+    },
+    {
+      "name": "images/COCO_train2014_000000372130.jpg",
+      "size": 66278,
+      "sha256": "d37cc1a053f8341a09bb644cd1144a80c875124e55b43b7676a91be05555ea95"
+    },
+    {
+      "name": "images/COCO_train2014_000000413141.jpg",
+      "size": 36637,
+      "sha256": "cffb05abfccfbf51d73f676e03c7dcae3b6c5102d20d036bedd6489651d07b66"
+    },
+    {
+      "name": "images/COCO_train2014_000000421346.jpg",
+      "size": 114479,
+      "sha256": "ff048b60fb7f5f3763fc377e90c250ff71a22bf2252dac190ebd05f529e73d43"
+    },
+    {
+      "name": "images/COCO_train2014_000000428381.jpg",
+      "size": 36934,
+      "sha256": "e38ec392be2a94590c9a2e073115ed1eb661123f0b849117488fdb593e6f0d7b"
+    },
+    {
+      "name": "images/COCO_train2014_000000431554.jpg",
+      "size": 38182,
+      "sha256": "d3386ce63f096bdabf93db0b733a0a88f5782f41ff96d480fcfa15bb5e6d7152"
+    },
+    {
+      "name": "images/COCO_train2014_000000436802.jpg",
+      "size": 68659,
+      "sha256": "e273d403dc4281dc3f0d67b8db38bd978f36fbc257b04bdf5c3fccf4682488e5"
+    },
+    {
+      "name": "images/COCO_train2014_000000449613.jpg",
+      "size": 75943,
+      "sha256": "c973b09752362dae87da4cc1a4342bdcac7e23fc73ccf5abc74b069e9db8799c"
+    },
+    {
+      "name": "images/COCO_train2014_000000483796.jpg",
+      "size": 64288,
+      "sha256": "dd3695207121c525f2e26c4ffd233e67fbf9f44a070b6c99390c66c43d6f7d6d"
+    },
+    {
+      "name": "images/COCO_train2014_000000495753.jpg",
+      "size": 98377,
+      "sha256": "df8e1b4113aed75da9f3df670de350ea948fcb4a7d8e772a3306035fd07a9a1d"
+    },
+    {
+      "name": "images/COCO_train2014_000000520259.jpg",
+      "size": 82745,
+      "sha256": "6d7304036e2bb7dcc0ac293f7fede825860ef35a545dbc0f99f3d8c8c0820456"
+    },
+    {
+      "name": "images/COCO_train2014_000000529772.jpg",
+      "size": 65081,
+      "sha256": "7d4808a9ff947213beee5816006f6135035c250feb66961b254056918e729ef8"
+    },
+    {
+      "name": "images/COCO_train2014_000000531266.jpg",
+      "size": 55610,
+      "sha256": "c6a5b400ef8d0322de641de271c8e574c3a4fddd70f1dbeaba9959a83ad1eb5d"
+    },
+    {
+      "name": "images/COCO_train2014_000000568873.jpg",
+      "size": 53258,
+      "sha256": "d64842a653ee15e4359c52dc0b86e49e6870fffc8cc1af3077c7612dba282498"
+    },
+    {
+      "name": "images/COCO_train2014_000000574955.jpg",
+      "size": 58547,
+      "sha256": "e28071289f135f4c113c26c225d7d5e8975e3a6df38c6f74d804ca682d0ff1ed"
+    },
+    {
+      "name": "images/COCO_train2014_000000579491.jpg",
+      "size": 45891,
+      "sha256": "9c1b1e81a2875e2c01159a3d6219e1d3dcd2ac5dc8d3bf91a968b3bb3b5cb7f7"
+    },
+    {
+      "name": "images/COCO_val2014_000000076257.jpg",
+      "size": 55051,
+      "sha256": "293736abb86edc7af953147eadf18fd3f06a750289db873dbf45213731b2f1b3"
+    },
+    {
+      "name": "images/COCO_val2014_000000109231.jpg",
+      "size": 71762,
+      "sha256": "4ba7b552fd6dc720432d3576e80edbae29958194f5061856658d20b7859dcaf0"
+    },
+    {
+      "name": "images/COCO_val2014_000000116951.jpg",
+      "size": 106884,
+      "sha256": "cd7f48f4fe90704c24abe8f35ccb19a7700ff8d0c5cca412b2cb92b47b2dbeb7"
+    },
+    {
+      "name": "images/COCO_val2014_000000167152.jpg",
+      "size": 98646,
+      "sha256": "7f409524a6c128374d1f6d7df27980cf15ab2096108231a0c40e1413ac00ae7a"
+    },
+    {
+      "name": "images/COCO_val2014_000000204805.jpg",
+      "size": 44148,
+      "sha256": "5ae0637a6b832f4512b20bc3f04b54bb33761e4bbd0075e82e83852e2bf94e52"
+    },
+    {
+      "name": "images/COCO_val2014_000000270708.jpg",
+      "size": 24154,
+      "sha256": "4088c6fe074e69e764ab97479fee1a1e1053861768081fad9657b94128242b90"
+    },
+    {
+      "name": "images/COCO_val2014_000000288874.jpg",
+      "size": 80577,
+      "sha256": "0d20f1aa94cb42b91cba1133e8d39ecaa40a6cc52546fa76bd8c946cd6cd86a8"
+    },
+    {
+      "name": "images/COCO_val2014_000000300138.jpg",
+      "size": 35680,
+      "sha256": "20b62ba53503313ed0c865c9221d2fb5df72ef35f060fb7fb25691f59ba5fc44"
+    },
+    {
+      "name": "images/COCO_val2014_000000352495.jpg",
+      "size": 67144,
+      "sha256": "3881d4986c5f65dbb6c87653afac110202ca90e16440ca61a156fbc4b3dd8364"
+    },
+    {
+      "name": "images/COCO_val2014_000000372230.jpg",
+      "size": 53309,
+      "sha256": "a3d669190693617d605619481b3a8579db8b684099e2a3a78ea7d64b6d3f7f10"
+    },
+    {
+      "name": "images/COCO_val2014_000000544456.jpg",
+      "size": 75902,
+      "sha256": "954656b9cd4e765306e6b0dfd5a20c24a9876b8a313ec9927e766158b65e5125"
+    },
+    {
+      "name": "images/COCO_val2014_000000557059.jpg",
+      "size": 58230,
+      "sha256": "570125e5068474faf6929e285d938570448300a1adbf8b5c19d37195e50bc0e9"
+    },
+    {
+      "name": "images/COCO_val2014_000000565853.jpg",
+      "size": 21631,
+      "sha256": "3d5d7ea2188cf5975cd4ea7a8574471e56de51689c56cf577a5edfec33a9bf8b"
+    },
+    {
+      "name": "images/COCO_val2014_000000572790.jpg",
+      "size": 69870,
+      "sha256": "f5e6a5b9cec733eecc6186ecd805cf007293aaba931129c6bd1877cc0e5f700b"
+    },
+    {
+      "name": "native_records.json",
+      "size": 455758,
+      "sha256": "7356624b19d8ff813ce8e10158fd4625e7961ecde89cd856074a757da186401a"
+    },
+    {
+      "name": "notebook.log",
+      "size": 1881,
+      "sha256": "e8e39212666c8668901299125f3f6bcb6bf0b29ebc5ba1d58044fefd9584e7a4"
+    },
+    {
+      "name": "notebook_source_receipt.json",
+      "size": 534,
+      "sha256": "8c1494d6e817276464e61e8f84733b5ac9b2749d5c2c13e8b162dbf0429a5fe8"
+    },
+    {
+      "name": "objects.json",
+      "size": 2849060,
+      "sha256": "30eae6ab81c4f12313ae9abd1588061b7ed69d50aa7642a4ee1343c02b2984da"
+    },
+    {
+      "name": "phase.json",
+      "size": 46,
+      "sha256": "1fec1529a77207224fe6a2bb7568676cf6a363830bfc723a888b352a0c8d028b"
+    },
+    {
+      "name": "protocol.json",
+      "size": 349,
+      "sha256": "c3936a7bda72432de17b62c0321b266c9eb1910cfdacd3ea3ed7f9a2e997f62d"
+    },
+    {
+      "name": "relations.json",
+      "size": 936063,
+      "sha256": "bbe725bb1fa5e8f126310bf1bf413e2ccf3020bef045f17016dd8454439f23a9"
+    },
+    {
+      "name": "review.html",
+      "size": 6298609,
+      "sha256": "1178b8926c04d90709ea38451ab93b46d5ee635686a0f4f86b99dc5a80471c7e"
+    },
+    {
+      "name": "review_cases.json",
+      "size": 424329,
+      "sha256": "8a11ee052b59d46b425b5c3184b63eac4fb6aa26d5e026b9203724fbfb06f533"
+    },
+    {
+      "name": "review_labels_template.json",
+      "size": 9709,
+      "sha256": "1599a3b7196ff14b99c5a870e94fc7df2a1a34e695b686cd77adc5a48e3c50c3"
+    },
+    {
+      "name": "run_status.json",
+      "size": 143,
+      "sha256": "75816971dad6d8db2e4b5fd3021cf728bbba8774c7c45f2d7594ee9ce73fd58f"
+    },
+    {
+      "name": "source/PROMPT175_LOCK.json",
+      "size": 388,
+      "sha256": "189f021458d27f834311373281b25f3e4f21cdc1b5ae70c4bffa68971443521b"
+    },
+    {
+      "name": "source/PROTOCOL.md",
+      "size": 3644,
+      "sha256": "ec538b3a7cd19a825876f46a00ed6ac3b6609e6f372b0f16b704184e04adb3d6"
+    },
+    {
+      "name": "source/audit_data.py",
+      "size": 9777,
+      "sha256": "26f91d61e0cd6f2b70255e702c66973f9efc8da81f83dea959b084b8c2bb6ab8"
+    },
+    {
+      "name": "source/coco_annotations.py",
+      "size": 4331,
+      "sha256": "bd053def380013ecd04c93dbaaba0108c30d5a1c2c5fc8727dc19f1ef64f7620"
+    },
+    {
+      "name": "source/review_page.py",
+      "size": 6407,
+      "sha256": "12c9c6960b455f5ba9e9318f7f8b36078f4a0a03545cf0ff0a9c62591986f3e5"
+    },
+    {
+      "name": "source/run_audit.py",
+      "size": 6770,
+      "sha256": "8cb47b0c53df4295d76b80b5ba6eb7394374267c5f38ba2234a7e66a6071a965"
+    },
+    {
+      "name": "source_receipt.json",
+      "size": 4277,
+      "sha256": "0a7361224081bcf2d80069d2c0e467a598c7b4c5ae88f2716bdf2f8024979516"
+    },
+    {
+      "name": "summary.json",
+      "size": 1346,
+      "sha256": "eca8edd7c0f92a7971697d971fa0c1c72177fbff0752fb615ba72ab801d4292b"
+    }
+  ]
+}
