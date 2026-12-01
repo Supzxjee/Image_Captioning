@@ -1,0 +1,20 @@
+\begin{table}[H]
+\centering\small
+\caption{Ablation sau CE, cùng seed 42, chưa SCST và chưa rerank.}
+\label{tab:ablation}
+\setlength{\tabcolsep}{9pt}
+\begin{tabular}{lrrrr}
+\toprule
+Thang đo & Baseline & M2 & M2 + M3, chữ 0 & M2 + M3 \\
+\midrule
+BLEU-1 & \textbf{77,75} & 77,52 & 77,49 & 77,63 \\
+BLEU-4 & 37,73 & \textbf{38,01} & 37,68 & 37,74 \\
+METEOR & 28,45 & \textbf{28,85} & 28,70 & 28,83 \\
+ROUGE-L & 57,93 & 57,95 & 57,74 & \textbf{57,99} \\
+CIDEr & 119,96 & 121,41 & 121,18 & \textbf{121,64} \\
+SPICE & 21,38 & \textbf{21,91} & 21,69 & 21,85 \\
+CHAIRs (\%) & 5,22 & 4,70 & 4,52 & \textbf{3,96} \\
+CHAIRi (\%) & 3,69 & 3,29 & 3,15 & \textbf{2,80} \\
+\bottomrule
+\end{tabular}
+\end{table}

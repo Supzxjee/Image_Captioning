@@ -1,0 +1,241 @@
+{
+  "date": "2026-12-01",
+  "sources": {
+    "baseline": {
+      "path": "experiments/matched_visual_baseline/TEST_RESULT.json",
+      "sha256": "1ee1f2c6fd43b99fd910887bd5f7598a434007a6b44a6d043718a4e6ec4d2276"
+    },
+    "m2": {
+      "path": "experiments/bank_only_ablation/TEST_RESULT.json",
+      "sha256": "a5f58e72991fabe7a888285e76fdc1ddadb53277182f403c37e8ebb4dcc294d1"
+    },
+    "zero": {
+      "path": "experiments/prompt_text_ablation/TEST_RESULT.json",
+      "sha256": "8298e82f888827ff3b5d9a7b5a4093d707afc215a49392df9f395eea7c2335dd"
+    },
+    "full42": {
+      "path": "experiments/clip_patch_baseline/CSA_PER_CAPTION_BEST9_TEST5000_RESULT.json",
+      "sha256": "cac64bb43ba9222721f1f797c975ff16441cfb991ce493fd95193d59de725722"
+    },
+    "full43": {
+      "path": "experiments/beam_scst_epoch2/RUN1_RESULT.json",
+      "sha256": "d72bc1c3a0d56cc686288db1d6cc06a8e627e081fdccb28c2bb0e8e95758c211"
+    },
+    "baseline_scst": {
+      "path": "experiments/baseline_beam_scst/RUN1_RESULT.json",
+      "sha256": "13833e822b8c852501485b8efb9feb104a32259e2b0f58f3785309277ce27211"
+    },
+    "seed_ce": {
+      "path": "experiments/clip_patch_baseline/CSA_PER_CAPTION_XE10_THREE_SEEDS_TEST_RESULT.json",
+      "sha256": "6d7bb116b2230dd1317000c8b6c45f552adf25e3cb7f728311b827ad820a61e6"
+    },
+    "seed_rerank": {
+      "path": "experiments/clip_patch_baseline/CSA_PER_CAPTION_XE10_THREE_SEEDS_RERANK_TEST_RESULT.json",
+      "sha256": "aa1cd2fae3d176b19121358399ad905bca39de122b379cee54c34757536b2ab3"
+    },
+    "bootstrap": {
+      "path": "experiments/test_ablation_bootstrap/RESULT.json",
+      "sha256": "80bae1bbd8586f3fda972a388f30946e3191fc9eee823cfa49b14c6e99982dc9"
+    }
+  },
+  "qualitative_cases": [
+    {
+      "coco_id": 39516,
+      "expected_jpeg_sha256": "e99abd9dc69218584533b38c59bb79ecd6bba5666b34571ccb5a4d0f0740c85d",
+      "image_url": "https://s3.amazonaws.com/images.cocodataset.org/val2014/COCO_val2014_000000039516.jpg?x-id=GetObject",
+      "baseline_caption": "a piece of cake is on a plate",
+      "captions": {
+        "M2_CE_seed42": {
+          "caption": "a close up of a piece of cake on a plate",
+          "chair_flag": false,
+          "flagged_words": []
+        },
+        "full_CE_seed42": {
+          "caption": "a piece of cake on a plate with a spoon",
+          "chair_flag": false,
+          "flagged_words": []
+        },
+        "SCST2_seed43": {
+          "caption": "a piece of cake on a plate with a fork",
+          "chair_flag": true,
+          "flagged_words": [
+            [
+              "fork",
+              "fork"
+            ]
+          ]
+        },
+        "SCST2_RR_seed43": {
+          "caption": "a piece of cake on a plate with a spoon",
+          "chair_flag": false,
+          "flagged_words": []
+        }
+      },
+      "references": {
+        "coco_id": 39516,
+        "references": [
+          "Cake topped with fruit and whipped cream sits on a plate.",
+          "A slice of cake on a plate topped with oranges and whipped cream.",
+          "fruit covered desert bread drizzled with sauce on plate",
+          "A piece of pound cake topped with ice cream and peaches.",
+          "A piece of bread with whipped cream and sauce on it. "
+        ]
+      },
+      "image_path": "C:\\Users\\leduc\\OneDrive\\Tài liệu\\ChatGPT\\Đề cương\\upt_alignment_publish\\tmp\\method_docx_20261127\\qualitative\\coco_39516.jpg",
+      "image_sha256": "e99abd9dc69218584533b38c59bb79ecd6bba5666b34571ccb5a4d0f0740c85d",
+      "exact_image_match": true
+    },
+    {
+      "coco_id": 7288,
+      "expected_jpeg_sha256": "873e9668f223bb57f19101537d2d31784fa6e4a48cebc23d8e26ad972c8c6e2a",
+      "image_url": "https://s3.amazonaws.com/images.cocodataset.org/val2014/COCO_val2014_000000007288.jpg?x-id=GetObject",
+      "baseline_caption": "a close up of a toilet in a bathroom",
+      "captions": {
+        "M2_CE_seed42": {
+          "caption": "there is a toilet with the seat up",
+          "chair_flag": false,
+          "flagged_words": []
+        },
+        "full_CE_seed42": {
+          "caption": "a toilet with a phone attached to the tank",
+          "chair_flag": true,
+          "flagged_words": [
+            [
+              "phone",
+              "cell phone"
+            ]
+          ]
+        },
+        "SCST2_seed43": {
+          "caption": "a white toilet with a device in it",
+          "chair_flag": false,
+          "flagged_words": []
+        },
+        "SCST2_RR_seed43": {
+          "caption": "a white toilet with a device in it",
+          "chair_flag": false,
+          "flagged_words": []
+        }
+      },
+      "references": {
+        "coco_id": 7288,
+        "references": [
+          "A white toilet bowl with an electronic brown seat.",
+          "An electronic toilet that has the seat up.",
+          "A toilet seat with arms and the lid open",
+          "A high tech toilet with a control panel on the side.",
+          "A public toilet with a lid with buttons"
+        ]
+      },
+      "image_path": "C:\\Users\\leduc\\OneDrive\\Tài liệu\\ChatGPT\\Đề cương\\upt_alignment_publish\\tmp\\method_docx_20261127\\qualitative\\coco_7288.jpg",
+      "image_sha256": "873e9668f223bb57f19101537d2d31784fa6e4a48cebc23d8e26ad972c8c6e2a",
+      "exact_image_match": true
+    },
+    {
+      "coco_id": 127556,
+      "expected_jpeg_sha256": "345ea63782918216b18ad96cdf23061bfb7d72cfd3ab3fa2ac27a9dd2ddb8ee0",
+      "image_url": "https://s3.amazonaws.com/images.cocodataset.org/val2014/COCO_val2014_000000127556.jpg?x-id=GetObject",
+      "baseline_caption": "a gray cat is eating a piece of food",
+      "captions": {
+        "M2_CE_seed42": {
+          "caption": "a gray cat eating a piece of food",
+          "chair_flag": false,
+          "flagged_words": []
+        },
+        "full_CE_seed42": {
+          "caption": "a gray cat is eating a piece of food",
+          "chair_flag": false,
+          "flagged_words": []
+        },
+        "SCST2_seed43": {
+          "caption": "a gray cat eating food on the floor",
+          "chair_flag": false,
+          "flagged_words": []
+        },
+        "SCST2_RR_seed43": {
+          "caption": "a gray cat eating an apple on the floor",
+          "chair_flag": true,
+          "flagged_words": [
+            [
+              "apple",
+              "apple"
+            ]
+          ]
+        }
+      },
+      "references": {
+        "coco_id": 127556,
+        "references": [
+          "A gray cat eating a treat from a humans hand.",
+          "A cat is sniffing a piece of food that someone is holding.",
+          "A grey cat sniffing an item that is put in front of him by a person.  ",
+          "It pays a cat to be suspicious of what your owner tries to feed you.",
+          "A cat sitting down smelling a piece of food a person is holding out to it."
+        ]
+      },
+      "image_path": "C:\\Users\\leduc\\OneDrive\\Tài liệu\\ChatGPT\\Đề cương\\upt_alignment_publish\\tmp\\method_docx_20261127\\qualitative\\coco_127556.jpg",
+      "image_sha256": "345ea63782918216b18ad96cdf23061bfb7d72cfd3ab3fa2ac27a9dd2ddb8ee0",
+      "exact_image_match": true
+    },
+    {
+      "coco_id": 39430,
+      "expected_jpeg_sha256": "5c66916fb5c98bd119f73dc6c8eb22b8a98656691e6148626120773d77d217e7",
+      "image_url": "https://s3.amazonaws.com/images.cocodataset.org/val2014/COCO_val2014_000000039430.jpg?x-id=GetObject",
+      "baseline_caption": "two white sheep standing next to each other",
+      "captions": {
+        "M2_CE_seed42": {
+          "caption": "a couple of cows sitting on top of a building",
+          "chair_flag": true,
+          "flagged_words": [
+            [
+              "cow",
+              "cow"
+            ]
+          ]
+        },
+        "full_CE_seed42": {
+          "caption": "a couple of sheep standing next to each other",
+          "chair_flag": false,
+          "flagged_words": []
+        },
+        "SCST2_seed43": {
+          "caption": "two cows sitting next to a fence",
+          "chair_flag": true,
+          "flagged_words": [
+            [
+              "cow",
+              "cow"
+            ]
+          ]
+        },
+        "SCST2_RR_seed43": {
+          "caption": "two cows sitting on a ledge near a house",
+          "chair_flag": true,
+          "flagged_words": [
+            [
+              "cow",
+              "cow"
+            ]
+          ]
+        }
+      },
+      "references": {
+        "coco_id": 39430,
+        "references": [
+          "Two sheep are looking over a cement wall.",
+          "Two sheep poking their heads over a white cement wall",
+          "Two sheep peek over the edge of a wall.",
+          "Sheep standing next to a stone wall in front of a tree.",
+          "Two sheep peeking over the wall at something."
+        ]
+      },
+      "image_path": "C:\\Users\\leduc\\OneDrive\\Tài liệu\\ChatGPT\\Đề cương\\upt_alignment_publish\\tmp\\method_docx_20261127\\qualitative\\coco_39430.jpg",
+      "image_sha256": "5c66916fb5c98bd119f73dc6c8eb22b8a98656691e6148626120773d77d217e7",
+      "exact_image_match": true
+    }
+  ],
+  "models_or_scorers_executed": false,
+  "baseline_seed": 42,
+  "full_SCST_seed": 43,
+  "matched_seed_SCST": false
+}

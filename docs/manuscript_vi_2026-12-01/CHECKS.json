@@ -1,0 +1,282 @@
+{
+  "date": "2026-12-01",
+  "status": "PASS",
+  "checks_count": 61,
+  "checks": [
+    {
+      "check": "source SHA: baseline",
+      "passed": true
+    },
+    {
+      "check": "source SHA: m2",
+      "passed": true
+    },
+    {
+      "check": "source SHA: zero",
+      "passed": true
+    },
+    {
+      "check": "source SHA: full42",
+      "passed": true
+    },
+    {
+      "check": "source SHA: full43",
+      "passed": true
+    },
+    {
+      "check": "source SHA: baseline_scst",
+      "passed": true
+    },
+    {
+      "check": "source SHA: seed_ce",
+      "passed": true
+    },
+    {
+      "check": "source SHA: seed_rerank",
+      "passed": true
+    },
+    {
+      "check": "source SHA: bootstrap",
+      "passed": true
+    },
+    {
+      "check": "qualitative image SHA: 39516",
+      "passed": true
+    },
+    {
+      "check": "verbatim caption: 39516/SCST2_seed43",
+      "passed": true
+    },
+    {
+      "check": "verbatim caption: 39516/SCST2_RR_seed43",
+      "passed": true
+    },
+    {
+      "check": "qualitative image SHA: 7288",
+      "passed": true
+    },
+    {
+      "check": "verbatim caption: 7288/M2_CE_seed42",
+      "passed": true
+    },
+    {
+      "check": "verbatim caption: 7288/full_CE_seed42",
+      "passed": true
+    },
+    {
+      "check": "qualitative image SHA: 127556",
+      "passed": true
+    },
+    {
+      "check": "verbatim caption: 127556/SCST2_seed43",
+      "passed": true
+    },
+    {
+      "check": "verbatim caption: 127556/SCST2_RR_seed43",
+      "passed": true
+    },
+    {
+      "check": "qualitative image SHA: 39430",
+      "passed": true
+    },
+    {
+      "check": "verbatim caption: 39430/M2_CE_seed42",
+      "passed": true
+    },
+    {
+      "check": "verbatim caption: 39430/full_CE_seed42",
+      "passed": true
+    },
+    {
+      "check": "19 references, all citations defined",
+      "passed": true
+    },
+    {
+      "check": "all cross-references defined",
+      "passed": true
+    },
+    {
+      "check": "10 numbered display equations",
+      "passed": true
+    },
+    {
+      "check": "two algorithms",
+      "passed": true
+    },
+    {
+      "check": "four tables",
+      "passed": true
+    },
+    {
+      "check": "no missing glyphs/undefined citations/overfull boxes",
+      "passed": true
+    },
+    {
+      "check": "12 A4 pages",
+      "passed": true
+    },
+    {
+      "check": "eight embedded figures/photos",
+      "passed": true
+    },
+    {
+      "check": "key results present in compiled PDF",
+      "passed": true
+    },
+    {
+      "check": "no replacement character or unresolved ref marker in PDF",
+      "passed": true
+    },
+    {
+      "check": "table_scst.tex BLEU_1",
+      "passed": true
+    },
+    {
+      "check": "table_scst.tex BLEU_4",
+      "passed": true
+    },
+    {
+      "check": "table_scst.tex METEOR",
+      "passed": true
+    },
+    {
+      "check": "table_scst.tex ROUGE_L",
+      "passed": true
+    },
+    {
+      "check": "table_scst.tex CIDEr",
+      "passed": true
+    },
+    {
+      "check": "table_scst.tex SPICE",
+      "passed": true
+    },
+    {
+      "check": "table_scst.tex CHAIRs",
+      "passed": true
+    },
+    {
+      "check": "table_scst.tex CHAIRi",
+      "passed": true
+    },
+    {
+      "check": "table_ablation.tex BLEU_1",
+      "passed": true
+    },
+    {
+      "check": "table_ablation.tex BLEU_4",
+      "passed": true
+    },
+    {
+      "check": "table_ablation.tex METEOR",
+      "passed": true
+    },
+    {
+      "check": "table_ablation.tex ROUGE_L",
+      "passed": true
+    },
+    {
+      "check": "table_ablation.tex CIDEr",
+      "passed": true
+    },
+    {
+      "check": "table_ablation.tex SPICE",
+      "passed": true
+    },
+    {
+      "check": "table_ablation.tex CHAIRs",
+      "passed": true
+    },
+    {
+      "check": "table_ablation.tex CHAIRi",
+      "passed": true
+    },
+    {
+      "check": "seed means/SD BLEU_1",
+      "passed": true
+    },
+    {
+      "check": "seed means/SD BLEU_4",
+      "passed": true
+    },
+    {
+      "check": "seed means/SD METEOR",
+      "passed": true
+    },
+    {
+      "check": "seed means/SD ROUGE_L",
+      "passed": true
+    },
+    {
+      "check": "seed means/SD CIDEr",
+      "passed": true
+    },
+    {
+      "check": "seed means/SD SPICE",
+      "passed": true
+    },
+    {
+      "check": "seed means/SD CHAIRs",
+      "passed": true
+    },
+    {
+      "check": "seed means/SD CHAIRi",
+      "passed": true
+    },
+    {
+      "check": "bootstrap full_minus_zero/CIDEr_x100",
+      "passed": true
+    },
+    {
+      "check": "bootstrap full_minus_zero/CHAIRs_pp",
+      "passed": true
+    },
+    {
+      "check": "bootstrap full_minus_zero/CHAIRi_pp",
+      "passed": true
+    },
+    {
+      "check": "bootstrap full_minus_m2/CIDEr_x100",
+      "passed": true
+    },
+    {
+      "check": "bootstrap full_minus_m2/CHAIRs_pp",
+      "passed": true
+    },
+    {
+      "check": "bootstrap full_minus_m2/CHAIRi_pp",
+      "passed": true
+    }
+  ],
+  "visual_review": {
+    "pages": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "render": "Poppler 115 dpi",
+    "reviewed": true,
+    "notes": "All pages visually inspected; final changed pages re-rendered. Tables stay with sections, formulas fit, Vietnamese diacritics visible, conclusion and references separated."
+  },
+  "pdf_sha256": "50c9f30204d91f8c654a83bb2f41b48f687deaa3564660eb3c4bd56b3a300c30",
+  "model_or_scorer_executed": false,
+  "compiler": "Tectonic / XeTeX",
+  "remaining_environment_warnings": [
+    "Fontconfig default-config warning; explicit TeX Gyre fonts rendered correctly.",
+    "algorithm.sty distribution comment has invalid UTF-8; no replacement characters in output PDF."
+  ],
+  "not_verified": [
+    "Journal-specific formatting; no journal template supplied.",
+    "Authors/institution/funding not supplied.",
+    "No new training or statistical experiments."
+  ]
+}

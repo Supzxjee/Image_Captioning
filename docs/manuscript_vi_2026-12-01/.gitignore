@@ -1,0 +1,6 @@
+*.aux
+*.log
+*.out
+*.xdv
+*.synctex.gz
+__pycache__/

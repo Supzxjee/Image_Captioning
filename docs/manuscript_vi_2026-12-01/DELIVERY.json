@@ -1,0 +1,18 @@
+{
+  "date": "2026-12-01",
+  "source_commit_before_manuscript": "7b2ee90",
+  "files": [
+    {
+      "path": "C:\\Users\\leduc\\Downloads\\Ban_thao_bai_bao_chu_thich_anh_tieng_Viet_v1.pdf",
+      "size": 1680138,
+      "sha256": "50c9f30204d91f8c654a83bb2f41b48f687deaa3564660eb3c4bd56b3a300c30"
+    },
+    {
+      "path": "C:\\Users\\leduc\\Downloads\\Ban_thao_bai_bao_chu_thich_anh_LaTeX_v1.zip",
+      "size": 1515624,
+      "sha256": "43d23e390f0b96dd79840e3e282d6c5aa783e3a1e317f1f75ac52e29b99c6a4b"
+    }
+  ],
+  "source_zip_integrity": "PASS",
+  "original_docx_modified": false
+}
