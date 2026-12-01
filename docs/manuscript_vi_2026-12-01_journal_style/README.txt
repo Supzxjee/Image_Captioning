@@ -1,10 +1,10 @@
-BẢN THẢO LATEX THAM KHẢO CÁCH TRÌNH BÀY BÀI BÁO — 01/12/2026
+BẢN THẢO LATEX V3 — PIPELINE TỔNG QUAN GỌN — 01/12/2026
 
 Bản mới tham khảo cách tổ chức và diễn giải của PDF người dùng gửi;
 không sao chép toàn bộ template. Hình thức được chọn: một cột, Cambria,
 tiêu đề in hoa, mục La Mã, tiểu mục A/B/C, bảng có khung và số trang
-ở đầu trang. Chỉnh lời dẫn và cách giải thích từng thành phần; giữ nguyên kết quả,
-các công thức đã đánh số và hình của bản thảo trước.
+ở đầu trang. Hình tổng quan đã thay bằng bản gọn được duyệt; giữ hình M3 và phụ lục
+M1/M2. Đoạn dẫn và caption đã cập nhật, số liệu/công thức giữ nguyên.
 Không lấy tên tác giả, nội dung hoặc nhãn tạp chí từ bài mẫu.
 
 CHỈNH TRÊN OVERLEAF
@@ -37,3 +37,8 @@ quy định nộp bài hiện hành của tạp chí. Khối tác giả đang đ
 Chưa thêm tóm tắt tiếng Anh vì yêu cầu viết hiện tại là tiếng Việt.
 STYLE_REFERENCE.json ghi đặc điểm mẫu; EVIDENCE_MANIFEST.json giữ
 nguồn số liệu; CHECKS.json ghi kiểm tra PDF và đối chiếu nội dung.
+
+HÌNH TỔNG QUAN
+main.tex dùng figures/pipeline.pdf (vector). Các file PNG, SVG và drawio
+cùng tên dùng để xem/chỉnh sửa. Nếu sửa hình, xuất lại pipeline.pdf để
+LaTeX nhận phiên bản mới. Không thay đổi các hình module chi tiết.

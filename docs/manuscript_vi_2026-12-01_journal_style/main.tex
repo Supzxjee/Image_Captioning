@@ -72,11 +72,11 @@ SCST~\cite{scst} tối ưu phần thưởng ở mức câu thông qua xác suấ
 
 \section{Phương pháp đề xuất}
 \subsection{Tổng quan và biểu diễn thị giác}
-Với ảnh đầu vào $I$, mục tiêu là sinh caption $y=(y_1,\ldots,y_L)$ theo phân phối tự hồi quy $p_\theta(y\mid I)$. Hình~\ref{fig:pipeline} mô tả ba thành phần: M1 xây dựng ngân hàng ngữ nghĩa từ TRAIN; M2 kết hợp ngân hàng với đặc trưng ảnh; M3 đưa prompt riêng ảnh vào hai bộ nhớ đã được M2 tạo ra. Caption tham chiếu của VALID hoặc TEST không được sử dụng để tạo prompt hay lựa chọn ứng viên.
+Với ảnh đầu vào $I$, mục tiêu là sinh caption $y=(y_1,\ldots,y_L)$ theo phân phối tự hồi quy $p_\theta(y\mid I)$. Hình~\ref{fig:pipeline} trình bày luồng xử lý chính của hệ thống. Ảnh được mã hóa bằng CLIP, sau đó M2 kết hợp đặc trưng thị giác với ngân hàng ngữ nghĩa do M1 xây dựng từ TRAIN. Song song với nhánh thị giác, dự đoán đối tượng–quan hệ được mã hóa thành prompt riêng ảnh và liên kết với các vùng tương ứng để đưa vào M3. Hai bộ nhớ đối tượng và quan hệ được giữ riêng khi cập nhật và giải mã. Transformer Decoder sinh năm caption ứng viên bằng beam search; reranking kết hợp điểm decoder, độ phù hợp ảnh–văn bản và tính nhất quán đối tượng để lựa chọn caption cuối. Caption tham chiếu của VALID hoặc TEST không được sử dụng để tạo prompt hay lựa chọn ứng viên.
 
 \begin{figure}[!htbp]
-\centering\includegraphics[width=\linewidth]{figures/pipeline.png}
-\caption{Pipeline tổng thể. M1 tạo hai ngân hàng riêng; M2 và M3 duy trì riêng bộ nhớ đối tượng và quan hệ. CLIP và các bộ phát hiện được đóng băng. Nhánh ROI/hình học đi ngoài bộ mã hóa chữ.}
+\centering\includegraphics[width=\linewidth]{figures/pipeline.pdf}
+\caption{Kiến trúc tổng quan với năm khối trên luồng chính. M1 cấp ngân hàng cho M2; nhánh prompt riêng ảnh cung cấp embedding và liên kết ROI cho M3. M3 được tô nổi để chỉ vị trí bộ thích nghi prompt–vùng ảnh. Chi tiết M3 ở Hình~\ref{fig:m3}; M1 và M2 ở Hình~\ref{fig:m1m2} trong phụ lục.}
 \label{fig:pipeline}
 \end{figure}
 
@@ -124,7 +124,7 @@ z_r=f_r\bigl([t_r;u(b_s);u(b_o);\gamma_r]\bigr).
 \end{equation}
 Ở đây $\gamma_o\in\R^4$ là hình học box đối tượng UPT, $\gamma_r\in\R^8$ là hình học hai đầu mút; $b$ dùng cho pooling là ROI YOLO đã liên kết. $f_o,f_r$ là MLP hai lớp với ReLU, ánh xạ lần lượt 1028 và 1544 chiều về 512 chiều. Tách box cho pooling và hình học prompt giữ được đúng nguồn của hai loại thông tin.
 
-\begin{figure}[!htbp]
+\begin{figure}[H]
 \centering\includegraphics[width=\linewidth]{figures/m3.png}
 \caption{M3 cập nhật bộ nhớ bằng slot prompt và mặt nạ liên kết vùng. Cả hai nhánh pooling đều đọc $V_o$ gốc; nhánh quan hệ dùng $V_r$ làm query và kết nối dư. Dấu cộng là phép cộng dư.}
 \label{fig:m3}
@@ -223,6 +223,7 @@ Nếu bằng điểm, ưu tiên thứ hạng beam ban đầu. Trọng số đư�
 \end{algorithm}
 
 \FloatBarrier
+\Needspace{45mm}
 \section{Thực nghiệm và kết quả}
 \subsection{Dữ liệu và thiết lập đánh giá}
 Thực nghiệm dùng MS COCO~\cite{coco}, chia tập theo Karpathy~\cite{karpathy}: 113.287 ảnh TRAIN gồm train và restval,5.000 ảnh VALID và 5.000 ảnh TEST. Từ vựng 10.000 mục và ngân hàng lemma chỉ được xây từ TRAIN. Prompt riêng ảnh được tạo từ dự đoán detector, không lấy đối tượng hay quan hệ từ caption tham chiếu VALID/TEST. Caption mô hình sinh bằng tiếng Anh; các ví dụ trong bài giữ nguyên câu đã lưu để tránh làm thay đổi nội dung đánh giá.

@@ -1,18 +1,19 @@
 {
   "date": "2026-12-01",
+  "version": 3,
   "files": [
     {
-      "path": "C:\\Users\\leduc\\Downloads\\Bai_bao_chu_thich_anh_v2.pdf",
-      "size": 1752809,
-      "sha256": "bf9ea040de0f8435cec3b6520241f50addcc3d893c309405073d78549bd210ea"
+      "path": "C:\\Users\\leduc\\Downloads\\Bai_bao_chu_thich_anh_v3.pdf",
+      "size": 1645939,
+      "sha256": "5a135a9f629dc2302b31f7673480932121facf44bb3d957194e7dab42fcf5165"
     },
     {
-      "path": "C:\\Users\\leduc\\Downloads\\Bai_bao_chu_thich_anh_v2_LaTeX.zip",
-      "size": 1516681,
-      "sha256": "ccae5f9e22768714af8b0a84415aabb17080d128ac3a530db606a24611a0b928"
+      "path": "C:\\Users\\leduc\\Downloads\\Bai_bao_chu_thich_anh_v3_LaTeX.zip",
+      "size": 1952548,
+      "sha256": "cf2bc84e0b465b208f6bec43404be786974ddbaa8128b521bfec05787a039f10"
     }
   ],
   "source_zip_integrity": "PASS",
-  "source_zip_inputs_complete": true,
-  "v1_and_reference_unchanged": true
+  "all_latex_inputs_present": true,
+  "previous_downloads_preserved": true
 }

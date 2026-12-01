@@ -9,3 +9,9 @@ Chỉ đổi định dạng và tham chiếu số mục sang La Mã; giữ công
 ## Điều chỉnh theo phản hồi trong lúc làm
 
 Người dùng làm rõ: “k cần giống hết từ đầu đến cuối đâu chỉ là xem họ trình bày thôi”. Vì vậy mẫu chỉ là tham khảo cách tổ chức và giải thích, không phải yêu cầu sao chép template. Bỏ khoảng trống giữ chỗ tác giả khi chưa có thông tin; giữ lựa chọn một cột dễ đọc. Chỉnh lời văn theo vai trò → cơ chế → đầu ra, bổ sung đoạn dẫn M3/rerank và định nghĩa cấu hình; lược các câu giải thích kiểu trao đổi học tập. Bảng số, các công thức đã đánh số và giới hạn thực nghiệm giữ nguyên. Không sao chép nội dung khoa học của PDF tham khảo, không tự thêm thực nghiệm.
+
+## V3 — đưa pipeline tổng quan đã duyệt vào bài báo
+
+Người dùng xem pipeline gọn và yêu cầu “ok sửa lại bài báo nhé”. Thay duy nhất hình tổng quan bằng bản đã duyệt (PDF vector), cập nhật đoạn dẫn và caption để giải thích nhánh M1, prompt riêng ảnh, hai bộ nhớ và lựa chọn năm ứng viên. Giữ hình M3 chi tiết và phụ lục M1/M2. Không thay kiến trúc, công thức, số liệu hay kết luận. Biên dịch/rà bố cục lại toàn bộ PDF, xuất Downloads v3 và ZIP tự chứa; v1/v2 đã giao giữ nguyên.
+
+Rà trang v3 phát hiện hình M3 nổi lên giữa đoạn giải thích kéo qua hai trang. Giữ hình M3 tại vị trí khai báo và dành đủ chỗ cho tiêu đề phần thực nghiệm; chỉ sửa phân trang, không đổi nội dung.
