@@ -1,0 +1,27 @@
+\begin{table}[H]
+\centering\small
+\caption{Kết quả sau hai epoch SCST trên TEST5000.}
+\label{tab:scst}
+\setlength{\tabcolsep}{7pt}
+\begin{tabular}{|l|r|r|r|}
+\hline
+Thang đo & Baseline & Đầy đủ & Đầy đủ + rerank \\
+\hline
+BLEU-1 & 80,44 & 81,44 & \textbf{82,06} \\
+\hline
+BLEU-4 & 39,61 & \textbf{40,36} & 40,04 \\
+\hline
+METEOR & 28,54 & 29,12 & \textbf{29,34} \\
+\hline
+ROUGE-L & 59,10 & 59,35 & \textbf{59,48} \\
+\hline
+CIDEr & 128,40 & 132,55 & \textbf{132,85} \\
+\hline
+SPICE & 22,33 & 23,06 & \textbf{23,55} \\
+\hline
+CHAIRs (\%) & 7,18 & 5,42 & \textbf{4,04} \\
+\hline
+CHAIRi (\%) & 4,69 & 3,56 & \textbf{2,69} \\
+\hline
+\end{tabular}
+\end{table}

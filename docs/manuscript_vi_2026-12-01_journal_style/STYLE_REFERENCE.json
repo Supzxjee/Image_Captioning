@@ -1,0 +1,28 @@
+{
+  "reference": "C:\\Users\\leduc\\Downloads\\1.+412.pdf",
+  "sha256": "702dd3dd620c5cbaf0249204158c1c0513248779ec1fe865cf7ace06ff2ec05b",
+  "reference_page_pt": [
+    581.16,
+    807.96
+  ],
+  "page_mm": [
+    205,
+    285
+  ],
+  "body": "Cambria 10 pt, approx 11.8 pt baseline",
+  "abstract": "Cambria 9 pt, inline bold label",
+  "title": "Cambria Bold 14 pt uppercase, centered",
+  "sections": "Roman numerals, bold uppercase centered, 12 pt",
+  "subsections": "A/B/C, bold italic uppercase, left, 10 pt",
+  "tables": "bordered grid; caption above; best scores bold",
+  "figures": "caption below, centered italic, 9 pt",
+  "headers": "top rule and alternating page number/title; no footer number",
+  "not_copied": [
+    "Authors, affiliation, emails, journal brand, scientific content or experimental results from reference"
+  ],
+  "content_source": "docs/manuscript_vi_2026-12-01 at commit 1fdeeb0",
+  "fonts_not_redistributed": true,
+  "latest_user_steering": "Reference for organization and scientific exposition; full template reproduction not required.",
+  "template_fidelity_required": false,
+  "author_blank_space_reserved": false
+}

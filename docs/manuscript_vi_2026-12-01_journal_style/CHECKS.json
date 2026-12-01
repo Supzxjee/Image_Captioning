@@ -1,0 +1,150 @@
+{
+  "date": "2026-12-01",
+  "status": "PASS",
+  "checks_count": 30,
+  "checks": [
+    {
+      "check": "unchanged image coco_127556.jpg",
+      "passed": true
+    },
+    {
+      "check": "unchanged image coco_39430.jpg",
+      "passed": true
+    },
+    {
+      "check": "unchanged image coco_39516.jpg",
+      "passed": true
+    },
+    {
+      "check": "unchanged image coco_7288.jpg",
+      "passed": true
+    },
+    {
+      "check": "unchanged image m1.png",
+      "passed": true
+    },
+    {
+      "check": "unchanged image m2.png",
+      "passed": true
+    },
+    {
+      "check": "unchanged image m3.png",
+      "passed": true
+    },
+    {
+      "check": "unchanged image pipeline.png",
+      "passed": true
+    },
+    {
+      "check": "10 numbered equations unchanged",
+      "passed": true
+    },
+    {
+      "check": "unchanged table cells table_ablation.tex",
+      "passed": true
+    },
+    {
+      "check": "unchanged best-score bolding table_ablation.tex",
+      "passed": true
+    },
+    {
+      "check": "unchanged table cells table_bootstrap.tex",
+      "passed": true
+    },
+    {
+      "check": "unchanged best-score bolding table_bootstrap.tex",
+      "passed": true
+    },
+    {
+      "check": "unchanged table cells table_scst.tex",
+      "passed": true
+    },
+    {
+      "check": "unchanged best-score bolding table_scst.tex",
+      "passed": true
+    },
+    {
+      "check": "unchanged table cells table_seeds.tex",
+      "passed": true
+    },
+    {
+      "check": "unchanged best-score bolding table_seeds.tex",
+      "passed": true
+    },
+    {
+      "check": "all eight verbatim qualitative captions unchanged",
+      "passed": true
+    },
+    {
+      "check": "same 19 reference entries",
+      "passed": true
+    },
+    {
+      "check": "evidence manifest unchanged",
+      "passed": true
+    },
+    {
+      "check": "no TeX overflow/missing glyph/undefined reference",
+      "passed": true
+    },
+    {
+      "check": "11 pages",
+      "passed": true
+    },
+    {
+      "check": "eight embedded images",
+      "passed": true
+    },
+    {
+      "check": "no unresolved marker/replacement glyph",
+      "passed": true
+    },
+    {
+      "check": "key results retained",
+      "passed": true
+    },
+    {
+      "check": "no reference authors or journal branding copied",
+      "passed": true
+    },
+    {
+      "check": "Cambria selected",
+      "passed": true
+    },
+    {
+      "check": "reference PDF untouched",
+      "passed": true
+    },
+    {
+      "check": "all citations defined",
+      "passed": true
+    },
+    {
+      "check": "main body Cambria 10pt present",
+      "passed": true
+    }
+  ],
+  "table_numeric_tokens_compared": 119,
+  "visual_review": {
+    "pages": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "render": "Poppler 115 dpi",
+    "reviewed": true,
+    "notes": "Final pages inspected individually: Vietnamese text, formulas, captions, grids, headers and diagrams fit."
+  },
+  "pdf_sha256": "bf9ea040de0f8435cec3b6520241f50addcc3d893c309405073d78549bd210ea",
+  "models_or_scorers_executed": false,
+  "font_portability": "Cambria installed locally; TeX Gyre Termes fallback elsewhere unless project fonts provided. Microsoft fonts are not bundled.",
+  "reference_use": "Organization, scientific exposition and selected visual conventions; not an exact template replica, per latest user steering."
+}
