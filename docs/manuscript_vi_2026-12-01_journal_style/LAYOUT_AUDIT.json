@@ -21,11 +21,11 @@
     ],
     [
       "Pipeline and each component",
-      "III.1–III.5; Figures1,2; Appendix Figure5"
+      "III.1–III.4; M3 at3.3; Figures1,2; Appendix Figure5"
     ],
     [
       "Training and inference algorithms",
-      "III.6–III.7; Algorithms1,2"
+      "III.5–III.6; Algorithms1,2 anchored beside relevant text"
     ],
     [
       "Data / implementation / metrics",
@@ -69,5 +69,6 @@
     "FLOPs",
     "Controlled end-to-end latency"
   ],
-  "author_details": "Unfilled configurable author macros; no identities invented"
+  "author_details": "Unfilled configurable author macros; no identities invented",
+  "version": 5
 }
