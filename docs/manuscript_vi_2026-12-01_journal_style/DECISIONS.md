@@ -15,3 +15,15 @@ Người dùng làm rõ: “k cần giống hết từ đầu đến cuối đâ
 Người dùng xem pipeline gọn và yêu cầu “ok sửa lại bài báo nhé”. Thay duy nhất hình tổng quan bằng bản đã duyệt (PDF vector), cập nhật đoạn dẫn và caption để giải thích nhánh M1, prompt riêng ảnh, hai bộ nhớ và lựa chọn năm ứng viên. Giữ hình M3 chi tiết và phụ lục M1/M2. Không thay kiến trúc, công thức, số liệu hay kết luận. Biên dịch/rà bố cục lại toàn bộ PDF, xuất Downloads v3 và ZIP tự chứa; v1/v2 đã giao giữ nguyên.
 
 Rà trang v3 phát hiện hình M3 nổi lên giữa đoạn giải thích kéo qua hai trang. Giữ hình M3 tại vị trí khai báo và dành đủ chỗ cho tiêu đề phần thực nghiệm; chỉ sửa phân trang, không đổi nội dung.
+
+## V4 — hoàn chỉnh theo layout và so sánh công trình công bố
+
+Người dùng yêu cầu bản hoàn chỉnh, đặc biệt mục4.1 Kết quả định lượng có bảng đối chiếu công trình gần đây và các công trình đó được phân tích ởI/II. Chốt giữLaTeXtiếngViệt, pipeline gọn đã duyệt; viết lại phầnI theo mạch problem/importance→priorworks→gap→approach/mechanism→contributions→layout. PhầnIV có ba đầu mục không đánh số về dữ liệu, cài đặt, độ đo trước4.1; tiếp theo4.2định tính,4.3ablation/seed,4.4chi phí,4.5thảo luận. Cách này giữ thứ tự nội dung của layout và đúng tên4.1 mà người dùng nhấn mạnh.
+
+Nguồn so sánh đang kiểm chứng: SmallCap(CVPR2023), OSIC(IJCAI2024), ViPCap(AAAI2025), VRST(ScientificReports2025). Chỉ lấy hàng kết quả của chính phương pháp trong nguồn gốc, COCO Karpathy offline/singlemodel; táchCE/CIDErRL, không lấy online/ensemble hoặc điểm của phương pháp khác được họ dẫn lại. Ghibackbone/decoder/dữ liệu/epoch/beamkhác nếu biết; chỉ là đối chiếu công bố, không đối chứng kiểm soát/SOTAclaim. Không đoán giá trị thiếu hoặcFLOPs, không chạy mô hình/scorer/Kaggle. Tất cả source URL/table/page, metric và trạng thái xác minh được lưu trongLITERATURE_COMPARISON.json; chỉ đưa hàng đã xác minh vào bản giao. Giữ nguyên kết quả nội bộ, bootstrap và giới hạnseed/capacity/TEST.
+
+### V4 — kết quả kiểm tra và bàn giao
+
+Đã kiểm nguồn gốc bốn công trình và táchCE/RL; bảng SmallCap dùngGPT-2Base119.7, VRST dùngsinglemodel138.9 thay vìensemble141.9. Natureweb bịredirect, dùngfull-textXML do nhà xuất bản nộp tạiEuropePMC; AAAIHTML bịBotStopper, dùngPDFfinal của tác giả vàmetadataDOICrossref. BaPDFbảng1 đãrender/xem, VRSTbảng1 kiểm các ôXML. Tất cả4 phương pháp được dẫnI và phân tíchII, cóbibliographyvenues/DOIs phù hợp.
+
+PDF12trang đãrender/xemđủ, khôngtràn/cắt hoặcundefinedreference.42kiểm tra PDF/content/source PASS và3kiểm traZIP PASS; giữ nguyên số liệu nội bộ,10equations,8caption vàhình đãduyệt. Nguồn5bảng,23references, layoutaudit vàliteraturemanifest tựchứa trongZIP. FLOPschưađo, khônginvent; costtiming giữ đúngphạmviworker. BảnDownloads v4 giữ cácbảnđãgiao nguyêntrạng. Khôngchạymodel/scorer/Kaggle hoặcghiSheet.

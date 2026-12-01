@@ -22,10 +22,10 @@
 \IfFontExistsTF{Cambria Math}{\setmathfont{Cambria Math}}{\setmathfont{texgyretermes-math.otf}}
 \RequirePackage{titlesec,caption,fancyhdr,etoolbox}
 \renewcommand{\thesection}{\Roman{section}}
-\renewcommand{\thesubsection}{\Alph{subsection}}
+\renewcommand{\thesubsection}{\arabic{section}.\arabic{subsection}}
 \renewcommand{\thesubsubsection}{\arabic{subsubsection}}
 \titleformat{\section}{\centering\fontsize{12}{14}\selectfont\bfseries}{\thesection.}{0.4em}{\MakeUppercase}
-\titleformat{\subsection}{\fontsize{10}{11.8}\selectfont\bfseries\itshape}{\thesubsection.}{0.4em}{\MakeUppercase}
+\titleformat{\subsection}{\fontsize{10}{11.8}\selectfont\bfseries\itshape}{\thesubsection.}{0.4em}{}
 \titleformat{\subsubsection}{\fontsize{10}{11.8}\selectfont\bfseries}{\thesubsubsection.}{0.4em}{}
 \titlespacing*{\section}{0pt}{9pt}{6pt}
 \titlespacing*{\subsection}{0pt}{7pt}{2pt}

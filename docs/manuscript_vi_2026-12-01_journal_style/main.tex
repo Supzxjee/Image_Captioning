@@ -7,7 +7,7 @@
 \usepackage{caption,subcaption,placeins,titlesec,microtype,needspace}
 \usepackage[hidelinks,unicode]{hyperref}
 \usepackage{xurl}
-\hypersetup{pdftitle={Kết hợp đặc trưng thị giác và prompt đối tượng–quan hệ gắn vùng cho chú thích ảnh},pdfauthor={}}
+\hypersetup{pdftitle={Căn chỉnh prompt đối tượng–quan hệ bằng chú ý chéo có mặt nạ vùng cho chú thích ảnh},pdfauthor={}}
 \renewcommand{\abstractname}{Tóm tắt}
 \renewcommand{\figurename}{Hình}
 \renewcommand{\tablename}{Bảng}
@@ -34,41 +34,49 @@
 % \renewcommand{\PaperAuthors}{Tên tác giả}
 % \renewcommand{\PaperAffiliation}{Đơn vị công tác}
 % \renewcommand{\PaperEmail}{email}
-\PaperTitleBlock{Kết hợp đặc trưng thị giác và prompt đối tượng–quan hệ gắn vùng cho chú thích ảnh}
+\PaperTitleBlock{Căn chỉnh prompt đối tượng–quan hệ bằng chú ý chéo có mặt nạ vùng cho chú thích ảnh}
 \begin{abstract}
 Mô hình chú thích ảnh có thể tạo câu phù hợp với caption tham chiếu nhưng vẫn nhắc đến đối tượng không xuất hiện trong ảnh. Bài báo trình bày một cấu hình kết hợp đặc trưng CLIP với ngân hàng ngữ nghĩa và prompt đối tượng–quan hệ riêng cho từng ảnh. Prompt được liên kết với vùng phát hiện; đặc trưng chữ, đặc trưng vùng và hình học được hợp nhất thành các slot, sau đó cập nhật bộ nhớ thị giác bằng chú ý chéo có mặt nạ. Transformer Decoder sinh năm ứng viên; chú thích cuối được chọn bằng điểm decoder, độ phù hợp ảnh–văn bản và tính nhất quán đối tượng. Trên MS COCO Karpathy TEST5000, mô hình đầy đủ sau hai epoch beam SCST đạt CIDEr 132,55 và CHAIRs 5,42\%, so với 128,40 và 7,18\% của baseline cùng cấu trúc decoder sau cùng lịch SCST. Khi thêm reranking, hệ thống đạt CIDEr 132,85 và CHAIRs 4,04\%. Ablation sau CE và phân tích bootstrap cho thấy xu hướng thuận lợi nhưng chưa xác lập chắc chắn đóng góp riêng của embedding chữ. Kết quả được diễn giải cùng giới hạn về seed, tổng tham số và việc sử dụng TEST trong các vòng phát triển.
 \end{abstract}
 \noindent{\fontsize{9}{10.6}\selectfont\textbf{Từ khóa—} chú thích ảnh; prompt đối tượng–quan hệ; căn chỉnh thị giác–ngữ nghĩa; ảo giác đối tượng; \mbox{Transformer}.\par}
 
 \section{Giới thiệu}
-Chú thích ảnh yêu cầu chuyển thông tin thị giác thành một câu ngôn ngữ tự nhiên vừa đúng nội dung vừa đủ thông tin. Transformer~\cite{transformer,m2transformer} và các bộ mã hóa thị giác–ngôn ngữ tiền huấn luyện như CLIP~\cite{clip} tạo điều kiện kết hợp biểu diễn ảnh với biểu diễn chữ. Tuy nhiên, mô hình vẫn có thể dựa quá nhiều vào các mẫu ngôn ngữ thường gặp, từ đó sinh thêm đối tượng hoặc mô tả không được ảnh hỗ trợ. Rohrbach và cộng sự~\cite{chair} cho thấy các độ đo dựa trên sự tương đồng với caption tham chiếu không phản ánh đầy đủ lỗi ảo giác đối tượng. Vì vậy, tăng chất lượng caption và kiểm soát lỗi đối tượng cần được đánh giá đồng thời.
+Chú thích ảnh là bài toán tự động sinh câu mô tả nội dung ảnh, có ứng dụng trong hỗ trợ tiếp cận thông tin, tìm kiếm và quản lý dữ liệu đa phương tiện. Một chú thích hữu ích cần nhận đúng đối tượng, mô tả được hoạt động hoặc mối quan hệ chính, đồng thời tránh bổ sung chi tiết không có bằng chứng thị giác. Transformer~\cite{transformer,m2transformer} cùng các bộ mã hóa tiền huấn luyện như CLIP~\cite{clip} cung cấp nền tảng kết hợp ảnh với ngôn ngữ. Tuy nhiên, câu có cấu trúc tự nhiên và gần caption tham chiếu vẫn có thể nhắc đến đối tượng không xuất hiện trong ảnh. Vì thế, đánh giá chất lượng mô tả cần đi cùng đánh giá ảo giác đối tượng~\cite{chair}.
 
-Một hướng tiếp cận là bổ sung danh từ, động từ hoặc prompt để định hướng quá trình sinh câu~\cite{clipcap,viecap,opcap,csa}. Dù vậy, biết một khái niệm ngữ nghĩa chưa đồng nghĩa với xác định được khái niệm đó thuộc vùng nào trong ảnh. Một prompt sai, một liên kết vùng không chính xác hoặc một quan hệ không được hỗ trợ có thể đưa thêm nhiễu vào decoder. Bên cạnh đó, tối ưu trực tiếp phần thưởng CIDEr bằng SCST~\cite{scst} có thể cải thiện điểm caption nhưng không bảo đảm giảm lỗi nhắc đối tượng.
+Các nghiên cứu gần đây cải thiện chú thích ảnh theo nhiều hướng. SmallCap~\cite{smallcap} và ViPCap~\cite{vipcap} khai thác nội dung truy hồi; OSIC~\cite{osic} và VRST~\cite{vrst} tăng khả năng biểu diễn và tương tác thị giác. CSA-Net~\cite{csa} thực hiện căn chỉnh ngữ nghĩa theo tầng đối tượng và quan hệ. Những kết quả này cho thấy thông tin ngoài biểu diễn ảnh ban đầu có thể hỗ trợ giải mã, nhưng hiệu quả phụ thuộc vào nguồn thông tin và cách đưa thông tin đó vào mô hình.
 
-Bài báo khảo sát một hệ thống trong đó ngữ nghĩa toàn cục từ tập huấn luyện được kết hợp với prompt đối tượng–quan hệ gắn vùng riêng ảnh. Hệ thống giữ hai bộ nhớ thị giác cho đối tượng và quan hệ. Thông tin từ prompt chỉ được phép cập nhật các patch có liên kết không gian tương ứng, thay vì truyền tự do đến mọi vị trí. Sau khi sinh câu, một bộ xếp hạng lại sử dụng các tín hiệu không cần caption tham chiếu để lựa chọn ứng viên.
+Với prompt đối tượng–quan hệ được tạo riêng cho từng ảnh, câu hỏi cần giải quyết là làm thế nào gắn nội dung chữ với đúng vùng thị giác trước khi decoder sử dụng. Chỉ biết tên đối tượng hoặc hành động chưa xác định được vị trí và cặp thực thể mà mô tả nói tới. Nếu thông tin prompt được truyền đến mọi patch mà không có ràng buộc, một phát hiện sai hoặc một liên kết vùng không phù hợp có thể làm nhiễu bộ nhớ ảnh. Mặt khác, tối ưu trực tiếp CIDEr bằng SCST~\cite{scst} không tự bảo đảm giảm lỗi đối tượng. Do đó, cần tách vai trò của cơ chế hợp nhất thông tin, giai đoạn tối ưu và lựa chọn caption khi phân tích kết quả.
+
+Bài báo đề xuất một cấu hình chú thích ảnh sử dụng \emph{bộ thích nghi prompt có ràng buộc vùng}. Ngân hàng danh từ–động từ từ TRAIN được kết hợp với patch CLIP để tạo hai bộ nhớ đối tượng và quan hệ. Với từng ảnh, embedding prompt được ghép cùng đặc trưng ROI và hình học để hình thành các slot. Chú ý chéo có mặt nạ chỉ cho phép một patch nhận cập nhật từ những slot có vùng hỗ trợ giao với patch đó. Hai bộ nhớ đã cập nhật được đưa vào Transformer Decoder. Sau CE và beam SCST, hệ thống chọn giữa năm caption bằng điểm decoder, độ phù hợp ảnh–văn bản và tính nhất quán đối tượng.
 
 Các đóng góp của nghiên cứu gồm:
 \begin{itemize}
 \setlength\itemsep{1 pt}
-\item Thiết kế và tích hợp bộ thích nghi prompt–vùng ảnh, kết hợp embedding chữ, đặc trưng vùng và hình học; dùng mặt nạ không gian cùng kết nối dư để cập nhật hai bộ nhớ đối tượng và quan hệ.
-\item Xây dựng quy trình chú thích ảnh hoàn chỉnh từ ngân hàng ngữ nghĩa, căn chỉnh, huấn luyện CE và beam SCST đến lựa chọn caption bằng tín hiệu ảnh–văn bản và tính nhất quán đối tượng.
-\item Đánh giá hệ thống bằng tám độ đo, đối chứng cùng cấu trúc decoder, ablation các thành phần, ba seed sau CE và các ví dụ định tính có cả cải thiện lẫn thất bại; phân biệt kết quả hệ thống với bằng chứng về từng cơ chế.
+\item Thiết kế và tích hợp bộ thích nghi prompt có ràng buộc vùng: hợp nhất embedding chữ, đặc trưng ROI và hình học thành slot; sử dụng mặt nạ không gian và kết nối dư để cập nhật riêng bộ nhớ đối tượng và quan hệ.
+\item Hoàn thiện quy trình từ tạo ngân hàng ngữ nghĩa và prompt riêng ảnh đến giải mã và xếp hạng lại, nhằm kết hợp chất lượng caption với kiểm soát việc nhắc đối tượng không được ảnh hỗ trợ.
+\item Đánh giá bằng tám độ đo trên MS COCO Karpathy, đối chiếu các công trình công bố, đối chứng cùng cấu trúc decoder, ablation, bootstrap, ba seed sau CE và ví dụ định tính có cả cải thiện lẫn thất bại.
 \end{itemize}
-Ngân hàng ngữ nghĩa, các khối căn chỉnh theo tầng và decoder hai nhánh kế thừa ý tưởng của CSA-Net~\cite{csa}; CLIP, SCST và attention là các thành phần đã có. Phạm vi đề xuất nằm ở cách ghép và ràng buộc prompt riêng ảnh theo vùng trong cấu hình tích hợp, không phải một toán tử attention hay thuật toán học tăng cường mới. Mục II trình bày công trình liên quan, Mục III mô tả phương pháp, Mục IV báo cáo thực nghiệm và Mục V kết luận.
+Nghiên cứu kế thừa ngân hàng, căn chỉnh theo tầng và decoder hai nhánh từ CSA-Net; CLIP, attention và SCST là các thành phần đã có. Đóng góp được giới hạn ở cách tổ chức và ràng buộc prompt riêng ảnh trong hệ thống tích hợp, không tuyên bố một toán tử attention hoặc thuật toán học tăng cường mới. Mục II phân tích công trình liên quan; Mục III trình bày phương pháp và thuật toán; Mục IV báo cáo thực nghiệm; Mục V kết luận.
 
 \section{Công trình liên quan}
-\subsection{Đặc trưng thị giác và ngữ nghĩa trong chú thích ảnh}
-Transformer sử dụng attention để mô hình hóa phụ thuộc trong chuỗi~\cite{transformer}. Trong chú thích ảnh, Meshed-Memory Transformer~\cite{m2transformer} khai thác biểu diễn nhiều mức và liên kết giữa các lớp mã hóa với decoder. Vision Transformer~\cite{vit} biểu diễn ảnh bằng chuỗi patch, trong khi CLIP~\cite{clip} học biểu diễn ảnh–văn bản có thể dùng cho các tác vụ phía sau. Nghiên cứu này dùng patch của CLIP làm nguồn thị giác đóng băng, còn mô hình chú thích được huấn luyện trên caption MS COCO; không sử dụng một mô hình ngôn ngữ lớn để viết lại câu sau sinh.
+\subsection{Biểu diễn và tương tác thị giác}
+Transformer mô hình hóa phụ thuộc thông qua attention~\cite{transformer}. Meshed-Memory Transformer~\cite{m2transformer} khai thác biểu diễn nhiều mức cho chú thích ảnh, còn Vision Transformer~\cite{vit} biểu diễn ảnh bằng chuỗi patch. CLIP~\cite{clip} học không gian ảnh–văn bản tiền huấn luyện, cho phép tái sử dụng đặc trưng ảnh và chữ trong các mô hình phía sau.
 
-CSA-Net~\cite{csa} tổ chức căn chỉnh ngữ nghĩa theo tầng đối tượng và quan hệ. Chúng tôi kế thừa cơ chế tổng hợp ngân hàng danh từ–động từ, hiệu chỉnh prototype bằng tương đồng cosine và giải mã hai nhánh. Cấu hình được triển khai với CLIP ViT-B/16 và nguồn phát hiện hiện có, vì vậy không phải phép tái lập nguyên trạng backbone hoặc kết quả công bố của CSA-Net. Phần bổ sung được khảo sát là bộ thích nghi prompt riêng ảnh có liên kết ROI và mặt nạ patch–slot.
+OSIC của Wang và cộng sự~\cite{osic}, công bố tại IJCAI 2024, dùng Swin Transformer và bộ nhúng đa tầm nhìn động để kết hợp cấu trúc toàn cục với chi tiết cục bộ. Khối tinh chỉnh theo không gian và kênh tăng tương tác giữa các đặc trưng. Hướng này học biểu diễn thị giác trong mô hình chú thích một giai đoạn. Nghiên cứu hiện tại giữ CLIP đóng băng và bổ sung ngữ nghĩa bằng các slot prompt gắn vùng, vì vậy hai phương pháp can thiệp ở những vị trí khác nhau trong pipeline.
 
-\subsection{Prompt và liên kết thực thể với ảnh}
-ClipCap~\cite{clipcap} ánh xạ biểu diễn CLIP thành tiền tố cho mô hình ngôn ngữ. ViECap~\cite{viecap} sử dụng prompt chứa thực thể nhằm hỗ trợ giải mã và khả năng chuyển miền trong bối cảnh zero-shot. OPCap~\cite{opcap}, được công bố dưới dạng tiền ấn phẩm, kết hợp thông tin đối tượng, vị trí và thuộc tính để hỗ trợ sinh câu. Các công trình này cho thấy nhãn hoặc khái niệm đối tượng là nguồn thông tin hữu ích, nhưng không cho phép suy ra rằng mọi cách thêm prompt đều cải thiện caption.
+VRST của Piao và cộng sự~\cite{vrst}, công bố trên Scientific Reports năm 2025, kết hợp đặc trưng lưới ResNeXt-101 với vùng VinVL. Mô hình căn chỉnh vị trí và dùng attention toàn cục–cục bộ để khai thác quan hệ không gian. Đây là mốc đối chiếu cho hướng hợp nhất nhiều nguồn thị giác. Hệ thống của chúng tôi dùng patch CLIP cùng prompt chữ có liên kết ROI; không tái lập backbone hoặc các khối tương tác của VRST.
 
-Ở cấu hình được nghiên cứu, prompt không đóng vai trò tiền tố từ vựng đưa trực tiếp vào decoder. Mỗi prompt được mã hóa thành vector, ghép với đặc trưng vùng và hình học, rồi đưa vào bộ nhớ trung gian. Liên kết giữa các slot quan hệ còn giữ riêng đầu mút chủ thể và đối tượng. Khác biệt này xác định vị trí can thiệp trong kiến trúc; hiệu quả của riêng embedding chữ vẫn cần được kiểm tra bằng đối chứng.
+\subsection{Prompt, truy hồi và căn chỉnh ngữ nghĩa}
+ClipCap~\cite{clipcap} ánh xạ biểu diễn CLIP thành tiền tố cho mô hình ngôn ngữ. ViECap~\cite{viecap} dùng thực thể thị giác trong giải mã zero-shot. OPCap~\cite{opcap} là tiền ấn phẩm khảo sát prompt chứa thông tin đối tượng, vị trí và thuộc tính. Do khác chế độ học, các kết quả zero-shot không được trộn vào bảng so sánh huấn luyện có giám sát của bài này.
+
+SmallCap của Ramos và cộng sự~\cite{smallcap}, công bố tại CVPR 2023, đưa caption truy hồi vào tiền tố và học các lớp cross-attention nối CLIP với decoder ngôn ngữ đóng băng. Biến thể GPT-2 Base được dùng trong bảng đối chiếu. SmallCap bổ sung thông tin bằng kho caption; phương pháp hiện tại tạo prompt từ dự đoán đối tượng–quan hệ của chính ảnh, sau đó ràng buộc nơi cập nhật trên bộ nhớ thị giác.
+
+ViPCap của Kim và cộng sự~\cite{vipcap}, công bố tại AAAI 2025, ánh xạ văn bản truy hồi vào không gian CLIP, lấy mẫu các biểu diễn Gaussian và kết hợp thông tin thu được với đặc trưng ảnh. Mô hình giữ CLIP ViT-B/32 và GPT-2 Base đóng băng, học mô-đun prompt thị giác cùng các lớp cross-attention. ViPCap gần nghiên cứu này ở ý tưởng dùng chữ để tăng thông tin thị giác, nhưng nguồn chữ và cơ chế hợp nhất khác với slot đối tượng–quan hệ có mặt nạ vùng.
+
+CSA-Net~\cite{csa} tổ chức căn chỉnh ngữ nghĩa theo tầng đối tượng và quan hệ. Chúng tôi kế thừa tổng hợp ngân hàng danh từ–động từ, hiệu chỉnh prototype bằng cosine và decoder hai nhánh. Phần được bổ sung là bộ thích nghi prompt riêng ảnh, kết hợp embedding chữ, ROI và hình học trước khi cập nhật patch bằng mặt nạ. Việc dùng CLIP ViT-B/16 và nguồn detector hiện có khiến cấu hình này không phải bản tái lập nguyên trạng CSA-Net. Hiệu quả của riêng embedding chữ được kiểm tra bằng đối chứng giữ vùng và hình học nhưng đặt chữ bằng 0.
 
 \subsection{Tối ưu theo độ đo và kiểm soát ảo giác}
-SCST~\cite{scst} tối ưu phần thưởng ở mức câu thông qua xác suất do chính mô hình sinh ra. Nghiên cứu này sử dụng biến thể beam-mean theo cách triển khai của nhánh CSA-Net, thay vì gọi mọi lượt học tiếp là cùng một cấu hình SCST. Ở giai đoạn suy luận, CLIPScore~\cite{clipscore} cung cấp tín hiệu phù hợp ảnh–caption không cần tham chiếu. CHAIR~\cite{chair} đánh giá việc nhắc các lớp đối tượng không được bộ chú giải hỗ trợ. Chúng tôi dùng tín hiệu CLIP và detector để lựa chọn caption, còn CHAIR chỉ dùng để đánh giá; hai cơ chế này không được đồng nhất thành cùng một phép xác nhận lỗi.
+SCST~\cite{scst} tối ưu phần thưởng mức câu thông qua xác suất sinh của mô hình. Bài báo sử dụng biến thể beam-mean, với baseline là phần thưởng trung bình của năm beam, và trình bày tách biệt kết quả CE với kết quả sau SCST. Ở suy luận, CLIPScore~\cite{clipscore} cung cấp tín hiệu phù hợp ảnh–caption không cần tham chiếu. CHAIR~\cite{chair} đo việc nhắc lớp đối tượng không được bộ chú giải hỗ trợ. Trong hệ thống đề xuất, CLIP và detector hỗ trợ lựa chọn câu; CHAIR chỉ dùng để đánh giá. Điểm nhất quán với detector không được xem là bằng chứng xác nhận đối tượng đúng hoặc sai, vì detector có thể bỏ sót hoặc nhầm lớp.
 
 \section{Phương pháp đề xuất}
 \subsection{Tổng quan và biểu diễn thị giác}
@@ -110,8 +118,8 @@ V_{\mathrm{out}}=G\odot H+(1-G)\odot C.
 \end{equation}
 M2 có hai khối đối tượng liên tiếp. Khối thứ hai nhận đồng thời bộ nhớ thị giác và prototype đã được khối thứ nhất hiệu chỉnh. Bộ nhớ sau hai khối là $V_o$; một khối quan hệ nhận $V_o$ cùng prototype động từ để tạo $V_r$. Cả hai có kích thước 196 $\times$ 512. Không có loss căn chỉnh theo box chuẩn riêng trong cấu hình này; các phép tổng hợp và attention được học thông qua mục tiêu chú thích ảnh.
 
-\subsection{M3: Prompt riêng ảnh có liên kết vùng}
-M3 bổ sung vào $V_o$ và $V_r$ thông tin đối tượng–quan hệ được trích riêng từ ảnh đang xét. Thành phần này gồm tạo prompt có liên kết vùng, hình thành slot đa phương thức và cập nhật bộ nhớ bằng chú ý chéo có mặt nạ. Liên kết không gian xác định những patch được phép nhận thông tin từ từng slot.
+\subsection{M3: Bộ thích nghi prompt có ràng buộc vùng}
+Bộ thích nghi prompt có ràng buộc vùng (M3) bổ sung vào $V_o$ và $V_r$ thông tin đối tượng–quan hệ được trích riêng từ ảnh đang xét. Thành phần này gồm tạo prompt có liên kết vùng, hình thành slot đa phương thức và cập nhật bộ nhớ bằng chú ý chéo có mặt nạ. Liên kết không gian xác định những patch được phép nhận thông tin từ từng slot.
 
 UPT~\cite{upt} cung cấp dự đoán tương tác người–đối tượng cùng các box đầu mút. Các box UPT được ghép với box YOLO theo cùng lớp và IoU $\geq0{,}5$. Liên kết này chuyển các đầu mút quan hệ sang hệ ROI dùng cho pooling. Ghép không thành công có thể làm mất prompt hợp lệ; do đó liên kết là một điều kiện kỹ thuật, không phải bằng chứng rằng detector luôn đúng. Cấu hình giữ tối đa 8 slot đối tượng và 3 slot quan hệ trên mỗi ảnh.
 
@@ -225,20 +233,31 @@ Nếu bằng điểm, ưu tiên thứ hạng beam ban đầu. Trọng số đư�
 \FloatBarrier
 \Needspace{45mm}
 \section{Thực nghiệm và kết quả}
-\subsection{Dữ liệu và thiết lập đánh giá}
-Thực nghiệm dùng MS COCO~\cite{coco}, chia tập theo Karpathy~\cite{karpathy}: 113.287 ảnh TRAIN gồm train và restval,5.000 ảnh VALID và 5.000 ảnh TEST. Từ vựng 10.000 mục và ngân hàng lemma chỉ được xây từ TRAIN. Prompt riêng ảnh được tạo từ dự đoán detector, không lấy đối tượng hay quan hệ từ caption tham chiếu VALID/TEST. Caption mô hình sinh bằng tiếng Anh; các ví dụ trong bài giữ nguyên câu đã lưu để tránh làm thay đổi nội dung đánh giá.
+\subsection*{Dữ liệu thực nghiệm}
+Thực nghiệm dùng MS COCO~\cite{coco}, chia tập theo Karpathy~\cite{karpathy}: 113.287 ảnh TRAIN gồm train và restval, 5.000 ảnh VALID và 5.000 ảnh TEST. Từ vựng 10.000 mục và ngân hàng lemma chỉ được xây từ TRAIN. Prompt riêng ảnh được tạo từ dự đoán detector, không lấy đối tượng hay quan hệ từ caption tham chiếu VALID/TEST. Caption mô hình sinh bằng tiếng Anh; các ví dụ trong bài giữ nguyên câu đã lưu để tránh làm thay đổi nội dung đánh giá.
 
+\subsection*{Chi tiết cài đặt}
 Trong các bảng thực nghiệm, mô hình đầy đủ gồm M1, M2 và M3 nối với decoder; baseline chỉ sử dụng bộ nhớ thị giác $V$. Các cấu hình CE được huấn luyện 10 epoch với toàn bộ 566.747 lượt ghép ảnh–caption mỗi epoch; mô hình tốt nhất được chọn bằng CIDEr VALID. Decoder thống nhất ba lớp, tám head, chiều 512, FFN 2048 và dropout 0,2. Baseline thị giác dùng cùng phép chiếu và cùng mã decoder hai nhánh; cả hai nhánh nhận cùng bộ nhớ $V$, không có ngân hàng, M2 hay M3. Đây là baseline đối sánh cấu trúc decoder, không phải đối chứng cân bằng tổng tham số.
 
 Huấn luyện dùng FP32, hai GPU T4 với DDP, batch toàn cục 32. CE dùng Adam, learning rate tăng từ $8\times10^{-6}$ lên $10^{-4}$ trong epoch đầu rồi giảm theo cosine về $10^{-5}$; SCST dùng Adam learning rate $4\times10^{-6}$, betas $(0{,}9;0{,}99)$, không CE hay clipping. Trong SCST, mỗi epoch đi qua đúng 113.287 ảnh, tương ứng 3.541 update; hai epoch có 7.082 update. Patch CLIP được cache ở FP16 rồi chuyển sang FP32 khi đọc. Không chạy lại các bộ mã hóa đóng băng trong từng update.
 
-Các bảng sử dụng cùng tập TEST, cùng tham chiếu và cùng bộ chấm. Tuy nhiên, TEST đã được quan sát trong các vòng phát triển trước; vì vậy đây không phải một đánh giá cuối trên tập hoàn toàn chưa được dùng. So sánh SCST chính dùng baseline seed 42 và mô hình đầy đủ seed 43 do đây là các checkpoint có nguồn xác minh; khác biệt seed và dung lượng được nêu trong kết luận thực nghiệm. Không dùng các điểm từ bài báo khác để khẳng định thứ hạng, vì backbone, tiền huấn luyện và lịch tối ưu khác nhau.
+Các bảng sử dụng cùng tập TEST, cùng tham chiếu và cùng bộ chấm. Tuy nhiên, TEST đã được quan sát trong các vòng phát triển trước; vì vậy đây không phải một đánh giá cuối trên tập hoàn toàn chưa được dùng. So sánh SCST chính dùng baseline seed 42 và mô hình đầy đủ seed 43 do đây là các checkpoint có nguồn xác minh; khác biệt seed và dung lượng được nêu trong kết luận thực nghiệm. Các điểm từ công trình công bố được đối chiếu theo cùng bộ chia Karpathy, nhưng không thay thế đối chứng kiểm soát do khác backbone, tiền huấn luyện và lịch tối ưu.
 
-\subsection{Độ đo đánh giá}
+\subsection*{Độ đo đánh giá}
 Chất lượng caption được đánh giá bằng BLEU-1, BLEU-4~\cite{bleu}, METEOR~\cite{meteor}, ROUGE-L~\cite{rouge}, CIDEr~\cite{cider} và SPICE~\cite{spice}. Các điểm này được nhân 100 khi trình bày. CHAIRs là tỷ lệ caption có ít nhất một đối tượng bị bộ chấm xác định là không được hỗ trợ; CHAIRi là tỷ lệ các lần nhắc đối tượng bị gắn cờ trên tổng lần nhắc~\cite{chair}. CHAIR được trình bày theo phần trăm và giá trị thấp hơn có lợi. CHAIR không xác nhận đầy đủ lỗi thuộc tính, hành động hay quan hệ và không thay thế việc xem ảnh.
 
 \Needspace{68mm}
-\subsection{Kết quả sau SCST và reranking}
+\subsection{Kết quả định lượng}
+\subsubsection*{Đối chiếu các công trình công bố}
+Bảng~\ref{tab:published} tổng hợp kết quả MS COCO Karpathy TEST của bốn công trình giai đoạn 2023--2025 đã được phân tích ở Mục II. Chỉ lấy hàng kết quả của chính phương pháp trong bài gốc và cấu hình một mô hình; không dùng điểm ensemble hoặc kết quả máy chủ COCO c5/c40. Hai nhóm được tách theo CE và tối ưu CIDEr. Các số của công trình khác là kết quả tác giả công bố, không phải kết quả chúng tôi chạy lại.
+
+\input{table_published.tex}
+Ở nhóm CE, cấu hình đầy đủ đạt 121,64 CIDEr: cao hơn SmallCap GPT-2 Base (119,7), thấp hơn ViPCap (122,9), OSIC (124,2) và VRST (125,0). Sau SCST, mô hình đầy đủ đạt 132,55 CIDEr và đạt 132,85 khi thêm reranking; vẫn thấp hơn OSIC (137,2) và VRST (138,9) ở nhóm tối ưu CIDEr. Như vậy, kết quả cho thấy hệ thống hoạt động ở mức có thể đối chiếu với các phương pháp đã công bố, nhưng chưa vượt các mốc này. Lợi ích về ảo giác được đánh giá bằng đối chứng nội bộ ở Bảng~\ref{tab:scst}, vì các hàng công bố được trích không cung cấp CHAIR tương ứng.
+
+Những khác biệt trong điều kiện học cần được giữ rõ. SmallCap và ViPCap sử dụng decoder ngôn ngữ tiền huấn luyện và caption truy hồi; OSIC tối ưu biểu diễn thị giác một giai đoạn; VRST kết hợp hai nguồn đặc trưng thị giác. Lịch học cũng khác: OSIC báo cáo 15 epoch CE và 15 epoch SCST, VRST dùng 20 và 30 epoch, còn chúng tôi dùng 10 và 2 epoch. Số epoch không quy đổi trực tiếp thành lượng tính toán hoặc lợi thế cơ chế. Bảng này cung cấp bối cảnh kết quả, không phải xếp hạng dưới cùng ngân sách hay bằng chứng nhân quả cho M3.
+
+\subsubsection*{So sánh trong cùng hệ thống}
+
 \input{table_scst.tex}
 Bảng~\ref{tab:scst} là so sánh sau cùng hai epoch SCST. Mô hình đầy đủ trước rerank đạt 132,55 CIDEr, cao hơn 4,15 điểm so với 128,40 của baseline. CHAIRs giảm từ 7,18\% xuống 5,42\%, chênh 1,76 điểm phần trăm; CHAIRi giảm từ 4,69\% xuống 3,56\%. Cả sáu thang đo chất lượng caption đều cao hơn trong cặp lượt chạy này. Số caption bị CHAIR gắn cờ giảm từ 359 xuống 271 trên 5.000 ảnh; chênh 88 caption là thay đổi trạng thái scorer, không phải 88 lỗi được người đánh giá xác nhận.
 
@@ -246,22 +265,8 @@ Trong chính baseline seed 42, SCST tăng CIDEr từ 119,96 sau CE lên 128,40, 
 
 Reranking trên checkpoint đầy đủ epoch 2 đưa CIDEr lên 132,85 và CHAIRs xuống 4,04\%. Trong 271 caption top 1 bị gắn cờ, 94 caption không còn cờ sau lựa chọn lại, nhưng 25 caption mới phát sinh cờ; số cuối là 202. BLEU-4 giảm nhẹ dù CIDEr và CHAIR thuận lợi hơn. Đây là hiệu ứng của quy tắc chọn trong cùng tập ứng viên, tách biệt với thay đổi trọng số do huấn luyện. Chênh lệch giữa baseline chưa rerank và hệ thống đầy đủ có rerank là kết quả toàn pipeline, không phải đóng góp riêng của M3.
 
-\Needspace{68mm}
-\subsection{Ablation theo thành phần}
-\input{table_ablation.tex}
-Bảng~\ref{tab:ablation} dùng seed 42, 10 epoch CE và cùng quy tắc chọn checkpoint bằng VALID. Cấu hình M2 bổ sung ngân hàng cùng các khối căn chỉnh lên baseline. Cấu hình ``M2 + M3, chữ 0'' giữ kiến trúc bộ thích nghi, thông tin vùng, liên kết ROI và hình học nhưng đặt embedding chữ của prompt bằng 0 ngay trong huấn luyện và đánh giá; nó không phải tắt toàn bộ M3 ở lúc suy luận.
-
-M2 đạt 121,41 CIDEr và CHAIRs 4,70\%, so với 119,96 và 5,22\% của baseline. Khi bổ sung M3 với prompt đầy đủ, CIDEr đạt 121,64 và CHAIRs 3,96\%. Tuy nhiên, M2 có BLEU-4, METEOR và SPICE nhỉnh hơn cấu hình đầy đủ; không có bằng chứng rằng mọi thành phần cải thiện mọi thang đo. Cặp full–chữ 0 gần với câu hỏi về nội dung chữ hơn: CIDEr chênh 0,458 điểm và CHAIRs thấp hơn 0,56 điểm phần trăm. Các giá trị quan sát cần được đặt cạnh độ bất định thay vì chỉ so số trung bình.
-
-\input{table_bootstrap.tex}
-Bảng~\ref{tab:bootstrap} dùng 100.000 mẫu paired bootstrap trên cùng 5.000 ảnh và điểm đã lưu, giữ cố định document frequencies của CIDEr. Chênh lệch là full trừ đối chứng; CHAIR tính bằng điểm phần trăm. Với full–chữ 0, khoảng 95\% của CIDEr là $[-1{,}005;1{,}938]$, còn CHAIRs là $[-1{,}120;0]$. Do đó, chưa đủ cơ sở khẳng định chắc chắn lợi ích riêng của embedding chữ. Với full–M2, hai khoảng 95\% CHAIR loại trừ 0, nhưng không còn loại trừ 0 khi điều chỉnh Bonferroni cho sáu phép so sánh. Kết quả ủng hộ một xu hướng ở cấp hệ thống, không xác lập nguyên nhân riêng do prompt chữ hoặc chứng minh hai cấu hình tương đương.
-
-\Needspace{68mm}
-\subsection{Độ biến thiên qua seed}
-\input{table_seeds.tex}
-Ba seed 42, 43, 44 của mô hình đầy đủ sau CE cho CIDEr trung bình $121{,}76\pm0{,}19$ và CHAIRs $4{,}17\pm0{,}28\%$; ký hiệu $\pm$ là độ lệch chuẩn mẫu, không phải khoảng tin cậy. Với cùng quy tắc rerank, các giá trị là $124{,}88\pm0{,}46$ và $3{,}63\pm0{,}29\%$. Cả ba seed đều có CIDEr cao hơn và CHAIR thấp hơn sau rerank, nhưng BLEU-4 trung bình giảm nhẹ. Ba seed này chưa bao phủ đầy đủ baseline, M2-only và zero-text; cũng không phải ba seed của lịch beam SCST hai epoch hiện tại. Vì vậy, chúng mô tả độ biến thiên của Full sau CE và tính nhất quán quan sát của rerank, không giải quyết giới hạn đồng seed của bảng SCST.
-
-\subsection{Phân tích định tính}
+\FloatBarrier
+\subsection{Kết quả định tính}
 Các ảnh trong Hình~\ref{fig:qual-ce} và~\ref{fig:qual-rr} được chọn có chủ đích để minh họa cả kết quả thuận lợi và bất lợi. Chúng được xem trực tiếp trong quá trình chuẩn bị bản thảo; không có một nghiên cứu đánh giá mù hoặc đồng thuận nhiều người chấm. Vì vậy, các ví dụ không được dùng để ước lượng tỷ lệ đúng trên toàn TEST.
 
 \begin{figure}[!htbp]
@@ -308,6 +313,22 @@ Rerank: \emph{a gray cat eating an apple on the floor}
 
 Ở ảnh 39516, dụng cụ trước đĩa bánh là một chiếc thìa; rerank chọn ``spoon'' thay cho ``fork''. Tại ảnh 127556, việc thay ``food'' bằng ``apple'' bổ sung một lớp đối tượng không được bằng chứng thị giác hỗ trợ. Cả hai câu còn bỏ qua bàn tay giữ thức ăn. Rerank chỉ lựa chọn trong năm câu có sẵn, không sửa nội dung bằng một mô hình sinh mới; nếu tập ứng viên thiếu câu tốt, cơ chế lựa chọn không thể khắc phục toàn bộ lỗi.
 
+\Needspace{68mm}
+\subsection{Đánh giá ảnh hưởng của các thành phần}
+\input{table_ablation.tex}
+Bảng~\ref{tab:ablation} dùng seed 42, 10 epoch CE và cùng quy tắc chọn checkpoint bằng VALID. Cấu hình M2 bổ sung ngân hàng cùng các khối căn chỉnh lên baseline. Cấu hình ``M2 + M3, chữ 0'' giữ kiến trúc bộ thích nghi, thông tin vùng, liên kết ROI và hình học nhưng đặt embedding chữ của prompt bằng 0 ngay trong huấn luyện và đánh giá; nó không phải tắt toàn bộ M3 ở lúc suy luận.
+
+M2 đạt 121,41 CIDEr và CHAIRs 4,70\%, so với 119,96 và 5,22\% của baseline. Khi bổ sung M3 với prompt đầy đủ, CIDEr đạt 121,64 và CHAIRs 3,96\%. Tuy nhiên, M2 có BLEU-4, METEOR và SPICE nhỉnh hơn cấu hình đầy đủ; không có bằng chứng rằng mọi thành phần cải thiện mọi thang đo. Cặp full–chữ 0 gần với câu hỏi về nội dung chữ hơn: CIDEr chênh 0,458 điểm và CHAIRs thấp hơn 0,56 điểm phần trăm. Các giá trị quan sát cần được đặt cạnh độ bất định thay vì chỉ so số trung bình.
+
+\input{table_bootstrap.tex}
+Bảng~\ref{tab:bootstrap} dùng 100.000 mẫu paired bootstrap trên cùng 5.000 ảnh và điểm đã lưu, giữ cố định document frequencies của CIDEr. Chênh lệch là full trừ đối chứng; CHAIR tính bằng điểm phần trăm. Với full–chữ 0, khoảng 95\% của CIDEr là $[-1{,}005;1{,}938]$, còn CHAIRs là $[-1{,}120;0]$. Do đó, chưa đủ cơ sở khẳng định chắc chắn lợi ích riêng của embedding chữ. Với full–M2, hai khoảng 95\% CHAIR loại trừ 0, nhưng không còn loại trừ 0 khi điều chỉnh Bonferroni cho sáu phép so sánh. Kết quả ủng hộ một xu hướng ở cấp hệ thống, không xác lập nguyên nhân riêng do prompt chữ hoặc chứng minh hai cấu hình tương đương.
+
+\Needspace{68mm}
+\subsubsection*{Độ biến thiên qua seed}
+\input{table_seeds.tex}
+Ba seed 42, 43, 44 của mô hình đầy đủ sau CE cho CIDEr trung bình $121{,}76\pm0{,}19$ và CHAIRs $4{,}17\pm0{,}28\%$; ký hiệu $\pm$ là độ lệch chuẩn mẫu, không phải khoảng tin cậy. Với cùng quy tắc rerank, các giá trị là $124{,}88\pm0{,}46$ và $3{,}63\pm0{,}29\%$. Cả ba seed đều có CIDEr cao hơn và CHAIR thấp hơn sau rerank, nhưng BLEU-4 trung bình giảm nhẹ. Ba seed này chưa bao phủ đầy đủ baseline, M2-only và zero-text; cũng không phải ba seed của lịch beam SCST hai epoch hiện tại. Vì vậy, chúng mô tả độ biến thiên của Full sau CE và tính nhất quán quan sát của rerank, không giải quyết giới hạn đồng seed của bảng SCST.
+
+\FloatBarrier
 \subsection{Chi phí tính toán và khả năng tái lập}
 Baseline có 29.553.424 tham số có thể học; M2-only có 49.239.288 và Full có 53.183.736. Các số này chỉ tính mô hình chú thích ảnh, không gồm CLIP, UPT và YOLO đóng băng; ngân hàng cố định là buffer. Khác biệt dung lượng là một yếu tố gây nhiễu khi quy lợi ích riêng cho cơ chế. Các phép so sánh trong bài không phải đối chứng cân bằng tổng tham số.
 
@@ -315,14 +336,14 @@ Hai epoch SCST của baseline có thời gian worker 20.227,83 giây, khoảng 5
 
 Patch và dữ liệu ngữ nghĩa được cache để tránh trích đặc trưng lặp lại. Mỗi lượt giữ caption, năm beam, điểm số và thông tin nguồn checkpoint để có thể khôi phục phần chấm CPU mà không sinh câu lại. VALID/TEST và nguồn tham chiếu được kiểm tra theo ID, các bộ chấm dùng cùng tài nguyên phiên bản. Tuy vậy, provenance đầy đủ của phiên bản bộ tạo cache YOLO ban đầu chưa được khôi phục; đây là giới hạn tái lập cần công bố, không được thay bằng một tên phiên bản suy đoán.
 
-\subsection{Phạm vi diễn giải}
+\subsection{Thảo luận và giới hạn}
 Bằng chứng mạnh hơn ở mức hệ thống là Full vẫn có CIDEr cao hơn và CHAIR thấp hơn khi baseline cũng học hai epoch SCST. Tuy nhiên, bảng này khác seed 42/43 và tổng tham số; nó không tách riêng nguyên nhân do M3, M2 hay dung lượng. Ablation CE dùng một seed cho các đối chứng; bootstrap theo ảnh không đo được biến thiên do huấn luyện. Bên cạnh việc TEST đã được sử dụng trong phát triển, các ví dụ định tính chỉ là chọn mẫu có chủ đích. Các kết quả hiện tại chưa chứng minh giảm lỗi thuộc tính, hành động và quan hệ ở cùng mức độ với lỗi đối tượng được CHAIR đo.
 
 \FloatBarrier
 \section{Kết luận}
 Bài báo trình bày một hệ thống chú thích ảnh kết hợp ngân hàng ngữ nghĩa và prompt đối tượng–quan hệ gắn vùng. Thành phần M3 ghép embedding chữ, đặc trưng ROI và hình học thành slot, dùng chú ý chéo có mặt nạ cùng kết nối dư để cập nhật hai bộ nhớ cho decoder. Quy trình được hoàn thiện bằng CE, beam SCST và lựa chọn caption dựa trên các tín hiệu không cần tham chiếu.
 
-Trên TEST5000, Full sau hai epoch SCST đạt 132,55 CIDEr và CHAIRs 5,42\%, so với 128,40 và 7,18\% của baseline cùng lịch SCST. Reranking đưa hệ thống lên 132,85 CIDEr và CHAIRs 4,04\%. Các kết quả hỗ trợ cấu hình tích hợp trong những lượt đã chạy; đóng góp riêng của prompt cần được diễn giải cùng các giới hạn về đối chứng, dung lượng và việc sử dụng TEST.
+Trên TEST5000, Full sau hai epoch SCST đạt 132,55 CIDEr và CHAIRs 5,42\%, so với 128,40 và 7,18\% của baseline cùng lịch SCST. Reranking đưa hệ thống lên 132,85 CIDEr và CHAIRs 4,04\%. Các kết quả hỗ trợ cấu hình tích hợp trong những lượt đã chạy; đóng góp riêng của prompt cần được diễn giải cùng các giới hạn về đối chứng, dung lượng và việc sử dụng TEST. Hướng tiếp theo là hoàn thiện đối chứng đồng seed và ngân sách, đánh giá liên kết prompt–vùng cùng lỗi quan hệ, đồng thời kiểm tra lại trên một tập đánh giá chưa được dùng trong phát triển. Những kiểm tra này giúp xác định rõ phần cải thiện đến từ cơ chế đề xuất và khả năng khái quát của hệ thống.
 
 \FloatBarrier
 \patchcmd{\thebibliography}{\section*{\refname}}{\section{\refname}}{}{}

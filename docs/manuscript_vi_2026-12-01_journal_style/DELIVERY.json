@@ -1,19 +1,22 @@
 {
   "date": "2026-12-01",
-  "version": 3,
+  "version": 4,
   "files": [
     {
-      "path": "C:\\Users\\leduc\\Downloads\\Bai_bao_chu_thich_anh_v3.pdf",
-      "size": 1645939,
-      "sha256": "5a135a9f629dc2302b31f7673480932121facf44bb3d957194e7dab42fcf5165"
+      "path": "C:\\Users\\leduc\\Downloads\\Bai_bao_chu_thich_anh_v4.pdf",
+      "size": 1659932,
+      "sha256": "c836f4a42d198ddd59301257becfabd1e3c804818cced5e216859db2241e392a"
     },
     {
-      "path": "C:\\Users\\leduc\\Downloads\\Bai_bao_chu_thich_anh_v3_LaTeX.zip",
-      "size": 1952548,
-      "sha256": "cf2bc84e0b465b208f6bec43404be786974ddbaa8128b521bfec05787a039f10"
+      "path": "C:\\Users\\leduc\\Downloads\\Bai_bao_chu_thich_anh_v4_LaTeX.zip",
+      "size": 3526049,
+      "sha256": "6d8d6a23f9f811998e2e5b1bc71dd544c7fdee2dee8abfdcf880b0c2927b7665"
     }
   ],
   "source_zip_integrity": "PASS",
   "all_latex_inputs_present": true,
-  "previous_downloads_preserved": true
+  "previous_downloads_preserved": true,
+  "checks_count": 45,
+  "pdf_pages": 12,
+  "git_receipt": "Recorded in repository commit history; no new experimental evidence."
 }

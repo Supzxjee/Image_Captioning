@@ -1,0 +1,73 @@
+{
+  "date": "2026-12-01",
+  "layout_path": "C:/Users/leduc/Downloads/paper layout.docx",
+  "layout_sha256": "f305b5ad6bb166e023eeeca0530316451ad0891c8bde6ac08cf8e5a35a43589c",
+  "criteria": [
+    [
+      "Title: task + mechanism",
+      "Title"
+    ],
+    [
+      "Abstract: motivation / method / results / findings",
+      "Abstract"
+    ],
+    [
+      "Introduction: problem / importance / prior / gap / approach / contributions / layout",
+      "I"
+    ],
+    [
+      "Related work: analyze methods introduced in I",
+      "II, including all four methods in Table1"
+    ],
+    [
+      "Pipeline and each component",
+      "III.1–III.5; Figures1,2; Appendix Figure5"
+    ],
+    [
+      "Training and inference algorithms",
+      "III.6–III.7; Algorithms1,2"
+    ],
+    [
+      "Data / implementation / metrics",
+      "IV unnumbered setup headings before4.1"
+    ],
+    [
+      "Quantitative + recent published comparison",
+      "4.1, Tables1–2"
+    ],
+    [
+      "Qualitative examples",
+      "4.2, Figures3–4; purposive visual review, not a blind human study"
+    ],
+    [
+      "Ablation and uncertainty",
+      "4.3, Tables3–5"
+    ],
+    [
+      "Parameters / training / inference cost",
+      "4.4"
+    ],
+    [
+      "FLOPs",
+      "4.4: explicitly unmeasured; no estimate invented"
+    ],
+    [
+      "Discussion",
+      "4.5"
+    ],
+    [
+      "Conclusion and future work",
+      "V"
+    ],
+    [
+      "References",
+      "VI, 23 sources"
+    ]
+  ],
+  "style": "Inspired by supplied sample, not a verbatim journal template; Roman sections and decimal subsections to match explicit4.1 requirement",
+  "unmeasured": [
+    "FLOPs",
+    "Controlled end-to-end latency"
+  ],
+  "author_details": "Unfilled configurable author macros; no identities invented"
+}

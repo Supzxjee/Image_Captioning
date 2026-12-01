@@ -1,0 +1,37 @@
+\begin{table}[H]
+\centering\small
+\caption{Đối chiếu các công trình trên MS COCO Karpathy TEST.}
+\label{tab:published}
+\setlength{\tabcolsep}{4pt}
+\begin{tabularx}{\linewidth}{|>{\raggedright\arraybackslash}X|r|r|r|r|r|r|}
+\hline
+Phương pháp & BLEU-1 & BLEU-4 & METEOR & ROUGE-L & CIDEr & SPICE \\
+\hline
+\multicolumn{7}{|l|}{\textit{Huấn luyện cross-entropy (CE), chưa tối ưu CIDEr}} \\
+\hline
+SmallCap, GPT-2 Base~\cite{smallcap} & -- & 37,0 & 27,9 & -- & 119,7 & 21,3 \\
+\hline
+OSIC~\cite{osic} & 78,5 & 38,0 & 29,1 & 58,3 & 124,2 & -- \\
+\hline
+ViPCap~\cite{vipcap} & -- & 37,7 & 28,6 & -- & 122,9 & 21,9 \\
+\hline
+VRST, một mô hình~\cite{vrst} & 78,2 & 38,6 & 29,2 & 58,4 & 125,0 & 22,0 \\
+\hline
+Đề xuất, CE (seed 42) & 77,63 & 37,74 & 28,83 & 57,99 & 121,64 & 21,85 \\
+\hline
+\multicolumn{7}{|l|}{\textit{Sau tối ưu CIDEr bằng học tăng cường}} \\
+\hline
+OSIC~\cite{osic} & 82,2 & 41,0 & 29,8 & 60,2 & 137,2 & -- \\
+\hline
+VRST, một mô hình~\cite{vrst} & 82,6 & 40,6 & 30,0 & 60,0 & 138,9 & 23,7 \\
+\hline
+Đề xuất, SCST (seed 43) & 81,44 & 40,36 & 29,12 & 59,35 & 132,55 & 23,06 \\
+\hline
+Đề xuất, SCST + rerank & 82,06 & 40,04 & 29,34 & 59,48 & 132,85 & 23,55 \\
+\hline
+\end{tabularx}
+\par\smallskip
+\begin{minipage}{\linewidth}\footnotesize
+Các điểm được trình bày trên thang nhân 100; ``--'' là không có giá trị trong hàng/bảng nguồn được trích. SmallCap: CVPR 2023, Bảng 1; OSIC: IJCAI 2024, Bảng 1; ViPCap: AAAI 2025, Bảng 1; VRST: Scientific Reports 2025, Bảng 1. Các công trình khác nhau về backbone, decoder, dữ liệu tiền huấn luyện, truy hồi và lịch tối ưu. Rerank là cấu hình lựa chọn bổ sung của hệ thống đề xuất, được ghi thành hàng riêng; không xem bảng là đối chứng cùng ngân sách.
+\end{minipage}
+\end{table}

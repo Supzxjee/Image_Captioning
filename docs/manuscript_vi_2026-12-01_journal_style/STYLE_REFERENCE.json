@@ -13,8 +13,8 @@
   "abstract": "Cambria 9 pt, inline bold label",
   "title": "Cambria Bold 14 pt uppercase, centered",
   "sections": "Roman numerals, bold uppercase centered, 12 pt",
-  "subsections": "A/B/C, bold italic uppercase, left, 10 pt",
-  "tables": "bordered grid; caption above; best scores bold",
+  "subsections": "Decimal section.subsection, bold italic sentence case, left,10pt; explicit user4.1 requirement",
+  "tables": "Bordered grid; caption above; internal best scores bold; no global best marking across heterogeneous published methods",
   "figures": "caption below, centered italic, 9 pt",
   "headers": "top rule and alternating page number/title; no footer number",
   "not_copied": [
@@ -22,7 +22,8 @@
   ],
   "content_source": "docs/manuscript_vi_2026-12-01 at commit 1fdeeb0",
   "fonts_not_redistributed": true,
-  "latest_user_steering": "Reference for organization and scientific exposition; full template reproduction not required.",
+  "latest_user_steering": "Full rewrite against paper layout.docx; exact4.1 quantitative comparison with recent published work also analyzed in I/II; inspiration from sample remains optional.",
   "template_fidelity_required": false,
-  "author_blank_space_reserved": false
+  "author_blank_space_reserved": false,
+  "reference_subsections": "A/B/C, bold italic uppercase, left, 10 pt"
 }

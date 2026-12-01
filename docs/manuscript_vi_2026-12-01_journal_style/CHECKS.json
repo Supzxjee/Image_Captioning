@@ -1,123 +1,175 @@
 {
   "date": "2026-12-01",
-  "version": 3,
+  "version": 4,
   "status": "PASS",
-  "checks_count": 29,
+  "checks_count": 42,
   "checks": [
     {
-      "check": "unchanged table table_ablation.tex",
+      "check": "Unchanged recorded evidence: table_scst.tex",
       "passed": true
     },
     {
-      "check": "unchanged table table_bootstrap.tex",
+      "check": "Unchanged recorded evidence: table_ablation.tex",
       "passed": true
     },
     {
-      "check": "unchanged table table_scst.tex",
+      "check": "Unchanged recorded evidence: table_bootstrap.tex",
       "passed": true
     },
     {
-      "check": "unchanged table table_seeds.tex",
+      "check": "Unchanged recorded evidence: table_seeds.tex",
       "passed": true
     },
     {
-      "check": "references unchanged",
+      "check": "Unchanged recorded evidence: EVIDENCE_MANIFEST.json",
       "passed": true
     },
     {
-      "check": "evidence unchanged",
+      "check": "All 10 numbered equations unchanged",
       "passed": true
     },
     {
-      "check": "10 numbered equations unchanged",
+      "check": "Unchanged approved visual coco_127556.jpg",
       "passed": true
     },
     {
-      "check": "all eight qualitative captions unchanged",
+      "check": "Unchanged approved visual coco_39430.jpg",
       "passed": true
     },
     {
-      "check": "only overview wording and pagination changed",
+      "check": "Unchanged approved visual coco_39516.jpg",
       "passed": true
     },
     {
-      "check": "approved overview pdf",
+      "check": "Unchanged approved visual coco_7288.jpg",
       "passed": true
     },
     {
-      "check": "approved overview png",
+      "check": "Unchanged approved visual m1.png",
       "passed": true
     },
     {
-      "check": "approved overview svg",
+      "check": "Unchanged approved visual m2.png",
       "passed": true
     },
     {
-      "check": "approved overview drawio",
+      "check": "Unchanged approved visual m3.png",
       "passed": true
     },
     {
-      "check": "previous delivery unchanged .pdf",
+      "check": "Unchanged approved visual pipeline.drawio",
       "passed": true
     },
     {
-      "check": "previous delivery unchanged .zip",
+      "check": "Unchanged approved visual pipeline.pdf",
       "passed": true
     },
     {
-      "check": "unchanged module/qualitative image coco_127556.jpg",
+      "check": "Unchanged approved visual pipeline.png",
       "passed": true
     },
     {
-      "check": "unchanged module/qualitative image coco_39430.jpg",
+      "check": "Unchanged approved visual pipeline.svg",
       "passed": true
     },
     {
-      "check": "unchanged module/qualitative image coco_39516.jpg",
+      "check": "Eight qualitative captions verbatim",
       "passed": true
     },
     {
-      "check": "unchanged module/qualitative image coco_7288.jpg",
+      "check": "Two algorithms preserved",
       "passed": true
     },
     {
-      "check": "unchanged module/qualitative image m1.png",
+      "check": "23 references, defined and in first-citation order",
       "passed": true
     },
     {
-      "check": "unchanged module/qualitative image m2.png",
+      "check": "Cross references defined and unique",
       "passed": true
     },
     {
-      "check": "unchanged module/qualitative image m3.png",
+      "check": "Published method analyzed in Related Work: smallcap",
       "passed": true
     },
     {
-      "check": "no TeX missing glyph/overflow/undefined reference",
+      "check": "Published method analyzed in Related Work: osic",
       "passed": true
     },
     {
-      "check": "11 pages",
+      "check": "Published method analyzed in Related Work: vipcap",
       "passed": true
     },
     {
-      "check": "eight embedded photos/figures",
+      "check": "Published method analyzed in Related Work: vrst",
       "passed": true
     },
     {
-      "check": "result anchors unchanged in PDF",
+      "check": "Exact IV subsection order",
       "passed": true
     },
     {
-      "check": "no unresolved placeholder glyph",
+      "check": "Verified published row smallcap CE",
       "passed": true
     },
     {
-      "check": "all cross-references defined",
+      "check": "Verified published row osic CE",
       "passed": true
     },
     {
-      "check": "vector overview used by LaTeX",
+      "check": "Verified published row osic CIDEr optimization",
+      "passed": true
+    },
+    {
+      "check": "Verified published row vipcap CE",
+      "passed": true
+    },
+    {
+      "check": "Verified published row vrst CE",
+      "passed": true
+    },
+    {
+      "check": "Verified published row vrst CIDEr optimization",
+      "passed": true
+    },
+    {
+      "check": "VRST numeric values match primary Table1 XML",
+      "passed": true
+    },
+    {
+      "check": "No ensemble141.9 or SmallCap OPT122.7 substituted",
+      "passed": true
+    },
+    {
+      "check": "No TeX missing glyph / overflow / undefined references",
+      "passed": true
+    },
+    {
+      "check": "12 pages",
+      "passed": true
+    },
+    {
+      "check": "Quantitative heading4.1 in PDF",
+      "passed": true
+    },
+    {
+      "check": "External result values and final internal values in PDF",
+      "passed": true
+    },
+    {
+      "check": "No literal unresolved references",
+      "passed": true
+    },
+    {
+      "check": "All LaTeX image inputs present",
+      "passed": true
+    },
+    {
+      "check": "Previous delivery preserved Bai_bao_chu_thich_anh_v3.pdf",
+      "passed": true
+    },
+    {
+      "check": "Previous delivery preserved Bai_bao_chu_thich_anh_v3_LaTeX.zip",
       "passed": true
     }
   ],
@@ -133,13 +185,15 @@
       8,
       9,
       10,
-      11
+      11,
+      12
     ],
-    "render": "Poppler115dpi",
+    "render": "Poppler110dpi",
     "reviewed": true,
-    "notes": "Compact vector overview verified in method section at paper size; M3 figure anchored to avoid splitting its paragraph; all tables/captions/formulas/headers reviewed."
+    "notes": "All12 pages visually inspected; Table1 checked at paper width; published PDF Table1 pages visually read for SmallCap/OSIC/ViPCap and primary XML cells checked for VRST. No clipping/overlap/unresolved references. Compact pipeline, M3 and appendix retained."
   },
-  "pdf_sha256": "5a135a9f629dc2302b31f7673480932121facf44bb3d957194e7dab42fcf5165",
+  "pdf_sha256": "c836f4a42d198ddd59301257becfabd1e3c804818cced5e216859db2241e392a",
   "models_or_scorers_executed": false,
-  "font_portability": "Cambria local, TeX Gyre Termes fallback if unavailable; no Microsoft fonts bundled."
+  "layout": "LAYOUT_AUDIT.json",
+  "literature": "LITERATURE_COMPARISON.json"
 }
