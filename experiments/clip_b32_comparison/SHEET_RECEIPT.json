@@ -1,0 +1,14 @@
+{
+  "date": "2026-12-02",
+  "spreadsheet_id": "1XZ5iuyCs5JP8VE6dT7AYdVTiY1_nK4C_QdXs5ppw6FA",
+  "sheet": "Experiment Registry",
+  "range": "A277:P278",
+  "run_ids": ["R250", "R251"],
+  "status": "PREPARED; no model or Kaggle execution",
+  "code_commit": "4fcad98",
+  "exact_readback_cells": 32,
+  "wrap_format_verified": true,
+  "metrics_heading_preserved_at": "A279",
+  "native_ui": "Selected A277:P278; name box range, R250 formula-bar value and count 32 confirmed",
+  "screenshot": "Capture unavailable; visual fit not verified"
+}
