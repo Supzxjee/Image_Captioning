@@ -1,0 +1,14 @@
+{
+  "date": "2026-12-02",
+  "files": [
+    {
+      "path": "C:\\Users\\leduc\\Downloads\\M3_RCA_B16_BUILD_TRAIN_PAIRS_CPU.ipynb",
+      "sha256": "780e5344dca1f38f9024b25603f451105ad4ef03510aa915ddf07b06c0b0333d"
+    },
+    {
+      "path": "C:\\Users\\leduc\\Downloads\\FULL_B16_M3_RCA_SEED42_XE10_2GPU.ipynb",
+      "sha256": "aad7d9e2f04cad1036a12be8d2a22cbae67052b8f564716ff4b3dfcfe500821d"
+    }
+  ],
+  "models_executed": false
+}

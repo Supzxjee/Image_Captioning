@@ -1,0 +1,31 @@
+{
+  "spreadsheet_id": "1XZ5iuyCs5JP8VE6dT7AYdVTiY1_nK4C_QdXs5ppw6FA",
+  "spreadsheet_url": "https://docs.google.com/spreadsheets/d/1XZ5iuyCs5JP8VE6dT7AYdVTiY1_nK4C_QdXs5ppw6FA/edit",
+  "range": "'Experiment Registry'!A279:P279",
+  "registry_id": "R252",
+  "values": [
+    "R252",
+    "Full B16 + RCA-ROI object M3",
+    "PREPARED — chưa chạy CPU/GPU",
+    "TRAIN + VALID; chưa TEST",
+    "Kiểm tra loss căn chỉnh trực tiếp ROI–prompt; đối chứng Full B16 CE seed42",
+    "Fresh42; CE10; FP32/DDP/global32; parallel3/dropout0.2; visual/text B16",
+    "Full B16 source5eb0122; RCA reuse SlotMLP Wtext/Wroi, không thêm tham số",
+    "10epoch;177110updates; quota15h; cap14h không ETA",
+    "PREPARED — 44static +34NumPy/mock PASS; chưa CUDA/model PASS",
+    "CPU cache trước: CLIP global CLS ranking + COCO TRAIN/restval GT lọc cặp; chỉ objectM3",
+    "Chưa có kết quả RCA. Mốc Full B16 VALID: CIDEr120,2955; CHAIRs4,00%",
+    "Chưa Save Version; người dùng tự chạy",
+    "/kaggle/working/full_b16_m3_rca_seed42_run1",
+    "L=CE+0,05RCA; τ0,1; max3negative/slot. Có thêm annotationTRAIN; không full RCA-NOC replication. RawCLS↔officialB16 assumed, chưa verifyđộc lập. Giữ checkpoint500update/epoch và exactarmresume; không RL/rerank/TEST.",
+    "47embeddedsource/SHA; no local Torch/model execution",
+    "https://github.com/Supzxjee/Image_Captioning/blob/main/experiments/m3_rca/PROTOCOL.md"
+  ],
+  "readback_match": true,
+  "format_matches_peer_except_row_specific_protocol_link": true,
+  "validation_or_chips": false,
+  "following_metrics_heading_preserved": true,
+  "visual_fit_verified": false,
+  "visual_limit": "Native visual not inspected; only exact values, hyperlink and formatting metadata verified.",
+  "models_executed": false
+}

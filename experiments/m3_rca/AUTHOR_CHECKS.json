@@ -1,0 +1,186 @@
+{
+  "status": "PASS",
+  "date": "2026-12-02",
+  "checks": [
+    {
+      "check": "Only runner/factory/preflight/result annotation change in sealed parent",
+      "passed": true
+    },
+    {
+      "check": "Exact B16 parent bank_layers.py",
+      "passed": true
+    },
+    {
+      "check": "Exact B16 parent csa_patch_model.py",
+      "passed": true
+    },
+    {
+      "check": "Exact B16 parent semantic_patch_model.py",
+      "passed": true
+    },
+    {
+      "check": "Exact B16 parent full_data.py",
+      "passed": true
+    },
+    {
+      "check": "Exact B16 parent csa_full_data.py",
+      "passed": true
+    },
+    {
+      "check": "Exact B16 parent semantic_data.py",
+      "passed": true
+    },
+    {
+      "check": "Exact B16 parent patch_data.py",
+      "passed": true
+    },
+    {
+      "check": "Exact B16 parent patch_beam.py",
+      "passed": true
+    },
+    {
+      "check": "Exact B16 parent score_full.py",
+      "passed": true
+    },
+    {
+      "check": "Exact B16 parent cuda_runtime_guard.py",
+      "passed": true
+    },
+    {
+      "check": "All embedded Python sources compile",
+      "passed": true
+    },
+    {
+      "check": "RCA class adds no constructor/parameters/modules",
+      "passed": true
+    },
+    {
+      "check": "Same M3 shared partitions and temperature",
+      "passed": true
+    },
+    {
+      "check": "Candidate inactive values masked before projections",
+      "passed": true
+    },
+    {
+      "check": "No duplicate encode in joint forward",
+      "passed": true
+    },
+    {
+      "check": "RCA uses same DDP forward",
+      "passed": true
+    },
+    {
+      "check": "Joint objective keeps CE token normalization",
+      "passed": true
+    },
+    {
+      "check": "Recipe kept FP32/Adam/DDP/exposure/sampler",
+      "passed": true
+    },
+    {
+      "check": "Resume locks RCA method/hyperparameters/cache",
+      "passed": true
+    },
+    {
+      "check": "Entire validation function unchanged",
+      "passed": true
+    },
+    {
+      "check": "Validation uses label-free semantic context",
+      "passed": true
+    },
+    {
+      "check": "Teacher reads only TRAIN CLS rows",
+      "passed": true
+    },
+    {
+      "check": "Official artifact SHA and safe weight loading",
+      "passed": true
+    },
+    {
+      "check": "No encoder/tokenizer/model loading",
+      "passed": true
+    },
+    {
+      "check": "TRAIN annotations filtered before accumulation",
+      "passed": true
+    },
+    {
+      "check": "Joint first32 and tail27 guard + full exact inference",
+      "passed": true
+    },
+    {
+      "check": "Cache pins producer and TRAIN-only candidate vocabulary",
+      "passed": true
+    },
+    {
+      "check": "All embedded sources have no unresolved globals",
+      "passed": true
+    },
+    {
+      "check": "Self-contained import closure []",
+      "passed": true
+    },
+    {
+      "check": "FULL_B16_M3_RCA_SEED42_XE10_2GPU.ipynb embedded seals",
+      "passed": true
+    },
+    {
+      "check": "FULL_B16_M3_RCA_SEED42_XE10_2GPU.ipynb complete configuration",
+      "passed": true
+    },
+    {
+      "check": "FULL_B16_M3_RCA_SEED42_XE10_2GPU.ipynb visualB16 fresh42",
+      "passed": true
+    },
+    {
+      "check": "FULL_B16_M3_RCA_SEED42_XE10_2GPU.ipynb no TEST configured",
+      "passed": true
+    },
+    {
+      "check": "Train labels cache required; no CPU build on GPU",
+      "passed": true
+    },
+    {
+      "check": "Quota15h bounded active cap14h",
+      "passed": true
+    },
+    {
+      "check": "Full status and no RL/rerank",
+      "passed": true
+    },
+    {
+      "check": "M3_RCA_B16_BUILD_TRAIN_PAIRS_CPU.ipynb embedded seals",
+      "passed": true
+    },
+    {
+      "check": "M3_RCA_B16_BUILD_TRAIN_PAIRS_CPU.ipynb complete configuration",
+      "passed": true
+    },
+    {
+      "check": "M3_RCA_B16_BUILD_TRAIN_PAIRS_CPU.ipynb visualB16 fresh42",
+      "passed": true
+    },
+    {
+      "check": "M3_RCA_B16_BUILD_TRAIN_PAIRS_CPU.ipynb no TEST configured",
+      "passed": true
+    },
+    {
+      "check": "CPU only workflow no CUDA/optimizer/model calls",
+      "passed": true
+    },
+    {
+      "check": "New RCA and inherited NumPy/mock tests",
+      "passed": true
+    },
+    {
+      "check": "No local Torch imported",
+      "passed": true
+    }
+  ],
+  "models_executed": false,
+  "CUDA_model_DDP_verified": false,
+  "actual_cache_examined": false,
+  "limitations": "AST/NumPy/mock only. User-run CPU pairing and CUDA/DDP guards still pending."
+}
