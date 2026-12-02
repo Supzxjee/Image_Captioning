@@ -1,0 +1,13 @@
+{
+  "date": "2026-12-02",
+  "spreadsheet_id": "1XZ5iuyCs5JP8VE6dT7AYdVTiY1_nK4C_QdXs5ppw6FA",
+  "sheet": "Experiment Registry",
+  "range": "A277:P277",
+  "run_id": "R250",
+  "updated_cells": ["C277", "H277", "I277", "J277", "K277", "L277", "N277", "P277"],
+  "exact_readback": true,
+  "wrap_format_preserved": true,
+  "row_autofit": "277 only",
+  "recorded": "B32 baseline COMPLETE from ducanh2403/2-vi-cai-kia-qua-nhieu/261; VALID only; Full R251 unchanged",
+  "native_visual_check": "Prior tab no longer available; no registry tab found in selected browser. Fit not independently verified."
+}
