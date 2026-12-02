@@ -87,11 +87,11 @@ def build(arm, version=''):
     score=payload['score_csa_full.py']
     score=once(score,'    save(path,r)',"    r['visual_cache_contract']=read(Path(cfg['output'])/'b32_cache_contract.json')\n    r['visual_model']='openai/clip-vit-base-patch32';r['text_model']='B16 unchanged' if cfg['semantic'] else 'not used';r['visual_patches']=49\n    r['limits'] += ['B32 producer uses a different declared interpolation/compute precision from old B16; not an isolated patch-size experiment.', 'Actual H5 producer revision/preprocessing not independently verified; source-code no-crop geometry assumption disclosed.']\n    save(path,r)")
     payload['score_csa_full.py']=score
-    for name in ('b32_data.py','b32_guard.py','test_b32_data.py'):
+    for name in ('b32_data.py','b32_guard.py','test_b32_data.py','B32_REVIEWED_CACHE.json'):
         payload[name]=(HERE/name).read_text(encoding='utf-8')
     payload['B32_PROTOCOL.md']=(HERE/'PROTOCOL.md').read_text(encoding='utf-8')
     payload['CACHE_SOURCE_PROVENANCE.json']=(HERE/'CACHE_SOURCE_PROVENANCE.json').read_text(encoding='utf-8')
-    for name in ('b32_data.py','b32_guard.py','test_b32_data.py','B32_PROTOCOL.md'):
+    for name in ('b32_data.py','b32_guard.py','test_b32_data.py','B32_PROTOCOL.md','B32_REVIEWED_CACHE.json'):
         origins[name]={'source':'local B32 adaptation','path':str((HERE/name).relative_to(ROOT)) if (HERE/name).exists() else str(HERE.relative_to(ROOT))+'/PROTOCOL.md'}
     for name in payload:
         if name in before and payload[name]!=before[name]:origins[name]={**origins.get(name,{}),'B32_adaptation':True,'B16_parent_sha256':hashlib.sha256(before[name].encode()).hexdigest()}
@@ -124,7 +124,7 @@ VISUAL_CACHE=TRAIN_VISUAL_H5.parent''')
 
 Seed42 fresh,10epochCE,parallel decoder3/dropout.2/d512/h8/FFN2048,global32,FP32,Accelerate1.15.0/DDP,khôngsharing/AMP/compile. Cùng113287TRAIN/566747caption events mỗi epoch,177110updates; sampler42+epoch,Adam(.9,.99)/eps1e-8/clip1/warmup1epoch8e-6→1e-4 rồi cosine→1e-5. Best=maxVALIDCIDEr,earlier tie,beam5/max20. Đọc H5 trực tiếp, khôngcopyfullcache. Preflight64updates bỏ đi; mainworker khởi tạo mới.
 
-Inputs đã điền theo user sửa Dataset: clip-vit-b32-trainval-v-features-mscoco-14 (train_visual_features.h5,val_visual_features.h5) và mscoco-2014/dataset_coco.json. Dataset cũ user xác nhận là B16 gắn nhầm; chưa kiểm header thật của Dataset mới. Chạy CPU probeV3 trước GPU. Giữ guard, không tự coi tên Dataset là bằng chứng encoder độc lập.
+Inputs đã điền theo user sửa Dataset: clip-vit-b32-trainval-v-features-mscoco-14 (train_visual_features.h5,val_visual_features.h5) và mscoco-2014/dataset_coco.json. CPU probe đã ghi nhận113287TRAIN/5000VALID,50×768FP16,đúngimgid,6hàngmẫu hữu hạn/khác0. H5 thiếu model_id: V3 dùng khai báoB32 của user gắn với exactpath/filebytes/shape/IDarraySHA/3rowsSHA trong sidecar nhúng. Cache khác/metadata mâu thuẫn vẫn dừng; không giả model_id lên H5 và không khẳng định encoder/revision/preprocessing đã xác minh độc lập. Không cần chạy thêm CPUprobe; GPUpreflight nằm đầu notebook.
 '''+('Full còn cần csa-semantic-banks-v130 và csa-prompt-full-karpathy-v175. Giữ nguyên bank/promptB16,ROI/geometry; tính lại weights7×7.\n' if arm=='full' else 'Baseline không dùng bank/prompt. Hai nhánh decoder đều đọc cùng visual đãproject.\n')+'''
 Kiểm actualheaders/model_id/IDsplit/49or50tokens trướctrain. CacheTâm lưu Karpathyimgid: ánh xạ qua dataset_coco.json sangCOCOid; không dùng nhầmhai namespace. Nếu50tokens thì bỏCLS,49thì giữ nguyên. Không mở test_visual_features.h5 hoặc chấmTEST trong notebookCE này.
 
@@ -147,4 +147,4 @@ Gửi reviewZIP khi chạy xong; giữ toàn bộ Output chứa best.bin/checkpo
 
 
 if __name__=='__main__':
-    for arm in ('baseline','full'):build(arm,version='V2')
+    for arm in ('baseline','full'):build(arm,version='V3')

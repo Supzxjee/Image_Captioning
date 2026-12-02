@@ -1,0 +1,18 @@
+{
+  "date": "2026-12-02",
+  "files": [
+    {
+      "path": "C:\\Users\\leduc\\Downloads\\B32_BASELINE_MATCHED_XE10_2GPU_V3.ipynb",
+      "bytes": 805504,
+      "sha256": "70a8fd7637b7a6e1849c6e374e49186d5b0c3c5b4f7879e5f3f56cee6b0a6068"
+    },
+    {
+      "path": "C:\\Users\\leduc\\Downloads\\B32_FULL_MATCHED_XE10_2GPU_V3.ipynb",
+      "bytes": 805304,
+      "sha256": "af2147d0bf69f9cd5770f7fe55c55f563c97866c1fbc080b5dfdb523b28ec09b"
+    }
+  ],
+  "static_checks": 50,
+  "NumPy_mock_tests": 42,
+  "models_executed": false
+}

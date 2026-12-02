@@ -62,6 +62,34 @@ class Checks(unittest.TestCase):
         self.assertFalse(a[:,4:].any());self.assertFalse(c[:,:3].any())
         np.testing.assert_allclose(a+c,np.full((7,7),2/49),rtol=0,atol=1e-8)
 
+    def test_missing_model_requires_reviewed_snapshot_and_rejects_changes(self):
+        with tempfile.TemporaryDirectory() as td:
+            p=Path(td)/'train_visual_features.h5';p.write_bytes(b'mock h5')
+            x=np.ones((3,50,768),np.float16);f=File([1,2,3],x,[])
+            del f.attrs['model_id']
+            spec=dict(path=str(p),bytes=p.stat().st_size,shape=[3,50,768],dtype='float16',
+                imgids_sha256=hashlib.sha256(f['imgids'].tobytes()).hexdigest(),
+                samples=[dict(row=i,sha256=hashlib.sha256(x[i].tobytes()).hexdigest()) for i in range(3)])
+            receipt=dict(declared_model=b.MODEL,files=[spec])
+            with self.assertRaises(ValueError):b.check_header(f,3)
+            with patch.object(b,'read',return_value=receipt):
+                self.assertTrue(b.reviewed_cache_identity(p,f,3))
+                self.assertEqual(b.check_header(f,3,reviewed_identity=True),50)
+                with self.assertRaises(ValueError):b.reviewed_cache_identity(p.with_name('foreign.h5'),f,3)
+                p.write_bytes(b'changed size')
+                with self.assertRaisesRegex(ValueError,'size/shape'):b.reviewed_cache_identity(p,f,3)
+                p.write_bytes(b'mock h5')
+                f['imgids'][0]=9
+                with self.assertRaisesRegex(ValueError,'imgids'):b.reviewed_cache_identity(p,f,3)
+                f['imgids'][0]=1;x[1,0,0]=2
+                with self.assertRaisesRegex(ValueError,'sample'):b.reviewed_cache_identity(p,f,3)
+                x[1,0,0]=1
+                for key,value in [('model_id','openai/clip-vit-base-patch16'),('complete',False),('metadata_json',json.dumps(dict(center_crop=True)))]:
+                    with patch.dict(f.attrs,{key:value}):
+                        with self.assertRaises(ValueError):b.reviewed_cache_identity(p,f,3)
+                f['features']=Features(np.ones((3,197,768),np.float16),[])
+                with self.assertRaises(ValueError):b.reviewed_cache_identity(p,f,3)
+
     def test_original_schedule_and_tail_unchanged(self):
         self.assertEqual((base.TRAIN_IMAGES,base.TRAIN_EVENTS,base.VALID_IMAGES,base.VALID_EVENTS,base.STEPS,base.EPOCHS),(113287,566747,5000,25010,17711,10))
         self.assertEqual(base.STEPS*10,177110)
@@ -85,7 +113,14 @@ class Checks(unittest.TestCase):
             def opened_file(p,*a,**k):opened.append(str(p));return handles[str(p)]
             words=['<pad>','<bos>','<eos>','<unk>','a','cat'];b.save(root/'words.json',words)
             orig=b.read
+            receipt=dict(declared_model=b.MODEL,files=[dict(path=path,bytes=Path(path).stat().st_size,
+                shape=list(handle['features'].shape),dtype='float16',
+                imgids_sha256=hashlib.sha256(handle['imgids'].tobytes()).hexdigest(),
+                samples=[dict(row=i,sha256=hashlib.sha256(handle['features'].array[i].tobytes()).hexdigest())
+                         for i in sorted({0,len(handle['imgids'])//2,len(handle['imgids'])-1})])
+                for path,handle in handles.items()])
             def read(p):
+                if Path(p).name=='B32_REVIEWED_CACHE.json':return receipt
                 return dict(vocabulary_sha256=b.sha(root/'words.json')) if Path(p).name=='SMOKE_SOURCE.json' else orig(p)
             cfg=dict(stage=str(stage),output=str(out),dataset_json=str(source),visual_files=[str(train),str(val)])
             with patch.dict(sys.modules,{'h5py':SimpleNamespace(File=opened_file)}),patch.object(b,'read',side_effect=read),patch.object(b,'DATA_SHA',b.sha(source)),patch.object(b,'COUNTS',dict(train=2,restval=1,val=1,test=1)),patch.object(b,'vocabulary',return_value=words),patch.object(base,'TRAIN_IMAGES',3),patch.object(base,'TRAIN_EVENTS',6),patch.object(base,'VALID_IMAGES',1),patch.object(base,'VALID_EVENTS',3):
@@ -94,6 +129,12 @@ class Checks(unittest.TestCase):
                 self.assertEqual(d['locations'].tolist(),[[0,1],[0,2],[0,0],[1,0]])
                 self.assertEqual(d['sequences'].shape,(9,54));self.assertFalse(m['test_features_used'])
                 self.assertEqual(m['feature_profile']['raw_tokens'],50)
+                for handle in handles.values():del handle.attrs['model_id']
+                b.prepare({**cfg,'stage':str(root/'reviewed_stage')})
+                reviewed,_,reviewed_meta=base.load_stage(root/'reviewed_stage')
+                self.assertTrue(all(s['model_identity_basis']=='user declaration + reviewed snapshot fingerprints' for s in reviewed_meta['sources']))
+                for value in reviewed.values():value._mmap.close()
+                for handle in handles.values():handle.attrs['model_id']=b.MODEL
                 reads.clear();r=b.FeatureReader(stage,capacity=1)
                 np.testing.assert_array_equal(r.get(0),np.full((49,768),1,np.float16))
                 self.assertEqual(reads,[1]);r.get(0);self.assertEqual(reads,[1])

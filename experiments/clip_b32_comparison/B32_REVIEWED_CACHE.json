@@ -1,0 +1,60 @@
+{
+  "schema": "reviewed_user_declared_B32_cache_v1",
+  "declared_model": "openai/clip-vit-base-patch32",
+  "encoder_independently_verified": false,
+  "model_provenance": "User confirmed correct B32 dataset; metadata lacks model_id",
+  "probe_zip_sha256": "a35b9d9838d9a0bb6a2a6ed022332fee05bdb284dc2c6fcc8caefcf90ef7431d",
+  "geometry": "Producer-source no-crop assumption; exact extraction revision not independently verified",
+  "files": [
+    {
+      "path": "/kaggle/input/datasets/vuthetam/clip-vit-b32-trainval-v-features-mscoco-14/train_visual_features.h5",
+      "bytes": 8707701304,
+      "shape": [
+        113287,
+        50,
+        768
+      ],
+      "dtype": "float16",
+      "imgids_sha256": "64d59c6aa67ec97becbeb09b94821b1571df0ae2bda98c17a371a5ac56ac5f18",
+      "samples": [
+        {
+          "row": 0,
+          "sha256": "b42039185b4739849ea6fc3b1a5592b2a734548dae974bd05f34682a5d1d70f4"
+        },
+        {
+          "row": 56643,
+          "sha256": "d3d41e76a031a52824cd10e4390c3cc57e66c79334c30043f47f5c3948bc9a0d"
+        },
+        {
+          "row": 113286,
+          "sha256": "8e752eb5c5f179f63987489da5bd7db146923b68a63335830258674ebecdbfbb"
+        }
+      ]
+    },
+    {
+      "path": "/kaggle/input/datasets/vuthetam/clip-vit-b32-trainval-v-features-mscoco-14/val_visual_features.h5",
+      "bytes": 384331520,
+      "shape": [
+        5000,
+        50,
+        768
+      ],
+      "dtype": "float16",
+      "imgids_sha256": "2a3a37f85378acffa1226e5c4890a21e93a5af0ad6c56648f765a886e5b9053c",
+      "samples": [
+        {
+          "row": 0,
+          "sha256": "68813f3e34e8fe179f943eceb3157ec87908399a9b3cfacd27698a88a9b8a330"
+        },
+        {
+          "row": 2500,
+          "sha256": "7638c92640a29d252244c61cce646d8346665a8fff79a08a89e95f05507169ba"
+        },
+        {
+          "row": 4999,
+          "sha256": "1f405f08f3a28dff4e56cfd43f6352f460e445c6427ca675bc43525b253a7ac0"
+        }
+      ]
+    }
+  ]
+}

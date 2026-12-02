@@ -1,0 +1,36 @@
+{
+  "status": "METADATA_COMPATIBLE_USER_DECLARED_B32_ENCODER",
+  "zip_sha256": "a35b9d9838d9a0bb6a2a6ed022332fee05bdb284dc2c6fcc8caefcf90ef7431d",
+  "source_matches_git": "600412e",
+  "metadata_checks": 38,
+  "declared_model": "openai/clip-vit-base-patch32",
+  "encoder_independently_verified": false,
+  "train_shape": [
+    113287,
+    50,
+    768
+  ],
+  "valid_shape": [
+    5000,
+    50,
+    768
+  ],
+  "dtype": "float16",
+  "model_id_in_H5": false,
+  "patches_after_CLS": 49,
+  "id_namespace": "Karpathy imgid",
+  "sampled_rows": 6,
+  "training_or_local_model_run": false,
+  "fix": "TrainV3 accepts missing model_id only for the pinned reviewed user-declared cache; retains all conflicting metadata/shape/ID/sample checks.",
+  "training_checks": {
+    "static": 50,
+    "NumPy_mock": 42,
+    "GPU_DDP_executed": false
+  },
+  "limits": [
+    "IDs/hash/feature properties are from CPU report; H5 not independently reread locally.",
+    "Only 3 rows per file sampled, not full H5 integrity proof.",
+    "Encoder/revision/Resize-noCrop geometry rely on declared source; no extraction receipt in H5.",
+    "CPU probe output Save Version/notebook not supplied."
+  ]
+}

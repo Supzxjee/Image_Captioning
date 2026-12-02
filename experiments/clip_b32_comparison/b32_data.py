@@ -17,12 +17,12 @@ def text(value):
     return value.decode('utf-8') if isinstance(value, bytes) else str(value)
 
 
-def check_header(f, expected_rows):
+def check_header(f, expected_rows, reviewed_identity=False):
     if 'features' not in f or 'imgids' not in f:
         raise ValueError('B32 cache requires row-aligned features and imgids datasets')
     if 'complete' in f.attrs and not bool(f.attrs['complete']):
         raise ValueError('B32 cache is explicitly incomplete')
-    if text(f.attrs.get('model_id', '')) != MODEL:
+    if ('model_id' in f.attrs and text(f.attrs['model_id']) != MODEL) or ('model_id' not in f.attrs and not reviewed_identity):
         raise ValueError('B32 H5 model_id must be '+MODEL+'; actual='+repr(f.attrs.get('model_id'))+
                          '; features_shape='+str(f['features'].shape)+'; do not infer model from shape')
     if text(f.attrs.get('feature_layout', '')) != 'features[i] belongs to imgids[i]':
@@ -39,6 +39,28 @@ def check_header(f, expected_rows):
         if meta.get('center_crop', False) or 'crop' in str(meta.get('preprocessing', '')).lower():
             raise ValueError('Crop cache cannot use unchanged normalized ROI coordinates')
     return int(x.shape[1])
+
+
+def reviewed_cache_identity(path, f, expected_rows):
+    """User-declared encoder, bound to reviewed data; not inferred from shape."""
+    receipt = read(Path(__file__).with_name('B32_REVIEWED_CACHE.json'))
+    path = Path(path)
+    matches = [s for s in receipt['files'] if s['path'] == str(path)]
+    if receipt['declared_model'] != MODEL or len(matches) != 1:
+        raise ValueError('Missing model_id outside the reviewed user-declared B32 cache')
+    spec = matches[0]
+    check_header(f, expected_rows, reviewed_identity=True)
+    if path.stat().st_size != spec['bytes'] or list(f['features'].shape) != spec['shape'] or str(f['features'].dtype) != spec['dtype']:
+        raise ValueError('Reviewed B32 cache size/shape/dtype changed')
+    ids = np.asarray(f['imgids'][:], np.int64)
+    if hashlib.sha256(ids.tobytes()).hexdigest() != spec['imgids_sha256']:
+        raise ValueError('Reviewed B32 imgids/order changed')
+    for sample in spec['samples']:
+        raw = np.asarray(f['features'][sample['row']])
+        if hashlib.sha256(np.ascontiguousarray(raw).tobytes()).hexdigest() != sample['sha256']:
+            raise ValueError('Reviewed B32 feature sample changed')
+        check_features(raw[None])
+    return True
 
 
 def prepare(cfg):
@@ -70,7 +92,8 @@ def prepare(cfg):
         path = Path(path)
         expected = {int(r['imgid']) for r in group_rows}
         with h5py.File(path, 'r') as f:
-            current = check_header(f, len(expected))
+            reviewed = 'model_id' not in f.attrs and reviewed_cache_identity(path, f, len(expected))
+            current = check_header(f, len(expected), reviewed_identity=reviewed)
             if tokens is not None and tokens != current:
                 raise ValueError('TRAIN/VALID disagree on CLS/token layout')
             tokens = current
@@ -78,6 +101,7 @@ def prepare(cfg):
             if len(set(map(int, stored))) != len(stored) or set(map(int, stored)) != expected:
                 raise ValueError('H5 imgids do not exactly match Karpathy imgid split; no COCO-ID guessing')
             sample = set(map(int, stored[:4])) | set(map(int, stored[-4:]))
+            if reviewed: sample.add(int(stored[len(stored)//2]))
             for k, raw_id in enumerate(stored):
                 r = by_imgid[int(raw_id)]; coco = int(r['cocoid'])
                 if coco in seen or coco not in wanted:
@@ -91,7 +115,8 @@ def prepare(cfg):
             sources.append(dict(path=str(path.resolve()), bytes=path.stat().st_size,
                 shape=list(f['features'].shape), dtype=str(f['features'].dtype),
                 chunks=f['features'].chunks, compression=f['features'].compression,
-                model_id=MODEL, cache_id_key='Karpathy imgid', split='train+restval' if number == 0 else 'val'))
+                model_id=MODEL, model_identity_basis='user declaration + reviewed snapshot fingerprints' if reviewed else 'H5 model_id',
+                encoder_independently_verified=False, cache_id_key='Karpathy imgid', split='train+restval' if number == 0 else 'val'))
         print('B32 H5 metadata:',number+1,'mapped',len(seen),'/',len(rows),flush=True)
     if seen != set(wanted) or (locations < 0).any():
         raise ValueError('Incomplete visual coverage')
@@ -114,6 +139,7 @@ def prepare(cfg):
         patches=49, raw_dim=768, image_size=[224,224], cls_removed=(tokens == 50),
         coordinate_assumption='Resize((224,224)), no crop; normalized boxes unchanged',
         producer_source=PRODUCER, exact_producer_revision_of_H5='NOT_INDEPENDENTLY_VERIFIED',
+        model_identity_basis='H5 declaration or user-confirmed reviewed cache; see per-source basis',
         source_code_transform='BICUBIC, antialias=True, CLIP normalization',
         source_code_compute='CUDA FP16/autocast; stored FP16',
         differs_from_B16_producer='B16 metadata reported bilinear/FP32 compute; training recipe unchanged')
