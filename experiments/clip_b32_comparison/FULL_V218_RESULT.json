@@ -1,0 +1,347 @@
+{
+  "source": "ducanh3/notebook7bc83c4c76/218",
+  "source_basis": "User confirmed notebook7bc83c4c76 v218; owner carried forward from established notebook URL",
+  "zip_sha256": "31e81989de50c62b388a70b392307ac95182862f929d211c1ee6eb83a4a22c3d",
+  "result": {
+    "status": "B32_FULL_XE10_COMPLETE",
+    "epochs": 10,
+    "updates": 177110,
+    "caption_events": 5667470,
+    "train_images": 113287,
+    "validation_images": 5000,
+    "method": "visual_b32_text_b16_full_xe10_v1",
+    "best_epoch": 9,
+    "metrics_by_epoch": {
+      "9": {
+        "epoch": 9,
+        "CIDEr": 1.1328128525120702,
+        "BLEU_1": 0.7582966683405086,
+        "BLEU_4": 0.35412757082056895,
+        "ROUGE_L": 0.5644446766198317,
+        "CHAIRs": 0.045,
+        "CHAIRi": 0.03113407525172231,
+        "Recall": 0.43282270215971874,
+        "counts": {
+          "images": 5000,
+          "hallucinated_captions": 225,
+          "hallucinated_mentions": 235,
+          "object_mentions": 7548,
+          "recalled_unique": 6894,
+          "reference_unique": 15928
+        },
+        "NLL": 2.4363905888934916,
+        "mean_words": 8.4948,
+        "short_le2": 43
+      },
+      "10": {
+        "epoch": 10,
+        "CIDEr": 1.11100600880603,
+        "BLEU_1": 0.7486551990900122,
+        "BLEU_4": 0.34479404005603953,
+        "ROUGE_L": 0.5592674848940496,
+        "CHAIRs": 0.0448,
+        "CHAIRi": 0.030994230511203542,
+        "Recall": 0.4258538422903064,
+        "counts": {
+          "images": 5000,
+          "hallucinated_captions": 224,
+          "hallucinated_mentions": 231,
+          "object_mentions": 7453,
+          "recalled_unique": 6783,
+          "reference_unique": 15928
+        },
+        "NLL": 2.485785775475001,
+        "mean_words": 8.5376,
+        "short_le2": 83
+      }
+    },
+    "receipts": {
+      "best_receipt.json": {
+        "sha256": "3bbbe767fb820b43de09027fe73387fbad933f724b39abc10c1638fe841f5865",
+        "epoch": 9,
+        "CIDEr": 1.1328128525120702,
+        "test_used": false
+      },
+      "checkpoint_receipt.json": {
+        "sha256": "696d7d913a1c20ae7778e37b49312a5440f1a334874d5f613ea3d5a7cfa5baaf",
+        "updates": 177110,
+        "epoch": 11,
+        "phase": "train",
+        "training_log_sha256": "93ee078b5f58a28ae52928b3e78ff1552ed1bc302009c698ca2ce6bb570e7b11"
+      }
+    },
+    "test_used": false,
+    "SCST": false,
+    "reranking": false,
+    "metrics_not_measured": [
+      "METEOR",
+      "SPICE",
+      "TEST metrics"
+    ],
+    "selection": "maxVALID CIDEr among fixed10epochs; earlier ties; all metrics use same saved checkpoint captions",
+    "limits": [
+      "Combined bank+prompt addition; parameter count and compute increase.",
+      "Geometric patch support is not ground-truth localization.",
+      "One seed and reused VALID.",
+      "New architecture/patch IO/LR schedule differ from old plain: not an isolated bank-effect comparison.",
+      "No guarantee of110CIDEr or full convergence.",
+      "Restored CSA structure with CLIP substitutions and added UPT prompts, not exact originalCSA replication.",
+      "Grouped batches change sampling versus random-caption baseline.",
+      "B32 producer uses a different declared interpolation/compute precision from old B16; not an isolated patch-size experiment.",
+      "Actual H5 producer revision/preprocessing not independently verified; source-code no-crop geometry assumption disclosed."
+    ],
+    "framework": "Accelerate1.15.0",
+    "precision": "FP32",
+    "feature_sharing": false,
+    "sampler": "image_grouped_42_plus_epoch",
+    "seed": 42,
+    "visual_cache_contract": {
+      "feature_profile": {
+        "model_id": "openai/clip-vit-base-patch32",
+        "output": "vision_model.last_hidden_state",
+        "raw_tokens": 50,
+        "patches": 49,
+        "raw_dim": 768,
+        "image_size": [
+          224,
+          224
+        ],
+        "cls_removed": true,
+        "coordinate_assumption": "Resize((224,224)), no crop; normalized boxes unchanged",
+        "producer_source": "https://github.com/vuthetam/image_captioning/tree/6f4b1941bcfd1436c80e55939159a690db0d91a1",
+        "exact_producer_revision_of_H5": "NOT_INDEPENDENTLY_VERIFIED",
+        "model_identity_basis": "H5 declaration or user-confirmed reviewed cache; see per-source basis",
+        "source_code_transform": "BICUBIC, antialias=True, CLIP normalization",
+        "source_code_compute": "CUDA FP16/autocast; stored FP16",
+        "differs_from_B16_producer": "B16 metadata reported bilinear/FP32 compute; training recipe unchanged"
+      },
+      "sources": [
+        {
+          "path": "/kaggle/input/datasets/vuthetam/clip-vit-b32-trainval-v-features-mscoco-14/train_visual_features.h5",
+          "bytes": 8707701304,
+          "shape": [
+            113287,
+            50,
+            768
+          ],
+          "dtype": "float16",
+          "chunks": [
+            1,
+            50,
+            768
+          ],
+          "compression": null,
+          "model_id": "openai/clip-vit-base-patch32",
+          "model_identity_basis": "user declaration + reviewed snapshot fingerprints",
+          "encoder_independently_verified": false,
+          "cache_id_key": "Karpathy imgid",
+          "split": "train+restval"
+        },
+        {
+          "path": "/kaggle/input/datasets/vuthetam/clip-vit-b32-trainval-v-features-mscoco-14/val_visual_features.h5",
+          "bytes": 384331520,
+          "shape": [
+            5000,
+            50,
+            768
+          ],
+          "dtype": "float16",
+          "chunks": [
+            1,
+            50,
+            768
+          ],
+          "compression": null,
+          "model_id": "openai/clip-vit-base-patch32",
+          "model_identity_basis": "user declaration + reviewed snapshot fingerprints",
+          "encoder_independently_verified": false,
+          "cache_id_key": "Karpathy imgid",
+          "split": "val"
+        }
+      ],
+      "sampled_row_sha256": {
+        "522418": "b42039185b4739849ea6fc3b1a5592b2a734548dae974bd05f34682a5d1d70f4",
+        "318219": "c281c1111c194e4d9e8c13cde8714108fd075b9e791bcc480011a43549af2112",
+        "554625": "a87614c2f25c8cbff6342972f14ce647100172d76fa15a1b8239cdee45954438",
+        "397133": "5dbbef75adea0801deb6c3ebf2eafce073d72af5e3e7eb77dd1b8ea48e47b731",
+        "50412": "d3d41e76a031a52824cd10e4390c3cc57e66c79334c30043f47f5c3948bc9a0d",
+        "565004": "4a43585fa8be245a4bcd74642bb7e971d279262448589e8edfadb1331613cd74",
+        "516168": "2f5c6014ee0f57141eedd80f21208bed111fefa5edc16924b029f541a6951206",
+        "547503": "68e46d99a23616c1d3cc51ea316d7d1c3be42a8df0babaaf7234109bab17ef68",
+        "475546": "8e752eb5c5f179f63987489da5bd7db146923b68a63335830258674ebecdbfbb",
+        "184613": "68813f3e34e8fe179f943eceb3157ec87908399a9b3cfacd27698a88a9b8a330",
+        "403013": "81fc6ff3c8d469f8e4c2ee7497eca623f81fbb5cb86d0478482ed9bafa0d5642",
+        "562150": "334b64ba4e37b1b6edf0acf0cffc37bc49b1b279eeb77e3899ebbe2ac769fd26",
+        "360772": "a94b09afd5fa1b0ae3e60016173e246714b4158fcc0847780e9e57bdb5e854a7",
+        "448518": "7638c92640a29d252244c61cce646d8346665a8fff79a08a89e95f05507169ba",
+        "206596": "894cf51c78d63e1729044ad9805990a74b7bdaa7b0a0e970ccddf3a9430b7a9b",
+        "451949": "79321198c644c0f8e563a76c4271ab47a3b413e372574c8e8a8ee1cd7a9a6d4e",
+        "203138": "5a25fb3201f4c3bfea65e77bffc365bb5c0b490d026200cdff56e58cc4ea0ccb",
+        "296759": "1f405f08f3a28dff4e56cfd43f6352f460e445c6427ca675bc43525b253a7ac0"
+      },
+      "no_TEST_file_opened": true,
+      "geometry_provenance": "producer-source assumption; actual extraction notebook/revision not supplied"
+    },
+    "visual_model": "openai/clip-vit-base-patch32",
+    "text_model": "B16 unchanged",
+    "visual_patches": 49
+  },
+  "history": [
+    {
+      "epoch": 1,
+      "CIDEr100": 64.92350198974187,
+      "NLL": 3.02407221043462,
+      "TRAIN_online_NLL": 3.694045308866201
+    },
+    {
+      "epoch": 2,
+      "CIDEr100": 76.1269193798143,
+      "NLL": 2.7803442269282868,
+      "TRAIN_online_NLL": 2.7107224201085036
+    },
+    {
+      "epoch": 3,
+      "CIDEr100": 91.55383784749608,
+      "NLL": 2.640010327673278,
+      "TRAIN_online_NLL": 2.4965951925596577
+    },
+    {
+      "epoch": 4,
+      "CIDEr100": 102.06017067791251,
+      "NLL": 2.5650107684729293,
+      "TRAIN_online_NLL": 2.38282445825609
+    },
+    {
+      "epoch": 5,
+      "CIDEr100": 106.58055357451379,
+      "NLL": 2.4920185410554336,
+      "TRAIN_online_NLL": 2.2988029026601007
+    },
+    {
+      "epoch": 6,
+      "CIDEr100": 108.74949208219584,
+      "NLL": 2.4584513040119185,
+      "TRAIN_online_NLL": 2.2276457290462726
+    },
+    {
+      "epoch": 7,
+      "CIDEr100": 111.5328180456437,
+      "NLL": 2.4538907256737215,
+      "TRAIN_online_NLL": 2.1645998173255787
+    },
+    {
+      "epoch": 8,
+      "CIDEr100": 110.90521697390174,
+      "NLL": 2.471100970833594,
+      "TRAIN_online_NLL": 2.1108213425663016
+    },
+    {
+      "epoch": 9,
+      "CIDEr100": 113.28128525120702,
+      "NLL": 2.4363905888934916,
+      "TRAIN_online_NLL": 2.069930660731721
+    },
+    {
+      "epoch": 10,
+      "CIDEr100": 111.10060088060301,
+      "NLL": 2.485785775475001,
+      "TRAIN_online_NLL": 2.043084646217432
+    }
+  ],
+  "audit": {
+    "zip_files": 142,
+    "source_payloads": 47,
+    "training_log_rows": 1780,
+    "epoch_caption_rows": 50000,
+    "CHAIR_captions": 10000,
+    "source_SHA_pass": true,
+    "epoch_file_SHA_pass": true,
+    "CIDEr_means_pass": true,
+    "NLL_counts_pass": true,
+    "CHAIR_counts_pass": true,
+    "DDP_preflight_pass": true,
+    "same_VALID_cohort_pass": true,
+    "same_visual_snapshot_common_initialization_and_training_recipe_pass": true,
+    "LR_update_event_sequence_equal": true,
+    "checkpoint_binary_loaded": false,
+    "local_model_or_scorer_run": false
+  },
+  "timing": {
+    "worker_seconds": 26963.662447002996,
+    "scope": "Worker includes training and periodic VALID; excludes setup and final quality scoring. Not billing/end-to-end.",
+    "metadata_prepare_seconds": 16.475566225000023,
+    "semantic_prepare_seconds": 52.78961464600002,
+    "baseline_worker_seconds": 12228.34022452
+  },
+  "comparison": {
+    "split": "same VALID5000; same maxVALID CIDEr checkpoint-selection rule",
+    "baseline_source": "ducanh2403/2-vi-cai-kia-qua-nhieu/261",
+    "baseline_best": {
+      "epoch": 10,
+      "CIDEr": 1.1291353043330632,
+      "BLEU_1": 0.7646335797000287,
+      "BLEU_4": 0.36456739786766756,
+      "ROUGE_L": 0.5663592052408749,
+      "CHAIRs": 0.089,
+      "CHAIRi": 0.06322387246218832,
+      "Recall": 0.4153691612255148,
+      "counts": {
+        "images": 5000,
+        "hallucinated_captions": 445,
+        "hallucinated_mentions": 464,
+        "object_mentions": 7339,
+        "recalled_unique": 6616,
+        "reference_unique": 15928
+      },
+      "NLL": 2.2789294998305802,
+      "mean_words": 9.091,
+      "short_le2": 0
+    },
+    "full_best": {
+      "epoch": 9,
+      "CIDEr": 1.1328128525120702,
+      "BLEU_1": 0.7582966683405086,
+      "BLEU_4": 0.35412757082056895,
+      "ROUGE_L": 0.5644446766198317,
+      "CHAIRs": 0.045,
+      "CHAIRi": 0.03113407525172231,
+      "Recall": 0.43282270215971874,
+      "counts": {
+        "images": 5000,
+        "hallucinated_captions": 225,
+        "hallucinated_mentions": 235,
+        "object_mentions": 7548,
+        "recalled_unique": 6894,
+        "reference_unique": 15928
+      },
+      "NLL": 2.4363905888934916,
+      "mean_words": 8.4948,
+      "short_le2": 43
+    },
+    "full_minus_baseline_points": {
+      "CIDEr": 0.36775481790070064,
+      "BLEU_1": -0.6336911359520081,
+      "BLEU_4": -1.0439827047098615,
+      "ROUGE_L": -0.19145286210432433,
+      "CHAIRs": -4.3999999999999995,
+      "CHAIRi": -3.208979721046601,
+      "Recall": 1.7453540934203926
+    },
+    "CHAIRs_relative_reduction": 0.4943820224719101,
+    "CHAIRi_relative_reduction": 0.5075582364819181,
+    "word_length_relative_change": -0.06558134418655814,
+    "baseline_parameters": 29553424,
+    "full_parameters": 53183736,
+    "same_epoch9_CIDEr_baseline": 112.79266330018712,
+    "same_epoch9_CIDEr_full": 113.28128525120702,
+    "limitations": [
+      "One seed; reused VALID; not a significance or unseen TEST result.",
+      "Baseline best10 versus Full best9 under the same predetermined selection rule.",
+      "Baseline-to-Full comparison evaluates M2+M3 jointly and changes trainable capacity; not isolated M3.",
+      "Shorter Full captions may affect hallucination; object Recall and total object mentions also reported.",
+      "CHAIR object labels are evaluator outputs, not human-verified action/relation correctness.",
+      "Visual model identity remains user declared; H5 producer revision/preprocessing unverified.",
+      "Cached text audit; binary checkpoint, stage arrays and models not loaded locally."
+    ]
+  }
+}

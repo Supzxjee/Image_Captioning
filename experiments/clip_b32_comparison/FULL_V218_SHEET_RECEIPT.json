@@ -1,0 +1,49 @@
+{
+  "spreadsheet_id": "1XZ5iuyCs5JP8VE6dT7AYdVTiY1_nK4C_QdXs5ppw6FA",
+  "spreadsheet_url": "https://docs.google.com/spreadsheets/d/1XZ5iuyCs5JP8VE6dT7AYdVTiY1_nK4C_QdXs5ppw6FA/edit",
+  "range": "'Experiment Registry'!A278:P278",
+  "updated_cells": [
+    {
+      "column": 3,
+      "value": "CE10 + VALID — hoàn tất"
+    },
+    {
+      "column": 8,
+      "value": "10 epoch; 177110 updates; 5667470 caption events"
+    },
+    {
+      "column": 9,
+      "value": "COMPLETE — best epoch9; GPU/DDP PASS; chưa TEST/SCST/rerank"
+    },
+    {
+      "column": 10,
+      "value": "Cùng VALID: CIDEr112,9135→113,2813 (+0,3678); CHAIRs8,90→4,50%; CHAIRi6,3224→3,1134%. M2+M3 chung, chưa tách M3; một seed."
+    },
+    {
+      "column": 11,
+      "value": "VALID5000, best9\nBLEU1 75,8297; BLEU4 35,4128\nROUGE-L 56,4445; CIDEr113,2813\nCHAIRs4,50%; CHAIRi3,1134%\nRecall43,2823%; NLL2,43639\nMETEOR/SPICE/TEST chưa đo"
+    },
+    {
+      "column": 12,
+      "value": "ducanh3/notebook7bc83c4c76/version218"
+    },
+    {
+      "column": 14,
+      "value": "Giữ Output218: best.bin epoch9 SHA3bbbe767…; cuối10 SHA696d7d91….\nAudit47sourceSHA/50kcaption/10kCHAIR PASS; same snapshot/commoninit/LR recipe với baseline261.\nHallucinated caption445→225; meanwords9,091→8,4948, short≤2từ0→43; BLEU/ROUGE giảm.\nĐề nghị chấmTEST best9 giữ protocol baseline; chưa chuẩn bị/chạy thêm."
+    },
+    {
+      "column": 16,
+      "value": "https://github.com/Supzxjee/Image_Captioning/blob/main/experiments/clip_b32_comparison/FULL_V218_RESULT.md"
+    }
+  ],
+  "readback_verified": true,
+  "neighbor_ids_verified": [
+    "R250",
+    "Metrics tập trung"
+  ],
+  "format_preserved": true,
+  "scope_autofit_row": 278,
+  "native_visual_check": "No Sheet tab available in CUA session; format metadata checked; visual clipping not verified",
+  "source": "ducanh3/notebook7bc83c4c76/218",
+  "date": "2026-12-02"
+}
