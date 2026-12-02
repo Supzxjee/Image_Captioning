@@ -1,0 +1,11 @@
+{
+  "date": "2026-12-02",
+  "spreadsheet_id": "1XZ5iuyCs5JP8VE6dT7AYdVTiY1_nK4C_QdXs5ppw6FA",
+  "range": "'Experiment Registry'!I277:O278",
+  "changed_cells": 9,
+  "exact_readback": true,
+  "format_preserved": true,
+  "code_commit": "0fa574a",
+  "recorded": "Actual B32 CPU metadata compatible; missing model_id handled by reviewed snapshot; TrainV3 prepared, not GPU executed",
+  "visual_check": "Native range A277:P278 opened; screenshot unavailable; text fit not independently verified."
+}
