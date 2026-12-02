@@ -1,0 +1,12 @@
+{
+  "date": "2026-12-02",
+  "spreadsheet_id": "1XZ5iuyCs5JP8VE6dT7AYdVTiY1_nK4C_QdXs5ppw6FA",
+  "sheet": "Experiment Registry",
+  "rows": [277, 278],
+  "run_ids": ["R250", "R251"],
+  "changed_cells": ["C277", "H277", "I277", "J277", "K277", "L277", "N277", "I278", "J278"],
+  "exact_readback_cells": 9,
+  "format_validation_and_chips_preserved": true,
+  "native_visual_check": "Normal zoom screenshot shows R250 failure record with wrapped status/action; R251 partly below viewport, columns L:P outside viewport",
+  "limits": "Full row visual fit not independently verified; no sheet-wide resize/restyle"
+}

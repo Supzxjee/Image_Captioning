@@ -1,0 +1,34 @@
+{
+  "status": "INCOMPLETE_INPUT_CONTRACT_FAILURE",
+  "zip_sha256": "35a51ceada4c96a21818a1cbe712bb63bba69e2b580b1ddf0e4b1e41f2a9ea9a",
+  "zip_files": 54,
+  "source_payloads_verified": 46,
+  "metadata_source_checks": 111,
+  "training_updates_observed": 0,
+  "neural_preflight_started": false,
+  "validation_or_test_metrics_available": false,
+  "checkpoint_in_review": false,
+  "failure": "H5 root model_id differs from required B32 value; actual value not logged",
+  "runtime": {
+    "torch_version": "2.11.0+cu128",
+    "torch_file": "/usr/local/lib/python3.13/dist-packages/torch/__init__.py",
+    "cuda_build": "12.8",
+    "set_device_symbol": true,
+    "cuda_available": true,
+    "device_count": 2,
+    "nccl_available": true,
+    "models_executed": false
+  },
+  "run_provenance": "Save Version and owner/notebook pending user",
+  "next_action": "Run CPU header probe; do not rerun baseline/Full GPU or relax identity guard yet",
+  "probe": {
+    "path": "B32_CACHE_HEADER_CPU_PROBE.ipynb",
+    "sha256": "e1131addeba5fcadd11d5e30c2ed110db6f47ac8a418226175416430d09897dd",
+    "mock_tests_passed": 4,
+    "actual_H5_read_locally": false
+  },
+  "limits": [
+    "Missing versus different model metadata not distinguishable from this log.",
+    "No checkpoint binary, local Torch/model/scorer or Kaggle run executed by assistant."
+  ]
+}

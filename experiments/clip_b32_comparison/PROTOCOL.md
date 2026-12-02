@@ -29,3 +29,7 @@ Quota báo mới30h. TRAIN/VALID: `/kaggle/input/datasets/vuthetam/clip-trainval
 ## Kiểm tra trước giao
 
 Compile/AST mọi cell và nguồn nhúng, SHA/pin/importclosure; so sánh nguyên vòng train, LR/sampler, optimizer, decoder/aggregation/PromptMemory, beam/CE/scoring với nguồn cũ. NumPy/mock kiểm H5headers/CLS/rowIDs/khôngTEST/lazyreads/profile rejection, weights7×7/biên/padding/subject-object, shared cache contract, identity/resume/scope. Không importTorch hoặc chấm metric local. Hai notebook tự chạy lại kiểm NumPy rồi neural preflight haiGPU trước train; staticPASS không thay CUDA/modelPASS. Giữ fullOutput gồm checkpoint/best/optimizer/RNG/cursor vàreviewZIP.
+
+## Amendment sau review baseline run1 — 02/12/2026
+
+ZIP `b32_baseline_seed42_run1_review.zip` dừng ở `prepare/check_header`: model_id không bằng `openai/clip-vit-base-patch32`. Log không ghi actual attribute, nên chưa phân biệt thiếu metadata với cache khác model. CUDA2GPU/NCCL và import đã PASS; chưa neural preflight/train/VALID/checkpoint. Không bỏ guard, không coi shape là bằng chứng xác nhận encoder, không đổi train recipe. Chuẩn bị probe CPU đọc root/dataset attrs, shapes/dtype, ID coverage hai split và ba feature rows/file; không mở TEST, không copy/cache full feature, không tải model hoặc cài package. Dùng kết quả này để quyết định adapter sau, chưa sửa notebook train hoặc cho chạy Full.

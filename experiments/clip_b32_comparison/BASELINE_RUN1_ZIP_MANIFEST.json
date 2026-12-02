@@ -1,0 +1,331 @@
+{
+  "source": "C:\\Users\\leduc\\Downloads\\b32_baseline_seed42_run1_review.zip",
+  "zip_sha256": "35a51ceada4c96a21818a1cbe712bb63bba69e2b580b1ddf0e4b1e41f2a9ea9a",
+  "files": [
+    {
+      "path": "accelerate_install.json",
+      "bytes": 140,
+      "sha256": "1b0cd43a967d67ae932c1798aa7515929e945ff181c952bd5cfb6d76a62e26f8",
+      "cached_text": "baseline_run1_review_cache\\accelerate_install.json"
+    },
+    {
+      "path": "protocol.json",
+      "bytes": 745,
+      "sha256": "4cad3159e5350da56539b962a74eb9dcaf86b031199b726e42d8596fd7eb0967",
+      "cached_text": "baseline_run1_review_cache\\protocol.json"
+    },
+    {
+      "path": "notebook.log",
+      "bytes": 4877,
+      "sha256": "c0d07656518431abd7d542a2274241c51f080ea7a5c3c07467846a87593b1962",
+      "cached_text": "baseline_run1_review_cache\\notebook.log"
+    },
+    {
+      "path": "source_receipt.json",
+      "bytes": 16985,
+      "sha256": "b852b7e4039ca1f206c1dcc353bb232f9f50fa5458d34d89ef7a875941cfb237",
+      "cached_text": "baseline_run1_review_cache\\source_receipt.json"
+    },
+    {
+      "path": "failure.txt",
+      "bytes": 753,
+      "sha256": "d7312322d8e370292922c7c47738c246775be92e7a476c8c56960c4a04ab9cd4",
+      "cached_text": "baseline_run1_review_cache\\failure.txt"
+    },
+    {
+      "path": "run_status.json",
+      "bytes": 160,
+      "sha256": "c157a1a659d5bbc15850be4cc59a8ab248cb3018c9dce7050483146c0863db03",
+      "cached_text": "baseline_run1_review_cache\\run_status.json"
+    },
+    {
+      "path": "metric_preflight.json",
+      "bytes": 64,
+      "sha256": "d3483cdddbf13d1f763657a5ef60e53e0612026bd9edce2e08d644126d821053",
+      "cached_text": "baseline_run1_review_cache\\metric_preflight.json"
+    },
+    {
+      "path": "cuda_runtime.json",
+      "bytes": 269,
+      "sha256": "d5761ec33f63af7078787f1a9d3d06cd71de8da1d7f1c21c6050c46e5c35c208",
+      "cached_text": "baseline_run1_review_cache\\cuda_runtime.json"
+    },
+    {
+      "path": "source/B32_PROTOCOL.md",
+      "bytes": 5248,
+      "sha256": "325318a54f138a6c6e29a193a4aaeb638539a004d0a748d247ebe0c8233326e5",
+      "cached_text": "baseline_run1_review_cache\\source\\B32_PROTOCOL.md"
+    },
+    {
+      "path": "source/b32_guard.py",
+      "bytes": 1557,
+      "sha256": "06cefb1bcbffd8ffad8f5b04ee4e92d625b478637295c2cce0137fcdde262efa",
+      "cached_text": "baseline_run1_review_cache\\source\\b32_guard.py"
+    },
+    {
+      "path": "source/CSA_SHARED_FULL_XE10_PROTOCOL.md",
+      "bytes": 6013,
+      "sha256": "3b09530054a321f96691adb00cb4cb6340e42ce6eeba52b51268711c5df7ba0a",
+      "cached_text": "baseline_run1_review_cache\\source\\CSA_SHARED_FULL_XE10_PROTOCOL.md"
+    },
+    {
+      "path": "source/semantic_patch_model.py",
+      "bytes": 4227,
+      "sha256": "10a385859ea1389a71f14a7a76e16a6989feb73fd581ca89659eab50ec53a0f3",
+      "cached_text": "baseline_run1_review_cache\\source\\semantic_patch_model.py"
+    },
+    {
+      "path": "source/gradient_agreement.py",
+      "bytes": 1202,
+      "sha256": "dc06ffd922fccd9e14e860d07644dddcf320f7d9ac6410e3166cc4f53200971c",
+      "cached_text": "baseline_run1_review_cache\\source\\gradient_agreement.py"
+    },
+    {
+      "path": "source/csa_full_data.py",
+      "bytes": 1913,
+      "sha256": "f0700d0e1ad91cbe518705ea6a3cb96ca21415de7e5f204096e3d325ada9a081",
+      "cached_text": "baseline_run1_review_cache\\source\\csa_full_data.py"
+    },
+    {
+      "path": "source/real_bank_data.py",
+      "bytes": 4838,
+      "sha256": "2c791f8dd856198ec1954a2edd1f9e46520d422f20eff07220e462fc2c9bd9a0",
+      "cached_text": "baseline_run1_review_cache\\source\\real_bank_data.py"
+    },
+    {
+      "path": "source/test_semantic_data.py",
+      "bytes": 8534,
+      "sha256": "20ee024cc18d4601f20b10ba376b0eaf1d22f2ba0c886f0d1c4de6045ddb5003",
+      "cached_text": "baseline_run1_review_cache\\source\\test_semantic_data.py"
+    },
+    {
+      "path": "source/data.py",
+      "bytes": 4004,
+      "sha256": "5a5bb451dc20184d3ea597d4dc8415a120583571f4e1a4dac75e29a306213a71",
+      "cached_text": "baseline_run1_review_cache\\source\\data.py"
+    },
+    {
+      "path": "source/MATCHED_BASELINE_PROTOCOL.md",
+      "bytes": 4624,
+      "sha256": "d5c4134fcbfb6036975f28ae60158d6ebc6e6b8fbe87f99ba9887c70793bbfb4",
+      "cached_text": "baseline_run1_review_cache\\source\\MATCHED_BASELINE_PROTOCOL.md"
+    },
+    {
+      "path": "source/make_csa_full_notebook.py",
+      "bytes": 8505,
+      "sha256": "3cac3adbf862cbf7191aa36e0c89ae66c7337a4776eff73ce919d46f4455cfcc",
+      "cached_text": "baseline_run1_review_cache\\source\\make_csa_full_notebook.py"
+    },
+    {
+      "path": "source/score_csa_full.py",
+      "bytes": 1765,
+      "sha256": "27ed1e558f8a767ad6b2bb6b708ece0abb7dca2195438a67b45e028169df1666",
+      "cached_text": "baseline_run1_review_cache\\source\\score_csa_full.py"
+    },
+    {
+      "path": "source/test_local_stage.py",
+      "bytes": 5826,
+      "sha256": "58d9b9cab022a1c30069aa1340c99dd0487cab057d720c4c77166d112808a7f3",
+      "cached_text": "baseline_run1_review_cache\\source\\test_local_stage.py"
+    },
+    {
+      "path": "source/full_data.py",
+      "bytes": 11307,
+      "sha256": "893151aa1c355338a37b45e64d55b57635e8d6ce8401e8f7d5a0d7e8e963bbd6",
+      "cached_text": "baseline_run1_review_cache\\source\\full_data.py"
+    },
+    {
+      "path": "source/FULL_PROMPT_FRESH_V175_RESULT.json",
+      "bytes": 11454,
+      "sha256": "452e94530b07b117be6873f004404b558e29e87cb09e97e27a1548d0bfd5f81a",
+      "cached_text": "baseline_run1_review_cache\\source\\FULL_PROMPT_FRESH_V175_RESULT.json"
+    },
+    {
+      "path": "source/FULL_XE10_PROTOCOL.md",
+      "bytes": 3878,
+      "sha256": "a7c482bfe9efe3f23d4ebf235872204b8e0e0e9e69fae71e3a7b04b8980a986f",
+      "cached_text": "baseline_run1_review_cache\\source\\FULL_XE10_PROTOCOL.md"
+    },
+    {
+      "path": "source/bank_layers.py",
+      "bytes": 10541,
+      "sha256": "139edbb1b73caf3dadaf5c960b25542e282f88baf2ce9bdf141de922ceacbc09",
+      "cached_text": "baseline_run1_review_cache\\source\\bank_layers.py"
+    },
+    {
+      "path": "source/visual_only_model.py",
+      "bytes": 4558,
+      "sha256": "1a26ed6b9578b8fc9fda59c3ec897e28a940a5464eb80852cf9b49862372be61",
+      "cached_text": "baseline_run1_review_cache\\source\\visual_only_model.py"
+    },
+    {
+      "path": "source/run_csa_full.py",
+      "bytes": 17569,
+      "sha256": "b1d71b7d7403bbd72364dd918f9fd44ce7f54bd7d8994c356e23f00d8024133c",
+      "cached_text": "baseline_run1_review_cache\\source\\run_csa_full.py"
+    },
+    {
+      "path": "source/LOCAL_STAGE_V3_PROTOCOL.md",
+      "bytes": 1368,
+      "sha256": "83ba0fd376a2f1f6069eca1a082c954e8316b236fa343807f813a40eb0a9487d",
+      "cached_text": "baseline_run1_review_cache\\source\\LOCAL_STAGE_V3_PROTOCOL.md"
+    },
+    {
+      "path": "source/bank_words_corrected.json",
+      "bytes": 378439,
+      "sha256": "cec76a0229f30361235a4b64e9712ac6bb2e79fc62a9241079a7af3fa95d13ac",
+      "cached_text": "baseline_run1_review_cache\\source\\bank_words_corrected.json"
+    },
+    {
+      "path": "source/patch_beam.py",
+      "bytes": 2355,
+      "sha256": "53fcb5b22bb9f05d795fbd4f539cfd4ff0af39c1dea679f7df1a933edf2754be",
+      "cached_text": "baseline_run1_review_cache\\source\\patch_beam.py"
+    },
+    {
+      "path": "source/semantic_training.py",
+      "bytes": 4230,
+      "sha256": "e4ae49125eceb7959ba1cfbea2e516f0ab0eb09674bbd6b7b70bb1c2c35bc383",
+      "cached_text": "baseline_run1_review_cache\\source\\semantic_training.py"
+    },
+    {
+      "path": "source/test_gradient_agreement.py",
+      "bytes": 1512,
+      "sha256": "2b2aa46091a5a752b3eab573f701c0f1e2849349d829e1c4d6a4d99ae73285a6",
+      "cached_text": "baseline_run1_review_cache\\source\\test_gradient_agreement.py"
+    },
+    {
+      "path": "source/csa_sharing_data.py",
+      "bytes": 1754,
+      "sha256": "4d89428b8f833e34522bd51ec25640015edbebae4f0b5b81450058e2ebcb1243",
+      "cached_text": "baseline_run1_review_cache\\source\\csa_sharing_data.py"
+    },
+    {
+      "path": "source/SMOKE_SOURCE.json",
+      "bytes": 21755,
+      "sha256": "6413058df1575ae8266c6f7ec29eea3cb60917147126bc55961de47c949abe49",
+      "cached_text": "baseline_run1_review_cache\\source\\SMOKE_SOURCE.json"
+    },
+    {
+      "path": "source/score_full.py",
+      "bytes": 5040,
+      "sha256": "fed170a6d12d1ab1bb969ae7eac29ee0855059417f6e2e876da193e279ca819a",
+      "cached_text": "baseline_run1_review_cache\\source\\score_full.py"
+    },
+    {
+      "path": "source/memory_fusion.py",
+      "bytes": 1492,
+      "sha256": "a70947e22263ddd27a7896a94cfb35cfff73102370288c53f86529964ea8f087",
+      "cached_text": "baseline_run1_review_cache\\source\\memory_fusion.py"
+    },
+    {
+      "path": "source/patch_model.py",
+      "bytes": 2689,
+      "sha256": "996a5a80299053eb0f4b9e864326cf3bb8c20a3b6f2d093a43c87b76e77a370a",
+      "cached_text": "baseline_run1_review_cache\\source\\patch_model.py"
+    },
+    {
+      "path": "source/run_full.py",
+      "bytes": 16303,
+      "sha256": "b8a75ee08c60fd9a8196f1c5eed406efe2efc109ae0af51353f9c6906a64144f",
+      "cached_text": "baseline_run1_review_cache\\source\\run_full.py"
+    },
+    {
+      "path": "source/SAVE_BANK_V130_PACKAGE.json",
+      "bytes": 739,
+      "sha256": "826ba36628d6587860e2d548e950ea953bd4bbb8c0a8dc64393089dbc1e058e1",
+      "cached_text": "baseline_run1_review_cache\\source\\SAVE_BANK_V130_PACKAGE.json"
+    },
+    {
+      "path": "source/b32_data.py",
+      "bytes": 10135,
+      "sha256": "7eb58fd7fd2f722b3deb1c1d1c8ab877fc2a5ff17fe00f4265773fff209a181b",
+      "cached_text": "baseline_run1_review_cache\\source\\b32_data.py"
+    },
+    {
+      "path": "source/saved_quality_data.py",
+      "bytes": 2986,
+      "sha256": "f8a092506e3adf96292203190ea2f83de397d3028a3ddc6293d58fd360199a1e",
+      "cached_text": "baseline_run1_review_cache\\source\\saved_quality_data.py"
+    },
+    {
+      "path": "source/local_stage.py",
+      "bytes": 5658,
+      "sha256": "c80115a77b96c807110566fea36a7825bff7a291e4858b0de2488ca12918326c",
+      "cached_text": "baseline_run1_review_cache\\source\\local_stage.py"
+    },
+    {
+      "path": "source/semantic_data.py",
+      "bytes": 9221,
+      "sha256": "d8ccf6012721beb094bd6ad2df8c2802d4539cedc01f236bb71626ccda96f155",
+      "cached_text": "baseline_run1_review_cache\\source\\semantic_data.py"
+    },
+    {
+      "path": "source/csa_full_runtime.py",
+      "bytes": 7799,
+      "sha256": "a055198354b604fa10fb1125a055f4c6ece3c211ab6e2f87df733768736d3bf3",
+      "cached_text": "baseline_run1_review_cache\\source\\csa_full_runtime.py"
+    },
+    {
+      "path": "source/test_full_data.py",
+      "bytes": 6630,
+      "sha256": "377682afdde96cf6ee948f83c88ce2569460f3a3e8e4f0dbf8fd08d7581fff4c",
+      "cached_text": "baseline_run1_review_cache\\source\\test_full_data.py"
+    },
+    {
+      "path": "source/csa_patch_model.py",
+      "bytes": 1995,
+      "sha256": "ec72e4c93f201f09f97ffd2a3d816f5ebc75af39135ed97d861ab7653a220576",
+      "cached_text": "baseline_run1_review_cache\\source\\csa_patch_model.py"
+    },
+    {
+      "path": "source/cuda_runtime_guard.py",
+      "bytes": 1736,
+      "sha256": "640b5debc81607e3504930e4042571636cc3fbd525a6d0e5eb45abdd141fb773",
+      "cached_text": "baseline_run1_review_cache\\source\\cuda_runtime_guard.py"
+    },
+    {
+      "path": "source/CACHE_SOURCE_PROVENANCE.json",
+      "bytes": 1275,
+      "sha256": "7d4eab17eba8d32f2f8968783eb4b08139096b50a15dfcfbc7533b8f21181af1",
+      "cached_text": "baseline_run1_review_cache\\source\\CACHE_SOURCE_PROVENANCE.json"
+    },
+    {
+      "path": "source/test_b32_data.py",
+      "bytes": 6868,
+      "sha256": "2de31322f6ccc7d181685024984db3a2f964147c42055cd6e86349b5d98bc521",
+      "cached_text": "baseline_run1_review_cache\\source\\test_b32_data.py"
+    },
+    {
+      "path": "source/BANK_PROMPT_SCRATCH_PROTOCOL.md",
+      "bytes": 3885,
+      "sha256": "93d1ebef1d359d393323951a152f50d16559c0fd235dac27eda4940653399a0c",
+      "cached_text": "baseline_run1_review_cache\\source\\BANK_PROMPT_SCRATCH_PROTOCOL.md"
+    },
+    {
+      "path": "source/full_runtime.py",
+      "bytes": 5527,
+      "sha256": "230f7e10d96005fbffc33fb151a7a1d7c7245326e73826134a400772dadd04bb",
+      "cached_text": "baseline_run1_review_cache\\source\\full_runtime.py"
+    },
+    {
+      "path": "source/test_csa_full_data.py",
+      "bytes": 4205,
+      "sha256": "107a120ac2580ff6ff352db5ec9092dac9b57966d6d59d6c8cb52790b951e794",
+      "cached_text": "baseline_run1_review_cache\\source\\test_csa_full_data.py"
+    },
+    {
+      "path": "source/patch_data.py",
+      "bytes": 6510,
+      "sha256": "eef362ada6a749292e0d250da4a0e99b1281614d2e049be6c7764724265de20e",
+      "cached_text": "baseline_run1_review_cache\\source\\patch_data.py"
+    },
+    {
+      "path": "source/make_full_notebook.py",
+      "bytes": 18455,
+      "sha256": "2417f0c691e291808b9f3b44f8bdb60090fcaf8bb487d71948538a7d61d5679d",
+      "cached_text": "baseline_run1_review_cache\\source\\make_full_notebook.py"
+    }
+  ],
+  "model_or_checkpoint_loaded": false
+}
