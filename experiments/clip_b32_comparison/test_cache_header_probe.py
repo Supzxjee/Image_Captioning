@@ -28,13 +28,21 @@ class Checks(unittest.TestCase):
             self.assertEqual(r['root_model_id_actual'],model)
     def test_bounded_samples_exact_ids_and_no_model_execution(self):
         f=File(MODEL.encode())
-        r=inspect(f, {'imgid':{10,20,30,40,50},'cocoid':{1,2,3,4,5}})
+        phases=[]
+        def progress(message):
+            if message.startswith('Reading imgids'):
+                self.assertEqual(f['imgids'].reads,0)
+            if message.startswith('Reading feature sample'):
+                self.assertEqual(f['features'].reads,sum(p.startswith('Reading feature sample') for p in phases))
+            phases.append(message)
+        r=inspect(f, {'imgid':{10,20,30,40,50},'cocoid':{1,2,3,4,5}},progress=progress)
         self.assertTrue(r['root_model_id_matches_required'])
         self.assertFalse(r['encoder_identity_verified'])
         self.assertTrue(r['id_namespace_checks']['imgid']['exact_match'])
         self.assertFalse(r['id_namespace_checks']['cocoid']['exact_match'])
         self.assertEqual(f['features'].reads,3)
         self.assertEqual(f['imgids'].reads,1)
+        self.assertEqual(len(phases),5)
     def test_wrong_shape_nonfinite_and_zero_are_visible(self):
         f=File(MODEL,width=512)
         f['features'].values[0]=0

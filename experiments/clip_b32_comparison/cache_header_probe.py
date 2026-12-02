@@ -32,7 +32,9 @@ def attributes(obj):
     return {'values': {k: plain(obj.attrs[k]) for k in keys[:64]},
             'total': len(keys), 'truncated': len(keys) > 64}
 
-def inspect(f, expected=None):
+def inspect(f, expected=None, progress=None):
+    emit = progress or (lambda message: None)
+    emit('Reading H5 attributes and dataset metadata')
     result = {'root_attributes': attributes(f), 'datasets': {},
               'feature_rows_read': 0, 'encoder_identity_verified': False}
     def visit(name, obj):
@@ -48,6 +50,7 @@ def inspect(f, expected=None):
     if 'imgids' in f:
         ids = f['imgids']
         if len(ids.shape) == 1 and ids.dtype.kind in 'iu' and ids.shape[0] <= 200000:
+            emit('Reading imgids array; not reading full features')
             values = np.asarray(ids[:], dtype=np.int64)
             stored = set(map(int, values))
             result['ids'] = dict(count=len(values), unique=len(stored),
@@ -67,6 +70,7 @@ def inspect(f, expected=None):
         if len(x.shape) == 3 and 0 < x.shape[0] <= 200000 and np.prod(x.shape[1:]) <= 2000000 and x.dtype.kind == 'f':
             result['feature_samples'] = []
             for row in sorted({0, int(x.shape[0]//2), int(x.shape[0]-1)}):
+                emit('Reading feature sample row '+str(row))
                 raw = np.asarray(x[row])
                 finite = bool(np.isfinite(raw).all())
                 stats = raw.astype(np.float64) if finite else None
@@ -82,6 +86,7 @@ def inspect(f, expected=None):
     return result
 
 def main():
+    print('PROBE PROCESS START: importing h5py; CPU only', flush=True)
     import h5py
     OUTPUT.mkdir(parents=True, exist_ok=False)
     report = dict(purpose='CPU cache identity/layout diagnostic', files=[],
@@ -89,7 +94,9 @@ def main():
                   full_features_copied=False, complete=False)
     try:
         expected = [None, None]
+        print('Checking COCO JSON path', flush=True)
         if COCO.is_file():
+            print('Reading COCO JSON for ID mapping', flush=True)
             data = COCO.read_bytes()
             images = json.loads(data)['images']
             groups = [[r for r in images if r['split'] in ('train','restval')],
@@ -100,9 +107,10 @@ def main():
             item = dict(path=str(path))
             report['files'].append(item)
             try:
+                print('Opening H5 read-only:',path,flush=True)
                 item['bytes'] = path.stat().st_size
                 with h5py.File(path,'r') as f:
-                    item.update(inspect(f, wanted))
+                    item.update(inspect(f, wanted, progress=lambda message: print(message,flush=True)))
                 print(json.dumps(item, ensure_ascii=False, indent=2), flush=True)
             except Exception:
                 item['error'] = traceback.format_exc()
