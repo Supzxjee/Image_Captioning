@@ -1,0 +1,9 @@
+{
+  "date": "2026-12-02",
+  "file": "C:\\Users\\leduc\\Downloads\\B32_BASELINE_V261_TEST5000_API_2GPU.ipynb",
+  "bytes": 325800,
+  "sha256": "f73a2b7edebdb8221944207db52f752976a76952c56bbf18b96fd778ed8c7bc1",
+  "static_checks": 29,
+  "NumPy_mock_tests": 13,
+  "models_API_GPU_scorers_run": false
+}

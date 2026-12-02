@@ -1,0 +1,129 @@
+{
+  "status": "PASS",
+  "checks": [
+    {
+      "check": "cell1 clean",
+      "passed": true
+    },
+    {
+      "check": "cell2 clean",
+      "passed": true
+    },
+    {
+      "check": "cell3 clean",
+      "passed": true
+    },
+    {
+      "check": "all source SHA",
+      "passed": true
+    },
+    {
+      "check": "embedded Python parse",
+      "passed": true
+    },
+    {
+      "check": "exact API source configured",
+      "passed": true
+    },
+    {
+      "check": "TEST-only input",
+      "passed": true
+    },
+    {
+      "check": "two GPUs no retries",
+      "passed": true
+    },
+    {
+      "check": "only best.bin API download",
+      "passed": true
+    },
+    {
+      "check": "separate CPU phases",
+      "passed": true
+    },
+    {
+      "check": "no language-model token accepted",
+      "passed": true
+    },
+    {
+      "check": "no train/tuning entry",
+      "passed": true
+    },
+    {
+      "check": "worker only status changed",
+      "passed": true
+    },
+    {
+      "check": "unchanged scorer/shared helper score_prompt_test_extra.py",
+      "passed": true
+    },
+    {
+      "check": "unchanged scorer/shared helper test199_data.py",
+      "passed": true
+    },
+    {
+      "check": "unchanged scorer/shared helper run_test199.py",
+      "passed": true
+    },
+    {
+      "check": "unchanged scorer/shared helper saved_quality_data.py",
+      "passed": true
+    },
+    {
+      "check": "exact trained model visual_only_model.py",
+      "passed": true
+    },
+    {
+      "check": "exact trained model csa_patch_model.py",
+      "passed": true
+    },
+    {
+      "check": "exact trained model bank_layers.py",
+      "passed": true
+    },
+    {
+      "check": "exact trained model semantic_patch_model.py",
+      "passed": true
+    },
+    {
+      "check": "exact trained model memory_fusion.py",
+      "passed": true
+    },
+    {
+      "check": "exact trained model patch_model.py",
+      "passed": true
+    },
+    {
+      "check": "exact trained model patch_beam.py",
+      "passed": true
+    },
+    {
+      "check": "one effective routing definition",
+      "passed": true
+    },
+    {
+      "check": "effective API routing mock PASS",
+      "passed": true
+    },
+    {
+      "check": "local import closure",
+      "passed": true
+    },
+    {
+      "check": "CPU NumPy/mock suites",
+      "passed": true
+    },
+    {
+      "check": "no Torch/scorer imported locally",
+      "passed": true
+    }
+  ],
+  "static_checks": 29,
+  "neural_API_or_scorer_executed": false,
+  "author_test_log": "AUTHOR_TEST_LOG.txt",
+  "source_version": "ducanh2403/2-vi-cai-kia-qua-nhieu/261",
+  "checkpoint_SHA": "18822f358b54b7807416edc245d9f4fffbcdfb47696bc3da4d7493662d1554be",
+  "actual_TEST_H5_read": false,
+  "CUDA_DDP_strictweights_Java_API": "not run; user-run Kaggle checks required",
+  "NumPy_mock_tests": 13
+}

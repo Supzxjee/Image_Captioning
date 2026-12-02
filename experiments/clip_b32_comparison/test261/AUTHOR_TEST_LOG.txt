@@ -1,0 +1,31 @@
+TEST patches staged 2 / 2 0 s
+B32 TEST header: {'path': 'C:\\Users\\leduc\\AppData\\Local\\Temp\\tmp0xllzaxs\\test_visual_features.h5', 'bytes': 4, 'attrs': {'feature_layout': 'features[i] belongs to imgids[i]'}, 'features_shape': [2, 50, 768], 'features_dtype': 'float16', 'identity_basis': 'User-declared B32 TEST dataset; not independently verified'}
+B32 TEST staged 2 / 2
+B32 TEST header: {'path': 'C:\\Users\\leduc\\AppData\\Local\\Temp\\tmpgk5x0g10\\test_visual_features.h5', 'bytes': 4, 'attrs': {'feature_layout': 'features[i] belongs to imgids[i]'}, 'features_shape': [2, 50, 768], 'features_dtype': 'float16', 'identity_basis': 'User-declared B32 TEST dataset; not independently verified'}
+B32 TEST staged 2 / 2
+B32 TEST header: {'path': 'C:\\Users\\leduc\\AppData\\Local\\Temp\\tmps58qg9wq\\test_visual_features.h5', 'bytes': 4, 'attrs': {'feature_layout': 'features[i] belongs to imgids[i]'}, 'features_shape': [2, 50, 768], 'features_dtype': 'float16', 'identity_basis': 'User-declared B32 TEST dataset; not independently verified'}
+B32 TEST header: {'path': 'C:\\Users\\leduc\\AppData\\Local\\Temp\\tmps58qg9wq\\test_visual_features.h5', 'bytes': 4, 'attrs': {'feature_layout': 'features[i] belongs to imgids[i]'}, 'features_shape': [2, 50, 768], 'features_dtype': 'float16', 'identity_basis': 'User-declared B32 TEST dataset; not independently verified'}
+B32 TEST header: {'path': 'C:\\Users\\leduc\\AppData\\Local\\Temp\\tmps58qg9wq\\test_visual_features.h5', 'bytes': 4, 'attrs': {'model_id': 'openai/clip-vit-base-patch16', 'feature_layout': 'features[i] belongs to imgids[i]'}, 'features_shape': [2, 50, 768], 'features_dtype': 'float16', 'identity_basis': 'H5 model_id'}
+B32 TEST header: {'path': 'C:\\Users\\leduc\\AppData\\Local\\Temp\\tmps58qg9wq\\test_visual_features.h5', 'bytes': 4, 'attrs': {'complete': 'False', 'feature_layout': 'features[i] belongs to imgids[i]'}, 'features_shape': [2, 50, 768], 'features_dtype': 'float16', 'identity_basis': 'User-declared B32 TEST dataset; not independently verified'}
+B32 TEST header: {'path': 'C:\\Users\\leduc\\AppData\\Local\\Temp\\tmps58qg9wq\\test_visual_features.h5', 'bytes': 4, 'attrs': {'feature_layout': 'features[i] belongs to imgids[i]'}, 'features_shape': [2, 197, 768], 'features_dtype': 'float16', 'identity_basis': 'User-declared B32 TEST dataset; not independently verified'}
+B32 TEST header: {'path': 'C:\\Users\\leduc\\AppData\\Local\\Temp\\tmps58qg9wq\\test_visual_features.h5', 'bytes': 4, 'attrs': {'feature_layout': 'features[i] belongs to imgids[i]'}, 'features_shape': [2, 50, 768], 'features_dtype': 'float32', 'identity_basis': 'User-declared B32 TEST dataset; not independently verified'}
+B32 TEST header: {'path': 'C:\\Users\\leduc\\AppData\\Local\\Temp\\tmps58qg9wq\\test_visual_features.h5', 'bytes': 4, 'attrs': {'feature_layout': 'features[i] belongs to imgids[i]'}, 'features_shape': [2, 50, 768], 'features_dtype': 'float16', 'identity_basis': 'User-declared B32 TEST dataset; not independently verified'}
+B32 TEST header: {'path': 'C:\\Users\\leduc\\AppData\\Local\\Temp\\tmps58qg9wq\\test_visual_features.h5', 'bytes': 4, 'attrs': {'feature_layout': 'features[i] belongs to imgids[i]'}, 'features_shape': [2, 50, 768], 'features_dtype': 'float16', 'identity_basis': 'User-declared B32 TEST dataset; not independently verified'}
+test_all_eight_metrics_required_before_complete (test_test199.Checks.test_all_eight_metrics_required_before_complete) ... ok
+test_checkpoint_accepts_exact_file_or_both_names_and_rejects_other (test_test199.Checks.test_checkpoint_accepts_exact_file_or_both_names_and_rejects_other) ... ok
+test_frozen_checkpoint_and_decoding_rule (test_test199.Checks.test_frozen_checkpoint_and_decoding_rule) ... ok
+test_observed_cuda_build_change_requires_same_framework_release (test_test199.Checks.test_observed_cuda_build_change_requires_same_framework_release) ... ok
+test_only_TEST_features_exact_bytes_vocab_and_seal (test_test199.Checks.test_only_TEST_features_exact_bytes_vocab_and_seal) ... ok
+test_source_parse_no_training_no_neural_import_during_audit (test_test199.Checks.test_source_parse_no_training_no_neural_import_during_audit) ... ok
+test_TEST_only_mapping_CLS_bytes_and_missing_model_provenance (test_b32_baseline_test.Checks.test_TEST_only_mapping_CLS_bytes_and_missing_model_provenance) ... ok
+test_checkpoint_state_acceptance_and_rejections (test_b32_baseline_test.Checks.test_checkpoint_state_acceptance_and_rejections) ... ok
+test_exact_file_selection_no_latest (test_b32_baseline_test.Checks.test_exact_file_selection_no_latest) ... ok
+test_frozen_v261_checkpoint_cohort_and_decode (test_b32_baseline_test.Checks.test_frozen_v261_checkpoint_cohort_and_decode) ... ok
+test_full_prepare_and_load_receipts_without_TRAIN_VALID_features (test_b32_baseline_test.Checks.test_full_prepare_and_load_receipts_without_TRAIN_VALID_features) ... ok
+test_runtime_and_source_scope (test_b32_baseline_test.Checks.test_runtime_and_source_scope) ... ok
+test_wrong_H5_namespace_shape_model_and_nonfinite_rejected (test_b32_baseline_test.Checks.test_wrong_H5_namespace_shape_model_and_nonfinite_rejected) ... ok
+
+----------------------------------------------------------------------
+Ran 13 tests in 0.691s
+
+OK
