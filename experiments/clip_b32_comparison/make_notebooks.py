@@ -50,7 +50,7 @@ def parent_sources(arm):
     return baseline,setup,payload,origins
 
 
-def build(arm):
+def build(arm, version=''):
     nb,setup,payload,origins=parent_sources(arm)
     method=f'visual_b32_text_b16_{arm}_xe10_v1'
     status=f'B32_{arm.upper()}_XE10_COMPLETE'
@@ -99,8 +99,8 @@ def build(arm):
     for name,code in payload.items():
         if name.endswith('.py'):compile(code,name,'exec')
     setup=setup[:setup.index('SOURCE_PAYLOADS =')]
-    setup=once(setup,"VISUAL_CACHE=Path('/kaggle/input/datasets/ducanh2403/visual-cache')",'''TRAIN_VISUAL_H5=Path('/kaggle/input/datasets/vuthetam/clip-trainval-features-mscoco-2014/train_visual_features.h5')
-VALID_VISUAL_H5=Path('/kaggle/input/datasets/vuthetam/clip-trainval-features-mscoco-2014/val_visual_features.h5')
+    setup=once(setup,"VISUAL_CACHE=Path('/kaggle/input/datasets/ducanh2403/visual-cache')",'''TRAIN_VISUAL_H5=Path('/kaggle/input/datasets/vuthetam/clip-vit-b32-trainval-v-features-mscoco-14/train_visual_features.h5')
+VALID_VISUAL_H5=Path('/kaggle/input/datasets/vuthetam/clip-vit-b32-trainval-v-features-mscoco-14/val_visual_features.h5')
 VISUAL_CACHE=TRAIN_VISUAL_H5.parent''')
     if arm=='full':
         setup=once(setup,'SEED=42',"BANK_ROOT=Path('/kaggle/input/datasets/ducanh2403/csa-semantic-banks-v130')\nPROMPT_ROOT=Path('/kaggle/input/datasets/ducanh2403/csa-prompt-full-karpathy-v175')\nSEED=42")
@@ -124,7 +124,7 @@ VISUAL_CACHE=TRAIN_VISUAL_H5.parent''')
 
 Seed42 fresh,10epochCE,parallel decoder3/dropout.2/d512/h8/FFN2048,global32,FP32,Accelerate1.15.0/DDP,khôngsharing/AMP/compile. Cùng113287TRAIN/566747caption events mỗi epoch,177110updates; sampler42+epoch,Adam(.9,.99)/eps1e-8/clip1/warmup1epoch8e-6→1e-4 rồi cosine→1e-5. Best=maxVALIDCIDEr,earlier tie,beam5/max20. Đọc H5 trực tiếp, khôngcopyfullcache. Preflight64updates bỏ đi; mainworker khởi tạo mới.
 
-Inputs đã điền: clip-trainval-features-mscoco-2014 (train_visual_features.h5,val_visual_features.h5) và mscoco-2014/dataset_coco.json.
+Inputs đã điền theo user sửa Dataset: clip-vit-b32-trainval-v-features-mscoco-14 (train_visual_features.h5,val_visual_features.h5) và mscoco-2014/dataset_coco.json. Dataset cũ user xác nhận là B16 gắn nhầm; chưa kiểm header thật của Dataset mới. Chạy CPU probeV3 trước GPU. Giữ guard, không tự coi tên Dataset là bằng chứng encoder độc lập.
 '''+('Full còn cần csa-semantic-banks-v130 và csa-prompt-full-karpathy-v175. Giữ nguyên bank/promptB16,ROI/geometry; tính lại weights7×7.\n' if arm=='full' else 'Baseline không dùng bank/prompt. Hai nhánh decoder đều đọc cùng visual đãproject.\n')+'''
 Kiểm actualheaders/model_id/IDsplit/49or50tokens trướctrain. CacheTâm lưu Karpathyimgid: ánh xạ qua dataset_coco.json sangCOCOid; không dùng nhầmhai namespace. Nếu50tokens thì bỏCLS,49thì giữ nguyên. Không mở test_visual_features.h5 hoặc chấmTEST trong notebookCE này.
 
@@ -137,13 +137,14 @@ Gửi reviewZIP khi chạy xong; giữ toàn bộ Output chứa best.bin/checkpo
     for i,code in [(0,markdown),(1,setup),(3,run)]:nb['cells'][i]['source']=code.splitlines(keepends=True)
     for i,c in enumerate(nb['cells']):
         if c['cell_type']=='code':compile(''.join(c['source']),f'{arm}_cell{i}','exec');c['outputs']=[];c['execution_count']=None
-    name=f'B32_{arm.upper()}_MATCHED_XE10_2GPU.ipynb';target=HERE/name
+    suffix='_'+version if version else ''
+    name=f'B32_{arm.upper()}_MATCHED_XE10_2GPU{suffix}.ipynb';target=HERE/name
     target.write_text(json.dumps(nb,ensure_ascii=False,indent=1)+'\n',encoding='utf-8')
     manifest=dict(arm=arm,method=method,revision=REVISION,parent_baseline_sha256=hashlib.sha256(BASE.read_bytes()).hexdigest(),parent_full_sha256=hashlib.sha256(FULL.read_bytes()).hexdigest(),source_sha256=hashes,origins=origins,notebook_sha256=hashlib.sha256(target.read_bytes()).hexdigest(),models_executed=False)
-    (HERE/f'{arm.upper()}_SOURCE_MANIFEST.json').write_text(json.dumps(manifest,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
+    (HERE/f'{arm.upper()}{suffix}_SOURCE_MANIFEST.json').write_text(json.dumps(manifest,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
     print(name,len(payload),'embedded source files')
     return nb,payload,before
 
 
 if __name__=='__main__':
-    for arm in ('baseline','full'):build(arm)
+    for arm in ('baseline','full'):build(arm,version='V2')

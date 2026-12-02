@@ -1,0 +1,240 @@
+{
+  "date": "2026-12-02",
+  "status": "PASS",
+  "checks_count": 50,
+  "checks": [
+    {
+      "check": "baseline source/cells compile",
+      "passed": true
+    },
+    {
+      "check": "baseline entire main CE/VALID loop unchanged",
+      "passed": true
+    },
+    {
+      "check": "baseline unchanged bank_layers.py",
+      "passed": true
+    },
+    {
+      "check": "baseline unchanged semantic_patch_model.py",
+      "passed": true
+    },
+    {
+      "check": "baseline unchanged patch_beam.py",
+      "passed": true
+    },
+    {
+      "check": "baseline unchanged score_full.py",
+      "passed": true
+    },
+    {
+      "check": "baseline unchanged csa_full_data.py",
+      "passed": true
+    },
+    {
+      "check": "baseline original LR/encoding/cursor/stage-validation unchanged",
+      "passed": true
+    },
+    {
+      "check": "baseline exact B16 text/cache checks unchanged",
+      "passed": true
+    },
+    {
+      "check": "baseline original Adam and DDP precision",
+      "passed": true
+    },
+    {
+      "check": "baseline original sampler/dropout RNG",
+      "passed": true
+    },
+    {
+      "check": "baseline periodic checkpoint and strict resume",
+      "passed": true
+    },
+    {
+      "check": "baseline model49/pack98",
+      "passed": true
+    },
+    {
+      "check": "baseline exact corrected Train/VALID paths prefilled",
+      "passed": true
+    },
+    {
+      "check": "baseline TEST file not configured",
+      "passed": true
+    },
+    {
+      "check": "baseline no visual copy or new backend",
+      "passed": true
+    },
+    {
+      "check": "baseline protocol separates CE-only scope",
+      "passed": true
+    },
+    {
+      "check": "baseline pretrained checkpoints not downloaded",
+      "passed": true
+    },
+    {
+      "check": "baseline NumPy/mock test suite",
+      "passed": true
+    },
+    {
+      "check": "baseline all embedded SHA256 match",
+      "passed": true
+    },
+    {
+      "check": "full source/cells compile",
+      "passed": true
+    },
+    {
+      "check": "full entire main CE/VALID loop unchanged",
+      "passed": true
+    },
+    {
+      "check": "full unchanged bank_layers.py",
+      "passed": true
+    },
+    {
+      "check": "full unchanged semantic_patch_model.py",
+      "passed": true
+    },
+    {
+      "check": "full unchanged patch_beam.py",
+      "passed": true
+    },
+    {
+      "check": "full unchanged score_full.py",
+      "passed": true
+    },
+    {
+      "check": "full unchanged csa_full_data.py",
+      "passed": true
+    },
+    {
+      "check": "full original LR/encoding/cursor/stage-validation unchanged",
+      "passed": true
+    },
+    {
+      "check": "full exact B16 text/cache checks unchanged",
+      "passed": true
+    },
+    {
+      "check": "full original Adam and DDP precision",
+      "passed": true
+    },
+    {
+      "check": "full original sampler/dropout RNG",
+      "passed": true
+    },
+    {
+      "check": "full periodic checkpoint and strict resume",
+      "passed": true
+    },
+    {
+      "check": "full model49/pack98",
+      "passed": true
+    },
+    {
+      "check": "full exact corrected Train/VALID paths prefilled",
+      "passed": true
+    },
+    {
+      "check": "full TEST file not configured",
+      "passed": true
+    },
+    {
+      "check": "full no visual copy or new backend",
+      "passed": true
+    },
+    {
+      "check": "full protocol separates CE-only scope",
+      "passed": true
+    },
+    {
+      "check": "full pretrained checkpoints not downloaded",
+      "passed": true
+    },
+    {
+      "check": "full NumPy/mock test suite",
+      "passed": true
+    },
+    {
+      "check": "full all embedded SHA256 match",
+      "passed": true
+    },
+    {
+      "check": "Same shared source across arms b32_data.py",
+      "passed": true
+    },
+    {
+      "check": "Same shared source across arms full_data.py",
+      "passed": true
+    },
+    {
+      "check": "Same shared source across arms csa_patch_model.py",
+      "passed": true
+    },
+    {
+      "check": "Same shared source across arms visual_only_model.py",
+      "passed": true
+    },
+    {
+      "check": "Same shared source across arms semantic_data.py",
+      "passed": true
+    },
+    {
+      "check": "Same shared source across arms bank_layers.py",
+      "passed": true
+    },
+    {
+      "check": "Same shared source across arms patch_beam.py",
+      "passed": true
+    },
+    {
+      "check": "Baseline semantic disabled",
+      "passed": true
+    },
+    {
+      "check": "Full semantic enabled",
+      "passed": true
+    },
+    {
+      "check": "No local neural library imported",
+      "passed": true
+    }
+  ],
+  "test_suites": {
+    "baseline": {
+      "tests": 20,
+      "status": "PASS",
+      "model_executed": false,
+      "log": "BASELINE_V2_AUTHOR_CHECK_LOG.txt"
+    },
+    "full": {
+      "tests": 20,
+      "status": "PASS",
+      "model_executed": false,
+      "log": "FULL_V2_AUTHOR_CHECK_LOG.txt"
+    }
+  },
+  "actual_H5_headers_verified": false,
+  "CUDA_model_DDP_executed": false,
+  "local_checks_only": "AST/source equality/NumPy/mock H5; user-run actual cache and GPU preflight remain required",
+  "baseline_trainable_parameters_expected": 29553424,
+  "full_trainable_parameters_expected": 53183736,
+  "recipe": {
+    "epochs": 10,
+    "seed": 42,
+    "batch": 32,
+    "updates": 177110,
+    "precision": "FP32",
+    "decoder_layers": 3,
+    "dropout": 0.2,
+    "feature_sharing": false
+  },
+  "parent_notebooks": {
+    "experiments\\matched_visual_baseline\\BASELINE_MATCHED_PARALLEL3_XE10_2GPU.ipynb": "89fe5e5db58437cf29b878b072df2dc811df8871382b766045278e0ec5910841",
+    "experiments\\clip_patch_baseline\\CSA_PER_CAPTION_H5_SEED43_XE10_2GPU.ipynb": "ec38c26a6224d77633e304f3a889cf1a3c06695d770df2ab38421a6091979d7a"
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "date": "2026-12-02",
+  "spreadsheet_id": "1XZ5iuyCs5JP8VE6dT7AYdVTiY1_nK4C_QdXs5ppw6FA",
+  "range": "'Experiment Registry'!I277:N278",
+  "changed_cells": 6,
+  "exact_readback": true,
+  "wrap_format_preserved": true,
+  "recorded": "Run1 wrong B16 attachment confirmed by user; corrected B32 trainV2/probeV3 prepared; not trained or new B32 headers verified",
+  "visual_check": "Native range opened; screenshot failed. Final text fit not independently verified."
+}

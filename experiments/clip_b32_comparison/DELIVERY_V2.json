@@ -1,0 +1,26 @@
+{
+  "date": "2026-12-02",
+  "files": [
+    {
+      "path": "C:\\Users\\leduc\\Downloads\\B32_BASELINE_MATCHED_XE10_2GPU_V2.ipynb",
+      "sha256": "20fdea45ffae676190e75c949533a8f056104a3e1cef3fe6f89ba15ec1bf5335",
+      "bytes": 796757
+    },
+    {
+      "path": "C:\\Users\\leduc\\Downloads\\B32_FULL_MATCHED_XE10_2GPU_V2.ipynb",
+      "sha256": "4b9ebba33ba58a80741bd390062db2fe1cbaa1369a1f96bcc0a904dc0d92d1ad",
+      "bytes": 796557
+    },
+    {
+      "path": "C:\\Users\\leduc\\Downloads\\B32_CACHE_HEADER_CPU_PROBE_V3.ipynb",
+      "sha256": "8c45cc53f75084b2c478a391be2e48206a69a5dac0dc086d1701ad73f0b0cf82",
+      "bytes": 14036
+    }
+  ],
+  "static_checks": 50,
+  "NumPy_mock_tests": 40,
+  "probe_mock_tests": 4,
+  "actual_corrected_B32_H5_inspected": false,
+  "models_executed": false,
+  "test_features_used": false
+}

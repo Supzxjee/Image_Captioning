@@ -1,0 +1,28 @@
+B32 H5 metadata: 1 mapped 3 / 4
+B32 H5 metadata: 2 mapped 4 / 4
+Semantic stage COMPLETE; no CLIP/UPT/model execution.
+test_cls_removed_once_and_49th_patch_preserved (test_b32_data.Checks.test_cls_removed_once_and_49th_patch_preserved) ... ok
+test_fractional_seven_grid_and_shared_boundary (test_b32_data.Checks.test_fractional_seven_grid_and_shared_boundary) ... ok
+test_headers_reject_model_layout_dtype_and_crop (test_b32_data.Checks.test_headers_reject_model_layout_dtype_and_crop) ... ok
+test_imgid_mapping_lazy_read_hash_guard_and_no_TEST (test_b32_data.Checks.test_imgid_mapping_lazy_read_hash_guard_and_no_TEST) ... ok
+test_original_schedule_and_tail_unchanged (test_b32_data.Checks.test_original_schedule_and_tail_unchanged) ... ok
+test_area_pool_equivalence_and_edges (test_semantic_data.Checks.test_area_pool_equivalence_and_edges) ... ok
+test_bank_word_order_and_frozen_vectors (test_semantic_data.Checks.test_bank_word_order_and_frozen_vectors) ... ok
+test_exact_root_seal_nested_and_tampering (test_semantic_data.Checks.test_exact_root_seal_nested_and_tampering) ... ok
+test_frozen_metadata_and_neural_source_contracts (test_semantic_data.Checks.test_frozen_metadata_and_neural_source_contracts) ... ok
+test_instance_link_not_roi_number_and_empty (test_semantic_data.Checks.test_instance_link_not_roi_number_and_empty) ... ok
+test_reject_broken_links_geometry_and_reference_fields (test_semantic_data.Checks.test_reject_broken_links_geometry_and_reference_fields) ... ok
+test_small_stage_full_coverage_and_context_memmaps (test_semantic_data.Checks.test_small_stage_full_coverage_and_context_memmaps) ... ok
+test_all_full_events_once_deterministic_and_tail (test_csa_full_data.Checks.test_all_full_events_once_deterministic_and_tail) ... ok
+test_horizon_and_progressive_epoch_budget (test_csa_full_data.Checks.test_horizon_and_progressive_epoch_budget) ... ok
+test_runner_static_accelerate_per_caption_resume (test_csa_full_data.Checks.test_runner_static_accelerate_per_caption_resume) ... ok
+test_unique_collation_caption_order_tail_and_cursor (test_csa_full_data.Checks.test_unique_collation_caption_order_tail_and_cursor) ... ok
+test_invalid_shape_and_nonfinite_rejected (test_gradient_agreement.Checks.test_invalid_shape_and_nonfinite_rejected) ... ok
+test_near_zero_absolute_guard (test_gradient_agreement.Checks.test_near_zero_absolute_guard) ... ok
+test_reject_wrong_normalization_and_localized_missing_gradient (test_gradient_agreement.Checks.test_reject_wrong_normalization_and_localized_missing_gradient) ... ok
+test_scaled_small_relative_error_and_report (test_gradient_agreement.Checks.test_scaled_small_relative_error_and_report) ... ok
+
+----------------------------------------------------------------------
+Ran 20 tests in 2.403s
+
+OK

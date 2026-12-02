@@ -23,7 +23,8 @@ def check_header(f, expected_rows):
     if 'complete' in f.attrs and not bool(f.attrs['complete']):
         raise ValueError('B32 cache is explicitly incomplete')
     if text(f.attrs.get('model_id', '')) != MODEL:
-        raise ValueError('B32 H5 model_id must be '+MODEL+'; do not infer model from shape')
+        raise ValueError('B32 H5 model_id must be '+MODEL+'; actual='+repr(f.attrs.get('model_id'))+
+                         '; features_shape='+str(f['features'].shape)+'; do not infer model from shape')
     if text(f.attrs.get('feature_layout', '')) != 'features[i] belongs to imgids[i]':
         raise ValueError('Unknown B32 H5 row/ID layout')
     x, ids = f['features'], f['imgids']

@@ -1,0 +1,65 @@
+{
+  "status": "CPU_PROBE_COMPLETE_B32_224_CACHE_CONTRACT_NOT_MET",
+  "zip_sha256": "92575af34b9a46b0c1fa305ea6a5da965895b7ef2581e047815858934ae7604e",
+  "source_matches_git": [
+    "745f02d"
+  ],
+  "checks_passed": 36,
+  "files": [
+    {
+      "name": "train_visual_features.h5",
+      "shape": [
+        113287,
+        197,
+        768
+      ],
+      "dtype": "float16",
+      "model_id": null,
+      "id_namespace": "Karpathy imgid",
+      "id_coverage": "exact according to CPU report",
+      "sampled_rows": 3,
+      "samples_finite_nonzero": true
+    },
+    {
+      "name": "val_visual_features.h5",
+      "shape": [
+        5000,
+        197,
+        768
+      ],
+      "dtype": "float16",
+      "model_id": null,
+      "id_namespace": "Karpathy imgid",
+      "id_coverage": "exact according to CPU report",
+      "sampled_rows": 3,
+      "samples_finite_nonzero": true
+    }
+  ],
+  "required_B32_224_raw_shape": [
+    "N",
+    50,
+    768
+  ],
+  "required_B32_224_without_CLS": [
+    "N",
+    49,
+    768
+  ],
+  "encoder_identity": "User confirmed wrong dataset was B16; H5 metadata itself has no encoder identity",
+  "user_confirmation": "2026-12-02: user attached B16 dataset by mistake; supplied different B32 paths afterwards",
+  "interpretation": "197 tokens is compatible with a 14x14 spatial grid plus CLS, not the planned 7x7 grid.",
+  "hypothesis": "B16 at 224 is consistent, but shape alone does not establish encoder identity.",
+  "action": "Update TRAIN/VALID paths to user-corrected B32 dataset; keep recipe/guards and verify new headers on CPU.",
+  "new_cache_extraction_authorized": false,
+  "training_executed": false,
+  "limits": [
+    "Audit checks internal report/source consistency; full IDs/H5 arrays not independently reread.",
+    "Only 3 rows per file sampled; not a full feature integrity check.",
+    "Blank earlier UI is not explained by this completed artifact; no runtime timing in report.",
+    "Save Version/owner of CPU probe pending user."
+  ],
+  "model_config_sources": [
+    "https://huggingface.co/openai/clip-vit-base-patch32/resolve/main/config.json",
+    "https://huggingface.co/openai/clip-vit-base-patch16/raw/main/config.json"
+  ]
+}

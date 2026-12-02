@@ -7,11 +7,11 @@ import zipfile
 import numpy as np
 
 FILES = [
-    Path('/kaggle/input/datasets/vuthetam/clip-trainval-features-mscoco-2014/train_visual_features.h5'),
-    Path('/kaggle/input/datasets/vuthetam/clip-trainval-features-mscoco-2014/val_visual_features.h5'),
+    Path('/kaggle/input/datasets/vuthetam/clip-vit-b32-trainval-v-features-mscoco-14/train_visual_features.h5'),
+    Path('/kaggle/input/datasets/vuthetam/clip-vit-b32-trainval-v-features-mscoco-14/val_visual_features.h5'),
 ]
 COCO = Path('/kaggle/input/datasets/vuthetam/mscoco-2014/dataset_coco.json')
-OUTPUT = Path('/kaggle/working/b32_cache_header_cpu_probe')
+OUTPUT = Path('/kaggle/working/b32_actual_cache_header_cpu_probe')
 MODEL = 'openai/clip-vit-base-patch32'
 
 def plain(value):

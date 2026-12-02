@@ -43,13 +43,13 @@ run_cpu('cache_header_probe.py',600)
     compile(code,'probe_notebook','exec')
     intro='''# Kiểm tra cache visual — CPU, không train
 
-Chọn **Accelerator: None**. Chỉ gắn hai Dataset `vuthetam/clip-trainval-features-mscoco-2014` và `vuthetam/mscoco-2014`. Không cần TEST, Secret/API hoặc Internet.
+Chọn **Accelerator: None**. Chỉ gắn hai Dataset `vuthetam/clip-vit-b32-trainval-v-features-mscoco-14` và `vuthetam/mscoco-2014`. Không cần TEST, Secret/API hoặc Internet. BảnV3 dùng DatasetB32 đúng user vừa sửa; probe cũ đọc nhầm DatasetB16.
 
 Notebook in metadata thực của TRAIN/VALID: model_id, các khóa/attrs, shape/dtype, namespace IDs và kiểm tra 3 feature rows/file. Không sao chép full cache, không tải/chạy mô hình và không train. Shape chỉ cho biết tương thích, không tự chứng minh model sinh cache.
 
 Chạy cell đầu riêng trong editor để kiểm tra kernel: phải thấy `B32 CPU KERNEL START`. Cell sau mới đọc dữ liệu, có log tiến độ/heartbeat20giây. Nếu chưa thấy dòng đầu thì chưa có bằng chứng kernel đã thực thi cell; thay notebook không giải quyết được nguyên nhân ở trước thời điểm này. Không cần chờ Save Version để kiểm tra cell đầu.
 
-Gửi `/kaggle/working/b32_cache_header_cpu_probe_review.zip` sau khi xong. Nếu lỗi đọc một file, report vẫn lưu lỗi và thử file còn lại. Chưa sửa hoặc bỏ guard của hai notebook train.
+Gửi `/kaggle/working/b32_actual_cache_header_cpu_probe_review.zip` sau khi xong. Nếu lỗi đọc một file, report vẫn lưu lỗi và thử file còn lại. Chưa sửa hoặc bỏ guard của hai notebook train.
 '''
     bootstrap="print('B32 CPU KERNEL START — no dataset access yet', flush=True)\n"
     assert isinstance(ast.parse(bootstrap).body[0],ast.Expr)
@@ -59,7 +59,7 @@ Gửi `/kaggle/working/b32_cache_header_cpu_probe_review.zip` sau khi xong. Nế
         metadata=dict(kernelspec=dict(display_name='Python 3',language='python',name='python3'),
                       language_info=dict(name='python',version='3.13')),
         nbformat=4,nbformat_minor=5)
-    dest=ROOT/'B32_CACHE_HEADER_CPU_PROBE_V2.ipynb'
+    dest=ROOT/'B32_CACHE_HEADER_CPU_PROBE_V3.ipynb'
     dest.write_text(json.dumps(nb,ensure_ascii=False,indent=1)+'\n',encoding='utf-8')
     print(dest.name,hashlib.sha256(dest.read_bytes()).hexdigest())
 
