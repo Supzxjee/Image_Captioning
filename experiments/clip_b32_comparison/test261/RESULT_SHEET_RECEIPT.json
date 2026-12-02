@@ -1,0 +1,45 @@
+{
+  "spreadsheet_id": "1XZ5iuyCs5JP8VE6dT7AYdVTiY1_nK4C_QdXs5ppw6FA",
+  "spreadsheet_url": "https://docs.google.com/spreadsheets/d/1XZ5iuyCs5JP8VE6dT7AYdVTiY1_nK4C_QdXs5ppw6FA/edit",
+  "range": "'Experiment Registry'!A277:P277",
+  "updated_cells": [
+    {
+      "column": 3,
+      "value": "CE10 + VALID + TEST — hoàn tất"
+    },
+    {
+      "column": 4,
+      "value": "TRAIN + VALID + TEST5000"
+    },
+    {
+      "column": 9,
+      "value": "COMPLETE — best epoch10; TEST5000 đủ 8 thang đo; không SCST/rerank"
+    },
+    {
+      "column": 10,
+      "value": "Chờ Full B32 để so đúng cặp; baseline↔Full là M2+M3 chung, M2-only↔Full mới tách M3."
+    },
+    {
+      "column": 12,
+      "value": "ducanh2403/2-vi-cai-kia-qua-nhieu: CE/checkpoint v261; TEST output v262"
+    },
+    {
+      "column": 14,
+      "value": "TEST5000 (v262)\nBLEU1 76,0027; BLEU4 36,0019\nMETEOR 27,4279; ROUGE-L 56,4331\nCIDEr 113,6161; SPICE 20,3973\nCHAIRs 9,20%; CHAIRi 6,5448%\nRecall 42,4044%; NLL 2,296608\nGiữ Output261 best SHA18822f35… và Output262 caption/scoring.\nAudit 5000caption/25000beam/33sourceSHA PASS; không chạy scorer local."
+    },
+    {
+      "column": 16,
+      "value": "https://github.com/Supzxjee/Image_Captioning/blob/main/experiments/clip_b32_comparison/test261/RESULT.md"
+    }
+  ],
+  "readback_verified": true,
+  "neighbor_ids_verified": [
+    "R251",
+    "Metrics tập trung"
+  ],
+  "format_preserved": true,
+  "scope_autofit_row": 277,
+  "native_visual_check": "CUA inventory has no Sheet tabs; clipping not verified",
+  "source": "checkpoint v261; TEST output v262",
+  "date": "2026-12-02"
+}
