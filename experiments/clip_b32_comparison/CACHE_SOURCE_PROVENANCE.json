@@ -1,0 +1,23 @@
+{
+  "repository_commit": "6f4b1941bcfd1436c80e55939159a690db0d91a1",
+  "files": {
+    "script/shared/preprocess_dfs.py": {
+      "url": "https://raw.githubusercontent.com/vuthetam/image_captioning/6f4b1941bcfd1436c80e55939159a690db0d91a1/script/shared/preprocess_dfs.py",
+      "sha256": "50837e3464498aee95616280124536cd6294cd55dc1e2efe45fb3b32f544dcc1"
+    },
+    "script/shared/extract_visual_features.py": {
+      "url": "https://raw.githubusercontent.com/vuthetam/image_captioning/6f4b1941bcfd1436c80e55939159a690db0d91a1/script/shared/extract_visual_features.py",
+      "sha256": "2798be85604e56aa0de99dc54a187927bcc928129d65c1b264a3911e44c2ff1d"
+    },
+    "src/shared/encoder.py": {
+      "url": "https://raw.githubusercontent.com/vuthetam/image_captioning/6f4b1941bcfd1436c80e55939159a690db0d91a1/src/shared/encoder.py",
+      "sha256": "1d924da0bf950d104eece0e85250dac51c555442d70854e1ecc7a695fc7bcb34"
+    },
+    "src/shared/config.py": {
+      "url": "https://raw.githubusercontent.com/vuthetam/image_captioning/6f4b1941bcfd1436c80e55939159a690db0d91a1/src/shared/config.py",
+      "sha256": "8461ad7b0d3a5ac05c90430cd6067c479c16eb5c8c5c45c54ddc63d57a6f2b9c"
+    }
+  },
+  "actual_H5_headers_read_locally": false,
+  "actual_H5_producer_revision_verified": false
+}
