@@ -1,0 +1,113 @@
+{
+  "date": "2026-12-04",
+  "scope": "Current paper: B16 M1/M2/M3 + CE/SCST/rerank; RCA reserved for later paper",
+  "audit_kind": "Read-only research evidence completeness; no new model/scorer/notebook run",
+  "sources_verified": {
+    "baseline": {
+      "path": "experiments/matched_visual_baseline/TEST_RESULT.json",
+      "exists": true,
+      "sha_matches": true
+    },
+    "m2": {
+      "path": "experiments/bank_only_ablation/TEST_RESULT.json",
+      "exists": true,
+      "sha_matches": true
+    },
+    "zero": {
+      "path": "experiments/prompt_text_ablation/TEST_RESULT.json",
+      "exists": true,
+      "sha_matches": true
+    },
+    "full42": {
+      "path": "experiments/clip_patch_baseline/CSA_PER_CAPTION_BEST9_TEST5000_RESULT.json",
+      "exists": true,
+      "sha_matches": true
+    },
+    "full43": {
+      "path": "experiments/beam_scst_epoch2/RUN1_RESULT.json",
+      "exists": true,
+      "sha_matches": true
+    },
+    "baseline_scst": {
+      "path": "experiments/baseline_beam_scst/RUN1_RESULT.json",
+      "exists": true,
+      "sha_matches": true
+    },
+    "seed_ce": {
+      "path": "experiments/clip_patch_baseline/CSA_PER_CAPTION_XE10_THREE_SEEDS_TEST_RESULT.json",
+      "exists": true,
+      "sha_matches": true
+    },
+    "seed_rerank": {
+      "path": "experiments/clip_patch_baseline/CSA_PER_CAPTION_XE10_THREE_SEEDS_RERANK_TEST_RESULT.json",
+      "exists": true,
+      "sha_matches": true
+    },
+    "bootstrap": {
+      "path": "experiments/test_ablation_bootstrap/RESULT.json",
+      "exists": true,
+      "sha_matches": true
+    }
+  },
+  "already_available": [
+    "Matched parallel3 baseline CE TEST5000, eight metrics",
+    "M2-only CE TEST5000, eight metrics",
+    "Zero-text M3 trained ablation TEST5000",
+    "Full CE TEST5000, eight metrics",
+    "Full CE and CE+rerank seeds42/43/44 mean+SD",
+    "100000-image-resampling paired bootstrap for full versus M2/zero, multiplicity caveats",
+    "Baseline42+SCST2 and Full43+SCST2, eight TEST metrics",
+    "Full SCST2 before/after fixed rerank, same candidate pool",
+    "Qualitative true/failure cases with verified JPEG/caption provenance",
+    "Current manuscript published comparison SmallCap2023/OSIC2024/ViPCap2025/VRST2025"
+  ],
+  "gaps": [
+    {
+      "item": "Rerank component ablation",
+      "priority": "First low-cost supplement",
+      "design": "Same frozen SCST2 seed43 candidates: D, D+C, D+C+O. Keep locked normalization/weights/ties; no TEST retuning.",
+      "existing_inputs": "5000 IDs x5 CLIP scores and corresponding candidate logprobs verified. Existing full policy output already scored.",
+      "new_training": false,
+      "new_caption_inference": false,
+      "not_yet_done": true
+    },
+    {
+      "item": "Spatial-mask contribution of M3",
+      "priority": "Strongly recommended if claiming mask mechanism as technical contribution",
+      "design": "Full M3 with versus without spatial attention mask, same text/ROI/geometry/params/seed/CE schedule. Existing M2-only/zero-text do not isolate mask.",
+      "new_training": "Needed for training ablation; inference-only perturbation is a sensitivity diagnostic, not equivalent.",
+      "not_yet_done": true
+    },
+    {
+      "item": "Matched-seed final SCST comparison",
+      "priority": "Strengthens attribution; may instead retain explicit limitation",
+      "design": "Baseline and Full with same seed and SCST schedule. Current baseline42 versus Full43 is descriptive system comparison.",
+      "new_training": true,
+      "not_yet_done": true
+    },
+    {
+      "item": "Separate object/relation gains on final model",
+      "priority": "Conditional on claims about relation/attribute accuracy",
+      "design": "Current final-checkpoint SPICE subcategories and/or object-only/relation-only M3 ablations. Historical CONTROL/PROMPT SPICE-subsets sources188/64 are different configurations.",
+      "not_yet_done": true
+    },
+    {
+      "item": "End-to-end runtime/FLOPs",
+      "priority": "Optional unless claiming computational efficiency",
+      "design": "Matched hardware/batch, disclose precomputation and frozen modules; trainable parameter counts already available.",
+      "not_yet_done": true
+    }
+  ],
+  "conclusions": [
+    "Enough results to draft current paper with bounded claims; no need to redo existing metrics/ablation/bootstrap/Full CE seeds.",
+    "The most economical next measurement is rerank component ablation from retained candidates/scores.",
+    "Do not treat Full three seeds as multi-seed evidence for all ablation arms or final SCST2.",
+    "Do not reuse three-seed SCST1500 as final SCST2 replication.",
+    "Historical TEST development exposure remains; another bootstrap does not make TEST untouched."
+  ],
+  "proposed_scope_only": true,
+  "new_experiments_authorized": false,
+  "manuscript_modified": false,
+  "models_executed": false,
+  "scorers_executed": false
+}

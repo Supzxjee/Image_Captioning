@@ -1,6 +1,6 @@
 # Trạng thái nghiên cứu — đọc trước khi tiếp tục
 
-Cập nhật: 03/12/2026, giờ Việt Nam. File này là bản tóm tắt để tiếp tục công việc; protocol và artifacts được dẫn bên dưới mới là nguồn chi tiết. Không cần đọc toàn bộ lịch sử chat.
+Cập nhật: 04/12/2026, giờ Việt Nam. File này là bản tóm tắt để tiếp tục công việc; protocol và artifacts được dẫn bên dưới mới là nguồn chi tiết. Không cần đọc toàn bộ lịch sử chat.
 
 ## Mục tiêu và cách làm việc
 
@@ -9,6 +9,8 @@ Cập nhật: 03/12/2026, giờ Việt Nam. File này là bản tóm tắt để
 - Không tự chạy mô hình/Torch/autograd local hoặc notebook Kaggle. Kiểm tra metadata/NumPy/static/mock được phép; ghi rõ giới hạn. Quy trình tại [AGENTS.md](AGENTS.md).
 
 ## Hiện đang ở đâu
+
+- **Rà soát thiếu kết quả cho bài hiện tại04/12 — không RCA.** [Audit](experiments/csa_paper/CURRENT_PAPER_GAP_AUDIT_2026-12-04.json). Nine manuscript sourceSHAs match: đãđủ8metrics baselineCE/M2/zero/Full,FullCE+rerank3seeds,bootstrap,baseline42+SCST2vsFull43+SCST2,qualitativeđúng/sai và publishedcomparison2023–25. Chưa táchriêng spatialmaskM3; chưa ablateđiểm rerank; finalSCST2khácseed vàchưa3seed/đốichứnglặp. SPICEsubsets188/64lànhánhlịchsử,khôngđạidiệnmodelcuối. Có5000IDs×5 CLIPscores+logprobs đúngcandidateđãlưu: ưu tiên đềxuấtD vsD+C vsD+C+O,khôngtrain/sinhlạicâu vàkhôngtunetrênTEST; chưa đượcuserduyệt chạyphépthửmới. Đối chứngtrainM3khôngmask nêncó nếuclaimnhânquảmask; matchedseedSCSTưu tiênsau. Đủviếtbảnthảovớigiớihạn,khôngbắtchạylạiphầnđãcó. Khôngsửamanuscript/Word/LaTeX,khôngmodels/scorerslocal.
 
 - **Chốt phạm vi bài báo hiện tại03/12 theo người dùng: RCA để dành bài báo sau, không dùng trong bài này.** Bài hiện tại giữ Full B16 M1–M2–M3, kết quả CE/SCST/rerank và ablation đã audit; M2 là phần kế thừa/thích nghi từ CSA, đóng góp cần trình bày đúng ở M3 prompt riêng ảnh gắnROI và thực nghiệm kiểm soát ảo giác. Không đưa kiến trúc/loss/RCA supervision/điểm121.4073VALID partial vào phương pháp hoặc bảng kết quả chính của bài hiện tại. RCA giữ nguyên notebook/cache/checkpoint/audit cho hướng sau; việc hoàn thiện bài hiện tại không phụ thuộc resumeRCA. Chỉ ghi quyết định phạm vi, không sửa manuscript/LaTeX/Word hoặc chạy thêm mô hình.
 
