@@ -1,0 +1,13 @@
+{
+  "date": "2026-12-04",
+  "spreadsheet_url": "https://docs.google.com/spreadsheets/d/1XZ5iuyCs5JP8VE6dT7AYdVTiY1_nK4C_QdXs5ppw6FA/edit",
+  "sheet": "Experiment Registry",
+  "range": "'Experiment Registry'!A280:P280",
+  "run_id": "R253",
+  "status": "PREPARED_NOT_RUN",
+  "all16_values_exact_readback": true,
+  "format_matches_peer_without_stale_link": true,
+  "neighbors_preserved": true,
+  "source_code_commit": "ce6cd07",
+  "visual_inspection": "No authenticated Sheets browser tab available; native visual fit not verified, formatting metadata checked."
+}
