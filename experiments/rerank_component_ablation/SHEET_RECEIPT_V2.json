@@ -1,0 +1,12 @@
+{
+  "date": "2026-12-04",
+  "spreadsheet_url": "https://docs.google.com/spreadsheets/d/1XZ5iuyCs5JP8VE6dT7AYdVTiY1_nK4C_QdXs5ppw6FA/edit",
+  "range": "'Experiment Registry'!I280,M280:O280",
+  "run": "R253",
+  "status": "PREPARED_V2_NOT_RUN",
+  "four_cells_exact_readback": true,
+  "other12_values_and_all16_formats_preserved": true,
+  "new_experiment_row": false,
+  "code_commit": "ecf3829",
+  "visual_fit": "Formatting metadata preserved; native visual not rechecked."
+}
