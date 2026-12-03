@@ -1,4 +1,4 @@
-"""Author a self-contained CPU notebook from audited textcache; never runs scorers/models."""
+"""Author a small CPU notebook with a SHA-pinned external snapshot; no scorers/models."""
 import ast
 import base64
 import gzip
@@ -12,6 +12,8 @@ HERE=Path(__file__).resolve().parent
 ROOT=HERE.parents[1]
 CACHE=ROOT/'experiments/beam_scst_epoch2/run1_review_cache'
 PARENT=CACHE/'source/test'
+ASSET_COMMIT='d79beac112dfd579f52fc19fa62bb40b260bce01'
+ASSET_URL=f'https://raw.githubusercontent.com/Supzxjee/Image_Captioning/{ASSET_COMMIT}/experiments/rerank_component_ablation/v202_candidates_snapshot.json.gz'
 
 def read(p):return json.loads(Path(p).read_text(encoding='utf-8'))
 def digest(raw):return hashlib.sha256(raw).hexdigest()
@@ -72,13 +74,16 @@ def snapshot():
     return data,files
 
 def build():
-    src=payloads();data,origins=snapshot()
-    raw=json.dumps(data,ensure_ascii=False,separators=(',',':'),allow_nan=False).encode();compressed=gzip.compress(raw,mtime=0)
+    src=payloads();previous=read(HERE/'BUILD_MANIFEST.json')
+    compressed=(HERE/'v202_candidates_snapshot.json.gz').read_bytes();raw=gzip.decompress(compressed)
+    if digest(compressed)!=previous['compressed_sha256'] or digest(raw)!=previous['snapshot_sha256']:raise ValueError('Changed historical snapshot')
+    data=json.loads(raw);origins=data['input_files_sha256']
     hashes={n:digest(c.encode()) for n,c in src.items()}
-    setup='''import base64,gzip,hashlib,json,os,queue,signal,subprocess,sys,tempfile,threading,time,traceback,zipfile
+    if hashes!=previous['source_sha256']:raise ValueError('Packaging fix must not change scoring/selection sources')
+    setup='''import gzip,hashlib,json,os,queue,signal,subprocess,sys,tempfile,threading,time,traceback,zipfile,urllib.request
 from pathlib import Path
 WALL_HOURS=4 # CPU stop cap, not ETA. Accelerator=None; Internet ON.
-OUTPUT=Path('/kaggle/working/full_scst2_rerank_components_cpu_v1')
+OUTPUT=Path('/kaggle/working/full_scst2_rerank_components_cpu_v2')
 if OUTPUT.exists():raise RuntimeError('Preserve previous output; use a fresh session/output directory')
 OUTPUT.mkdir();SOURCE=Path(tempfile.mkdtemp(prefix='rerank-components-cpu-',dir='/tmp'));DEPS=SOURCE/'deps'
 DEADLINE=time.monotonic()+WALL_HOURS*3600
@@ -86,8 +91,18 @@ os.environ['PYTHONPATH']=str(DEPS)+os.pathsep+str(SOURCE)
 os.environ['OMP_NUM_THREADS']='1'
 print('CPU-only: fixed source202, no model/CLIP inference, no Dataset/Secret required.',flush=True)
 '''
-    setup+='SOURCES='+repr(src)+'\nSOURCE_SHA256='+repr(hashes)+'\nSNAPSHOT_B64='+repr(base64.b64encode(compressed).decode())+'\nSNAPSHOT_SHA256='+repr(digest(raw))+'\nCOMPRESSED_SHA256='+repr(digest(compressed))+'\n'
-    helper='''def run(args,timeout):
+    setup+='SOURCES='+repr(src)+'\nSOURCE_SHA256='+repr(hashes)+'\nSNAPSHOT_URL='+repr(ASSET_URL)+'\nSNAPSHOT_COMPRESSED_BYTES='+repr(len(compressed))+'\nSNAPSHOT_SHA256='+repr(digest(raw))+'\nCOMPRESSED_SHA256='+repr(digest(compressed))+'\n'
+    helper='''def fetch_snapshot():
+    print('Downloading frozen snapshot:',SNAPSHOT_URL,flush=True)
+    with urllib.request.urlopen(SNAPSHOT_URL,timeout=90) as response:
+        packed=response.read(SNAPSHOT_COMPRESSED_BYTES+1)
+    if len(packed)!=SNAPSHOT_COMPRESSED_BYTES or hashlib.sha256(packed).hexdigest()!=COMPRESSED_SHA256:raise ValueError('Changed or truncated compressed snapshot')
+    raw=gzip.decompress(packed)
+    if hashlib.sha256(raw).hexdigest()!=SNAPSHOT_SHA256:raise ValueError('Changed snapshot')
+    print('Snapshot compressed/raw SHA PASS;',len(packed),'bytes downloaded.',flush=True)
+    return raw
+
+def run(args,timeout):
     timeout=min(timeout,DEADLINE-time.monotonic())
     if timeout<=0:raise TimeoutError('Parent CPU cap exceeded')
     print('Running:',*map(str,args),flush=True)
@@ -124,12 +139,9 @@ try:
         if path.is_absolute() or '..' in path.parts or hashlib.sha256(raw).hexdigest()!=SOURCE_SHA256[name]:raise ValueError('Changed embedded source')
         for folder in (SOURCE,OUTPUT/'source'):
             p=folder/path;p.parent.mkdir(parents=True,exist_ok=True);p.write_bytes(raw)
-    packed=base64.b64decode(SNAPSHOT_B64,validate=True)
-    if hashlib.sha256(packed).hexdigest()!=COMPRESSED_SHA256:raise ValueError('Changed compressed snapshot')
-    raw=gzip.decompress(packed)
-    if hashlib.sha256(raw).hexdigest()!=SNAPSHOT_SHA256:raise ValueError('Changed snapshot')
+    raw=fetch_snapshot()
     SNAPSHOT=OUTPUT/'input_snapshot.json';SNAPSHOT.write_bytes(raw)
-    (OUTPUT/'source_receipt.json').write_text(json.dumps(dict(source_sha256=SOURCE_SHA256,snapshot_sha256=SNAPSHOT_SHA256),indent=2))
+    (OUTPUT/'source_receipt.json').write_text(json.dumps(dict(source_sha256=SOURCE_SHA256,snapshot_sha256=SNAPSHOT_SHA256,compressed_sha256=COMPRESSED_SHA256,snapshot_url=SNAPSHOT_URL),indent=2))
     run([sys.executable,'-u',SOURCE/'test_ablation.py'],180)
     command=[sys.executable,'-u',SOURCE/'score_ablation.py']
     def phase(mode,seconds):run([*command,mode,'--snapshot',SNAPSHOT,'--output',OUTPUT],seconds)
@@ -159,7 +171,7 @@ finally:
 '''
     header='''# Ablation rerank — Full B16 SCST2 seed43 — CPU only
 
-**Accelerator=None, Internet ON. Không cần Dataset, Secret, API, checkpoint hoặc ảnh.** Input và code được nhúng, khóa SHA từ output ducanh3/notebook7bc83c4c76/version202. Người dùng tự chạy; không train, không chạy captioner/CLIP/detector.
+**Bản V2 sửa lỗi kernel source >1MB. Accelerator=None, Internet ON. Không cần Dataset, Secret, API, checkpoint hoặc ảnh.** Code vẫn nhúng; snapshot1,32MB tải tự động từ một commit GitHub cố định, kiểm SHA nén và giải nén. Dữ liệu giữ nguyên output ducanh3/notebook7bc83c4c76/version202. Người dùng tự chạy; không train, không chạy captioner/CLIP/detector.
 
 So sánh D (decoder), DC (decoder+CLIP theo tỷ lệ3:4) và DCO (0.3decoder+0.4CLIP+0.3object) trên cùng5000ảnh×5beam. Giữ min–max/tie/alias/threshold gốc. Nhãn đối tượng đã cache; references chỉ dùng chấm, không dùng chọn câu/tune.
 
@@ -172,10 +184,12 @@ WALL_HOURS4 là cap, không ETA. Java/Stanford/CHAIR được tải tự động
         cell=dict(cell_type=kind,id=f'rerank-cpu-{i}',metadata={},source=code.splitlines(keepends=True))
         if kind=='code':compile(code,'cell'+str(i),'exec');cell.update(outputs=[],execution_count=None)
         nb['cells'].append(cell)
-    target=HERE/'FULL_SCST2_RERANK_COMPONENT_ABLATION_CPU.ipynb';target.write_text(json.dumps(nb,ensure_ascii=False,indent=1)+'\n',encoding='utf-8')
-    manifest=dict(date='2026-12-04',source_version=data['source_version'],checkpoint_sha256=data['checkpoint_sha256'],snapshot_sha256=digest(raw),compressed_sha256=digest(compressed),snapshot_bytes=len(raw),compressed_bytes=len(compressed),input_files_sha256=origins,source_sha256=hashes,notebook_sha256=digest(target.read_bytes()),models_executed=False,scorers_executed=False)
-    (HERE/'BUILD_MANIFEST.json').write_text(json.dumps(manifest,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
-    print('Built',target.name,'bytes',target.stat().st_size,'snapshot gzip',len(compressed),'exact5000 historical controls PASS; no scoring')
+    target=HERE/'FULL_SCST2_RERANK_COMPONENT_ABLATION_CPU_V2.ipynb';target.write_text(json.dumps(nb,ensure_ascii=False,indent=1)+'\n',encoding='utf-8')
+    kernel_bytes=sum(len(''.join(c['source']).encode('utf-8')) for c in nb['cells'])
+    assert kernel_bytes<1_000_000 and target.stat().st_size<1_000_000,'Kaggle kernel size limit'
+    manifest=dict(previous,notebook_sha256=digest(target.read_bytes()),notebook_bytes=target.stat().st_size,kernel_source_bytes=kernel_bytes,snapshot_url=ASSET_URL,asset_commit=ASSET_COMMIT,unchanged_scoring_selection_sources=True,unchanged_snapshot=True)
+    (HERE/'BUILD_MANIFEST_V2.json').write_text(json.dumps(manifest,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
+    print('Built',target.name,'bytes',target.stat().st_size,'kernel bytes',kernel_bytes,'unchanged snapshot and scorers; no scoring')
     return src,data,nb
 
 if __name__=='__main__':build()

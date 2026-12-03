@@ -1,0 +1,17 @@
+{
+  "date": "2026-12-04",
+  "status": "PREPARED_NOT_RUN_V2_SIZE_FIX",
+  "path": "C:\\Users\\leduc\\Downloads\\FULL_SCST2_RERANK_COMPONENT_ABLATION_CPU_V2.ipynb",
+  "sha256": "f7b4bb51b28faa1118efe3d57e04f9d9eeac1c442fcf0d53cf4e391d2f95abee",
+  "bytes": 47203,
+  "settings": {
+    "accelerator": "None",
+    "Internet": true
+  },
+  "inputs_required": [],
+  "Secret_required": false,
+  "snapshot_download": "Automatic fixed-commit GitHub URL, SHA checked",
+  "models_executed": false,
+  "scorers_executed": false,
+  "Kaggle_executed": false
+}

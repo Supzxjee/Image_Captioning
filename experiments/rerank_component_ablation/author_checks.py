@@ -1,6 +1,5 @@
 """Local stdlib/metadata/mock checks only. Never executes scorers, Java or a model."""
 import ast
-import base64
 import copy
 import contextlib
 import gzip
@@ -11,19 +10,50 @@ from pathlib import Path
 import sys
 import tempfile
 import unittest
+from unittest.mock import patch
+import urllib.request
+import urllib.error
 
 HERE=Path(__file__).resolve().parent
 
 
 def main():
-    nb=json.loads((HERE/'FULL_SCST2_RERANK_COMPONENT_ABLATION_CPU.ipynb').read_text(encoding='utf-8'))
+    notebook=HERE/'FULL_SCST2_RERANK_COMPONENT_ABLATION_CPU_V2.ipynb'
+    nb=json.loads(notebook.read_text(encoding='utf-8'))
     setup=''.join(nb['cells'][1]['source']);literals={}
     for n in ast.parse(setup).body:
-        if isinstance(n,ast.Assign) and len(n.targets)==1 and isinstance(n.targets[0],ast.Name) and n.targets[0].id in ('SOURCES','SOURCE_SHA256','SNAPSHOT_B64','SNAPSHOT_SHA256','COMPRESSED_SHA256'):
+        if isinstance(n,ast.Assign) and len(n.targets)==1 and isinstance(n.targets[0],ast.Name) and n.targets[0].id in ('SOURCES','SOURCE_SHA256','SNAPSHOT_URL','SNAPSHOT_COMPRESSED_BYTES','SNAPSHOT_SHA256','COMPRESSED_SHA256'):
             literals[n.targets[0].id]=ast.literal_eval(n.value)
     src=literals['SOURCES'];sha=lambda b:hashlib.sha256(b).hexdigest()
-    packed=base64.b64decode(literals['SNAPSHOT_B64'],validate=True);raw=gzip.decompress(packed);data=json.loads(raw)
+    packed=(HERE/'v202_candidates_snapshot.json.gz').read_bytes();raw=gzip.decompress(packed);data=json.loads(raw)
     assert sha(packed)==literals['COMPRESSED_SHA256'] and sha(raw)==literals['SNAPSHOT_SHA256']
+    previous=json.loads((HERE/'BUILD_MANIFEST.json').read_text(encoding='utf-8'))
+    assert previous['source_sha256']==literals['SOURCE_SHA256'] and previous['snapshot_sha256']==sha(raw) and previous['compressed_sha256']==sha(packed)
+    kernel_bytes=sum(len(''.join(c['source']).encode('utf-8')) for c in nb['cells'])
+    assert notebook.stat().st_size<1_000_000 and kernel_bytes<1_000_000
+    assert 'SNAPSHOT_B64' not in setup and '/d79beac112dfd579f52fc19fa62bb40b260bce01/' in literals['SNAPSHOT_URL']
+    helper=''.join(nb['cells'][2]['source'])
+    function=next(n for n in ast.parse(helper).body if isinstance(n,ast.FunctionDef) and n.name=='fetch_snapshot')
+    scope=dict(urllib=urllib,gzip=gzip,hashlib=hashlib,**literals)
+    exec(compile(ast.Module(body=[function],type_ignores=[]),'snapshot-fetch','exec'),scope)
+    with contextlib.redirect_stdout(io.StringIO()):
+        with patch('urllib.request.urlopen',return_value=io.BytesIO(packed)) as opener:
+            assert scope['fetch_snapshot']()==raw
+            opener.assert_called_once_with(literals['SNAPSHOT_URL'],timeout=90)
+        download_checks=['success']
+        for bad in ('changed_compressed','truncated','oversized','wrong_raw_sha','HTTP_error'):
+            scope['SNAPSHOT_SHA256']=literals['SNAPSHOT_SHA256']
+            content=packed
+            if bad=='changed_compressed':content=bytes([packed[0]^1])+packed[1:]
+            elif bad=='truncated':content=packed[:100]
+            elif bad=='oversized':content=packed+b'x'
+            elif bad=='wrong_raw_sha':scope['SNAPSHOT_SHA256']='wrong'
+            kwargs=dict(side_effect=urllib.error.URLError('mock failure')) if bad=='HTTP_error' else dict(return_value=io.BytesIO(content))
+            with patch('urllib.request.urlopen',**kwargs):
+                try:scope['fetch_snapshot']()
+                except (ValueError,urllib.error.URLError):download_checks.append(bad)
+                else:raise AssertionError('Accepted download '+bad)
+        assert len(download_checks)==6
     assert len(data['rows'])==5000 and sum(len(r['candidates']) for r in data['rows'])==25000
     assert not any('image_path' in r or 'ids' in c for r in data['rows'] for c in r['candidates'])
     for cell in nb['cells']:
@@ -84,8 +114,8 @@ def main():
             else:raise AssertionError('Accepted '+bad)
         assert len(checks)==6
     assert 'torch' not in sys.modules and 'pycocoevalcap' not in sys.modules
-    report=dict(status='AUTHOR_STATIC_METADATA_MOCK_PASS',date='2026-12-04',notebook_sha256=sha((HERE/'FULL_SCST2_RERANK_COMPONENT_ABLATION_CPU.ipynb').read_bytes()),source_files=len(src),images=5000,candidates=25000,source_origin_files=len(data['input_files_sha256']),exact5000_historical_caption_controls='PASS in notebook builder',stdlib_tests=suite.testsRun,mock_combine_rejections=checks,checks=['Cells and embedded source compile; source/snapshot gzip/SHA integrity','Cached input origin SHA match; no images/checkpoint/token ids embedded','Reference-blind selector; fixed policy ratio and deterministic ties','Complete eight metrics or fail; missing/corrupted phases rejected','Historical controls/evaluator/tokenized-source guard; review preservation'],models_executed=False,scorers_executed=False,Java_executed=False,Kaggle_executed=False,limits=['Actual CPU dependency install, Java/metric smoke and eight metric values pending user run.'])
-    (HERE/'AUTHOR_CHECKS.json').write_text(json.dumps(report,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
+    report=dict(status='AUTHOR_STATIC_METADATA_MOCK_PASS',date='2026-12-04',notebook_sha256=sha(notebook.read_bytes()),notebook_bytes=notebook.stat().st_size,kernel_source_bytes=kernel_bytes,under_1000000_bytes=True,source_files=len(src),unchanged_snapshot_and_scoring_source_hashes=True,images=5000,candidates=25000,source_origin_files=len(data['input_files_sha256']),exact5000_historical_caption_controls='Previously passed; identical snapshot and scorer SHA retained',stdlib_tests=suite.testsRun,mock_combine_rejections=checks,download_mock_checks=download_checks,checks=['Cells/source compile; under1MB file/kernel size; fixed commit URL','External snapshot gzip/raw SHA and unchanged V1 data/scorers','Cached input origin SHA match; no images/checkpoint/token ids','Reference-blind selector; fixed ratio/ties; unchanged completion guards'],models_executed=False,scorers_executed=False,Java_executed=False,Kaggle_executed=False,limits=['Actual Kaggle commit/run, CPU dependency install, Java/metric smoke and metric values pending user run.'])
+    (HERE/'AUTHOR_CHECKS_V2.json').write_text(json.dumps(report,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
     print('AUTHOR_CHECKS PASS; no scorer/Java/model/Kaggle executed')
 
 

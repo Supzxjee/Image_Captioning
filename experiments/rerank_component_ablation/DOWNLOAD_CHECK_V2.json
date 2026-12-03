@@ -1,0 +1,9 @@
+{
+  "status": "GITHUB_SNAPSHOT_GET_SHA_PASS",
+  "url": "https://raw.githubusercontent.com/Supzxjee/Image_Captioning/d79beac112dfd579f52fc19fa62bb40b260bce01/experiments/rerank_component_ablation/v202_candidates_snapshot.json.gz",
+  "bytes": 1321990,
+  "sha256": "e2a5f4ff0142cf610b15c22ed8d0e5221060198b60d0279a53874a3e1fae1780",
+  "models_executed": false,
+  "scorers_executed": false,
+  "Kaggle_executed": false
+}
