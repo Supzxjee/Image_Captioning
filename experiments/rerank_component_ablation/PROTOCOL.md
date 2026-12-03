@@ -27,3 +27,7 @@ Cap4h CPU là giới hạn dừng, không ETA/billing. Heartbeat/log và reviewZ
 ## Chuẩn bị và bàn giao04/12
 
 PREPARED: notebook `FULL_SCST2_RERANK_COMPONENT_ABLATION_CPU.ipynb`, bản cùngSHA ở Downloads (`DELIVERY.json`). Bộ dựng replay đúng caption/rank của cả hai mốc trên5000ảnh; `author_checks.py` kiểm source/cell/gzip/snapshot/input-originSHA,8stdlibtests và6mock từ chối thiếu/corruptphase. `AUTHOR_CHECKS.json` ghi kiểm tra cụ thể. Không chạy scorer/Java/model/Kaggle local, không có số mới. Chọn Accelerator=None, InternetON, không cần Input/Secret; người dùng Save & Run All rồi gửi reviewZIP. Giữ toàn bộ Output nếu lỗi.
+
+## Sửa đóng gói04/12 — sau lỗi commit notebook
+
+Kaggle từ chối bản nhúng vì kernel source phải dưới1MB; notebook đã giao có1.809.013bytes. Kiểm tra trước chưa bao gồm giới hạn kích thước này. Tách đúng snapshot gzip hiện có ra file riêng, byte/SHA giữ nguyên, đặt trên repo đã được phép dùng; notebook tải tự động từ commit cố định và kiểm cả SHA nén/giải nén trước khi sử dụng. Không yêu cầu Dataset/Secret/GPU mới, không đổi D/DC/DCO, candidate pool, scorers, cap hoặc nguồn202. Giữ bản nhúng cũ trong Git; giao file `_V2.ipynb` nhỏ hơn1.000.000bytes và thêm kiểm kích thước nguồn lẫn toàn file, tải snapshot đúng/sai/thiếu bằng mock. Đây là sửa lỗi phân phối, chưa có lượt chạy hoặc kết quả mới.
