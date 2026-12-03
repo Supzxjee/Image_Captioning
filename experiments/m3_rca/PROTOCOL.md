@@ -29,3 +29,7 @@ Local chỉ AST/closure/hash/NumPy/mock: filtering, padding, exact tail weightin
 Cap notebook14h với quota15h là giới hạn chủ động, không ETA hoặc cam kết giới hạn phiên Kaggle. Lưu atomic checkpoint/optimizer/RNG/cursor mỗi500updates và mỗi epoch; nếu platform dừng sớm giữ entire Output và resume đúng arm. Cache cặp nhỏ được lưu trong Output, có thể dùng lại bằng RCA_CACHE_ROOT; không copy full patch cache. Không tự tăng quota, train lại hoặc chấm TEST. Hoàn thành CE mới chấm best/end VALID theo evaluator cũ; kết quả chưa tồn tại.
 
 Tổ chức triển khai: notebook CPU riêng tạo cặp một lần, không cấp GPU và không chạy vision encoder. Gắn Output CPU vào notebook Full như Input; Full không tự tạo lại cache trên GPU. Projection teacher chỉ tải artifact official có SHA đã kiểm từ HF metadata; không cài lại Torch. Native vector table chứa cả TRAIN/VALID strings nhưng danh sách ứng viên bị giới hạn các object prompt thực sự xuất hiện trong TRAIN.
+
+## Amendment phạm vi — 03/12/2026
+
+Người dùng chốt: **RCA dành cho bài báo sau; bài báo hiện tại không sử dụng RCA.** Giữ nguyên lịch sử thiết kế, notebook, cache và kết quả partial đã audit. Không đưa RCA hoặc điểm VALID partial của nó vào kiến trúc, đóng góp hay bảng thực nghiệm chính của bài hiện tại. Bài hiện tại dựa trên Full B16 M1–M2–M3 và các kết quả CE/SCST/rerank/ablation đã có. Việc viết/hoàn thiện bài hiện tại không phụ thuộc chạy nốt RCA; không tự resume từ quyết định này. Đây là thay đổi phạm vi công bố, không phải thay đổi hay kết luận lại kết quả thực nghiệm.
