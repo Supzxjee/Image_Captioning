@@ -1,0 +1,34 @@
+{
+  "date": "2026-12-04",
+  "source_version": "ducanh3/notebook7bc83c4c76/202",
+  "checkpoint_sha256": "5373f5800109e8d24d56968a222f1b9424ceb119497a8e530212f76026de37cb",
+  "snapshot_sha256": "379f5ce9bc8cd27551808038c4fa24d35e8ee69eddea6832e51e49cb472f768e",
+  "compressed_sha256": "e2a5f4ff0142cf610b15c22ed8d0e5221060198b60d0279a53874a3e1fae1780",
+  "snapshot_bytes": 5380859,
+  "compressed_bytes": 1321990,
+  "input_files_sha256": {
+    "test\\beams_rank0.json": "3eb6fe50e2094d82fdccec93b3719e53bd37c9fecfa32e3c84e063dafea1f228",
+    "test\\rerank\\scores_rank0.jsonl": "a050f1631b1a35f77003aaa04d4af64bd02aa641ccce3ca07939163b652a9234",
+    "test\\beams_rank1.json": "54dd01078ed63027412683ee96563c0b1eaaad564238317eddf13e667ac81547",
+    "test\\rerank\\scores_rank1.jsonl": "7483aa520428777ade35fb1a89cfef9f9bb45ffc6e2423ab1a111b9735c71a05",
+    "test\\rerank\\inference_inputs.json": "94bed598219ab3d2b8274d62f7dbd1786475fbbb6e6abd23dc12f20adcbafbc9",
+    "test\\rerank\\decoder_rank0_captions.json": "6cd5daa35a927ba291fe84512a56d0ca589b12b5077b7e258ecf98ab7013da47",
+    "test\\rerank\\clip_object_fixed_captions.json": "6853efa97f48e8bbc1fcc02b7a7108654bc406bf9cb21e571845490d0c229630",
+    "test\\test_references.json": "311ff29fc3dab1dde650a01b141c2498fbc44a4d7f96f63059dfffe0bdd6e776",
+    "test\\rerank\\result.json": "f9451d32c76109cf85dc9e58507daf3d99da92a73ef35d5a64d2f11a41a322d2",
+    "test\\environment.json": "05458350dd4d30dd56b94c8c7f5fdeda81723c2b6dadd691fdfd423a2529e986"
+  },
+  "source_sha256": {
+    "ablation_data.py": "ded59c39b70d468ce98ae6d253598299572a45c666835e778312a9e63797793a",
+    "score_ablation.py": "d605cd09f6684fa1d48597f514717f84b4e2714f159082e9c7389b48f4476f1d",
+    "test_ablation.py": "a978635fc3bde0fcf63aff5bc3104e245255ecd724ec7998c9463323080f9582",
+    "cpu_common.py": "21edaa9f09f278b0d84ce768211204d1e0917dfc239b362de6224196d50ffa72",
+    "saved_quality_data.py": "f8a092506e3adf96292203190ea2f83de397d3028a3ddc6293d58fd360199a1e",
+    "captioning/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "captioning/object_consistency.py": "5fbd75b0ff4a35f0475d460a294894009d6007f468e248a0e4b528aaa8fabf73",
+    "captioning/multiscore_reranking.py": "d1baa60e244c86b32e721486d7923ead1391c3a2fb744651c257995f2d0bb443"
+  },
+  "notebook_sha256": "024cc5cf6da29c1792fa6ba253dbdc15f7177659fcbbfd11f9b386fc096642cb",
+  "models_executed": false,
+  "scorers_executed": false
+}

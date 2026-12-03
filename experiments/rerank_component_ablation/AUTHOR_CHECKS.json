@@ -1,0 +1,33 @@
+{
+  "status": "AUTHOR_STATIC_METADATA_MOCK_PASS",
+  "date": "2026-12-04",
+  "notebook_sha256": "024cc5cf6da29c1792fa6ba253dbdc15f7177659fcbbfd11f9b386fc096642cb",
+  "source_files": 8,
+  "images": 5000,
+  "candidates": 25000,
+  "source_origin_files": 10,
+  "exact5000_historical_caption_controls": "PASS in notebook builder",
+  "stdlib_tests": 8,
+  "mock_combine_rejections": [
+    "missing_spice",
+    "missing_metric",
+    "wrong_control",
+    "changed_caption",
+    "changed_tokens",
+    "wrong_evaluator"
+  ],
+  "checks": [
+    "Cells and embedded source compile; source/snapshot gzip/SHA integrity",
+    "Cached input origin SHA match; no images/checkpoint/token ids embedded",
+    "Reference-blind selector; fixed policy ratio and deterministic ties",
+    "Complete eight metrics or fail; missing/corrupted phases rejected",
+    "Historical controls/evaluator/tokenized-source guard; review preservation"
+  ],
+  "models_executed": false,
+  "scorers_executed": false,
+  "Java_executed": false,
+  "Kaggle_executed": false,
+  "limits": [
+    "Actual CPU dependency install, Java/metric smoke and eight metric values pending user run."
+  ]
+}

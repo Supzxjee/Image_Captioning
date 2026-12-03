@@ -1,0 +1,14 @@
+{
+  "date": "2026-12-04",
+  "status": "PREPARED_NOT_RUN",
+  "path": "C:\\Users\\leduc\\Downloads\\FULL_SCST2_RERANK_COMPONENT_ABLATION_CPU.ipynb",
+  "sha256": "024cc5cf6da29c1792fa6ba253dbdc15f7177659fcbbfd11f9b386fc096642cb",
+  "settings": {
+    "accelerator": "None",
+    "Internet": true
+  },
+  "inputs_required": [],
+  "Secret_required": false,
+  "models_executed": false,
+  "scorers_executed": false
+}
