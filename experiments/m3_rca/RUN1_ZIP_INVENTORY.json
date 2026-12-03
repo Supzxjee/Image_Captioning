@@ -1,0 +1,862 @@
+{
+  "source": "C:\\Users\\leduc\\Downloads\\29-11\\full_b16_m3_rca_seed42_run1_review.zip",
+  "archive_sha256": "85c55af3c66a4e381f39a0bdad715e58687a3e8b5a73240c6ff5a1a1db56971e",
+  "entries": [
+    {
+      "name": "stage_summary.json",
+      "bytes": 8084,
+      "CRC": 1804788964,
+      "sha256": "a68bb51c424a0bee60fce4a60bcabca3742de04e6bd3bcf8a6b37bc1e1ac7939",
+      "cached": true
+    },
+    {
+      "name": "accelerate_runtime_rank1.json",
+      "bytes": 140,
+      "CRC": 1088970892,
+      "sha256": "b80c513c5e8d0c32bbbccac7d1635808d33166718b07e7222b5336c830450b09",
+      "cached": true
+    },
+    {
+      "name": "source_receipt.json",
+      "bytes": 15235,
+      "CRC": 3624311842,
+      "sha256": "01b2f5bc776a17bee8b177f7d0c8985932ca0afe16a22e75d3d33110c452610b",
+      "cached": true
+    },
+    {
+      "name": "preflight_rank1.json",
+      "bytes": 763,
+      "CRC": 3857114263,
+      "sha256": "7b6830597b0434319f56f7025678ce985fff27e7435a1025099e3d5bb159fe87",
+      "cached": true
+    },
+    {
+      "name": "checkpoint_receipt.json",
+      "bytes": 231,
+      "CRC": 2934672616,
+      "sha256": "71f0684b266a6ebe3474e5ff5a38b7c6cedfddac3e6feb85c40e987d89acba5d",
+      "cached": true
+    },
+    {
+      "name": "rca_pairs_manifest.json",
+      "bytes": 13402,
+      "CRC": 2613138731,
+      "sha256": "2768de171da740cbcd02d8f8fb6b049d33349b90e9a260389664e9073105dda2",
+      "cached": true
+    },
+    {
+      "name": "best_receipt.json",
+      "bytes": 150,
+      "CRC": 337624188,
+      "sha256": "a40baccef6664ed6932ca5cb695e9e03f7ddcefd3c5bd54d0058eb0803343900",
+      "cached": true
+    },
+    {
+      "name": "cuda_runtime_rank0.json",
+      "bytes": 269,
+      "CRC": 3590141862,
+      "sha256": "d5761ec33f63af7078787f1a9d3d06cd71de8da1d7f1c21c6050c46e5c35c208",
+      "cached": true
+    },
+    {
+      "name": "run_status.json",
+      "bytes": 151,
+      "CRC": 342173160,
+      "sha256": "b264e3312a7b514c4eb20ac198caea6faf517bf071b1c7badc707d046f0b7135",
+      "cached": true
+    },
+    {
+      "name": "training.jsonl",
+      "bytes": 462692,
+      "CRC": 1358991144,
+      "sha256": "da6c97f787a312997baaf8454ed146365175105315569580ccfe52d37dc64ba6",
+      "cached": true
+    },
+    {
+      "name": "semantic_stage.json",
+      "bytes": 3733,
+      "CRC": 1984031940,
+      "sha256": "c5eb67968b53c7be0aab407b5a50395c8dcaba297ed39f5b560d663d92d90ef7",
+      "cached": true
+    },
+    {
+      "name": "notebook.log",
+      "bytes": 491089,
+      "CRC": 2847422240,
+      "sha256": "ba13b51c6752bd04143f1dcd94329395517ee17c0aca33499b93d11af82dab6d",
+      "cached": true
+    },
+    {
+      "name": "accelerate_runtime_rank0.json",
+      "bytes": 140,
+      "CRC": 895337885,
+      "sha256": "6001d68d0129e636ff4ee2f73e33fe3c04dcc4aeab81f5f9c02293631acd6593",
+      "cached": true
+    },
+    {
+      "name": "cuda_runtime_rank1.json",
+      "bytes": 269,
+      "CRC": 3590141862,
+      "sha256": "d5761ec33f63af7078787f1a9d3d06cd71de8da1d7f1c21c6050c46e5c35c208",
+      "cached": true
+    },
+    {
+      "name": "protocol.json",
+      "bytes": 785,
+      "CRC": 704565266,
+      "sha256": "a2d60486a301ca2c4091bd5f588679acd0746f047672494ad4116857bb0751aa",
+      "cached": true
+    },
+    {
+      "name": "accelerate_install.json",
+      "bytes": 140,
+      "CRC": 930158205,
+      "sha256": "1b0cd43a967d67ae932c1798aa7515929e945ff181c952bd5cfb6d76a62e26f8",
+      "cached": true
+    },
+    {
+      "name": "rca_guard_rank0.json",
+      "bytes": 236,
+      "CRC": 3069999922,
+      "sha256": "2e10f55f6221a4deadf0de02f35d747a5b8293e2935d80367268737c2fee716c",
+      "cached": true
+    },
+    {
+      "name": "rca_guard_rank1.json",
+      "bytes": 236,
+      "CRC": 3069999922,
+      "sha256": "2e10f55f6221a4deadf0de02f35d747a5b8293e2935d80367268737c2fee716c",
+      "cached": true
+    },
+    {
+      "name": "measured_projection.json",
+      "bytes": 276,
+      "CRC": 3692577597,
+      "sha256": "ac0c1997814b620f26824acc0505b9dfdad0d6b6dca402d1d68dd1fd01ea2ebb",
+      "cached": true
+    },
+    {
+      "name": "cuda_runtime.json",
+      "bytes": 269,
+      "CRC": 3590141862,
+      "sha256": "d5761ec33f63af7078787f1a9d3d06cd71de8da1d7f1c21c6050c46e5c35c208",
+      "cached": true
+    },
+    {
+      "name": "identity.json",
+      "bytes": 20249,
+      "CRC": 1181044443,
+      "sha256": "4733c723b229c8c752e439cd2e623fbd89be9ebabc7b6b8731853d9d4ad0fa27",
+      "cached": true
+    },
+    {
+      "name": "rca_joint_parity.json",
+      "bytes": 203551,
+      "CRC": 660225738,
+      "sha256": "500c38cd6ddbf6be908445affc5b5614f3d665ccaea31bb95fd342021e442895",
+      "cached": true
+    },
+    {
+      "name": "metric_preflight.json",
+      "bytes": 64,
+      "CRC": 4275436106,
+      "sha256": "d3483cdddbf13d1f763657a5ef60e53e0612026bd9edce2e08d644126d821053",
+      "cached": true
+    },
+    {
+      "name": "progress.json",
+      "bytes": 6547,
+      "CRC": 1179670836,
+      "sha256": "9b4761bcd08926ff9ba66d7dedf43600517b32a67c2c699eb85e72f0db173201",
+      "cached": true
+    },
+    {
+      "name": "failure.txt",
+      "bytes": 635,
+      "CRC": 3983774661,
+      "sha256": "12b6dfb8f52876dbabfa72c6eb6318c0549798f76c8c7612bf3988eb17c59a62",
+      "cached": true
+    },
+    {
+      "name": "preflight_rank0.json",
+      "bytes": 761,
+      "CRC": 3543713043,
+      "sha256": "c885203ef44021b6b5c589ebef6f461be470805b2948557fd2e9b9580002980b",
+      "cached": true
+    },
+    {
+      "name": "full_parity.json",
+      "bytes": 203278,
+      "CRC": 3216838522,
+      "sha256": "d6acf5614a644d8a2620157118c1ff939d019dc399c9df81b6a74a1b691a97ea",
+      "cached": true
+    },
+    {
+      "name": "source/saved_quality_data.py",
+      "bytes": 2986,
+      "CRC": 4057184110,
+      "sha256": "f8a092506e3adf96292203190ea2f83de397d3028a3ddc6293d58fd360199a1e",
+      "cached": true
+    },
+    {
+      "name": "source/semantic_data.py",
+      "bytes": 9229,
+      "CRC": 2031989603,
+      "sha256": "a57af931f9e6be85f6efeee668b09fcca14c8a3bd54ebd695d9014ede2ab0540",
+      "cached": true
+    },
+    {
+      "name": "source/patch_beam.py",
+      "bytes": 2355,
+      "CRC": 2536158218,
+      "sha256": "53fcb5b22bb9f05d795fbd4f539cfd4ff0af39c1dea679f7df1a933edf2754be",
+      "cached": true
+    },
+    {
+      "name": "source/run_full.py",
+      "bytes": 16304,
+      "CRC": 4093758587,
+      "sha256": "32dfb92228fad22d4f503680db1c8226db1e6abf9d7dd253786c3f16be9a97c0",
+      "cached": true
+    },
+    {
+      "name": "source/make_csa_full_notebook.py",
+      "bytes": 8505,
+      "CRC": 2022119261,
+      "sha256": "3cac3adbf862cbf7191aa36e0c89ae66c7337a4776eff73ce919d46f4455cfcc",
+      "cached": true
+    },
+    {
+      "name": "source/csa_full_runtime.py",
+      "bytes": 8164,
+      "CRC": 4005471800,
+      "sha256": "a33efeab139c19cf8d0e35828e1be2f52f6fdade77e82a13e4347d763a77018e",
+      "cached": true
+    },
+    {
+      "name": "source/score_csa_full.py",
+      "bytes": 1423,
+      "CRC": 1902737296,
+      "sha256": "446af78595830d6ccfaced5cc06397b7900572b69ebe624fcb5354f3968cf280",
+      "cached": true
+    },
+    {
+      "name": "source/data.py",
+      "bytes": 4004,
+      "CRC": 2879374129,
+      "sha256": "5a5bb451dc20184d3ea597d4dc8415a120583571f4e1a4dac75e29a306213a71",
+      "cached": true
+    },
+    {
+      "name": "source/full_runtime.py",
+      "bytes": 5527,
+      "CRC": 631614635,
+      "sha256": "230f7e10d96005fbffc33fb151a7a1d7c7245326e73826134a400772dadd04bb",
+      "cached": true
+    },
+    {
+      "name": "source/BANK_PROMPT_SCRATCH_PROTOCOL.md",
+      "bytes": 3885,
+      "CRC": 244229842,
+      "sha256": "93d1ebef1d359d393323951a152f50d16559c0fd235dac27eda4940653399a0c",
+      "cached": true
+    },
+    {
+      "name": "source/cuda_runtime_guard.py",
+      "bytes": 1736,
+      "CRC": 28861972,
+      "sha256": "640b5debc81607e3504930e4042571636cc3fbd525a6d0e5eb45abdd141fb773",
+      "cached": true
+    },
+    {
+      "name": "source/FULL_XE10_PROTOCOL.md",
+      "bytes": 3878,
+      "CRC": 393752112,
+      "sha256": "a7c482bfe9efe3f23d4ebf235872204b8e0e0e9e69fae71e3a7b04b8980a986f",
+      "cached": true
+    },
+    {
+      "name": "source/CSA_SHARED_FULL_XE10_PROTOCOL.md",
+      "bytes": 6013,
+      "CRC": 3526774873,
+      "sha256": "3b09530054a321f96691adb00cb4cb6340e42ce6eeba52b51268711c5df7ba0a",
+      "cached": true
+    },
+    {
+      "name": "source/bank_layers.py",
+      "bytes": 10541,
+      "CRC": 298508236,
+      "sha256": "139edbb1b73caf3dadaf5c960b25542e282f88baf2ce9bdf141de922ceacbc09",
+      "cached": true
+    },
+    {
+      "name": "source/SAVE_BANK_V130_PACKAGE.json",
+      "bytes": 739,
+      "CRC": 1134982480,
+      "sha256": "826ba36628d6587860e2d548e950ea953bd4bbb8c0a8dc64393089dbc1e058e1",
+      "cached": true
+    },
+    {
+      "name": "source/csa_patch_model.py",
+      "bytes": 2000,
+      "CRC": 2074672967,
+      "sha256": "99b6441c4205b142256192cc3d840a905e00ecc1e730f30e1f5eb2c3cf8dc220",
+      "cached": true
+    },
+    {
+      "name": "source/run_csa_full.py",
+      "bytes": 18317,
+      "CRC": 3218344864,
+      "sha256": "debff1612ddb292280b405b565e5411923aafac00f2c76c88b2cd3b36bb4652a",
+      "cached": true
+    },
+    {
+      "name": "source/semantic_training.py",
+      "bytes": 4232,
+      "CRC": 1161296772,
+      "sha256": "001f05f3e6959570571135a55abb7bc740217a447371bab627af8c72e0f26d11",
+      "cached": true
+    },
+    {
+      "name": "source/test_rca_pairs.py",
+      "bytes": 5080,
+      "CRC": 2056799684,
+      "sha256": "a7eb1ca57587104accb8f339e51529ff138ae801ef84c9bf4a40261353ff15e2",
+      "cached": true
+    },
+    {
+      "name": "source/make_full_notebook.py",
+      "bytes": 18455,
+      "CRC": 717281030,
+      "sha256": "2417f0c691e291808b9f3b44f8bdb60090fcaf8bb487d71948538a7d61d5679d",
+      "cached": true
+    },
+    {
+      "name": "source/memory_fusion.py",
+      "bytes": 1492,
+      "CRC": 486437147,
+      "sha256": "a70947e22263ddd27a7896a94cfb35cfff73102370288c53f86529964ea8f087",
+      "cached": true
+    },
+    {
+      "name": "source/rca_model.py",
+      "bytes": 2213,
+      "CRC": 573647235,
+      "sha256": "ba349e0a964c3f3b481071a6e883e9bc6b1c0b07efcc6f130709d53f8cc50e8b",
+      "cached": true
+    },
+    {
+      "name": "source/bank_words_corrected.json",
+      "bytes": 378439,
+      "CRC": 294997010,
+      "sha256": "cec76a0229f30361235a4b64e9712ac6bb2e79fc62a9241079a7af3fa95d13ac",
+      "cached": true
+    },
+    {
+      "name": "source/patch_model.py",
+      "bytes": 2690,
+      "CRC": 505840712,
+      "sha256": "dfe6b1d83bfc1e3c7961268fb104bc1f4092129e7d9400841568a3204dc57a70",
+      "cached": true
+    },
+    {
+      "name": "source/test_semantic_data.py",
+      "bytes": 8544,
+      "CRC": 4009874592,
+      "sha256": "e9d9132db2e83b47e7f29cd1c465389cb4f16db2cd62a1cf27f048a06e29a572",
+      "cached": true
+    },
+    {
+      "name": "source/real_bank_data.py",
+      "bytes": 4838,
+      "CRC": 559478005,
+      "sha256": "2c791f8dd856198ec1954a2edd1f9e46520d422f20eff07220e462fc2c9bd9a0",
+      "cached": true
+    },
+    {
+      "name": "source/score_full.py",
+      "bytes": 5040,
+      "CRC": 3570777485,
+      "sha256": "fed170a6d12d1ab1bb969ae7eac29ee0855059417f6e2e876da193e279ca819a",
+      "cached": true
+    },
+    {
+      "name": "source/test_local_stage.py",
+      "bytes": 5827,
+      "CRC": 1542917622,
+      "sha256": "028e8bff388c44123368dac2aa21887d589adf1e02bb2d3f7082870564b9cfbb",
+      "cached": true
+    },
+    {
+      "name": "source/test_gradient_agreement.py",
+      "bytes": 1512,
+      "CRC": 1474700981,
+      "sha256": "2b2aa46091a5a752b3eab573f701c0f1e2849349d829e1c4d6a4d99ae73285a6",
+      "cached": true
+    },
+    {
+      "name": "source/rca_pairs.py",
+      "bytes": 15036,
+      "CRC": 1559021174,
+      "sha256": "631c1c9db4c1ba3f8281da68a1ed82170f66d2a1f16bb1039e925aadda89d00c",
+      "cached": true
+    },
+    {
+      "name": "source/semantic_patch_model.py",
+      "bytes": 4227,
+      "CRC": 1837127830,
+      "sha256": "10a385859ea1389a71f14a7a76e16a6989feb73fd581ca89659eab50ec53a0f3",
+      "cached": true
+    },
+    {
+      "name": "source/csa_full_data.py",
+      "bytes": 1913,
+      "CRC": 3937873266,
+      "sha256": "f0700d0e1ad91cbe518705ea6a3cb96ca21415de7e5f204096e3d325ada9a081",
+      "cached": true
+    },
+    {
+      "name": "source/rca_guard.py",
+      "bytes": 5831,
+      "CRC": 3186768458,
+      "sha256": "6bc2806f78ddd8936c37adcdc9ea4e6177bd2a59a478dccab8fbc92aa033f925",
+      "cached": true
+    },
+    {
+      "name": "source/full_data.py",
+      "bytes": 11187,
+      "CRC": 1931165582,
+      "sha256": "ab69cf61d4ad0456d9a869929750ab10f3a2a33b6c76683689539e57e4015a74",
+      "cached": true
+    },
+    {
+      "name": "source/test_full_data.py",
+      "bytes": 6634,
+      "CRC": 181521495,
+      "sha256": "f47160cf9cd85c96a4495dfa8264c0cd5e7cd60e8d5b6a77022932399e557431",
+      "cached": true
+    },
+    {
+      "name": "source/patch_data.py",
+      "bytes": 6330,
+      "CRC": 1402291067,
+      "sha256": "3706ffec9c128c8fe12c4f21ba071939268fdd526ed614034cca8dfec55674d5",
+      "cached": true
+    },
+    {
+      "name": "source/test_csa_full_data.py",
+      "bytes": 4206,
+      "CRC": 2418133910,
+      "sha256": "6ab5adad7b3b5f5bbbb1648ef993e659c8309781ce5174bfb1971f6a4e72ec2c",
+      "cached": true
+    },
+    {
+      "name": "source/MATCHED_BASELINE_PROTOCOL.md",
+      "bytes": 4624,
+      "CRC": 3411239298,
+      "sha256": "d5c4134fcbfb6036975f28ae60158d6ebc6e6b8fbe87f99ba9887c70793bbfb4",
+      "cached": true
+    },
+    {
+      "name": "source/FULL_PROMPT_FRESH_V175_RESULT.json",
+      "bytes": 11454,
+      "CRC": 26118161,
+      "sha256": "452e94530b07b117be6873f004404b558e29e87cb09e97e27a1548d0bfd5f81a",
+      "cached": true
+    },
+    {
+      "name": "source/RCA_PROTOCOL.md",
+      "bytes": 5208,
+      "CRC": 3988840932,
+      "sha256": "88b029f7a9eea334d4964ece123c4a95b0a695868d6c6ccba5702a4098f8958f",
+      "cached": true
+    },
+    {
+      "name": "source/SMOKE_SOURCE.json",
+      "bytes": 21755,
+      "CRC": 1688137012,
+      "sha256": "6413058df1575ae8266c6f7ec29eea3cb60917147126bc55961de47c949abe49",
+      "cached": true
+    },
+    {
+      "name": "source/local_stage.py",
+      "bytes": 5662,
+      "CRC": 3234939987,
+      "sha256": "76ec1d4ace24fe2d95ea396d489692b7ff3c6289b71fd88c81b110cd2ad9426b",
+      "cached": true
+    },
+    {
+      "name": "source/csa_sharing_data.py",
+      "bytes": 1754,
+      "CRC": 347415355,
+      "sha256": "4d89428b8f833e34522bd51ec25640015edbebae4f0b5b81450058e2ebcb1243",
+      "cached": true
+    },
+    {
+      "name": "source/rca_annotations.py",
+      "bytes": 4335,
+      "CRC": 1453593437,
+      "sha256": "01c841b2dab03db3ba579b9f75839cde6c1f6f1b2fd1d16373886fc638650f0c",
+      "cached": true
+    },
+    {
+      "name": "source/LOCAL_STAGE_V3_PROTOCOL.md",
+      "bytes": 1368,
+      "CRC": 2269571391,
+      "sha256": "83ba0fd376a2f1f6069eca1a082c954e8316b236fa343807f813a40eb0a9487d",
+      "cached": true
+    },
+    {
+      "name": "source/gradient_agreement.py",
+      "bytes": 1202,
+      "CRC": 528104485,
+      "sha256": "dc06ffd922fccd9e14e860d07644dddcf320f7d9ac6410e3166cc4f53200971c",
+      "cached": true
+    },
+    {
+      "name": "source/visual_only_model.py",
+      "bytes": 4562,
+      "CRC": 4027413205,
+      "sha256": "69db82e5dc60a23f58553a251469f075a9301370a32094deaaa659285d5fd322",
+      "cached": true
+    },
+    {
+      "name": "evaluations/epoch_06/worker1.json",
+      "bytes": 112,
+      "CRC": 3666754852,
+      "sha256": "ac479fcf0a970efe1b55d768db5dd73c504735954dbf884c39f9106f3d93a585",
+      "cached": true
+    },
+    {
+      "name": "evaluations/epoch_06/worker0.json",
+      "bytes": 112,
+      "CRC": 308575519,
+      "sha256": "822816909b3d1b7f59a0b900445d4b0b69e4e3406431c2b4ffbd1065d4f933bd",
+      "cached": true
+    },
+    {
+      "name": "evaluations/epoch_06/val_rank1.json",
+      "bytes": 735077,
+      "CRC": 3632137304,
+      "sha256": "43f9e204436236c65c5a0b57448b2baf169ff80c9087bf864176d6cfb93470b7",
+      "cached": true
+    },
+    {
+      "name": "evaluations/epoch_06/result.json",
+      "bytes": 157,
+      "CRC": 3549420337,
+      "sha256": "3a3807d4b1c061de547b551c7d3f1d975bd8cbc435f82cbad17d62e3ce0e7220",
+      "cached": true
+    },
+    {
+      "name": "evaluations/epoch_06/cider_per_image.json",
+      "bytes": 318619,
+      "CRC": 342319077,
+      "sha256": "e2e8fe4041a31044d6fa09a255432da80639f4f9742d5ddcbed9f848690ff07a",
+      "cached": true
+    },
+    {
+      "name": "evaluations/epoch_06/val_rank0.json",
+      "bytes": 733814,
+      "CRC": 482448770,
+      "sha256": "1b7c6fff31a0e5b02cdab71f88f19c356202fdc82ab49fb1dd6dee29aa134a07",
+      "cached": true
+    },
+    {
+      "name": "evaluations/epoch_01/worker1.json",
+      "bytes": 111,
+      "CRC": 1131090866,
+      "sha256": "179d40416a2806da24217508f76ece85a216dd9bce55dde44ef9a03eee1fce07",
+      "cached": true
+    },
+    {
+      "name": "evaluations/epoch_01/worker0.json",
+      "bytes": 112,
+      "CRC": 2153478656,
+      "sha256": "8a93cf0fac83baa084e888169856f7e7535a39799fbc7af027cf883df6fdad1c",
+      "cached": true
+    },
+    {
+      "name": "evaluations/epoch_01/val_rank1.json",
+      "bytes": 708354,
+      "CRC": 532804946,
+      "sha256": "c6599e85411faec198360c74b1eba6c7e2e31d6965585596bb6661551368f672",
+      "cached": true
+    },
+    {
+      "name": "evaluations/epoch_01/result.json",
+      "bytes": 160,
+      "CRC": 1678183140,
+      "sha256": "06aa6df76c067a7ec377ab3de9d255be81a231e29f28353be5bd74ff30197e99",
+      "cached": true
+    },
+    {
+      "name": "evaluations/epoch_01/cider_per_image.json",
+      "bytes": 319180,
+      "CRC": 1940403547,
+      "sha256": "d95d1dde69b384d3ddbbff715a54480803d367717fd850e8653f4110e7df73d8",
+      "cached": true
+    },
+    {
+      "name": "evaluations/epoch_01/val_rank0.json",
+      "bytes": 710018,
+      "CRC": 1076573370,
+      "sha256": "2459827b61188f28683b3c400e569474835252b31d4acd33ab541f3877bc9e20",
+      "cached": true
+    },
+    {
+      "name": "evaluations/epoch_02/worker1.json",
+      "bytes": 112,
+      "CRC": 3504433226,
+      "sha256": "8c425a8af6462ea9ef20cac0270ed7afeb383c224d62a51b1da5682298ee3495",
+      "cached": true
+    },
+    {
+      "name": "evaluations/epoch_02/worker0.json",
+      "bytes": 112,
+      "CRC": 1847821456,
+      "sha256": "e3842bd96d93d2b09d7b672b5468ecf1a8152012fe0690d8706ddbdff77b7b00",
+      "cached": true
+    },
+    {
+      "name": "evaluations/epoch_02/val_rank1.json",
+      "bytes": 732885,
+      "CRC": 981423082,
+      "sha256": "923c2a7ad5d119352f3599bf738cf4cbb5c36ba5cd9ce3c7b68822cba3564716",
+      "cached": true
+    },
+    {
+      "name": "evaluations/epoch_02/result.json",
+      "bytes": 158,
+      "CRC": 3403787405,
+      "sha256": "aa00438e9eed22eb87170096d584b2c8982cebb4b81ec861fd667cfeb4f17de9",
+      "cached": true
+    },
+    {
+      "name": "evaluations/epoch_02/cider_per_image.json",
+      "bytes": 318783,
+      "CRC": 2370479679,
+      "sha256": "84e85c15e19986fc0200a0b9632d7ed322521e0ee297268182061bcd9239c3c9",
+      "cached": true
+    },
+    {
+      "name": "evaluations/epoch_02/val_rank0.json",
+      "bytes": 731727,
+      "CRC": 3434281319,
+      "sha256": "e8c4622a5fd1c791ff7edcc3e5c1b319cd2fa555aae38cfa0d29efaaa96b5d14",
+      "cached": true
+    },
+    {
+      "name": "evaluations/epoch_07/worker1.json",
+      "bytes": 112,
+      "CRC": 3984242971,
+      "sha256": "43c98cc030a2831d1d5798788b662ab49ca90b708eca0650e7c0d8033f448074",
+      "cached": true
+    },
+    {
+      "name": "evaluations/epoch_07/worker0.json",
+      "bytes": 112,
+      "CRC": 1153773253,
+      "sha256": "6d11c4a9f928bacad38fdd9e9080ce812e64c9a2b9980d939d97871f4f6e47b9",
+      "cached": true
+    },
+    {
+      "name": "evaluations/epoch_07/val_rank1.json",
+      "bytes": 732893,
+      "CRC": 3729531063,
+      "sha256": "1817f4693cacd0a501041916115e76bda2374dcd49696d3f7c8a7af770ef82e5",
+      "cached": true
+    },
+    {
+      "name": "evaluations/epoch_07/result.json",
+      "bytes": 157,
+      "CRC": 2186469105,
+      "sha256": "ae96006e6f3173eb57e03a0aaab05fc57f16ab3140d59b364c78957f1e12839a",
+      "cached": true
+    },
+    {
+      "name": "evaluations/epoch_07/cider_per_image.json",
+      "bytes": 318627,
+      "CRC": 3527441707,
+      "sha256": "22ef4b3070d8605c0713caa003bca263bd832f257dcbbb7c91e2aaac8fd5ea89",
+      "cached": true
+    },
+    {
+      "name": "evaluations/epoch_07/val_rank0.json",
+      "bytes": 734245,
+      "CRC": 639546613,
+      "sha256": "1a32a33f384d6f98a2fb7798fa4f1d5b55c296c8f21b91035c88e8cd6dce5ddd",
+      "cached": true
+    },
+    {
+      "name": "evaluations/epoch_04/worker1.json",
+      "bytes": 111,
+      "CRC": 492615454,
+      "sha256": "894928a5564fd4ed423744da5f5286d2978c7d94ed33122f553889d2fd922a9b",
+      "cached": true
+    },
+    {
+      "name": "evaluations/epoch_04/worker0.json",
+      "bytes": 111,
+      "CRC": 3177228196,
+      "sha256": "3162104bdef6a1a679d2216141bf4a5629bca24c685a0819e57457cbd4f5a7de",
+      "cached": true
+    },
+    {
+      "name": "evaluations/epoch_04/val_rank1.json",
+      "bytes": 725270,
+      "CRC": 614224413,
+      "sha256": "e43c8c140fe679fff2098cab26edb0a873648e4dac89323bac08c142a3223566",
+      "cached": true
+    },
+    {
+      "name": "evaluations/epoch_04/result.json",
+      "bytes": 160,
+      "CRC": 735343360,
+      "sha256": "195352ad89d4ca0ac1ad896481a6c9302a8973fb01cb7e3cd5e5363221f4c470",
+      "cached": true
+    },
+    {
+      "name": "evaluations/epoch_04/cider_per_image.json",
+      "bytes": 318702,
+      "CRC": 2485566630,
+      "sha256": "0c76f467b27923e5b7ee746d124b2cec9ee365b464b951711cc94ed29b9136b6",
+      "cached": true
+    },
+    {
+      "name": "evaluations/epoch_04/val_rank0.json",
+      "bytes": 726186,
+      "CRC": 2215313000,
+      "sha256": "c0f83bec0ecdaaee795c4f9222efcd12b612e7a23d85d8991a54906750fced0a",
+      "cached": true
+    },
+    {
+      "name": "evaluations/epoch_05/worker1.json",
+      "bytes": 112,
+      "CRC": 3351222378,
+      "sha256": "15a10f4a3efad50bfbcba4db6d91784845a71959e1daf14483f2946a84a59c3c",
+      "cached": true
+    },
+    {
+      "name": "evaluations/epoch_05/worker0.json",
+      "bytes": 111,
+      "CRC": 4289420048,
+      "sha256": "87e17d5b614a9f55405fdd4bf4ea2df4ec8db505a88c35cd3cf65949eac8c9ae",
+      "cached": true
+    },
+    {
+      "name": "evaluations/epoch_05/val_rank1.json",
+      "bytes": 730197,
+      "CRC": 1850949550,
+      "sha256": "69145c208c32c0cddc3a3c0ed3279be6a135b4624127d792a25fecc5e32377ea",
+      "cached": true
+    },
+    {
+      "name": "evaluations/epoch_05/result.json",
+      "bytes": 161,
+      "CRC": 2736608603,
+      "sha256": "25dad966ed838c3fd4081b7bc53c7638e67415d8bbadc35d37a863a28a5d3921",
+      "cached": true
+    },
+    {
+      "name": "evaluations/epoch_05/cider_per_image.json",
+      "bytes": 318675,
+      "CRC": 2469801549,
+      "sha256": "f4f11e7b13acdfe93800ef45157b864f8a00084778d28c4afc5c6cd49a88f4d5",
+      "cached": true
+    },
+    {
+      "name": "evaluations/epoch_05/val_rank0.json",
+      "bytes": 730248,
+      "CRC": 3003085423,
+      "sha256": "862ae102780cff753dbcb55501c516517026ca5132244b082410e14455a7bb77",
+      "cached": true
+    },
+    {
+      "name": "evaluations/epoch_08/worker1.json",
+      "bytes": 111,
+      "CRC": 1382374006,
+      "sha256": "479481f67f7ecd4d55674e839cb3e93a501c23294e8d0f683c094cb403962e37",
+      "cached": true
+    },
+    {
+      "name": "evaluations/epoch_08/worker0.json",
+      "bytes": 112,
+      "CRC": 1817962027,
+      "sha256": "8bc164802ff1db1458c0787809aa56a9381cef66decca4c5323924b678631294",
+      "cached": true
+    },
+    {
+      "name": "evaluations/epoch_08/val_rank1.json",
+      "bytes": 737363,
+      "CRC": 3023636604,
+      "sha256": "0ec0118b6ac271a13cb8095ebc75713518dc91c71fd3300c80477acc9a3aca99",
+      "cached": true
+    },
+    {
+      "name": "evaluations/epoch_08/result.json",
+      "bytes": 161,
+      "CRC": 260952869,
+      "sha256": "5b029ffdf24b3f59efe457e7168ded072f51877365ba7941b8dfe4b10625dd24",
+      "cached": true
+    },
+    {
+      "name": "evaluations/epoch_08/cider_per_image.json",
+      "bytes": 318588,
+      "CRC": 2265731037,
+      "sha256": "860c096028d3cf2cf5729781ceb199cba976cde6f0d0366acab59098097dc8fd",
+      "cached": true
+    },
+    {
+      "name": "evaluations/epoch_08/val_rank0.json",
+      "bytes": 740086,
+      "CRC": 2573467163,
+      "sha256": "71b22e5e2e104cffbe381805eb8fd11602d05908a3476602f9b79075ed870f47",
+      "cached": true
+    },
+    {
+      "name": "evaluations/epoch_03/worker1.json",
+      "bytes": 111,
+      "CRC": 1785772721,
+      "sha256": "f9c7b94ef7440cd4ce48f3b6b9e39e8e4673bc4eb33240df2acd24b4f4eb99f0",
+      "cached": true
+    },
+    {
+      "name": "evaluations/epoch_03/worker0.json",
+      "bytes": 112,
+      "CRC": 26578910,
+      "sha256": "c2d4fc35516252b8b06b9dfbfbac37b22b1c2be306a7a9a1c6ae1dd7ce53cb3a",
+      "cached": true
+    },
+    {
+      "name": "evaluations/epoch_03/val_rank1.json",
+      "bytes": 730167,
+      "CRC": 2960941753,
+      "sha256": "8204a3ebea3d3443f3c8da0cb65d5eb1863a6304ebda62f83549bbdb886fa936",
+      "cached": true
+    },
+    {
+      "name": "evaluations/epoch_03/result.json",
+      "bytes": 159,
+      "CRC": 3090016556,
+      "sha256": "746999c88436801e6aa6d083ee297d5b66393027ba9d41716da8b5b9918f31c5",
+      "cached": true
+    },
+    {
+      "name": "evaluations/epoch_03/cider_per_image.json",
+      "bytes": 318699,
+      "CRC": 2525318449,
+      "sha256": "4e1bfc92e0f8d527bace47a8bab89ff3117e1fa879c7ff4643e994963a17b50e",
+      "cached": true
+    },
+    {
+      "name": "evaluations/epoch_03/val_rank0.json",
+      "bytes": 727999,
+      "CRC": 276322426,
+      "sha256": "77181bf85f372b1657236de6041fe16a7b7091829c241c6182d6f85080392755",
+      "cached": true
+    }
+  ],
+  "cached_bytes": 16314092,
+  "models_executed": false
+}

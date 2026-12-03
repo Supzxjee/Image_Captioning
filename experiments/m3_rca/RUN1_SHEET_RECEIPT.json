@@ -1,0 +1,49 @@
+{
+  "spreadsheet_id": "1XZ5iuyCs5JP8VE6dT7AYdVTiY1_nK4C_QdXs5ppw6FA",
+  "spreadsheet_url": "https://docs.google.com/spreadsheets/d/1XZ5iuyCs5JP8VE6dT7AYdVTiY1_nK4C_QdXs5ppw6FA/edit",
+  "range": "'Experiment Registry'!A279:P279",
+  "registry_id": "R252",
+  "updated_cells": [
+    {
+      "column": 3,
+      "value": "PARTIAL — eval8epoch; ngắt giữa epoch9, chưa CE10"
+    },
+    {
+      "column": 8,
+      "value": "155500/177110updates;4975960/5667470events; còn21610updates"
+    },
+    {
+      "column": 9,
+      "value": "PARTIAL — actual CUDA/DDP/jointloss guards PASS; KeyboardInterrupt; giữ latest155500 và best8"
+    },
+    {
+      "column": 10,
+      "value": "Cache manifest:231668pairs;65072TRAINimages(57,44%);134436slots(40,04%),78lớp. Có thêmTRAINannotation supervision."
+    },
+    {
+      "column": 11,
+      "value": "VALID5000 best8:CIDEr121,4073;NLL2,164885;meanwords9,2758. Cũ cùngepoch8 C120,1769→+1,2303; cũbest9 C120,2955→+1,1117. ChưaCHAIR/TEST."
+    },
+    {
+      "column": 12,
+      "value": "SaveVersion/owner đang chờ người dùng xác nhận; chưa khóa nguồn API resume"
+    },
+    {
+      "column": 14,
+      "value": "271auditchecksPASS;47sourceSHA;40000VALIDcaptions/8epochseals/CIDErNLL/logverified. LatestSHA10a22ef0…;best8SHAb00f0120…. Binaries không nằm trongZIP. Resume exact155500+optimizer/RNG/cursor, giữbest8. Khôngrestart/tunemidrun/autoTEST. Trainingpairaccuracy bão hòa không phải groundingaccuracy. Mộtseed/reusedVALID/historicalIO/extraGT/CLSrevisionassumption."
+    },
+    {
+      "column": 15,
+      "value": "Source delivery50fdbc0; audit03/12/2026; no local Torch/model/scorer"
+    },
+    {
+      "column": 16,
+      "value": "https://github.com/Supzxjee/Image_Captioning/blob/main/experiments/m3_rca/RUN1_RESULT.md"
+    }
+  ],
+  "readback_verified": true,
+  "format_preserved": true,
+  "visual_verified": false,
+  "visual_limit": "Native UI not inspected; exact values/format metadata only",
+  "models_executed_locally": false
+}

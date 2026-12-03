@@ -1,0 +1,1399 @@
+{
+  "status": "PARTIAL_INTERRUPTED",
+  "date": "2026-12-03",
+  "source_version": null,
+  "archive_sha256": "85c55af3c66a4e381f39a0bdad715e58687a3e8b5a73240c6ff5a1a1db56971e",
+  "checks": [
+    {
+      "check": "47 source seals match prepared delivery",
+      "passed": true
+    },
+    {
+      "check": "Source full_data.py",
+      "passed": true
+    },
+    {
+      "check": "Source full_runtime.py",
+      "passed": true
+    },
+    {
+      "check": "Source run_full.py",
+      "passed": true
+    },
+    {
+      "check": "Source patch_model.py",
+      "passed": true
+    },
+    {
+      "check": "Source patch_beam.py",
+      "passed": true
+    },
+    {
+      "check": "Source score_full.py",
+      "passed": true
+    },
+    {
+      "check": "Source patch_data.py",
+      "passed": true
+    },
+    {
+      "check": "Source test_full_data.py",
+      "passed": true
+    },
+    {
+      "check": "Source make_full_notebook.py",
+      "passed": true
+    },
+    {
+      "check": "Source SMOKE_SOURCE.json",
+      "passed": true
+    },
+    {
+      "check": "Source FULL_XE10_PROTOCOL.md",
+      "passed": true
+    },
+    {
+      "check": "Source data.py",
+      "passed": true
+    },
+    {
+      "check": "Source real_bank_data.py",
+      "passed": true
+    },
+    {
+      "check": "Source cuda_runtime_guard.py",
+      "passed": true
+    },
+    {
+      "check": "Source saved_quality_data.py",
+      "passed": true
+    },
+    {
+      "check": "Source local_stage.py",
+      "passed": true
+    },
+    {
+      "check": "Source test_local_stage.py",
+      "passed": true
+    },
+    {
+      "check": "Source LOCAL_STAGE_V3_PROTOCOL.md",
+      "passed": true
+    },
+    {
+      "check": "Source semantic_data.py",
+      "passed": true
+    },
+    {
+      "check": "Source semantic_patch_model.py",
+      "passed": true
+    },
+    {
+      "check": "Source semantic_training.py",
+      "passed": true
+    },
+    {
+      "check": "Source test_semantic_data.py",
+      "passed": true
+    },
+    {
+      "check": "Source BANK_PROMPT_SCRATCH_PROTOCOL.md",
+      "passed": true
+    },
+    {
+      "check": "Source bank_layers.py",
+      "passed": true
+    },
+    {
+      "check": "Source SAVE_BANK_V130_PACKAGE.json",
+      "passed": true
+    },
+    {
+      "check": "Source bank_words_corrected.json",
+      "passed": true
+    },
+    {
+      "check": "Source FULL_PROMPT_FRESH_V175_RESULT.json",
+      "passed": true
+    },
+    {
+      "check": "Source memory_fusion.py",
+      "passed": true
+    },
+    {
+      "check": "Source csa_full_data.py",
+      "passed": true
+    },
+    {
+      "check": "Source csa_full_runtime.py",
+      "passed": true
+    },
+    {
+      "check": "Source run_csa_full.py",
+      "passed": true
+    },
+    {
+      "check": "Source score_csa_full.py",
+      "passed": true
+    },
+    {
+      "check": "Source test_csa_full_data.py",
+      "passed": true
+    },
+    {
+      "check": "Source csa_patch_model.py",
+      "passed": true
+    },
+    {
+      "check": "Source csa_sharing_data.py",
+      "passed": true
+    },
+    {
+      "check": "Source gradient_agreement.py",
+      "passed": true
+    },
+    {
+      "check": "Source test_gradient_agreement.py",
+      "passed": true
+    },
+    {
+      "check": "Source CSA_SHARED_FULL_XE10_PROTOCOL.md",
+      "passed": true
+    },
+    {
+      "check": "Source make_csa_full_notebook.py",
+      "passed": true
+    },
+    {
+      "check": "Source visual_only_model.py",
+      "passed": true
+    },
+    {
+      "check": "Source MATCHED_BASELINE_PROTOCOL.md",
+      "passed": true
+    },
+    {
+      "check": "Source rca_pairs.py",
+      "passed": true
+    },
+    {
+      "check": "Source rca_model.py",
+      "passed": true
+    },
+    {
+      "check": "Source rca_guard.py",
+      "passed": true
+    },
+    {
+      "check": "Source test_rca_pairs.py",
+      "passed": true
+    },
+    {
+      "check": "Source rca_annotations.py",
+      "passed": true
+    },
+    {
+      "check": "Source RCA_PROTOCOL.md",
+      "passed": true
+    },
+    {
+      "check": "Cached ZIP text stage_summary.json",
+      "passed": true
+    },
+    {
+      "check": "Cached ZIP text accelerate_runtime_rank1.json",
+      "passed": true
+    },
+    {
+      "check": "Cached ZIP text source_receipt.json",
+      "passed": true
+    },
+    {
+      "check": "Cached ZIP text preflight_rank1.json",
+      "passed": true
+    },
+    {
+      "check": "Cached ZIP text checkpoint_receipt.json",
+      "passed": true
+    },
+    {
+      "check": "Cached ZIP text rca_pairs_manifest.json",
+      "passed": true
+    },
+    {
+      "check": "Cached ZIP text best_receipt.json",
+      "passed": true
+    },
+    {
+      "check": "Cached ZIP text cuda_runtime_rank0.json",
+      "passed": true
+    },
+    {
+      "check": "Cached ZIP text run_status.json",
+      "passed": true
+    },
+    {
+      "check": "Cached ZIP text training.jsonl",
+      "passed": true
+    },
+    {
+      "check": "Cached ZIP text semantic_stage.json",
+      "passed": true
+    },
+    {
+      "check": "Cached ZIP text notebook.log",
+      "passed": true
+    },
+    {
+      "check": "Cached ZIP text accelerate_runtime_rank0.json",
+      "passed": true
+    },
+    {
+      "check": "Cached ZIP text cuda_runtime_rank1.json",
+      "passed": true
+    },
+    {
+      "check": "Cached ZIP text protocol.json",
+      "passed": true
+    },
+    {
+      "check": "Cached ZIP text accelerate_install.json",
+      "passed": true
+    },
+    {
+      "check": "Cached ZIP text rca_guard_rank0.json",
+      "passed": true
+    },
+    {
+      "check": "Cached ZIP text rca_guard_rank1.json",
+      "passed": true
+    },
+    {
+      "check": "Cached ZIP text measured_projection.json",
+      "passed": true
+    },
+    {
+      "check": "Cached ZIP text cuda_runtime.json",
+      "passed": true
+    },
+    {
+      "check": "Cached ZIP text identity.json",
+      "passed": true
+    },
+    {
+      "check": "Cached ZIP text rca_joint_parity.json",
+      "passed": true
+    },
+    {
+      "check": "Cached ZIP text metric_preflight.json",
+      "passed": true
+    },
+    {
+      "check": "Cached ZIP text progress.json",
+      "passed": true
+    },
+    {
+      "check": "Cached ZIP text failure.txt",
+      "passed": true
+    },
+    {
+      "check": "Cached ZIP text preflight_rank0.json",
+      "passed": true
+    },
+    {
+      "check": "Cached ZIP text full_parity.json",
+      "passed": true
+    },
+    {
+      "check": "Cached ZIP text source/saved_quality_data.py",
+      "passed": true
+    },
+    {
+      "check": "Cached ZIP text source/semantic_data.py",
+      "passed": true
+    },
+    {
+      "check": "Cached ZIP text source/patch_beam.py",
+      "passed": true
+    },
+    {
+      "check": "Cached ZIP text source/run_full.py",
+      "passed": true
+    },
+    {
+      "check": "Cached ZIP text source/make_csa_full_notebook.py",
+      "passed": true
+    },
+    {
+      "check": "Cached ZIP text source/csa_full_runtime.py",
+      "passed": true
+    },
+    {
+      "check": "Cached ZIP text source/score_csa_full.py",
+      "passed": true
+    },
+    {
+      "check": "Cached ZIP text source/data.py",
+      "passed": true
+    },
+    {
+      "check": "Cached ZIP text source/full_runtime.py",
+      "passed": true
+    },
+    {
+      "check": "Cached ZIP text source/BANK_PROMPT_SCRATCH_PROTOCOL.md",
+      "passed": true
+    },
+    {
+      "check": "Cached ZIP text source/cuda_runtime_guard.py",
+      "passed": true
+    },
+    {
+      "check": "Cached ZIP text source/FULL_XE10_PROTOCOL.md",
+      "passed": true
+    },
+    {
+      "check": "Cached ZIP text source/CSA_SHARED_FULL_XE10_PROTOCOL.md",
+      "passed": true
+    },
+    {
+      "check": "Cached ZIP text source/bank_layers.py",
+      "passed": true
+    },
+    {
+      "check": "Cached ZIP text source/SAVE_BANK_V130_PACKAGE.json",
+      "passed": true
+    },
+    {
+      "check": "Cached ZIP text source/csa_patch_model.py",
+      "passed": true
+    },
+    {
+      "check": "Cached ZIP text source/run_csa_full.py",
+      "passed": true
+    },
+    {
+      "check": "Cached ZIP text source/semantic_training.py",
+      "passed": true
+    },
+    {
+      "check": "Cached ZIP text source/test_rca_pairs.py",
+      "passed": true
+    },
+    {
+      "check": "Cached ZIP text source/make_full_notebook.py",
+      "passed": true
+    },
+    {
+      "check": "Cached ZIP text source/memory_fusion.py",
+      "passed": true
+    },
+    {
+      "check": "Cached ZIP text source/rca_model.py",
+      "passed": true
+    },
+    {
+      "check": "Cached ZIP text source/bank_words_corrected.json",
+      "passed": true
+    },
+    {
+      "check": "Cached ZIP text source/patch_model.py",
+      "passed": true
+    },
+    {
+      "check": "Cached ZIP text source/test_semantic_data.py",
+      "passed": true
+    },
+    {
+      "check": "Cached ZIP text source/real_bank_data.py",
+      "passed": true
+    },
+    {
+      "check": "Cached ZIP text source/score_full.py",
+      "passed": true
+    },
+    {
+      "check": "Cached ZIP text source/test_local_stage.py",
+      "passed": true
+    },
+    {
+      "check": "Cached ZIP text source/test_gradient_agreement.py",
+      "passed": true
+    },
+    {
+      "check": "Cached ZIP text source/rca_pairs.py",
+      "passed": true
+    },
+    {
+      "check": "Cached ZIP text source/semantic_patch_model.py",
+      "passed": true
+    },
+    {
+      "check": "Cached ZIP text source/csa_full_data.py",
+      "passed": true
+    },
+    {
+      "check": "Cached ZIP text source/rca_guard.py",
+      "passed": true
+    },
+    {
+      "check": "Cached ZIP text source/full_data.py",
+      "passed": true
+    },
+    {
+      "check": "Cached ZIP text source/test_full_data.py",
+      "passed": true
+    },
+    {
+      "check": "Cached ZIP text source/patch_data.py",
+      "passed": true
+    },
+    {
+      "check": "Cached ZIP text source/test_csa_full_data.py",
+      "passed": true
+    },
+    {
+      "check": "Cached ZIP text source/MATCHED_BASELINE_PROTOCOL.md",
+      "passed": true
+    },
+    {
+      "check": "Cached ZIP text source/FULL_PROMPT_FRESH_V175_RESULT.json",
+      "passed": true
+    },
+    {
+      "check": "Cached ZIP text source/RCA_PROTOCOL.md",
+      "passed": true
+    },
+    {
+      "check": "Cached ZIP text source/SMOKE_SOURCE.json",
+      "passed": true
+    },
+    {
+      "check": "Cached ZIP text source/local_stage.py",
+      "passed": true
+    },
+    {
+      "check": "Cached ZIP text source/csa_sharing_data.py",
+      "passed": true
+    },
+    {
+      "check": "Cached ZIP text source/rca_annotations.py",
+      "passed": true
+    },
+    {
+      "check": "Cached ZIP text source/LOCAL_STAGE_V3_PROTOCOL.md",
+      "passed": true
+    },
+    {
+      "check": "Cached ZIP text source/gradient_agreement.py",
+      "passed": true
+    },
+    {
+      "check": "Cached ZIP text source/visual_only_model.py",
+      "passed": true
+    },
+    {
+      "check": "Cached ZIP text evaluations/epoch_06/worker1.json",
+      "passed": true
+    },
+    {
+      "check": "Cached ZIP text evaluations/epoch_06/worker0.json",
+      "passed": true
+    },
+    {
+      "check": "Cached ZIP text evaluations/epoch_06/val_rank1.json",
+      "passed": true
+    },
+    {
+      "check": "Cached ZIP text evaluations/epoch_06/result.json",
+      "passed": true
+    },
+    {
+      "check": "Cached ZIP text evaluations/epoch_06/cider_per_image.json",
+      "passed": true
+    },
+    {
+      "check": "Cached ZIP text evaluations/epoch_06/val_rank0.json",
+      "passed": true
+    },
+    {
+      "check": "Cached ZIP text evaluations/epoch_01/worker1.json",
+      "passed": true
+    },
+    {
+      "check": "Cached ZIP text evaluations/epoch_01/worker0.json",
+      "passed": true
+    },
+    {
+      "check": "Cached ZIP text evaluations/epoch_01/val_rank1.json",
+      "passed": true
+    },
+    {
+      "check": "Cached ZIP text evaluations/epoch_01/result.json",
+      "passed": true
+    },
+    {
+      "check": "Cached ZIP text evaluations/epoch_01/cider_per_image.json",
+      "passed": true
+    },
+    {
+      "check": "Cached ZIP text evaluations/epoch_01/val_rank0.json",
+      "passed": true
+    },
+    {
+      "check": "Cached ZIP text evaluations/epoch_02/worker1.json",
+      "passed": true
+    },
+    {
+      "check": "Cached ZIP text evaluations/epoch_02/worker0.json",
+      "passed": true
+    },
+    {
+      "check": "Cached ZIP text evaluations/epoch_02/val_rank1.json",
+      "passed": true
+    },
+    {
+      "check": "Cached ZIP text evaluations/epoch_02/result.json",
+      "passed": true
+    },
+    {
+      "check": "Cached ZIP text evaluations/epoch_02/cider_per_image.json",
+      "passed": true
+    },
+    {
+      "check": "Cached ZIP text evaluations/epoch_02/val_rank0.json",
+      "passed": true
+    },
+    {
+      "check": "Cached ZIP text evaluations/epoch_07/worker1.json",
+      "passed": true
+    },
+    {
+      "check": "Cached ZIP text evaluations/epoch_07/worker0.json",
+      "passed": true
+    },
+    {
+      "check": "Cached ZIP text evaluations/epoch_07/val_rank1.json",
+      "passed": true
+    },
+    {
+      "check": "Cached ZIP text evaluations/epoch_07/result.json",
+      "passed": true
+    },
+    {
+      "check": "Cached ZIP text evaluations/epoch_07/cider_per_image.json",
+      "passed": true
+    },
+    {
+      "check": "Cached ZIP text evaluations/epoch_07/val_rank0.json",
+      "passed": true
+    },
+    {
+      "check": "Cached ZIP text evaluations/epoch_04/worker1.json",
+      "passed": true
+    },
+    {
+      "check": "Cached ZIP text evaluations/epoch_04/worker0.json",
+      "passed": true
+    },
+    {
+      "check": "Cached ZIP text evaluations/epoch_04/val_rank1.json",
+      "passed": true
+    },
+    {
+      "check": "Cached ZIP text evaluations/epoch_04/result.json",
+      "passed": true
+    },
+    {
+      "check": "Cached ZIP text evaluations/epoch_04/cider_per_image.json",
+      "passed": true
+    },
+    {
+      "check": "Cached ZIP text evaluations/epoch_04/val_rank0.json",
+      "passed": true
+    },
+    {
+      "check": "Cached ZIP text evaluations/epoch_05/worker1.json",
+      "passed": true
+    },
+    {
+      "check": "Cached ZIP text evaluations/epoch_05/worker0.json",
+      "passed": true
+    },
+    {
+      "check": "Cached ZIP text evaluations/epoch_05/val_rank1.json",
+      "passed": true
+    },
+    {
+      "check": "Cached ZIP text evaluations/epoch_05/result.json",
+      "passed": true
+    },
+    {
+      "check": "Cached ZIP text evaluations/epoch_05/cider_per_image.json",
+      "passed": true
+    },
+    {
+      "check": "Cached ZIP text evaluations/epoch_05/val_rank0.json",
+      "passed": true
+    },
+    {
+      "check": "Cached ZIP text evaluations/epoch_08/worker1.json",
+      "passed": true
+    },
+    {
+      "check": "Cached ZIP text evaluations/epoch_08/worker0.json",
+      "passed": true
+    },
+    {
+      "check": "Cached ZIP text evaluations/epoch_08/val_rank1.json",
+      "passed": true
+    },
+    {
+      "check": "Cached ZIP text evaluations/epoch_08/result.json",
+      "passed": true
+    },
+    {
+      "check": "Cached ZIP text evaluations/epoch_08/cider_per_image.json",
+      "passed": true
+    },
+    {
+      "check": "Cached ZIP text evaluations/epoch_08/val_rank0.json",
+      "passed": true
+    },
+    {
+      "check": "Cached ZIP text evaluations/epoch_03/worker1.json",
+      "passed": true
+    },
+    {
+      "check": "Cached ZIP text evaluations/epoch_03/worker0.json",
+      "passed": true
+    },
+    {
+      "check": "Cached ZIP text evaluations/epoch_03/val_rank1.json",
+      "passed": true
+    },
+    {
+      "check": "Cached ZIP text evaluations/epoch_03/result.json",
+      "passed": true
+    },
+    {
+      "check": "Cached ZIP text evaluations/epoch_03/cider_per_image.json",
+      "passed": true
+    },
+    {
+      "check": "Cached ZIP text evaluations/epoch_03/val_rank0.json",
+      "passed": true
+    },
+    {
+      "check": "Expected partial scope",
+      "passed": true
+    },
+    {
+      "check": "Only KeyboardInterrupt evidenced",
+      "passed": true
+    },
+    {
+      "check": "Exact progress exposure",
+      "passed": true
+    },
+    {
+      "check": "Checkpoint cursor receipt agrees",
+      "passed": true
+    },
+    {
+      "check": "Checkpoint training log seal",
+      "passed": true
+    },
+    {
+      "check": "Fresh B16 CE10 joint recipe",
+      "passed": true
+    },
+    {
+      "check": "Actual CUDA/shared projection/padding/inference guard rank0",
+      "passed": true
+    },
+    {
+      "check": "Preflight rank0",
+      "passed": true
+    },
+    {
+      "check": "FP32 Accelerate DDP rank0",
+      "passed": true
+    },
+    {
+      "check": "Actual CUDA/shared projection/padding/inference guard rank1",
+      "passed": true
+    },
+    {
+      "check": "Preflight rank1",
+      "passed": true
+    },
+    {
+      "check": "FP32 Accelerate DDP rank1",
+      "passed": true
+    },
+    {
+      "check": "rca_joint_parity.json first32+tail27",
+      "passed": true
+    },
+    {
+      "check": "full_parity.json first32+tail27",
+      "passed": true
+    },
+    {
+      "check": "TRAIN cache manifest identity",
+      "passed": true
+    },
+    {
+      "check": "Cache producer source seals",
+      "passed": true
+    },
+    {
+      "check": "Coverage class counts",
+      "passed": true
+    },
+    {
+      "check": "Epoch1 sealed worker1.json",
+      "passed": true
+    },
+    {
+      "check": "Epoch1 sealed worker0.json",
+      "passed": true
+    },
+    {
+      "check": "Epoch1 sealed val_rank1.json",
+      "passed": true
+    },
+    {
+      "check": "Epoch1 sealed result.json",
+      "passed": true
+    },
+    {
+      "check": "Epoch1 sealed cider_per_image.json",
+      "passed": true
+    },
+    {
+      "check": "Epoch1 sealed val_rank0.json",
+      "passed": true
+    },
+    {
+      "check": "Epoch1 complete5000 cohort",
+      "passed": true
+    },
+    {
+      "check": "Epoch1 CIDEr aggregate",
+      "passed": true
+    },
+    {
+      "check": "Epoch1 NLL aggregate",
+      "passed": true
+    },
+    {
+      "check": "Epoch1 caption word diagnostics",
+      "passed": true
+    },
+    {
+      "check": "Epoch2 sealed worker1.json",
+      "passed": true
+    },
+    {
+      "check": "Epoch2 sealed worker0.json",
+      "passed": true
+    },
+    {
+      "check": "Epoch2 sealed val_rank1.json",
+      "passed": true
+    },
+    {
+      "check": "Epoch2 sealed result.json",
+      "passed": true
+    },
+    {
+      "check": "Epoch2 sealed cider_per_image.json",
+      "passed": true
+    },
+    {
+      "check": "Epoch2 sealed val_rank0.json",
+      "passed": true
+    },
+    {
+      "check": "Epoch2 complete5000 cohort",
+      "passed": true
+    },
+    {
+      "check": "Epoch2 CIDEr aggregate",
+      "passed": true
+    },
+    {
+      "check": "Epoch2 NLL aggregate",
+      "passed": true
+    },
+    {
+      "check": "Epoch2 caption word diagnostics",
+      "passed": true
+    },
+    {
+      "check": "Epoch3 sealed worker1.json",
+      "passed": true
+    },
+    {
+      "check": "Epoch3 sealed worker0.json",
+      "passed": true
+    },
+    {
+      "check": "Epoch3 sealed val_rank1.json",
+      "passed": true
+    },
+    {
+      "check": "Epoch3 sealed result.json",
+      "passed": true
+    },
+    {
+      "check": "Epoch3 sealed cider_per_image.json",
+      "passed": true
+    },
+    {
+      "check": "Epoch3 sealed val_rank0.json",
+      "passed": true
+    },
+    {
+      "check": "Epoch3 complete5000 cohort",
+      "passed": true
+    },
+    {
+      "check": "Epoch3 CIDEr aggregate",
+      "passed": true
+    },
+    {
+      "check": "Epoch3 NLL aggregate",
+      "passed": true
+    },
+    {
+      "check": "Epoch3 caption word diagnostics",
+      "passed": true
+    },
+    {
+      "check": "Epoch4 sealed worker1.json",
+      "passed": true
+    },
+    {
+      "check": "Epoch4 sealed worker0.json",
+      "passed": true
+    },
+    {
+      "check": "Epoch4 sealed val_rank1.json",
+      "passed": true
+    },
+    {
+      "check": "Epoch4 sealed result.json",
+      "passed": true
+    },
+    {
+      "check": "Epoch4 sealed cider_per_image.json",
+      "passed": true
+    },
+    {
+      "check": "Epoch4 sealed val_rank0.json",
+      "passed": true
+    },
+    {
+      "check": "Epoch4 complete5000 cohort",
+      "passed": true
+    },
+    {
+      "check": "Epoch4 CIDEr aggregate",
+      "passed": true
+    },
+    {
+      "check": "Epoch4 NLL aggregate",
+      "passed": true
+    },
+    {
+      "check": "Epoch4 caption word diagnostics",
+      "passed": true
+    },
+    {
+      "check": "Epoch5 sealed worker1.json",
+      "passed": true
+    },
+    {
+      "check": "Epoch5 sealed worker0.json",
+      "passed": true
+    },
+    {
+      "check": "Epoch5 sealed val_rank1.json",
+      "passed": true
+    },
+    {
+      "check": "Epoch5 sealed result.json",
+      "passed": true
+    },
+    {
+      "check": "Epoch5 sealed cider_per_image.json",
+      "passed": true
+    },
+    {
+      "check": "Epoch5 sealed val_rank0.json",
+      "passed": true
+    },
+    {
+      "check": "Epoch5 complete5000 cohort",
+      "passed": true
+    },
+    {
+      "check": "Epoch5 CIDEr aggregate",
+      "passed": true
+    },
+    {
+      "check": "Epoch5 NLL aggregate",
+      "passed": true
+    },
+    {
+      "check": "Epoch5 caption word diagnostics",
+      "passed": true
+    },
+    {
+      "check": "Epoch6 sealed worker1.json",
+      "passed": true
+    },
+    {
+      "check": "Epoch6 sealed worker0.json",
+      "passed": true
+    },
+    {
+      "check": "Epoch6 sealed val_rank1.json",
+      "passed": true
+    },
+    {
+      "check": "Epoch6 sealed result.json",
+      "passed": true
+    },
+    {
+      "check": "Epoch6 sealed cider_per_image.json",
+      "passed": true
+    },
+    {
+      "check": "Epoch6 sealed val_rank0.json",
+      "passed": true
+    },
+    {
+      "check": "Epoch6 complete5000 cohort",
+      "passed": true
+    },
+    {
+      "check": "Epoch6 CIDEr aggregate",
+      "passed": true
+    },
+    {
+      "check": "Epoch6 NLL aggregate",
+      "passed": true
+    },
+    {
+      "check": "Epoch6 caption word diagnostics",
+      "passed": true
+    },
+    {
+      "check": "Epoch7 sealed worker1.json",
+      "passed": true
+    },
+    {
+      "check": "Epoch7 sealed worker0.json",
+      "passed": true
+    },
+    {
+      "check": "Epoch7 sealed val_rank1.json",
+      "passed": true
+    },
+    {
+      "check": "Epoch7 sealed result.json",
+      "passed": true
+    },
+    {
+      "check": "Epoch7 sealed cider_per_image.json",
+      "passed": true
+    },
+    {
+      "check": "Epoch7 sealed val_rank0.json",
+      "passed": true
+    },
+    {
+      "check": "Epoch7 complete5000 cohort",
+      "passed": true
+    },
+    {
+      "check": "Epoch7 CIDEr aggregate",
+      "passed": true
+    },
+    {
+      "check": "Epoch7 NLL aggregate",
+      "passed": true
+    },
+    {
+      "check": "Epoch7 caption word diagnostics",
+      "passed": true
+    },
+    {
+      "check": "Epoch8 sealed worker1.json",
+      "passed": true
+    },
+    {
+      "check": "Epoch8 sealed worker0.json",
+      "passed": true
+    },
+    {
+      "check": "Epoch8 sealed val_rank1.json",
+      "passed": true
+    },
+    {
+      "check": "Epoch8 sealed result.json",
+      "passed": true
+    },
+    {
+      "check": "Epoch8 sealed cider_per_image.json",
+      "passed": true
+    },
+    {
+      "check": "Epoch8 sealed val_rank0.json",
+      "passed": true
+    },
+    {
+      "check": "Epoch8 complete5000 cohort",
+      "passed": true
+    },
+    {
+      "check": "Epoch8 CIDEr aggregate",
+      "passed": true
+    },
+    {
+      "check": "Epoch8 NLL aggregate",
+      "passed": true
+    },
+    {
+      "check": "Epoch8 caption word diagnostics",
+      "passed": true
+    },
+    {
+      "check": "Eight complete validation epochs",
+      "passed": true
+    },
+    {
+      "check": "Best selection receipt",
+      "passed": true
+    },
+    {
+      "check": "Finite log objective/gradients",
+      "passed": true
+    },
+    {
+      "check": "Log ordered and checkpoint prefix intact",
+      "passed": true
+    }
+  ],
+  "source_files": 47,
+  "cached_text_files": 122,
+  "validation_captions_verified": 40000,
+  "progress": {
+    "epoch": 9,
+    "batch_cursor": 13812,
+    "phase": "train",
+    "updates": 155500,
+    "caption_events": 4975960,
+    "history": [
+      {
+        "epoch": 1,
+        "CIDEr": 0.9711408263363536,
+        "mean_words": 8.5102,
+        "short_le2": 0,
+        "NLL": 2.6821706392410074,
+        "TRAIN_online_NLL": 3.433919403734156,
+        "files_sha256": {
+          "worker1.json": "179d40416a2806da24217508f76ece85a216dd9bce55dde44ef9a03eee1fce07",
+          "worker0.json": "8a93cf0fac83baa084e888169856f7e7535a39799fbc7af027cf883df6fdad1c",
+          "val_rank1.json": "c6599e85411faec198360c74b1eba6c7e2e31d6965585596bb6661551368f672",
+          "result.json": "06aa6df76c067a7ec377ab3de9d255be81a231e29f28353be5bd74ff30197e99",
+          "cider_per_image.json": "d95d1dde69b384d3ddbbff715a54480803d367717fd850e8653f4110e7df73d8",
+          "val_rank0.json": "2459827b61188f28683b3c400e569474835252b31d4acd33ab541f3877bc9e20"
+        }
+      },
+      {
+        "epoch": 2,
+        "CIDEr": 1.096336762246494,
+        "mean_words": 8.7696,
+        "short_le2": 0,
+        "NLL": 2.427202037401434,
+        "TRAIN_online_NLL": 2.560541104505879,
+        "files_sha256": {
+          "worker1.json": "8c425a8af6462ea9ef20cac0270ed7afeb383c224d62a51b1da5682298ee3495",
+          "worker0.json": "e3842bd96d93d2b09d7b672b5468ecf1a8152012fe0690d8706ddbdff77b7b00",
+          "val_rank1.json": "923c2a7ad5d119352f3599bf738cf4cbb5c36ba5cd9ce3c7b68822cba3564716",
+          "result.json": "aa00438e9eed22eb87170096d584b2c8982cebb4b81ec861fd667cfeb4f17de9",
+          "cider_per_image.json": "84e85c15e19986fc0200a0b9632d7ed322521e0ee297268182061bcd9239c3c9",
+          "val_rank0.json": "e8c4622a5fd1c791ff7edcc3e5c1b319cd2fa555aae38cfa0d29efaaa96b5d14"
+        }
+      },
+      {
+        "epoch": 3,
+        "CIDEr": 1.136711320227895,
+        "mean_words": 8.968,
+        "short_le2": 0,
+        "NLL": 2.3221201653703614,
+        "TRAIN_online_NLL": 2.3821842485199283,
+        "files_sha256": {
+          "worker1.json": "f9c7b94ef7440cd4ce48f3b6b9e39e8e4673bc4eb33240df2acd24b4f4eb99f0",
+          "worker0.json": "c2d4fc35516252b8b06b9dfbfbac37b22b1c2be306a7a9a1c6ae1dd7ce53cb3a",
+          "val_rank1.json": "8204a3ebea3d3443f3c8da0cb65d5eb1863a6304ebda62f83549bbdb886fa936",
+          "result.json": "746999c88436801e6aa6d083ee297d5b66393027ba9d41716da8b5b9918f31c5",
+          "cider_per_image.json": "4e1bfc92e0f8d527bace47a8bab89ff3117e1fa879c7ff4643e994963a17b50e",
+          "val_rank0.json": "77181bf85f372b1657236de6041fe16a7b7091829c241c6182d6f85080392755"
+        }
+      },
+      {
+        "epoch": 4,
+        "CIDEr": 1.1479029220853125,
+        "mean_words": 9.0338,
+        "short_le2": 0,
+        "NLL": 2.268089096645016,
+        "TRAIN_online_NLL": 2.2784134649474193,
+        "files_sha256": {
+          "worker1.json": "894928a5564fd4ed423744da5f5286d2978c7d94ed33122f553889d2fd922a9b",
+          "worker0.json": "3162104bdef6a1a679d2216141bf4a5629bca24c685a0819e57457cbd4f5a7de",
+          "val_rank1.json": "e43c8c140fe679fff2098cab26edb0a873648e4dac89323bac08c142a3223566",
+          "result.json": "195352ad89d4ca0ac1ad896481a6c9302a8973fb01cb7e3cd5e5363221f4c470",
+          "cider_per_image.json": "0c76f467b27923e5b7ee746d124b2cec9ee365b464b951711cc94ed29b9136b6",
+          "val_rank0.json": "c0f83bec0ecdaaee795c4f9222efcd12b612e7a23d85d8991a54906750fced0a"
+        }
+      },
+      {
+        "epoch": 5,
+        "CIDEr": 1.1763729393828668,
+        "mean_words": 9.0074,
+        "short_le2": 0,
+        "NLL": 2.2248848858455625,
+        "TRAIN_online_NLL": 2.1952294660020004,
+        "files_sha256": {
+          "worker1.json": "15a10f4a3efad50bfbcba4db6d91784845a71959e1daf14483f2946a84a59c3c",
+          "worker0.json": "87e17d5b614a9f55405fdd4bf4ea2df4ec8db505a88c35cd3cf65949eac8c9ae",
+          "val_rank1.json": "69145c208c32c0cddc3a3c0ed3279be6a135b4624127d792a25fecc5e32377ea",
+          "result.json": "25dad966ed838c3fd4081b7bc53c7638e67415d8bbadc35d37a863a28a5d3921",
+          "cider_per_image.json": "f4f11e7b13acdfe93800ef45157b864f8a00084778d28c4afc5c6cd49a88f4d5",
+          "val_rank0.json": "862ae102780cff753dbcb55501c516517026ca5132244b082410e14455a7bb77"
+        }
+      },
+      {
+        "epoch": 6,
+        "CIDEr": 1.1834904217370705,
+        "mean_words": 9.16,
+        "short_le2": 0,
+        "NLL": 2.194849884191604,
+        "TRAIN_online_NLL": 2.119910187449514,
+        "files_sha256": {
+          "worker1.json": "ac479fcf0a970efe1b55d768db5dd73c504735954dbf884c39f9106f3d93a585",
+          "worker0.json": "822816909b3d1b7f59a0b900445d4b0b69e4e3406431c2b4ffbd1065d4f933bd",
+          "val_rank1.json": "43f9e204436236c65c5a0b57448b2baf169ff80c9087bf864176d6cfb93470b7",
+          "result.json": "3a3807d4b1c061de547b551c7d3f1d975bd8cbc435f82cbad17d62e3ce0e7220",
+          "cider_per_image.json": "e2e8fe4041a31044d6fa09a255432da80639f4f9742d5ddcbed9f848690ff07a",
+          "val_rank0.json": "1b7c6fff31a0e5b02cdab71f88f19c356202fdc82ab49fb1dd6dee29aa134a07"
+        }
+      },
+      {
+        "epoch": 7,
+        "CIDEr": 1.19720345616439,
+        "mean_words": 9.2372,
+        "short_le2": 0,
+        "NLL": 2.174851098694854,
+        "TRAIN_online_NLL": 2.049762164106381,
+        "files_sha256": {
+          "worker1.json": "43c98cc030a2831d1d5798788b662ab49ca90b708eca0650e7c0d8033f448074",
+          "worker0.json": "6d11c4a9f928bacad38fdd9e9080ce812e64c9a2b9980d939d97871f4f6e47b9",
+          "val_rank1.json": "1817f4693cacd0a501041916115e76bda2374dcd49696d3f7c8a7af770ef82e5",
+          "result.json": "ae96006e6f3173eb57e03a0aaab05fc57f16ab3140d59b364c78957f1e12839a",
+          "cider_per_image.json": "22ef4b3070d8605c0713caa003bca263bd832f257dcbbb7c91e2aaac8fd5ea89",
+          "val_rank0.json": "1a32a33f384d6f98a2fb7798fa4f1d5b55c296c8f21b91035c88e8cd6dce5ddd"
+        }
+      },
+      {
+        "epoch": 8,
+        "CIDEr": 1.2140725408910933,
+        "mean_words": 9.2758,
+        "short_le2": 0,
+        "NLL": 2.1648854604808214,
+        "TRAIN_online_NLL": 1.9881880592148116,
+        "files_sha256": {
+          "worker1.json": "479481f67f7ecd4d55674e839cb3e93a501c23294e8d0f683c094cb403962e37",
+          "worker0.json": "8bc164802ff1db1458c0787809aa56a9381cef66decca4c5323924b678631294",
+          "val_rank1.json": "0ec0118b6ac271a13cb8095ebc75713518dc91c71fd3300c80477acc9a3aca99",
+          "result.json": "5b029ffdf24b3f59efe457e7168ded072f51877365ba7941b8dfe4b10625dd24",
+          "cider_per_image.json": "860c096028d3cf2cf5729781ceb199cba976cde6f0d0366acab59098097dc8fd",
+          "val_rank0.json": "71b22e5e2e104cffbe381805eb8fd11602d05908a3476602f9b79075ed870f47"
+        }
+      }
+    ],
+    "best_epoch": 8,
+    "best_CIDEr": 1.2140725408910933,
+    "epoch_nll_sum": 9825185.92427063,
+    "epoch_tokens": 5067903
+  },
+  "checkpoint_receipt": {
+    "sha256": "10a22ef0c3c5d607130e2856768d54547fd9a58c0d41974c19e718e12f9c8bc2",
+    "updates": 155500,
+    "epoch": 9,
+    "phase": "train",
+    "training_log_sha256": "da6c97f787a312997baaf8454ed146365175105315569580ccfe52d37dc64ba6"
+  },
+  "best_receipt": {
+    "sha256": "b00f01207a6cd12f738502091c26870202f674eb4507ee0238c73b20aa59b3e0",
+    "epoch": 8,
+    "CIDEr": 1.2140725408910933,
+    "test_used": false
+  },
+  "remaining_updates": 21610,
+  "remaining_caption_events": 691510,
+  "completed_fraction": 0.877985432781887,
+  "comparison": [
+    {
+      "epoch": 1,
+      "Full_B16_CIDEr": 98.67335142538967,
+      "RCA_CIDEr": 97.11408263363536,
+      "delta_CIDEr": -1.559268791754309,
+      "Full_B16_NLL": 2.6865591578458963,
+      "RCA_NLL": 2.6821706392410074
+    },
+    {
+      "epoch": 2,
+      "Full_B16_CIDEr": 108.67895292550496,
+      "RCA_CIDEr": 109.63367622464939,
+      "delta_CIDEr": 0.9547232991444332,
+      "Full_B16_NLL": 2.4277543560877675,
+      "RCA_NLL": 2.427202037401434
+    },
+    {
+      "epoch": 3,
+      "Full_B16_CIDEr": 113.71170921155422,
+      "RCA_CIDEr": 113.6711320227895,
+      "delta_CIDEr": -0.04057718876473437,
+      "Full_B16_NLL": 2.327966632970209,
+      "RCA_NLL": 2.3221201653703614
+    },
+    {
+      "epoch": 4,
+      "Full_B16_CIDEr": 114.07125191908236,
+      "RCA_CIDEr": 114.79029220853126,
+      "delta_CIDEr": 0.7190402894488912,
+      "Full_B16_NLL": 2.2664485479158234,
+      "RCA_NLL": 2.268089096645016
+    },
+    {
+      "epoch": 5,
+      "Full_B16_CIDEr": 118.48841098351078,
+      "RCA_CIDEr": 117.63729393828667,
+      "delta_CIDEr": -0.8511170452240924,
+      "Full_B16_NLL": 2.2242773157165208,
+      "RCA_NLL": 2.2248848858455625
+    },
+    {
+      "epoch": 6,
+      "Full_B16_CIDEr": 118.17294100315175,
+      "RCA_CIDEr": 118.34904217370705,
+      "delta_CIDEr": 0.1761011705553095,
+      "Full_B16_NLL": 2.1949809709186305,
+      "RCA_NLL": 2.194849884191604
+    },
+    {
+      "epoch": 7,
+      "Full_B16_CIDEr": 119.14535502384823,
+      "RCA_CIDEr": 119.720345616439,
+      "delta_CIDEr": 0.574990592590785,
+      "Full_B16_NLL": 2.1733734543510654,
+      "RCA_NLL": 2.174851098694854
+    },
+    {
+      "epoch": 8,
+      "Full_B16_CIDEr": 120.17692867780153,
+      "RCA_CIDEr": 121.40725408910933,
+      "delta_CIDEr": 1.2303254113078088,
+      "Full_B16_NLL": 2.16352340402663,
+      "RCA_NLL": 2.1648854604808214
+    }
+  ],
+  "delta_vs_old_full_best_CIDEr": 1.1117194902138694,
+  "cache_coverage": {
+    "train_images": 113287,
+    "eligible_images": 65072,
+    "eligible_image_fraction": 0.5743995339271055,
+    "native_slots": 335723,
+    "eligible_slots": 134436,
+    "eligible_slot_fraction": 0.4004372652454553,
+    "pairs": 231668,
+    "positive_classes": 78
+  },
+  "logged_RCA_by_epoch": [
+    {
+      "epoch": 1,
+      "logged_points": 178,
+      "median_loss": 0.018543072146259984,
+      "median_weighted_accuracy": 1.0
+    },
+    {
+      "epoch": 2,
+      "logged_points": 178,
+      "median_loss": 0.005143919188135947,
+      "median_weighted_accuracy": 1.0
+    },
+    {
+      "epoch": 3,
+      "logged_points": 178,
+      "median_loss": 0.003994827688881592,
+      "median_weighted_accuracy": 1.0
+    },
+    {
+      "epoch": 4,
+      "logged_points": 178,
+      "median_loss": 0.003945115872852992,
+      "median_weighted_accuracy": 1.0
+    },
+    {
+      "epoch": 5,
+      "logged_points": 178,
+      "median_loss": 0.0037143773092856774,
+      "median_weighted_accuracy": 1.0
+    },
+    {
+      "epoch": 6,
+      "logged_points": 178,
+      "median_loss": 0.0030586385365929947,
+      "median_weighted_accuracy": 1.0
+    },
+    {
+      "epoch": 7,
+      "logged_points": 178,
+      "median_loss": 0.0026071684695959402,
+      "median_weighted_accuracy": 1.0
+    },
+    {
+      "epoch": 8,
+      "logged_points": 178,
+      "median_loss": 0.0031521535935056053,
+      "median_weighted_accuracy": 1.0
+    },
+    {
+      "epoch": 9,
+      "logged_points": 138,
+      "median_loss": 0.003916632330675504,
+      "median_weighted_accuracy": 1.0
+    }
+  ],
+  "timing": {
+    "last_logged_worker_seconds": 42982.623614634,
+    "recent_seconds_per_update": 0.2586782828099967,
+    "remaining_train_only_seconds": 5590.0376915240295,
+    "scope": "Recent log intervals, not setup/validation/final-scoring/session/billing guarantee"
+  },
+  "limits": [
+    "No CHAIR or completed CE10/final quality result yet.",
+    "Single seed, reusedVALID and extra TRAIN instance supervision; not isolated causal proof of RCA.",
+    "Raw cached CLS revision compatibility assumed, not independently verified.",
+    "KeyboardInterrupt does not distinguish manual stop from platform interruption.",
+    "Checkpoint binaries absent from ZIP; receipt hashes only, no local model/scorer replay."
+  ],
+  "models_executed_locally": false
+}
