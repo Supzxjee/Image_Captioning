@@ -1,0 +1,120 @@
+{
+  "status": "SCST2_RERANK_COMPONENT_ABLATION_COMPLETE",
+  "images": 5000,
+  "checkpoint_sha256": "5373f5800109e8d24d56968a222f1b9424ceb119497a8e530212f76026de37cb",
+  "source_version": "ducanh3/notebook7bc83c4c76/202",
+  "seed": 43,
+  "SCST_epochs": 2,
+  "metrics": {
+    "D": {
+      "BLEU_1": 0.8143647388155731,
+      "BLEU_4": 0.40355882805544446,
+      "CIDEr": 1.3254743936271938,
+      "ROUGE_L": 0.5934912803472053,
+      "CHAIRs": 0.0542,
+      "CHAIRi": 0.03557958259994971,
+      "METEOR": 0.2911828770503263,
+      "SPICE": 0.2306152413572574
+    },
+    "DC": {
+      "BLEU_1": 0.8195701317102415,
+      "BLEU_4": 0.3986540479825809,
+      "CIDEr": 1.3250740686389626,
+      "ROUGE_L": 0.59393334251518,
+      "CHAIRs": 0.0494,
+      "CHAIRi": 0.03234704112337011,
+      "METEOR": 0.29295566417701496,
+      "SPICE": 0.23488444931494018
+    },
+    "DCO": {
+      "BLEU_1": 0.820557428863593,
+      "BLEU_4": 0.40041319144443605,
+      "CIDEr": 1.3285300941987233,
+      "ROUGE_L": 0.5948445920939202,
+      "CHAIRs": 0.0404,
+      "CHAIRi": 0.026880363452801617,
+      "METEOR": 0.2934388755659074,
+      "SPICE": 0.23553906132892202
+    }
+  },
+  "display_x100": {
+    "D": {
+      "BLEU_1": 81.43647388155732,
+      "BLEU_4": 40.35588280554445,
+      "CIDEr": 132.5474393627194,
+      "ROUGE_L": 59.349128034720536,
+      "CHAIRs": 5.42,
+      "CHAIRi": 3.5579582599949715,
+      "METEOR": 29.118287705032632,
+      "SPICE": 23.06152413572574
+    },
+    "DC": {
+      "BLEU_1": 81.95701317102416,
+      "BLEU_4": 39.86540479825809,
+      "CIDEr": 132.50740686389625,
+      "ROUGE_L": 59.393334251518006,
+      "CHAIRs": 4.9399999999999995,
+      "CHAIRi": 3.2347041123370115,
+      "METEOR": 29.295566417701497,
+      "SPICE": 23.48844493149402
+    },
+    "DCO": {
+      "BLEU_1": 82.0557428863593,
+      "BLEU_4": 40.041319144443605,
+      "CIDEr": 132.85300941987234,
+      "ROUGE_L": 59.484459209392014,
+      "CHAIRs": 4.04,
+      "CHAIRi": 2.6880363452801617,
+      "METEOR": 29.343887556590744,
+      "SPICE": 23.5539061328922
+    }
+  },
+  "provenance": {
+    "newly_scored": "All eight DC metrics; basic+CHAIR controls D/DCO replayed",
+    "reused": "Exact historical D/DCO METEOR/SPICE after source/caption/evaluator verification"
+  },
+  "weights": {
+    "D": [
+      1,
+      0,
+      0
+    ],
+    "DC": [
+      0.42857142857142855,
+      0.5714285714285714,
+      0
+    ],
+    "DCO": [
+      0.3,
+      0.4,
+      0.3
+    ]
+  },
+  "input_receipt": {
+    "source_version": "ducanh3/notebook7bc83c4c76/202",
+    "checkpoint_sha256": "5373f5800109e8d24d56968a222f1b9424ceb119497a8e530212f76026de37cb",
+    "snapshot_sha256": "379f5ce9bc8cd27551808038c4fa24d35e8ee69eddea6832e51e49cb472f768e",
+    "images": 5000,
+    "candidates": 25000,
+    "files_sha256": {
+      "references.json": "311ff29fc3dab1dde650a01b141c2498fbc44a4d7f96f63059dfffe0bdd6e776",
+      "D_captions.json": "485fc08e559e3b46bb89f5e867831754333b4bffaf518297b627694f56b90f87",
+      "DC_captions.json": "6698cae01e5ad16131c26983c1c926c71afdbf7be0f08d578fd54e1ba510cfdb",
+      "DCO_captions.json": "e91856ca607cf7d6452e2e25347dc7ea1d6ffe5ccdd6cbaba4a3912ea225f02f"
+    },
+    "training": false,
+    "caption_inference": false,
+    "CLIP_inference": false,
+    "test_tuning": false,
+    "prior_TEST_exposure": true
+  },
+  "training": false,
+  "caption_inference": false,
+  "CLIP_inference": false,
+  "test_tuning": false,
+  "limits": [
+    "One fixed Full seed43 checkpoint/candidate pool; not training-seed variance.",
+    "Historical TEST exposure; retrospective component analysis, no untouched TEST claim.",
+    "O is a detector heuristic, CHAIR is an object-category metric, neither verifies relation/attribute truth."
+  ]
+}

@@ -1,0 +1,256 @@
+{
+  "zip_path": "C:\\Users\\leduc\\Downloads\\29-11\\full_scst2_rerank_components_cpu_v2_review.zip",
+  "zip_sha256": "cb29f437955b1b23c03e3f440458ced3d889787c47a6d7a059e12e86d27097b5",
+  "files": [
+    {
+      "name": "environment.json",
+      "bytes": 3977,
+      "sha256": "52bc08f0933319e2938efb355fc2b0039f0d5248b40c8e216096e3e80043d1ee"
+    },
+    {
+      "name": "evaluator_replay_receipt.json",
+      "bytes": 3794,
+      "sha256": "f5a1ca51017ff155f48de2460f93e7fa0c6dad58bb438e45639ebaec2e3b87b6"
+    },
+    {
+      "name": "tokenization_receipt.json",
+      "bytes": 1235,
+      "sha256": "49612532fcaeb777d606f374a67b3983d9c6467bf5e3b343aa8aa9143b0470f2"
+    },
+    {
+      "name": "DC_chair_counts.json",
+      "bytes": 168,
+      "sha256": "ab0003a669b223f0508df4951c961af48e2164c6321a743a312fd4ff58746f7f"
+    },
+    {
+      "name": "D_cider_per_image.json",
+      "bytes": 318209,
+      "sha256": "4fd32aed4cb4a920c5af4547147d3a70cd93c26658a621f28c27ae344bcc0b88"
+    },
+    {
+      "name": "D_ptb.json",
+      "bytes": 331412,
+      "sha256": "b78d3a60aaaf214fa2d6ee09c3adc3243a677f65a15ec4c3781185830368ce67"
+    },
+    {
+      "name": "D_captions.json",
+      "bytes": 571412,
+      "sha256": "485fc08e559e3b46bb89f5e867831754333b4bffaf518297b627694f56b90f87"
+    },
+    {
+      "name": "run_status.json",
+      "bytes": 112,
+      "sha256": "b4bf1b8d224e67b6d3ae632d59e06d1b5a59bc176423f209810aff8eb89abd21"
+    },
+    {
+      "name": "DCO_chair.json",
+      "bytes": 478,
+      "sha256": "c2f88bff15ad1c9e116f87d562ec6d659a781256997fcd36bb50004edb46c2b9"
+    },
+    {
+      "name": "metrics_x100.csv",
+      "bytes": 495,
+      "sha256": "743e5c3f5c762c503d30c2474f9a14b3ff4a17d80bde3e404b7ecf078ac63098"
+    },
+    {
+      "name": "result.json",
+      "bytes": 3720,
+      "sha256": "177f81a22f2df807163e63659b75c0132e21781a833d0099502e1206f376d0ae"
+    },
+    {
+      "name": "source_receipt.json",
+      "bytes": 1179,
+      "sha256": "6803f1df5955a7191f2f96a565ebed7a270bd4d024d53de862cd0c3987993650"
+    },
+    {
+      "name": "DCO_chair_output.json",
+      "bytes": 3010983,
+      "sha256": "b73c1a3b0a3e787765f107491e89782ac3d74d6922692bac6c6119780c764243"
+    },
+    {
+      "name": "references_ptb.json",
+      "bytes": 1574728,
+      "sha256": "97200743c5fc339b2a223853c3d0783f0f2cbca00fa7fb0b667369bef7da6d61"
+    },
+    {
+      "name": "D_basic.json",
+      "bytes": 557,
+      "sha256": "e1940615ea70fe6672b8ce8a52ae8e658a2bc79733710cfec7304e39cd8ffce3"
+    },
+    {
+      "name": "D_chair.json",
+      "bytes": 477,
+      "sha256": "d3386207de83ec699e3d6baa530f58c160e06491dc30a1746583abfc9d915bf5"
+    },
+    {
+      "name": "DC_captions.json",
+      "bytes": 577506,
+      "sha256": "6698cae01e5ad16131c26983c1c926c71afdbf7be0f08d578fd54e1ba510cfdb"
+    },
+    {
+      "name": "DC_basic.json",
+      "bytes": 554,
+      "sha256": "f14b293abb54cd08957e35ebf4259aafbe5b86fe945357e51e8a7ec5b5474807"
+    },
+    {
+      "name": "DC_chair_output.json",
+      "bytes": 3016116,
+      "sha256": "b11251f47c3f534fbde29182adbc3096f22268beccf09b6839a8f892e9c1bfa9"
+    },
+    {
+      "name": "DCO_captions.json",
+      "bytes": 577440,
+      "sha256": "e91856ca607cf7d6452e2e25347dc7ea1d6ffe5ccdd6cbaba4a3912ea225f02f"
+    },
+    {
+      "name": "DCO_basic.json",
+      "bytes": 556,
+      "sha256": "c2c9354cece8686f0c9f580e5e997d2ca12512a531bb7b4730540333761e2d89"
+    },
+    {
+      "name": "DC_cider_per_image.json",
+      "bytes": 318107,
+      "sha256": "60c88cab5557c7f577a88bfc1557e3fb90b3805687cd064e471d4071e78c0208"
+    },
+    {
+      "name": "smoke.json",
+      "bytes": 110,
+      "sha256": "b0dbcc54b50f3691fb6c26a2bcff876771cf4f0dbd6a57536cd468944653322f"
+    },
+    {
+      "name": "DC_meteor.json",
+      "bytes": 455,
+      "sha256": "4158b09c7c47875aca1620c4f6ec1c0e692795ecb911850446505b20c3b8b6ab"
+    },
+    {
+      "name": "DC_ptb.json",
+      "bytes": 337506,
+      "sha256": "523086e0e915b0b1fec91f5a4407fd4eba3d164c9ab62f82e3e7de06125b7900"
+    },
+    {
+      "name": "DC_chair.json",
+      "bytes": 477,
+      "sha256": "aedcb3c6483a243f03373cd0dea971ef8b96c28c6a559e7eec72e85b05b9f599"
+    },
+    {
+      "name": "selection_receipt.json",
+      "bytes": 802,
+      "sha256": "2e2cd666bb5c2f27e04501570bc4117b30e649b8c19ea259ba7da7bce83d4eb4"
+    },
+    {
+      "name": "D_chair_output.json",
+      "bytes": 2994767,
+      "sha256": "f0e525188b7af4127f63e8f99974d9c9022aca3016cc2082b337f87fdf1b6ba3"
+    },
+    {
+      "name": "D_chair_counts.json",
+      "bytes": 168,
+      "sha256": "83d8d73488b2e488db436614bbe996f1f12db4eb9bb3876634b16d983d2a12b5"
+    },
+    {
+      "name": "DC_chair_input.json",
+      "bytes": 462506,
+      "sha256": "ea23a598f4819462f839406f1ecf315062ae978b76f89160c29376c65615b6a5"
+    },
+    {
+      "name": "notebook.log",
+      "bytes": 10669,
+      "sha256": "b6f0dfd2224b3e73c08803cd8d962bb6f28a378157edf6855a586cf7b993e922"
+    },
+    {
+      "name": "input_snapshot.json",
+      "bytes": 5380859,
+      "sha256": "379f5ce9bc8cd27551808038c4fa24d35e8ee69eddea6832e51e49cb472f768e"
+    },
+    {
+      "name": "DCO_cider_per_image.json",
+      "bytes": 318096,
+      "sha256": "25de8c33b57cbbdac28de7db44e94bae6e8ebbdd27bc8c891c48589d0c0671e0"
+    },
+    {
+      "name": "DCO_ptb.json",
+      "bytes": 337440,
+      "sha256": "d75a867f4c1a71a52e5402f9de6f7cd3d1c6430f0bea2d1b8e32ad0ea193b8b9"
+    },
+    {
+      "name": "D_chair_input.json",
+      "bytes": 456412,
+      "sha256": "6e31f6b9f2bf903027b6675186babed474b4751103c2ccefda86375dd0aaaaf1"
+    },
+    {
+      "name": "references.json",
+      "bytes": 1844559,
+      "sha256": "311ff29fc3dab1dde650a01b141c2498fbc44a4d7f96f63059dfffe0bdd6e776"
+    },
+    {
+      "name": "DCO_chair_input.json",
+      "bytes": 462440,
+      "sha256": "0f2fa48b599fd374e16b5759c675cd2a755b648bbf6fdd218ccf3bfca37113db"
+    },
+    {
+      "name": "DCO_chair_counts.json",
+      "bytes": 168,
+      "sha256": "7956e41de397fd76a7cef427bd910d0623cdb7494f2e09d7535f8c1d8417699c"
+    },
+    {
+      "name": "DC_spice.json",
+      "bytes": 454,
+      "sha256": "cf7169079d9c791f68f410a76037c42fd20c78ed992c672325da9148a0235190"
+    },
+    {
+      "name": "source/score_ablation.py",
+      "bytes": 8144,
+      "sha256": "d605cd09f6684fa1d48597f514717f84b4e2714f159082e9c7389b48f4476f1d"
+    },
+    {
+      "name": "source/ablation_data.py",
+      "bytes": 4959,
+      "sha256": "ded59c39b70d468ce98ae6d253598299572a45c666835e778312a9e63797793a"
+    },
+    {
+      "name": "source/cpu_common.py",
+      "bytes": 4372,
+      "sha256": "21edaa9f09f278b0d84ce768211204d1e0917dfc239b362de6224196d50ffa72"
+    },
+    {
+      "name": "source/saved_quality_data.py",
+      "bytes": 2986,
+      "sha256": "f8a092506e3adf96292203190ea2f83de397d3028a3ddc6293d58fd360199a1e"
+    },
+    {
+      "name": "source/test_ablation.py",
+      "bytes": 3443,
+      "sha256": "a978635fc3bde0fcf63aff5bc3104e245255ecd724ec7998c9463323080f9582"
+    },
+    {
+      "name": "assets/chair/chair.py",
+      "bytes": 18648,
+      "sha256": "98728cd2b7fb8b97420b5f3bf14789dcad1d7d980de9c089b82856217387770d"
+    },
+    {
+      "name": "assets/jre/jdk8u472-b08-jre/lib/jvm.hprof.txt",
+      "bytes": 4226,
+      "sha256": "b055bf25b07e5ac70e99b897fb8152f288769065b5b84387362bb9cc2e6c9d38"
+    },
+    {
+      "name": "assets/jre/jdk8u472-b08-jre/lib/amd64/server/Xusage.txt",
+      "bytes": 1423,
+      "sha256": "a13b50a87e063d7fa72708e431755ea8821a73276a7291e5702151cc2ccf92a8"
+    },
+    {
+      "name": "source/captioning/multiscore_reranking.py",
+      "bytes": 2479,
+      "sha256": "d1baa60e244c86b32e721486d7923ead1391c3a2fb744651c257995f2d0bb443"
+    },
+    {
+      "name": "source/captioning/object_consistency.py",
+      "bytes": 7066,
+      "sha256": "5fbd75b0ff4a35f0475d460a294894009d6007f468e248a0e4b528aaa8fabf73"
+    },
+    {
+      "name": "source/captioning/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  ]
+}

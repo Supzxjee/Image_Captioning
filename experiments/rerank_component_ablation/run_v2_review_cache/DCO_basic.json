@@ -1,0 +1,15 @@
+{
+  "images": 5000,
+  "metrics": {
+    "BLEU_1": 0.820557428863593,
+    "BLEU_4": 0.40041319144443605,
+    "CIDEr": 1.3285300941987233,
+    "ROUGE_L": 0.5948445920939202
+  },
+  "input_sha256": {
+    "D_ptb.json": "b78d3a60aaaf214fa2d6ee09c3adc3243a677f65a15ec4c3781185830368ce67",
+    "references_ptb.json": "97200743c5fc339b2a223853c3d0783f0f2cbca00fa7fb0b667369bef7da6d61",
+    "DC_ptb.json": "523086e0e915b0b1fec91f5a4407fd4eba3d164c9ab62f82e3e7de06125b7900",
+    "DCO_ptb.json": "d75a867f4c1a71a52e5402f9de6f7cd3d1c6430f0bea2d1b8e32ad0ea193b8b9"
+  }
+}

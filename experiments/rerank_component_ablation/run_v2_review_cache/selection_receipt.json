@@ -1,0 +1,18 @@
+{
+  "source_version": "ducanh3/notebook7bc83c4c76/202",
+  "checkpoint_sha256": "5373f5800109e8d24d56968a222f1b9424ceb119497a8e530212f76026de37cb",
+  "snapshot_sha256": "379f5ce9bc8cd27551808038c4fa24d35e8ee69eddea6832e51e49cb472f768e",
+  "images": 5000,
+  "candidates": 25000,
+  "files_sha256": {
+    "references.json": "311ff29fc3dab1dde650a01b141c2498fbc44a4d7f96f63059dfffe0bdd6e776",
+    "D_captions.json": "485fc08e559e3b46bb89f5e867831754333b4bffaf518297b627694f56b90f87",
+    "DC_captions.json": "6698cae01e5ad16131c26983c1c926c71afdbf7be0f08d578fd54e1ba510cfdb",
+    "DCO_captions.json": "e91856ca607cf7d6452e2e25347dc7ea1d6ffe5ccdd6cbaba4a3912ea225f02f"
+  },
+  "training": false,
+  "caption_inference": false,
+  "CLIP_inference": false,
+  "test_tuning": false,
+  "prior_TEST_exposure": true
+}

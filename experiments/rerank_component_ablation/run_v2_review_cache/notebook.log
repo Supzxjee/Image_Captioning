@@ -1,0 +1,166 @@
+test_constant_scores_use_earlier_beam (__main__.Checks.test_constant_scores_use_earlier_beam) ... ok
+test_dc_retains_original_weight_ratio (__main__.Checks.test_dc_retains_original_weight_ratio) ... ok
+test_decoder_uses_raw_probability_and_stable_ties (__main__.Checks.test_decoder_uses_raw_probability_and_stable_ties) ... ok
+test_exact_source_and_caption_validation (__main__.Checks.test_exact_source_and_caption_validation) ... ok
+test_invalid_inputs_rejected (__main__.Checks.test_invalid_inputs_rejected) ... ok
+test_no_neural_or_scorer_import (__main__.Checks.test_no_neural_or_scorer_import) ... ok
+test_reference_blindness_and_object_drop (__main__.Checks.test_reference_blindness_and_object_drop) ... ok
+test_zero_weight_shortcut_matches_original (__main__.Checks.test_zero_weight_shortcut_matches_original) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.008s
+
+OK
+Exact D/DCO historical replay PASS; three locked policies selected, no metrics run.
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 104.3/104.3 MB 18.8 MB/s eta 0:00:00
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1.5/1.5 MB 47.0 MB/s eta 0:00:00
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 491.3/491.3 kB 16.3 MB/s eta 0:00:00
+[nltk_data] Downloading package punkt to /usr/share/nltk_data...
+[nltk_data]   Package punkt is already up-to-date!
+[nltk_data] Downloading package punkt_tab to /usr/share/nltk_data...
+[nltk_data]   Package punkt_tab is already up-to-date!
+Downloading: https://github.com/adoptium/temurin8-binaries/releases/download/jdk8u472-b08/OpenJDK8U-jre_x64_linux_hotspot_8u472b08.tar.gz
+Downloaded 25 MiB
+Downloading: https://downloads.cs.stanford.edu/nlp/software/stanford-corenlp-full-2015-12-09.zip
+Downloaded 25 MiB
+Downloaded 50 MiB
+Downloaded 75 MiB
+Downloaded 100 MiB
+Downloaded 125 MiB
+Downloaded 150 MiB
+Downloaded 175 MiB
+Downloaded 200 MiB
+Downloaded 225 MiB
+Downloaded 250 MiB
+Downloaded 275 MiB
+Downloaded 300 MiB
+Downloaded 325 MiB
+Downloaded 350 MiB
+Downloaded 375 MiB
+Downloading: https://raw.githubusercontent.com/Maxlinn/CHAIR-metric-standalone/4087a26211aa2339b9a76307cb8f0321ef691d0a/chair.py
+Downloading: https://raw.githubusercontent.com/Maxlinn/CHAIR-metric-standalone/4087a26211aa2339b9a76307cb8f0321ef691d0a/chair.pkl
+Pinned CPU evaluator assets match original source202.
+PTBTokenizer tokenized 8 tokens at 210.83 tokens per second.
+PTBTokenizer tokenized 8 tokens at 227.70 tokens per second.
+{'testlen': 8, 'reflen': 8, 'guess': [8, 7, 6, 5], 'correct': [8, 7, 6, 5]}
+ratio: 0.9999999998750002
+Parsing reference captions
+Initiating Stanford parsing pipeline
+[main] INFO edu.stanford.nlp.pipeline.StanfordCoreNLP - Adding annotator tokenize
+[main] INFO edu.stanford.nlp.pipeline.TokenizerAnnotator - TokenizerAnnotator: No tokenizer type provided. Defaulting to PTBTokenizer.
+[main] INFO edu.stanford.nlp.pipeline.StanfordCoreNLP - Adding annotator ssplit
+[main] INFO edu.stanford.nlp.pipeline.StanfordCoreNLP - Adding annotator parse
+[main] INFO edu.stanford.nlp.parser.common.ParserGrammar - Loading parser from serialized file edu/stanford/nlp/models/lexparser/englishPCFG.ser.gz ... 
+done [0.5 sec].
+[main] INFO edu.stanford.nlp.pipeline.StanfordCoreNLP - Adding annotator lemma
+[main] INFO edu.stanford.nlp.pipeline.StanfordCoreNLP - Adding annotator ner
+Loading classifier from edu/stanford/nlp/models/ner/english.all.3class.distsim.crf.ser.gz ... done [0.8 sec].
+Loading classifier from edu/stanford/nlp/models/ner/english.muc.7class.distsim.crf.ser.gz ... done [1.1 sec].
+Loading classifier from edu/stanford/nlp/models/ner/english.conll.4class.distsim.crf.ser.gz ... done [0.5 sec].
+Threads( StanfordCoreNLP ) [0.326 seconds]
+Parsing test captions
+SPICE evaluation took: 6.039 s
+Actual CPU PTB/BLEU/METEOR/SPICE smoke PASS {'Bleu_1': 0.9999999997500004, 'METEOR': 1.0, 'SPICE': 1.0}
+PTBTokenizer tokenized 307086 tokens at 1259775.38 tokens per second.
+PTBTokenizer tokenized 48905 tokens at 383860.12 tokens per second.
+PTBTokenizer tokenized 49966 tokens at 374803.89 tokens per second.
+PTBTokenizer tokenized 49939 tokens at 373319.37 tokens per second.
+CPU scoring D basic
+{'testlen': 43906, 'reflen': 44741, 'guess': [43906, 38906, 33906, 28906], 'correct': [36442, 21588, 11163, 5456]}
+ratio: 0.9813370286761365
+CPU scoring DC basic
+{'testlen': 44967, 'reflen': 45436, 'guess': [44967, 39967, 34967, 29967], 'correct': [37240, 21874, 11255, 5409]}
+ratio: 0.9896777885377017
+CPU scoring DCO basic
+{'testlen': 44940, 'reflen': 45419, 'guess': [44940, 39940, 34940, 29940], 'correct': [37271, 21937, 11312, 5446]}
+ratio: 0.989453752834695
+CPU scoring D chair
+loaded evaluator from cache: /kaggle/working/full_scst2_rerank_components_cpu_v2/assets/chair/chair.pkl
+
+  0%|          | 0/5000 [00:00<?, ?it/s]
+  6%|▌         | 291/5000 [00:00<00:01, 2903.39it/s]
+ 13%|█▎        | 633/5000 [00:00<00:01, 3202.04it/s]
+ 19%|█▉        | 971/5000 [00:00<00:01, 3279.74it/s]
+ 26%|██▌       | 1308/5000 [00:00<00:01, 3313.50it/s]
+ 33%|███▎      | 1654/5000 [00:00<00:00, 3364.73it/s]
+ 40%|███▉      | 1997/5000 [00:00<00:00, 3386.18it/s]
+ 47%|████▋     | 2339/5000 [00:00<00:00, 3395.48it/s]
+ 54%|█████▎    | 2682/5000 [00:00<00:00, 3403.45it/s]
+ 60%|██████    | 3023/5000 [00:00<00:00, 3402.37it/s]
+ 67%|██████▋   | 3366/5000 [00:01<00:00, 3408.19it/s]
+ 74%|███████▍  | 3709/5000 [00:01<00:00, 3413.97it/s]
+ 81%|████████  | 4051/5000 [00:01<00:00, 3387.83it/s]
+ 88%|████████▊ | 4391/5000 [00:01<00:00, 3391.33it/s]
+ 95%|█████████▍| 4736/5000 [00:01<00:00, 3408.66it/s]
+100%|██████████| 5000/5000 [00:01<00:00, 3374.23it/s]
+CHAIRs    : 5.4
+CHAIRi    : 3.6
+Recall    : 47.3
+CPU scoring DC chair
+loaded evaluator from cache: /kaggle/working/full_scst2_rerank_components_cpu_v2/assets/chair/chair.pkl
+
+  0%|          | 0/5000 [00:00<?, ?it/s]
+  6%|▌         | 289/5000 [00:00<00:01, 2888.60it/s]
+ 12%|█▏        | 621/5000 [00:00<00:01, 3138.22it/s]
+ 19%|█▉        | 955/5000 [00:00<00:01, 3226.29it/s]
+ 26%|██▌       | 1289/5000 [00:00<00:01, 3270.20it/s]
+ 32%|███▏      | 1621/5000 [00:00<00:01, 3286.24it/s]
+ 39%|███▉      | 1951/5000 [00:00<00:00, 3289.49it/s]
+ 46%|████▌     | 2281/5000 [00:00<00:00, 3291.28it/s]
+ 52%|█████▏    | 2614/5000 [00:00<00:00, 3301.56it/s]
+ 59%|█████▉    | 2948/5000 [00:00<00:00, 3312.67it/s]
+ 66%|██████▌   | 3284/5000 [00:01<00:00, 3324.57it/s]
+ 72%|███████▏  | 3617/5000 [00:01<00:00, 3313.80it/s]
+ 79%|███████▉  | 3949/5000 [00:01<00:00, 3273.16it/s]
+ 86%|████████▌ | 4277/5000 [00:01<00:00, 3266.70it/s]
+ 92%|█████████▏| 4604/5000 [00:01<00:00, 3265.03it/s]
+ 99%|█████████▊| 4934/5000 [00:01<00:00, 3274.26it/s]
+100%|██████████| 5000/5000 [00:01<00:00, 3270.76it/s]
+CHAIRs    : 4.9
+CHAIRi    : 3.2
+Recall    : 47.4
+CPU scoring DCO chair
+loaded evaluator from cache: /kaggle/working/full_scst2_rerank_components_cpu_v2/assets/chair/chair.pkl
+
+  0%|          | 0/5000 [00:00<?, ?it/s]
+  6%|▌         | 292/5000 [00:00<00:01, 2915.63it/s]
+ 12%|█▏        | 588/5000 [00:00<00:01, 2940.54it/s]
+ 18%|█▊        | 918/5000 [00:00<00:01, 3101.62it/s]
+ 25%|██▍       | 1229/5000 [00:00<00:01, 2931.78it/s]
+ 31%|███▏      | 1564/5000 [00:00<00:01, 3076.59it/s]
+ 38%|███▊      | 1906/5000 [00:00<00:00, 3187.88it/s]
+ 45%|████▍     | 2237/5000 [00:00<00:00, 3225.80it/s]
+ 51%|█████▏    | 2570/5000 [00:00<00:00, 3256.24it/s]
+ 58%|█████▊    | 2904/5000 [00:00<00:00, 3281.16it/s]
+ 65%|██████▍   | 3241/5000 [00:01<00:00, 3305.34it/s]
+ 72%|███████▏  | 3576/5000 [00:01<00:00, 3317.12it/s]
+ 78%|███████▊  | 3908/5000 [00:01<00:00, 3283.80it/s]
+ 85%|████████▍ | 4242/5000 [00:01<00:00, 3299.88it/s]
+ 92%|█████████▏| 4580/5000 [00:01<00:00, 3321.92it/s]
+ 98%|█████████▊| 4914/5000 [00:01<00:00, 3325.05it/s]
+100%|██████████| 5000/5000 [00:01<00:00, 3233.91it/s]
+CHAIRs    : 4.0
+CHAIRi    : 2.7
+Recall    : 47.3
+CPU scoring DC meteor
+CPU scoring DC spice
+Parsing reference captions
+Initiating Stanford parsing pipeline
+[main] INFO edu.stanford.nlp.pipeline.StanfordCoreNLP - Adding annotator tokenize
+[main] INFO edu.stanford.nlp.pipeline.TokenizerAnnotator - TokenizerAnnotator: No tokenizer type provided. Defaulting to PTBTokenizer.
+[main] INFO edu.stanford.nlp.pipeline.StanfordCoreNLP - Adding annotator ssplit
+[main] INFO edu.stanford.nlp.pipeline.StanfordCoreNLP - Adding annotator parse
+[main] INFO edu.stanford.nlp.parser.common.ParserGrammar - Loading parser from serialized file edu/stanford/nlp/models/lexparser/englishPCFG.ser.gz ... 
+done [0.4 sec].
+[main] INFO edu.stanford.nlp.pipeline.StanfordCoreNLP - Adding annotator lemma
+[main] INFO edu.stanford.nlp.pipeline.StanfordCoreNLP - Adding annotator ner
+Loading classifier from edu/stanford/nlp/models/ner/english.all.3class.distsim.crf.ser.gz ... done [1.9 sec].
+Loading classifier from edu/stanford/nlp/models/ner/english.muc.7class.distsim.crf.ser.gz ... done [0.4 sec].
+Loading classifier from edu/stanford/nlp/models/ner/english.conll.4class.distsim.crf.ser.gz ... done [0.5 sec].
+Threads( StanfordCoreNLP ) [01:58.252 minutes]
+Threads( StanfordCoreNLP ) [01:49.677 minutes]
+Threads( StanfordCoreNLP ) [53.383 seconds]
+Parsing test captions
+Threads( StanfordCoreNLP ) [35.575 seconds]
+SPICE evaluation took: 5.502 min
+COMPLETE {'D': {'BLEU_1': 81.43647388155732, 'BLEU_4': 40.35588280554445, 'CIDEr': 132.5474393627194, 'ROUGE_L': 59.349128034720536, 'CHAIRs': 5.42, 'CHAIRi': 3.5579582599949715, 'METEOR': 29.118287705032632, 'SPICE': 23.06152413572574}, 'DC': {'BLEU_1': 81.95701317102416, 'BLEU_4': 39.86540479825809, 'CIDEr': 132.50740686389625, 'ROUGE_L': 59.393334251518006, 'CHAIRs': 4.9399999999999995, 'CHAIRi': 3.2347041123370115, 'METEOR': 29.295566417701497, 'SPICE': 23.48844493149402}, 'DCO': {'BLEU_1': 82.0557428863593, 'BLEU_4': 40.041319144443605, 'CIDEr': 132.85300941987234, 'ROUGE_L': 59.484459209392014, 'CHAIRs': 4.04, 'CHAIRi': 2.6880363452801617, 'METEOR': 29.343887556590744, 'SPICE': 23.5539061328922}}

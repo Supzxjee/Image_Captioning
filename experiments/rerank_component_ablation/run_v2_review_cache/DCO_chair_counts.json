@@ -1,0 +1,8 @@
+{
+  "images": 5000,
+  "hallucinated_captions": 202,
+  "hallucinated_mentions": 213,
+  "object_mentions": 7924,
+  "recalled_unique": 7453,
+  "reference_unique": 15746
+}

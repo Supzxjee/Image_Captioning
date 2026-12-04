@@ -1,0 +1,15 @@
+{
+  "source_sha256": {
+    "ablation_data.py": "ded59c39b70d468ce98ae6d253598299572a45c666835e778312a9e63797793a",
+    "score_ablation.py": "d605cd09f6684fa1d48597f514717f84b4e2714f159082e9c7389b48f4476f1d",
+    "test_ablation.py": "a978635fc3bde0fcf63aff5bc3104e245255ecd724ec7998c9463323080f9582",
+    "cpu_common.py": "21edaa9f09f278b0d84ce768211204d1e0917dfc239b362de6224196d50ffa72",
+    "saved_quality_data.py": "f8a092506e3adf96292203190ea2f83de397d3028a3ddc6293d58fd360199a1e",
+    "captioning/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "captioning/object_consistency.py": "5fbd75b0ff4a35f0475d460a294894009d6007f468e248a0e4b528aaa8fabf73",
+    "captioning/multiscore_reranking.py": "d1baa60e244c86b32e721486d7923ead1391c3a2fb744651c257995f2d0bb443"
+  },
+  "snapshot_sha256": "379f5ce9bc8cd27551808038c4fa24d35e8ee69eddea6832e51e49cb472f768e",
+  "compressed_sha256": "e2a5f4ff0142cf610b15c22ed8d0e5221060198b60d0279a53874a3e1fae1780",
+  "snapshot_url": "https://raw.githubusercontent.com/Supzxjee/Image_Captioning/d79beac112dfd579f52fc19fa62bb40b260bce01/experiments/rerank_component_ablation/v202_candidates_snapshot.json.gz"
+}

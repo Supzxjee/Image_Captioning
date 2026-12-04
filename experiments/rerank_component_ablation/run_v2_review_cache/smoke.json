@@ -1,0 +1,8 @@
+{
+  "passed": true,
+  "scores": {
+    "Bleu_1": 0.9999999997500004,
+    "METEOR": 1.0,
+    "SPICE": 1.0
+  }
+}
