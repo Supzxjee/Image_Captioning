@@ -1,25 +1,21 @@
 {
-  "date": "2026-12-04",
-  "version": 6,
-  "status": "DRAFT_CONTENT_COMPLETE",
+  "date": "2026-12-05",
+  "version": 7,
+  "status": "DRAFT_PROSE_REVISION_COMPLETE",
   "files": [
     {
-      "path": "C:\\Users\\leduc\\Downloads\\Bai_bao_chu_thich_anh_v6.pdf",
-      "size": 1669503,
-      "sha256": "c579949b3be04dcb76f7bc72e02e932c429dae761c4e68e1ffead2e5d86dc337"
+      "path": "C:\\Users\\leduc\\Downloads\\Bai_bao_chu_thich_anh_v7.pdf",
+      "size": 1674178,
+      "sha256": "60bef59fb82aacb83a3f89d859336851c614d08d5a503abde2dce5235ba30ca3"
     },
     {
-      "path": "C:\\Users\\leduc\\Downloads\\Bai_bao_chu_thich_anh_v6_LaTeX.zip",
-      "size": 3539791,
-      "sha256": "a6855bcaf4d1490e663dc67c09dd01e7f55c74f10c071f3c08827045b334b877"
+      "path": "C:\\Users\\leduc\\Downloads\\Bai_bao_chu_thich_anh_v7_LaTeX.zip",
+      "size": 3547336,
+      "sha256": "c1aaeb157387f97f339bc44031d6be1c9a759cda76447ec120240079b5871269"
     }
   ],
   "pdf_pages": 14,
-  "authors": [
-    "Lê Đức Anh",
-    "Nguyễn Văn Thịnh"
-  ],
-  "checks_count": 90,
+  "checks_count": 65,
   "visual_review_pages": [
     1,
     2,
@@ -40,7 +36,8 @@
   "all_latex_inputs_present": true,
   "no_bundled_Microsoft_fonts": true,
   "source_pdf_and_maintex_match": true,
-  "previous_v5_downloads_preserved": true,
+  "previous_v6_downloads_preserved": true,
   "models_or_scorers_executed": false,
-  "notes": "Completed Vietnamese manuscript for author/advisor review; no assertion of compliance with a specific current journal submission template."
+  "writing_style_reference": "STYLE_REFERENCE_TINH.json",
+  "notes": "Prose revision from selected sections of Tinh thesis; evidence and claims preserved. Not certification of a current journal submission template."
 }

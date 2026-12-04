@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-04",
+  "date": "2026-12-05",
   "sources": {
     "baseline": {
       "path": "experiments/matched_visual_baseline/TEST_RESULT.json",
@@ -242,9 +242,10 @@
   "baseline_seed": 42,
   "full_SCST_seed": 43,
   "matched_seed_SCST": false,
-  "version": 6,
+  "version": 7,
   "rerank_result_version": "ducanh3/notebook7bc83c4c76/223",
   "rerank_checkpoint_source": "ducanh3/notebook7bc83c4c76/202",
   "no_spatial_mask_ablation": true,
-  "author_names_and_emails": "User supplied04/12; affiliation HCMUE from project context; no corresponding-author role inferred"
+  "author_names_and_emails": "User supplied04/12; affiliation HCMUE from project context; no corresponding-author role inferred",
+  "writing_style_reference": "STYLE_REFERENCE_TINH.json; rhetoric only, no scientific claims/results imported"
 }

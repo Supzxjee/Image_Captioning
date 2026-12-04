@@ -1,6 +1,6 @@
 # Trạng thái nghiên cứu — đọc trước khi tiếp tục
 
-Cập nhật: 04/12/2026, giờ Việt Nam. File này là bản tóm tắt để tiếp tục công việc; protocol và artifacts được dẫn bên dưới mới là nguồn chi tiết. Không cần đọc toàn bộ lịch sử chat.
+Cập nhật: 05/12/2026, giờ Việt Nam. File này là bản tóm tắt để tiếp tục công việc; protocol và artifacts được dẫn bên dưới mới là nguồn chi tiết. Không cần đọc toàn bộ lịch sử chat.
 
 ## Mục tiêu và cách làm việc
 
@@ -9,6 +9,8 @@ Cập nhật: 04/12/2026, giờ Việt Nam. File này là bản tóm tắt để
 - Không tự chạy mô hình/Torch/autograd local hoặc notebook Kaggle. Kiểm tra metadata/NumPy/static/mock được phép; ghi rõ giới hạn. Quy trình tại [AGENTS.md](AGENTS.md).
 
 ## Hiện đang ở đâu
+
+- **V7 biên tập câu chữ05/12 COMPLETE theo yêu cầu xem bài Tính.** Học mạch vấn đề→vai trò→cơ chế→đầu ra và số liệu→ý nghĩa từ các phần liên quan của khóa luận, không sao chép câu/claim/số liệu. Giữ6bảng,10công thức,2thuật toán,23nguồn,hình/caption/kếtquả/giớihạn. PDF14trang compile/render/xem đủ;65checks PASS, metadata ở [CHECKS](docs/manuscript_vi_2026-12-01_journal_style/CHECKS.json), [style reference](docs/manuscript_vi_2026-12-01_journal_style/STYLE_REFERENCE_TINH.json). Downloads `Bai_bao_chu_thich_anh_v7.pdf` và `Bai_bao_chu_thich_anh_v7_LaTeX.zip`, receipt tại [DELIVERY](docs/manuscript_vi_2026-12-01_journal_style/DELIVERY.json);v6 giữnguyên. Khôngmodel/scorer/Kaggle/Sheet. Bảnthảo để tácgiả/thầy ràsoát, chưa nhận đúngtemplate nộp tạpchícụthể.
 
 - **Bản thảo V6 hoàn thiện nội dung04/12 theo user.** [PDF](docs/manuscript_vi_2026-12-01_journal_style/main.pdf), [LaTeX](docs/manuscript_vi_2026-12-01_journal_style/main.tex), [checks](docs/manuscript_vi_2026-12-01_journal_style/CHECKS.json), [Downloads](docs/manuscript_vi_2026-12-01_journal_style/DELIVERY.json). User cung cấp Lê Đức Anh/4901104002@student.hcmue.edu.vn và Nguyễn Văn Thịnh/thinhnv@hcmue.edu.vn, giữ thứ tự; đơn vị HCMUE theo dự án, không tự gán tácgiảliênhệ. Giữ layout/tên bài/10equations/2algorithms/approvedfigures/23references/5oldtables; thêm table_rerank v223 đủ24ô mới và47/2corrections, sourcev202 unchanged. Bốn đóng góp hai thiết kế/tích hợp và hai nhóm thực nghiệm; abstract/giới thiệu/kếtluận cập nhật, ghi rõ chưa ablatemask/không chắc embeddingtext, differentSCSTseed/capacity/TESTexposure. NoRCA/B32 hoặc claimSOTA/nhânquảmask; publishedcomparison4.1 giữ và nguồnprimarySHA PASS. Tectonic0.17Cambria PASS14trang,90content/evidence/citation/PDFchecks và đãrender/xem cả14trang; sửaheading4.4/bibentries không cắt. PDF và ZIPLaTeXv6 tạiDownloads CRC/SHA/inputclosure PASS; v5 giữ nguyên. Không model/Torch/scorer/Java/Kaggle hoặc dòngSheet chỉ cho viếtbài. Hoàn thiện bảnthảo để thầy/tácgiảràsoát, chưa khẳngđịnhđúngtemplate nộp tạpchícụthể.
 

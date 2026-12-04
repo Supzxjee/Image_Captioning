@@ -1,0 +1,55 @@
+{
+  "date": "2026-12-05",
+  "source": "C:/Users/leduc/Downloads/18-11/4801104136_NguyenTrungTinh_Thesis-v1_edit.pdf",
+  "sha256": "bff1acc7e94e2affe6fb5dc760a8e62cc5e690cdc545e98fc53359d3f962b83b",
+  "pages": 80,
+  "pages_read_for_style": [
+    10,
+    11,
+    14,
+    15,
+    16,
+    17,
+    18,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    59,
+    60,
+    61,
+    62,
+    63,
+    73,
+    74
+  ],
+  "pages_visually_inspected": [
+    33,
+    59,
+    60
+  ],
+  "scope": "Writing patterns only; not a replication or verification of reference experimental claims",
+  "lessons": [
+    "Explain why each component is needed before defining its computation",
+    "Connect input, role, mechanism and downstream output",
+    "Organize related work by approach and connect it to the current research question",
+    "Lead result analysis with the comparison question, then numerical changes and interpretation",
+    "Use connected prose; retain all evidence limitations without repeating defensive wording"
+  ],
+  "not_transferred": [
+    "Reference architectures/LLMs",
+    "Reference numerical results",
+    "Unverified superiority or causal claims",
+    "Verbatim prose"
+  ]
+}

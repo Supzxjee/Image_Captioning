@@ -1,4 +1,4 @@
-BẢN THẢO LATEX V6 — 04/12/2026
+BẢN THẢO LATEX V7 — BIÊN TẬP CÂU CHỮ — 05/12/2026
 
 Đã bổ sung tác giả Lê Đức Anh, Nguyễn Văn Thịnh và email người dùng cung cấp.
 Đơn vị: Trường Đại học Sư phạm Thành phố Hồ Chí Minh, theo ngữ cảnh dự án.
@@ -12,7 +12,14 @@ III. M1/M2, M3 prompt gắn vùng, decoder, CE/beam SCST và rerank; hai thuật
 IV. Thiết lập;4.1 định lượng;4.2 định tính;4.3 ablation/seed;4.4 chi phí;4.5 giới hạn.
 V. Kết luận;VI. Tài liệu tham khảo; phụ lục M1/M2.
 
-Mới ở V6: table_rerank.tex — D/DC/DCO cùng5000TEST×5beams, nguồn mô hình
+V7 học mạch diễn đạt từ các phần mở đầu, phương pháp và kết quả của khóa luận
+Nguyễn Trung Tính: vấn đề → vai trò thành phần → cơ chế → đầu ra; câu hỏi
+so sánh → số liệu → ý nghĩa. Chỉ viết lại lời văn, không sao chép câu, mô hình
+hoặc kết quả của tài liệu. STYLE_REFERENCE_TINH.json lưu phạm vi và nguồn.
+Giữ nguyên6bảng,10công thức,2thuật toán,23nguồn, hình và8caption của V6.
+Các giới hạn nghiên cứu được giữ đầy đủ; bản PDF/ZIP V6 không sửa.
+
+Bảng table_rerank.tex — D/DC/DCO cùng5000TEST×5beams, nguồn mô hình
 v202 và kết quả chấm v223. Không tuning TEST, không train hoặc chạy scorer mới.
 D/DCO METEOR/SPICE được dùng lại có ghi nguồn; DC chấm mới đủ8metric.
 Không có kết quả RCA/B32. Không nhận đã chứng minh riêng mặt nạ M3 hoặc
@@ -38,4 +45,4 @@ M3 giữ ở thân bài; M1/M2 trong phụ lục; ảnh định tính giữ capt
 Đây là bản thảo hoàn thiện nội dung để tác giả/thầy rà soát. Không tự nhận
 đã đáp ứng template/quy định nộp bài hiện hành của một tạp chí cụ thể.
 FLOPs và độ trễ end-to-end có kiểm soát chưa đo; không bổ sung số ước lượng.
-Giữ nguyên các bản PDF/ZIP đã giao trước V6.
+Giữ nguyên các bản PDF/ZIP đã giao trước V7.
