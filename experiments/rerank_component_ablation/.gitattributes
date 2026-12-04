@@ -1,0 +1,2 @@
+# Preserve audited cached file hashes on Windows checkouts.
+run_v2_review_cache/** -text

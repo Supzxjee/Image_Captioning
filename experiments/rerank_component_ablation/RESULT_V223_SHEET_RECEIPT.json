@@ -1,0 +1,11 @@
+{
+  "date": "2026-12-04",
+  "spreadsheet_url": "https://docs.google.com/spreadsheets/d/1XZ5iuyCs5JP8VE6dT7AYdVTiY1_nK4C_QdXs5ppw6FA/edit",
+  "range": "'Experiment Registry'!I280:L280,N280:O280",
+  "run": "R253",
+  "status": "COMPLETE_V223",
+  "six_values_exact_readback": true,
+  "other10_values_and_all16_formats_preserved": true,
+  "source_code_commit": "21d3a79",
+  "native_visual_fit": "Not inspected; formatting metadata preserved."
+}
