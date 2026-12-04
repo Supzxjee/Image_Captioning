@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-01",
+  "date": "2026-12-04",
   "layout_path": "C:/Users/leduc/Downloads/paper layout.docx",
   "layout_sha256": "f305b5ad6bb166e023eeeca0530316451ad0891c8bde6ac08cf8e5a35a43589c",
   "criteria": [
@@ -41,7 +41,7 @@
     ],
     [
       "Ablation and uncertainty",
-      "4.3, Tables3–5"
+      "4.3, Tables3–6: CE components, bootstrap, fixed-candidate rerank, CE seeds"
     ],
     [
       "Parameters / training / inference cost",
@@ -69,6 +69,6 @@
     "FLOPs",
     "Controlled end-to-end latency"
   ],
-  "author_details": "Unfilled configurable author macros; no identities invented",
-  "version": 5
+  "author_details": "Lê Đức Anh; Nguyễn Văn Thịnh; emails user-provided; HCMUE affiliation",
+  "version": 6
 }

@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-01",
+  "date": "2026-12-04",
   "sources": {
     "baseline": {
       "path": "experiments/matched_visual_baseline/TEST_RESULT.json",
@@ -36,6 +36,10 @@
     "bootstrap": {
       "path": "experiments/test_ablation_bootstrap/RESULT.json",
       "sha256": "80bae1bbd8586f3fda972a388f30946e3191fc9eee823cfa49b14c6e99982dc9"
+    },
+    "rerank_components": {
+      "path": "experiments/rerank_component_ablation/RESULT_V223.json",
+      "sha256": "3b0e08c77cfedbd95a05af7c9b2f215193a246065642e38817a9577de3871a20"
     }
   },
   "qualitative_cases": [
@@ -237,5 +241,10 @@
   "models_or_scorers_executed": false,
   "baseline_seed": 42,
   "full_SCST_seed": 43,
-  "matched_seed_SCST": false
+  "matched_seed_SCST": false,
+  "version": 6,
+  "rerank_result_version": "ducanh3/notebook7bc83c4c76/223",
+  "rerank_checkpoint_source": "ducanh3/notebook7bc83c4c76/202",
+  "no_spatial_mask_ablation": true,
+  "author_names_and_emails": "User supplied04/12; affiliation HCMUE from project context; no corresponding-author role inferred"
 }

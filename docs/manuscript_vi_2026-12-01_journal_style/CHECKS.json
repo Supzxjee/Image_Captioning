@@ -1,150 +1,382 @@
 {
-  "date": "2026-12-01",
-  "version": 5,
+  "date": "2026-12-04",
+  "version": 6,
   "status": "PASS",
-  "checks_count": 34,
+  "checks_count": 90,
   "checks": [
     {
-      "check": "Unchanged table_published.tex",
+      "check": "Preserved approved table_published.tex",
       "passed": true
     },
     {
-      "check": "Unchanged table_ablation.tex",
+      "check": "Preserved approved table_scst.tex",
       "passed": true
     },
     {
-      "check": "Unchanged table_scst.tex",
+      "check": "Preserved approved table_ablation.tex",
       "passed": true
     },
     {
-      "check": "Unchanged table_bootstrap.tex",
+      "check": "Preserved approved table_bootstrap.tex",
       "passed": true
     },
     {
-      "check": "Unchanged table_seeds.tex",
+      "check": "Preserved approved table_seeds.tex",
       "passed": true
     },
     {
-      "check": "Unchanged EVIDENCE_MANIFEST.json",
+      "check": "Preserved approved references.tex",
       "passed": true
     },
     {
-      "check": "Unchanged LITERATURE_COMPARISON.json",
+      "check": "Preserved approved journal-layout.sty",
       "passed": true
     },
     {
-      "check": "Unchanged journal-layout.sty",
+      "check": "Preserved approved LITERATURE_COMPARISON.json",
       "passed": true
     },
     {
-      "check": "Approved visual unchanged coco_127556.jpg",
+      "check": "Preserved figure coco_127556.jpg",
       "passed": true
     },
     {
-      "check": "Approved visual unchanged coco_39430.jpg",
+      "check": "Preserved figure coco_39430.jpg",
       "passed": true
     },
     {
-      "check": "Approved visual unchanged coco_39516.jpg",
+      "check": "Preserved figure coco_39516.jpg",
       "passed": true
     },
     {
-      "check": "Approved visual unchanged coco_7288.jpg",
+      "check": "Preserved figure coco_7288.jpg",
       "passed": true
     },
     {
-      "check": "Approved visual unchanged m1.png",
+      "check": "Preserved figure m1.png",
       "passed": true
     },
     {
-      "check": "Approved visual unchanged m2.png",
+      "check": "Preserved figure m2.png",
       "passed": true
     },
     {
-      "check": "Approved visual unchanged m3.png",
+      "check": "Preserved figure m3.png",
       "passed": true
     },
     {
-      "check": "Approved visual unchanged pipeline.drawio",
+      "check": "Preserved figure pipeline.drawio",
       "passed": true
     },
     {
-      "check": "Approved visual unchanged pipeline.pdf",
+      "check": "Preserved figure pipeline.pdf",
       "passed": true
     },
     {
-      "check": "Approved visual unchanged pipeline.png",
+      "check": "Preserved figure pipeline.png",
       "passed": true
     },
     {
-      "check": "Approved visual unchanged pipeline.svg",
+      "check": "Preserved figure pipeline.svg",
       "passed": true
     },
     {
-      "check": "All10 numbered equations unchanged",
+      "check": "All10 equations preserved",
       "passed": true
     },
     {
-      "check": "Algorithm contents unchanged; anchors only",
+      "check": "Both algorithms preserved",
       "passed": true
     },
     {
-      "check": "Only method prose plus pagination changed",
+      "check": "Six tables",
       "passed": true
     },
     {
-      "check": "All23 reference entries unchanged",
+      "check": "Defined references and unique labels",
       "passed": true
     },
     {
-      "check": "M3 linked from overview",
+      "check": "23 references in first citation order",
       "passed": true
     },
     {
-      "check": "Three M3 mechanism headings",
+      "check": "Evidence SHA baseline",
       "passed": true
     },
     {
-      "check": "Illustration explicitly not a verified prediction",
+      "check": "Evidence SHA m2",
       "passed": true
     },
     {
-      "check": "Correct ROI origin and relation query retained",
+      "check": "Evidence SHA zero",
       "passed": true
     },
     {
-      "check": "All cross references defined and labels unique",
+      "check": "Evidence SHA full42",
       "passed": true
     },
     {
-      "check": "Bibliography in first-use order",
+      "check": "Evidence SHA full43",
       "passed": true
     },
     {
-      "check": "No TeX overflow, missing glyph or undefined reference",
+      "check": "Evidence SHA baseline_scst",
       "passed": true
     },
     {
-      "check": "12 final pages",
+      "check": "Evidence SHA seed_ce",
       "passed": true
     },
     {
-      "check": "Result anchors and subsection4.1 present",
+      "check": "Evidence SHA seed_rerank",
       "passed": true
     },
     {
-      "check": "Previous delivery preserved Bai_bao_chu_thich_anh_v4.pdf",
+      "check": "Evidence SHA bootstrap",
       "passed": true
     },
     {
-      "check": "Previous delivery preserved Bai_bao_chu_thich_anh_v4_LaTeX.zip",
+      "check": "Evidence SHA rerank_components",
+      "passed": true
+    },
+    {
+      "check": "Qualitative JPEG 39516",
+      "passed": true
+    },
+    {
+      "check": "Qualitative JPEG 7288",
+      "passed": true
+    },
+    {
+      "check": "Qualitative JPEG 127556",
+      "passed": true
+    },
+    {
+      "check": "Qualitative JPEG 39430",
+      "passed": true
+    },
+    {
+      "check": "Eight verbatim qualitative captions",
+      "passed": true
+    },
+    {
+      "check": "Exactly four contributions",
+      "passed": true
+    },
+    {
+      "check": "Authors and emails supplied by user",
+      "passed": true
+    },
+    {
+      "check": "Explicit untested mask caveat",
+      "passed": true
+    },
+    {
+      "check": "No RCA/B32 experimental results in manuscript",
+      "passed": true
+    },
+    {
+      "check": "Historical TEST and seed/capacity limits",
+      "passed": true
+    },
+    {
+      "check": "Requested section4.1 and order",
+      "passed": true
+    },
+    {
+      "check": "Rerank all3 numeric cells BLEU_1",
+      "passed": true
+    },
+    {
+      "check": "Rerank best-cell emphasis BLEU_1",
+      "passed": true
+    },
+    {
+      "check": "Rerank all3 numeric cells BLEU_4",
+      "passed": true
+    },
+    {
+      "check": "Rerank best-cell emphasis BLEU_4",
+      "passed": true
+    },
+    {
+      "check": "Rerank all3 numeric cells METEOR",
+      "passed": true
+    },
+    {
+      "check": "Rerank best-cell emphasis METEOR",
+      "passed": true
+    },
+    {
+      "check": "Rerank all3 numeric cells ROUGE_L",
+      "passed": true
+    },
+    {
+      "check": "Rerank best-cell emphasis ROUGE_L",
+      "passed": true
+    },
+    {
+      "check": "Rerank all3 numeric cells CIDEr",
+      "passed": true
+    },
+    {
+      "check": "Rerank best-cell emphasis CIDEr",
+      "passed": true
+    },
+    {
+      "check": "Rerank all3 numeric cells SPICE",
+      "passed": true
+    },
+    {
+      "check": "Rerank best-cell emphasis SPICE",
+      "passed": true
+    },
+    {
+      "check": "Rerank all3 numeric cells CHAIRs",
+      "passed": true
+    },
+    {
+      "check": "Rerank best-cell emphasis CHAIRs",
+      "passed": true
+    },
+    {
+      "check": "Rerank all3 numeric cells CHAIRi",
+      "passed": true
+    },
+    {
+      "check": "Rerank best-cell emphasis CHAIRi",
+      "passed": true
+    },
+    {
+      "check": "Eight rerank rows",
+      "passed": true
+    },
+    {
+      "check": "New prose agrees with audit counts",
+      "passed": true
+    },
+    {
+      "check": "Rerank reuse disclosed",
+      "passed": true
+    },
+    {
+      "check": "Primary cached publication SHA smallcap",
+      "passed": true
+    },
+    {
+      "check": "Published source discussed I and II smallcap",
+      "passed": true
+    },
+    {
+      "check": "Primary cached publication SHA osic",
+      "passed": true
+    },
+    {
+      "check": "Published source discussed I and II osic",
+      "passed": true
+    },
+    {
+      "check": "Primary cached publication SHA vipcap",
+      "passed": true
+    },
+    {
+      "check": "Published source discussed I and II vipcap",
+      "passed": true
+    },
+    {
+      "check": "Primary cached publication SHA vrst",
+      "passed": true
+    },
+    {
+      "check": "Published source discussed I and II vrst",
+      "passed": true
+    },
+    {
+      "check": "No TeX overflow or missing glyph/reference",
+      "passed": true
+    },
+    {
+      "check": "14 pages after added authors/table",
+      "passed": true
+    },
+    {
+      "check": "No unresolved references",
+      "passed": true
+    },
+    {
+      "check": "All final result values and emails in PDF",
+      "passed": true
+    },
+    {
+      "check": "PDF author metadata",
+      "passed": true
+    },
+    {
+      "check": "No replacement glyph in PDF text",
+      "passed": true
+    },
+    {
+      "check": "Image input exists figures/pipeline.pdf",
+      "passed": true
+    },
+    {
+      "check": "Image input exists figures/m3.png",
+      "passed": true
+    },
+    {
+      "check": "Image input exists figures/coco_39430.jpg",
+      "passed": true
+    },
+    {
+      "check": "Image input exists figures/coco_7288.jpg",
+      "passed": true
+    },
+    {
+      "check": "Image input exists figures/coco_39516.jpg",
+      "passed": true
+    },
+    {
+      "check": "Image input exists figures/coco_127556.jpg",
+      "passed": true
+    },
+    {
+      "check": "Image input exists figures/m1.png",
+      "passed": true
+    },
+    {
+      "check": "Image input exists figures/m2.png",
+      "passed": true
+    },
+    {
+      "check": "V5 delivery preserved Bai_bao_chu_thich_anh_v5.pdf",
+      "passed": true
+    },
+    {
+      "check": "V5 delivery preserved Bai_bao_chu_thich_anh_v5_LaTeX.zip",
+      "passed": true
+    },
+    {
+      "check": "Final pages1–10 identical to inspected renders",
+      "passed": true
+    },
+    {
+      "check": "Final14page PDF/author/log verified after pagination edits",
       "passed": true
     }
   ],
-  "method_length": {
-    "v4_method_space_delimited_words": 2188,
-    "v5_method_space_delimited_words": 2087
-  },
+  "pages": 14,
+  "pdf_sha256": "c579949b3be04dcb76f7bc72e02e932c429dae761c4e68e1ffead2e5d86dc337",
+  "rerank_source": "v223 on v202 frozen candidates",
+  "numeric_rerank_cells": 24,
+  "old_result_tables_verified": "All5 table sources unchanged; all source-result SHAs verified against prior evidence manifest",
+  "compiler": "Tectonic0.17.0; Cambria",
+  "known_nonfatal_warnings": [
+    "Fontconfig default-config warning; fonts loaded via installed Windows paths",
+    "algorithm.sty line11 package-comment UTF8 replacement warning; no replacement glyph in rendered PDF text",
+    "unicode-math command compatibility warnings"
+  ],
+  "models_or_scorers_executed": false,
   "visual_review": {
     "reviewed": true,
     "pages": [
@@ -159,11 +391,12 @@
       9,
       10,
       11,
-      12
+      12,
+      13,
+      14
     ],
     "render": "Poppler105dpi",
-    "notes": "All pages inspected; focus on M3 progression, algorithm anchors, inline formula width, qualitative figure placement, compact bibliography and appendix. Final bibliography12page orphan removed by item spacing; no content removed."
-  },
-  "pdf_sha256": "8504e840baaec8b2df5636e8a17b965611840886bce06db878695d79af6713cc",
-  "models_or_scorers_executed": false
+    "unchanged_final_pages_1_to_10_pixel_verified": true,
+    "notes": "All14 pages inspected. Final pages11–14 reviewed after keeping4.4 heading with paragraph; bibliography12–13 rerendered/reviewed with unsplit entries. New rerank table, author block, approved pipeline/M3 and appendix legible; no clipping, overlap or unresolved references."
+  }
 }
