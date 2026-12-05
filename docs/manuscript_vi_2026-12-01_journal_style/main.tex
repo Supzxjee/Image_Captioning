@@ -7,11 +7,10 @@
 \usepackage{caption,subcaption,placeins,titlesec,microtype,needspace}
 \usepackage[hidelinks,unicode]{hyperref}
 \usepackage{xurl}
-\hypersetup{pdftitle={Chú thích ảnh bằng căn chỉnh prompt đối tượng–quan hệ theo vùng và xếp hạng lại},pdfauthor={}}
+\hypersetup{pdftitle={Kết hợp đặc trưng thị giác và prompt đối tượng–quan hệ có ràng buộc vùng trong chú thích ảnh},pdfauthor={}}
 \renewcommand{\abstractname}{Tóm tắt}
 \renewcommand{\figurename}{Hình}
 \renewcommand{\tablename}{Bảng}
-\renewcommand{\refname}{Tài liệu tham khảo}
 \floatname{algorithm}{Thuật toán}
 \algrenewcommand\algorithmicrequire{\textbf{Đầu vào:}}
 \algrenewcommand\algorithmicensure{\textbf{Đầu ra:}}
@@ -34,7 +33,8 @@
 \renewcommand{\PaperAuthors}{}
 \renewcommand{\PaperAffiliation}{}
 \renewcommand{\PaperEmail}{}
-\PaperTitleBlock{Chú thích ảnh bằng căn chỉnh prompt đối tượng–quan hệ theo vùng và xếp hạng lại}
+\renewcommand{\PaperShortTitle}{ĐẶC TRƯNG THỊ GIÁC VÀ PROMPT ĐỐI TƯỢNG–QUAN HỆ CÓ RÀNG BUỘC VÙNG}
+\PaperTitleBlock{Kết hợp đặc trưng thị giác và prompt đối tượng–quan hệ có ràng buộc vùng trong chú thích ảnh}
 \begin{abstract}
 \end{abstract}
 \noindent{\fontsize{9}{10.6}\selectfont\textbf{Từ khóa—}\par}
@@ -70,7 +70,7 @@ Mỗi lemma danh từ được đưa vào mẫu ``a photo of a \{lemma\}'', còn
 
 \subsection{Căn chỉnh thị giác–ngữ nghĩa (M2)}
 \label{sec:m2}
-M2 kết hợp bộ nhớ thị giác $V$ với ngữ nghĩa danh từ–động từ thông qua phép tổng hợp ngân hàng và ba khối căn chỉnh nối tiếp~\cite{csa}. Hai khối đầu tạo bộ nhớ đối tượng $V_o$; khối cuối sử dụng ngữ nghĩa động từ để tạo bộ nhớ quan hệ $V_r$. Các bộ nhớ giữ kích thước $N\times d$, với $N=196$ và $d=512$.
+M2 kết hợp bộ nhớ thị giác $V$ với ngữ nghĩa danh từ–động từ thông qua phép tổng hợp ngân hàng và ba khối căn chỉnh nối tiếp. Hai khối đầu tạo bộ nhớ đối tượng $V_o$; khối cuối sử dụng ngữ nghĩa động từ để tạo bộ nhớ quan hệ $V_r$. Các bộ nhớ giữ kích thước $N\times d$, với $N=196$ và $d=512$.
 
 \subsubsection*{Tổng hợp ngân hàng ngữ nghĩa}
 Với ngân hàng $B\in\R^{M\times d}$, phép tổng hợp học một ma trận trọng số để tạo $K=150$ véc-tơ đại diện ngữ nghĩa, gọi là prototype:
@@ -143,7 +143,7 @@ Bộ thích nghi M3 hợp nhất embedding prompt, đặc trưng ROI và hình h
 \end{figure}
 
 \subsubsection*{Liên kết prompt với vùng ảnh}
-UPT~\cite{upt} dự đoán tương tác người–đối tượng và box của hai thực thể. Mỗi box UPT được ghép với box YOLO cùng lớp khi IoU $\geq0{,}5$; liên kết không đạt điều kiện bị loại. ROI YOLO xác định vùng trích đặc trưng, trong khi hình học UPT được giữ trong biểu diễn prompt. Mỗi ảnh có tối đa 8 slot đối tượng và 3 slot quan hệ.
+UPT dự đoán tương tác người–đối tượng và box của hai thực thể. Mỗi box UPT được ghép với box YOLO cùng lớp khi IoU $\geq0{,}5$; liên kết không đạt điều kiện bị loại. ROI YOLO xác định vùng trích đặc trưng, trong khi hình học UPT được giữ trong biểu diễn prompt. Mỗi ảnh có tối đa 8 slot đối tượng và 3 slot quan hệ.
 
 Prompt đối tượng gắn với một ROI, còn prompt quan hệ gắn với cặp ROI chủ thể–đối tượng. Các liên kết được sử dụng đồng thời trong trích đặc trưng và xác định mặt nạ attention.
 
@@ -183,7 +183,7 @@ Trong đó $g_o=\sigma(W_o[c_o;e_t]+b_o)$, $g_r=\sigma(W_r[c_r;e_t]+b_r)$; $\ope
 \subsubsection*{Sinh ứng viên và xếp hạng lại}
 Khi suy luận, beam search ở chế độ eval sinh năm ứng viên, mỗi câu có tối đa 20 token mới kể cả EOS. Xếp hạng lại sử dụng ba tín hiệu: điểm decoder, độ phù hợp ảnh–văn bản và tính nhất quán đối tượng.
 
-Điểm decoder $D_k$ là tổng log-probability chưa chuẩn hóa theo độ dài. Theo CLIPScore~\cite{clipscore}, điểm ảnh–văn bản là $C_k=2{,}5\max\{\cos(e_I,e_{y_k}),0\}$. Hai dãy điểm được min–max trong năm ứng viên; nếu các giá trị bằng nhau, toàn bộ điểm chuẩn hóa được đặt bằng 1.
+Điểm decoder $D_k$ là tổng log-probability chưa chuẩn hóa theo độ dài. Theo CLIPScore, điểm ảnh–văn bản là $C_k=2{,}5\max\{\cos(e_I,e_{y_k}),0\}$. Hai dãy điểm được min–max trong năm ứng viên; nếu các giá trị bằng nhau, toàn bộ điểm chuẩn hóa được đặt bằng 1.
 
 Để tính nhất quán đối tượng, $S_k$ là tập lớp COCO tìm được trong caption bằng bộ quy tắc từ vựng và đồng nghĩa cố định; $\mathcal D$ là tập lớp YOLO phát hiện với độ tin cậy từ 0,5; $d(c)$ là độ tin cậy của lớp $c$. Điểm thô và điểm dùng để lựa chọn là
 \begin{equation}
@@ -214,7 +214,7 @@ Các trọng số xếp hạng được giữ cố định khi đánh giá, khô
 \end{algorithm}
 
 \subsection{Chiến lược huấn luyện}
-Huấn luyện gồm cross-entropy (CE) và beam SCST~\cite{scst}; kiến trúc M2, M3 và decoder được giữ nguyên ở cả hai giai đoạn. CLIP và các bộ phát hiện được giữ đóng băng. Thuật toán~\ref{alg:train} trình bày quy trình tối ưu.
+Huấn luyện gồm cross-entropy (CE) và beam SCST; kiến trúc M2, M3 và decoder được giữ nguyên ở cả hai giai đoạn. CLIP và các bộ phát hiện được giữ đóng băng. Thuật toán~\ref{alg:train} trình bày quy trình tối ưu.
 
 Ở giai đoạn CE, caption tham chiếu dịch phải được sử dụng theo teacher forcing. Với $m_t$ là mặt nạ loại PAD, hàm mất mát là
 \begin{equation}
@@ -261,7 +261,7 @@ EOS đầu tiên được tính, các vị trí phía sau đóng góp 0; $\sg$ n
 \Needspace{45mm}
 \section{Thực nghiệm và kết quả}
 \subsection*{Dữ liệu thực nghiệm}
-Thực nghiệm dùng MS COCO~\cite{coco}, chia tập theo Karpathy~\cite{karpathy}: 113.287 ảnh TRAIN gồm train và restval, 5.000 ảnh VALID và 5.000 ảnh TEST. Từ vựng 10.000 mục và ngân hàng lemma chỉ được xây từ TRAIN. Prompt riêng ảnh được tạo từ dự đoán detector, không lấy đối tượng hay quan hệ từ caption tham chiếu VALID/TEST. Caption mô hình sinh bằng tiếng Anh; các ví dụ trong bài giữ nguyên câu đã lưu để tránh làm thay đổi nội dung đánh giá.
+Thực nghiệm dùng MS COCO, chia tập theo Karpathy: 113.287 ảnh TRAIN gồm train và restval, 5.000 ảnh VALID và 5.000 ảnh TEST. Từ vựng 10.000 mục và ngân hàng lemma chỉ được xây từ TRAIN. Prompt riêng ảnh được tạo từ dự đoán detector, không lấy đối tượng hay quan hệ từ caption tham chiếu VALID/TEST. Caption mô hình sinh bằng tiếng Anh; các ví dụ trong bài giữ nguyên câu đã lưu để tránh làm thay đổi nội dung đánh giá.
 
 \subsection*{Chi tiết cài đặt}
 Trong các bảng thực nghiệm, mô hình đầy đủ gồm M1, M2 và M3 nối với decoder; baseline chỉ sử dụng bộ nhớ thị giác $V$. Các cấu hình CE được huấn luyện 10 epoch với toàn bộ 566.747 lượt ghép ảnh–caption mỗi epoch; mô hình tốt nhất được chọn bằng CIDEr VALID. Decoder thống nhất ba lớp, tám head, chiều 512, FFN 2048 và dropout 0,2. Baseline thị giác dùng cùng phép chiếu và cùng mã decoder hai nhánh; cả hai nhánh nhận cùng bộ nhớ $V$, không có ngân hàng, M2 hay M3. Đây là baseline đối sánh cấu trúc decoder, không phải đối chứng cân bằng tổng tham số.
@@ -271,7 +271,7 @@ Huấn luyện dùng FP32, hai GPU T4 với DDP, batch toàn cục 32. CE dùng 
 Các bảng sử dụng cùng tập TEST, cùng tham chiếu và cùng bộ chấm. Tuy nhiên, TEST đã được quan sát trong các vòng phát triển trước; vì vậy đây không phải một đánh giá cuối trên tập hoàn toàn chưa được dùng. So sánh SCST chính dùng baseline seed 42 và mô hình đầy đủ seed 43 do đây là các checkpoint có nguồn xác minh; khác biệt seed và dung lượng được nêu trong kết luận thực nghiệm. Các điểm từ công trình công bố được đối chiếu theo cùng bộ chia Karpathy, nhưng không thay thế đối chứng kiểm soát do khác backbone, tiền huấn luyện và lịch tối ưu.
 
 \subsection*{Độ đo đánh giá}
-Chất lượng caption được đánh giá bằng BLEU-1, BLEU-4~\cite{bleu}, METEOR~\cite{meteor}, ROUGE-L~\cite{rouge}, CIDEr~\cite{cider} và SPICE~\cite{spice}. Các điểm này được nhân 100 khi trình bày. CHAIRs là tỷ lệ caption có ít nhất một đối tượng bị bộ chấm xác định là không được hỗ trợ; CHAIRi là tỷ lệ các lần nhắc đối tượng bị gắn cờ trên tổng lần nhắc~\cite{chair}. CHAIR được trình bày theo phần trăm và giá trị thấp hơn có lợi. CHAIR không xác nhận đầy đủ lỗi thuộc tính, hành động hay quan hệ và không thay thế việc xem ảnh.
+Chất lượng caption được đánh giá bằng BLEU-1, BLEU-4, METEOR, ROUGE-L, CIDEr và SPICE. Các điểm này được nhân 100 khi trình bày. CHAIRs là tỷ lệ caption có ít nhất một đối tượng bị bộ chấm xác định là không được hỗ trợ; CHAIRi là tỷ lệ các lần nhắc đối tượng bị gắn cờ trên tổng lần nhắc. CHAIR được trình bày theo phần trăm và giá trị thấp hơn có lợi. CHAIR không xác nhận đầy đủ lỗi thuộc tính, hành động hay quan hệ và không thay thế việc xem ảnh.
 
 \Needspace{68mm}
 \subsection{Kết quả định lượng}
@@ -392,9 +392,4 @@ Thực nghiệm trên TEST5000 cho thấy Full sau hai epoch SCST đạt 132,55 
 Hướng phát triển tiếp theo tập trung vào đối chứng đồng seed và ngân sách, tách ảnh hưởng của mặt nạ vùng, cũng như đánh giá liên kết prompt–vùng và lỗi quan hệ. Bên cạnh đó, việc kiểm tra trên một tập chưa được dùng trong phát triển sẽ giúp đánh giá khả năng khái quát của phương pháp. Các đánh giá bổ sung này nhằm xác định đóng góp độc lập của từng thành phần và phạm vi khái quát của kết quả.
 
 \FloatBarrier
-\patchcmd{\thebibliography}{\section*{\refname}}{\section{\refname}}{}{}
-\begingroup
-\interlinepenalty=10000
-\input{references.tex}
-\endgroup
 \end{document}

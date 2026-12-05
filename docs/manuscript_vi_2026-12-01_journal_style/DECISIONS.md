@@ -100,3 +100,10 @@ Người dùng yêu cầu viết lại theo từng mô-đun và nhấn mạnh M2
 Bổ sung theo ảnh user: để trống nội dung Tóm tắt, Từ khóa, I và II, giữ tiêu đề. Chỉ áp dụng vào V14; V13 giữ toàn bộ nội dung trước. Danh mục 26 tài liệu được giữ làm nguồn cho bản thảo đang viết; một số trích dẫn sẽ trở lại khi tác giả hoàn thiện I/II. Không khẳng định danh mục hiện đã theo thứ tự xuất hiện đầu tiên.
 
 V14 hoàn tất nội dung và dàn trang: M1/M2/M3 tách mục; M2 đủ tổng hợp, cosine, self/cross-attention, residual, LayerNorm, FFN, cổng scalar từng patch và ba khối nối tiếp. Đối chiếu hai nguồn model giống nhau, không chạy mô hình. 13 công thức, hai thuật toán đổi thứ tự trình bày, sáu bảng và bốn hình giữ. Tóm tắt/từ khóa/I/II để trống; 26 tài liệu giữ để viết tiếp, không khẳng định mọi mục đã được dẫn hay theo thứ tự xuất hiện. Sửa câu IV dẫn tới II đang trống, giữ số liệu/giới hạn. 58 kiểm tra PASS; 12 trang render/xem đủ; bản cuối chỉ đổi trang6 và đã xem lại. Không model/scorer/Java/Kaggle/Sheet.
+
+
+## V15 — bỏ trích dẫn và đổi tên, 06/12
+
+User yêu cầu xóa cả trích dẫn và đặt tên chính xác: Kết hợp đặc trưng thị giác và prompt đối tượng–quan hệ có ràng buộc vùng trong chú thích ảnh. Bỏ citation trong thân và bảng, bỏ danh mục tham khảo khỏi PDF; giữ file tài liệu gốc trong repo để tránh mất nguồn lịch sử, không đóng gói references.tex trong ZIP V15. Đổi cả tên hiển thị và metadata PDF; header dùng tên rút gọn tương ứng. Giữ các phần đầu trống như V14, giữ đủ M2 và nội dung/kết quả. Xuất V15 riêng, compile/render/kiểm; không model/scorer/Kaggle/Sheet.
+
+V15 hoàn tất: tên đúng user ở trang đầu/PDF metadata, header rút gọn tương ứng; bỏ 18 citation trong main và bảng, bỏ danh mục hiển thị. 25 kiểm tra PASS: giữ nguyên 13 công thức/2 thuật toán/4 hình, sáu bảng chỉ bỏ citation; nội dung/kết quả giữ. PDF11 trang đã render bằng Poppler100dpi và xem đủ. V14 Downloads giữ nguyên. Không model/scorer/Kaggle/Sheet.

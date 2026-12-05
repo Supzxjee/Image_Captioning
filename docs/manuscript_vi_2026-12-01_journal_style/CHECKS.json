@@ -1,285 +1,115 @@
 {
   "date": "2026-12-06",
-  "version": 14,
+  "version": 15,
   "status": "PASS",
-  "checks_count": 58,
+  "checks_count": 25,
   "checks": [
     {
-      "check": "Empty abstract",
+      "check": "Exact visible title",
       "passed": true
     },
     {
-      "check": "Empty keywords",
+      "check": "Exact PDF metadata title",
       "passed": true
     },
     {
-      "check": "Empty I and II",
+      "check": "No citations in main or tables",
       "passed": true
     },
     {
-      "check": "Six method subsections",
+      "check": "Bibliography excluded from document",
       "passed": true
     },
     {
-      "check": "Separate M1 M2 M3 headings",
+      "check": "All equations unchanged",
       "passed": true
     },
     {
-      "check": "Figures unchanged",
+      "check": "All algorithms unchanged",
       "passed": true
     },
     {
-      "check": "Same two algorithms; presentation order swapped",
+      "check": "All figures unchanged",
       "passed": true
     },
     {
-      "check": "Preserved formula eq:visual",
+      "check": "Only citation removal in table_ablation.tex",
       "passed": true
     },
     {
-      "check": "Preserved formula eq:slots",
+      "check": "Only citation removal in table_bootstrap.tex",
       "passed": true
     },
     {
-      "check": "Preserved formula eq:m3",
+      "check": "Only citation removal in table_published.tex",
       "passed": true
     },
     {
-      "check": "Preserved formula eq:decoder",
+      "check": "Only citation removal in table_rerank.tex",
       "passed": true
     },
     {
-      "check": "Preserved formula eq:ce",
+      "check": "Only citation removal in table_scst.tex",
       "passed": true
     },
     {
-      "check": "Preserved formula eq:scst",
+      "check": "Only citation removal in table_seeds.tex",
       "passed": true
     },
     {
-      "check": "Preserved formula eq:objectscore",
+      "check": "All method prose unchanged apart from citations",
       "passed": true
     },
     {
-      "check": "Preserved formula eq:rerank",
+      "check": "Full experimental prose and conclusion unchanged except citations",
       "passed": true
     },
     {
-      "check": "13 numbered equations, 3 new M2 equations",
+      "check": "Front sections remain empty",
       "passed": true
     },
     {
-      "check": "IV–VI unchanged except obsolete reference to emptied II",
+      "check": "No numeric citation markers in PDF",
       "passed": true
     },
     {
-      "check": "Unchanged table_ablation.tex",
-      "passed": true,
-      "comparison": "Normalized LF/CRLF; Git worktree content unchanged"
-    },
-    {
-      "check": "Unchanged table_bootstrap.tex",
-      "passed": true,
-      "comparison": "Normalized LF/CRLF; Git worktree content unchanged"
-    },
-    {
-      "check": "Unchanged table_published.tex",
-      "passed": true,
-      "comparison": "Normalized LF/CRLF; Git worktree content unchanged"
-    },
-    {
-      "check": "Unchanged table_rerank.tex",
-      "passed": true,
-      "comparison": "Normalized LF/CRLF; Git worktree content unchanged"
-    },
-    {
-      "check": "Unchanged table_scst.tex",
-      "passed": true,
-      "comparison": "Normalized LF/CRLF; Git worktree content unchanged"
-    },
-    {
-      "check": "Unchanged table_seeds.tex",
-      "passed": true,
-      "comparison": "Normalized LF/CRLF; Git worktree content unchanged"
-    },
-    {
-      "check": "Unchanged journal-layout.sty",
-      "passed": true,
-      "comparison": "Normalized LF/CRLF; Git worktree content unchanged"
-    },
-    {
-      "check": "Unchanged references.tex",
-      "passed": true,
-      "comparison": "Normalized LF/CRLF; Git worktree content unchanged"
-    },
-    {
-      "check": "26 bibliography entries retained",
+      "check": "No reference heading in PDF",
       "passed": true
     },
     {
-      "check": "No duplicate labels",
+      "check": "No replacement glyphs or unresolved references",
       "passed": true
     },
     {
-      "check": "All cross references defined",
+      "check": "PDF 11 pages",
       "passed": true
     },
     {
-      "check": "All remaining citations resolve",
+      "check": "Author still blank",
       "passed": true
     },
     {
-      "check": "No broken tab-times or literal tab",
+      "check": "No overfull/missing glyph/undefined warnings",
       "passed": true
     },
     {
-      "check": "M1 dimensions correct",
+      "check": "All text inside pages",
       "passed": true
     },
     {
-      "check": "No unrequested inheritance claims",
+      "check": "V14 Downloads preserved",
       "passed": true
     },
     {
-      "check": "Title unchanged",
-      "passed": true
-    },
-    {
-      "check": "M2 canonical code identical to final pipeline bank_layers",
-      "passed": true
-    },
-    {
-      "check": "Verified implementation weights.T.to(bank.dtype) @ self.wb(bank)",
-      "passed": true
-    },
-    {
-      "check": "Verified implementation relevance.softmax(dim=-1)[..., None] * prototypes",
-      "passed": true
-    },
-    {
-      "check": "Verified implementation self.gate = nn.Linear(2 * c.dim, 1, bias=False)",
-      "passed": true
-    },
-    {
-      "check": "Verified implementation vo, _ = self.object2(v, selected, valid)",
-      "passed": true
-    },
-    {
-      "check": "Verified implementation vr, _ = self.relation(vo, verbs, valid)",
-      "passed": true
-    },
-    {
-      "check": "Evidence source unchanged baseline",
-      "passed": true
-    },
-    {
-      "check": "Evidence source unchanged m2",
-      "passed": true
-    },
-    {
-      "check": "Evidence source unchanged zero",
-      "passed": true
-    },
-    {
-      "check": "Evidence source unchanged full42",
-      "passed": true
-    },
-    {
-      "check": "Evidence source unchanged full43",
-      "passed": true
-    },
-    {
-      "check": "Evidence source unchanged baseline_scst",
-      "passed": true
-    },
-    {
-      "check": "Evidence source unchanged seed_ce",
-      "passed": true
-    },
-    {
-      "check": "Evidence source unchanged seed_rerank",
-      "passed": true
-    },
-    {
-      "check": "Evidence source unchanged bootstrap",
-      "passed": true
-    },
-    {
-      "check": "Evidence source unchanged rerank_components",
-      "passed": true
-    },
-    {
-      "check": "Preserved previous Bai_bao_chu_thich_anh_v13.pdf",
-      "passed": true
-    },
-    {
-      "check": "Preserved previous Bai_bao_chu_thich_anh_v13_LaTeX.zip",
-      "passed": true
-    },
-    {
-      "check": "Final build completed",
-      "passed": true
-    },
-    {
-      "check": "No overfull, unresolved reference or missing glyph warnings",
-      "passed": true
-    },
-    {
-      "check": "No unresolved markers or replacement glyphs",
-      "passed": true
-    },
-    {
-      "check": "PDF author blank",
-      "passed": true
-    },
-    {
-      "check": "PDF front placeholders visible",
-      "passed": true
-    },
-    {
-      "check": "All PDF text blocks within pages",
-      "passed": true
-    },
-    {
-      "check": "All final pages visually inspected",
+      "check": "All 11 rendered pages visually inspected",
       "passed": true
     }
   ],
-  "method_subsections": [
-    "Kiến trúc tổng quan",
-    "Xây dựng ngân hàng ngữ nghĩa (M1)",
-    "Căn chỉnh thị giác–ngữ nghĩa (M2)",
-    "Bộ thích nghi prompt có ràng buộc vùng (M3)",
-    "Giải mã và lựa chọn chú thích",
-    "Chiến lược huấn luyện"
-  ],
-  "source_model": "experiments/csa_paper/model.py",
-  "source_model_sha256": "139edbb1b73caf3dadaf5c960b25542e282f88baf2ce9bdf141de922ceacbc09",
-  "unused_bibliography_keys_pending_front_sections": [
-    "caption_survey",
-    "clip",
-    "clipcap",
-    "m2transformer",
-    "odvrcap",
-    "opcap",
-    "osic",
-    "rgtrancnet",
-    "smallcap",
-    "transformer",
-    "viecap",
-    "vipcap",
-    "vit",
-    "vrst"
-  ],
-  "limitations": [
-    "No model, Torch, autograd, scorer, Java or Kaggle executed.",
-    "Abstract, keywords, I and II intentionally blank; references retained for later completion."
-  ],
-  "pages": 12,
-  "pdf_sha256": "aed499751173e3d1f02c8d39531151f358a264dc330173a1b364321da8c4e459",
-  "models_or_scorers_executed": false,
+  "pages": 11,
+  "pdf_sha256": "872140a45f93eacd18e61e628e520bbb47e6fa9bcf8851efdeb01e970bd59bbe",
+  "scope": "Remove citations and bibliography; exact requested title; other content unchanged",
   "compiler": "Tectonic0.17.0; Cambria",
-  "scope": "Separate M1/M2/M3, full M2; front abstract/keywords/I/II empty",
+  "models_or_scorers_executed": false,
   "visual_review": {
     "reviewed": true,
     "pages": [
@@ -293,16 +123,11 @@
       8,
       9,
       10,
-      11,
-      12
+      11
     ],
-    "renderer": "PyMuPDF,1.3x",
-    "last_build_changed_pages": [
-      6
-    ],
-    "unchanged_pages": "All except page6 match first inspected V14 renders; page6 reinspected",
-    "bibliography_font_size_pt": 9,
-    "bibliography_leading_pt": 9.4
+    "renderer": "Poppler100dpi; all paired renders inspected"
   },
-  "nonfatal_compiler_warnings": "Known font/Fontconfig/package-comment warnings; no overfull boxes, missing glyphs or unresolved references"
+  "title": "Kết hợp đặc trưng thị giác và prompt đối tượng–quan hệ có ràng buộc vùng trong chú thích ảnh",
+  "removed_citations": 18,
+  "bibliography_count": 0
 }

@@ -58,10 +58,6 @@
     [
       "Conclusion and future work",
       "V"
-    ],
-    [
-      "References",
-      "VI,26 sources retained; final citation order pending I/II"
     ]
   ],
   "style": "Inspired by supplied sample, not a verbatim journal template; Roman sections and decimal subsections to match explicit4.1 requirement",
@@ -70,24 +66,24 @@
     "Controlled end-to-end latency"
   ],
   "author_details": "Author block intentionally empty; add after content approval",
-  "version": 14,
-  "prose_revision": "Full M2 verified against source, separate M1/M2/M3; front sections intentionally blank",
+  "version": 15,
+  "prose_revision": "Citation markers and rendered bibliography removed at user request; exact new title. Other content unchanged.",
   "method_schematics": [
     "pipeline",
     "M3"
   ],
   "qualitative_figures_retained": 2,
   "writing_style_reference": "STYLE_REFERENCE_TINH.json; actual HUFLIT paper; previous thesis source retained as correction history",
-  "huflit_structure_comparison": "Same six main sections I–VI; manuscript retains decimal numbering and cost4.4 per user layout, HUFLIT uses letters and puts cost before results.",
-  "title": "Chú thích ảnh bằng căn chỉnh prompt đối tượng–quan hệ theo vùng và xếp hạng lại",
+  "huflit_structure_comparison": "I/II headings blank; III methods,IV results,V conclusion; no reference section in this working version.",
+  "title": "Kết hợp đặc trưng thị giác và prompt đối tượng–quan hệ có ràng buộc vùng trong chú thích ảnh",
   "authors_in_current_pdf": "Intentionally omitted until final version at user request",
-  "bibliography_count": 26,
+  "bibliography_count": 0,
   "added_references_verification": "THINH_REFERENCES.json",
   "abstract_results": null,
-  "bibliography_spacing": "9pt font,9.4pt leading,itemsep0; all26entries fit final page",
+  "bibliography_spacing": "Not applicable: omitted at user request",
   "opening_sentence_source": "INTRODUCTION_CITATION.json",
-  "front_sections_status": "Abstract, keywords, I, II empty per user; previous prose in V13 Downloads",
-  "bibliography_status": "26 existing entries retained for draft; citation ordering/unused items pending completion of I/II",
+  "front_sections_status": "Abstract, keywords, I and II intentionally blank as in V14",
+  "bibliography_status": "Not rendered or packaged; historical references.tex retained unused in repo",
   "m2_implementation_source": {
     "path": "experiments/csa_paper/model.py",
     "sha256": "139edbb1b73caf3dadaf5c960b25542e282f88baf2ce9bdf141de922ceacbc09",
