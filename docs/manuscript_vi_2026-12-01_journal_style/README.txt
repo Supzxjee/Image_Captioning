@@ -1,73 +1,43 @@
-BẢN THẢO LATEX V13 — TRÍCH DẪN CÂU ĐỊNH NGHĨA — 06/12/2026
+BẢN THẢO LATEX V14 — PHƯƠNG PHÁP M1/M2/M3 — 06/12/2026
 
-Khối tác giả, đơn vị và email được để trống theo yêu cầu, sẽ bổ sung ở bản cuối.
-PDFauthor cũng để trống; nhãn đầu trang đầu đã bỏ. Để thêm thông tin sau này,
-chỉnh PaperAuthors, PaperAffiliation, PaperEmail trong main.tex và PDFauthor.
-Tên bài: Chú thích ảnh bằng căn chỉnh prompt đối tượng–quan hệ theo vùng và xếp hạng lại.
+Tóm tắt, Từ khóa, I và II chỉ giữ tiêu đề, nội dung để trống theo ảnh user.
+Bản V13 trong Downloads giữ nguyên nội dung trước khi để trống.
+Tên bài giữ V13; tác giả/đơn vị/email/PDFauthor để trống để bổ sung sau.
 
-Nội dung theo paper layout.docx và yêu cầu bảng công trình công bố tại4.1:
-I. Giới thiệu với bốn đóng góp (hai thiết kế/tích hợp và hai nhóm thực nghiệm).
-II. Công trình liên quan:5đoạn văn xuôi theo hướng nghiên cứu, gồm các phương pháp ở4.1.
-III. M1/M2, M3 prompt gắn vùng, decoder, CE/beam SCST và rerank; hai thuật toán.
-IV. Thiết lập;4.1 định lượng;4.2 định tính;4.3 ablation/seed;4.4 chi phí;4.5 giới hạn.
-V. Kết luận;VI. Tài liệu tham khảo.
-
-V7 học mạch diễn đạt từ các phần mở đầu, phương pháp và kết quả của khóa luận
-Nguyễn Trung Tính: vấn đề → vai trò thành phần → cơ chế → đầu ra; câu hỏi
-so sánh → số liệu → ý nghĩa. Chỉ viết lại lời văn, không sao chép câu, mô hình
-hoặc kết quả của tài liệu. STYLE_REFERENCE_TINH.json lưu phạm vi và nguồn.
-Giữ nguyên6bảng,10công thức,2thuật toán,23nguồn, hình và8caption của V6.
-V8 loại bỏ ví dụ giả định người–xe đạp và chuẩn hóa lời văn học thuật.
-V9 viết MụcIII theo văn phong phương pháp nghiên cứu, rút khoảng30% lời văn
-ngoài công thức/thuật toán; không giảm các thiết lập cần tái lập. Giữ hai sơ đồ
-phương pháp: pipeline vàM3. Bỏ phụ lục hìnhM1/M2 khỏi PDF; assets gốc vẫn
-được lưu để dùng trong luận văn. Hai hình định tính giữ nguyên.
-V10 dùng đúng bài HUFLIT của Tính `1.+412.pdf` (DOI412), không phải khóa luận.
-II được viết lại theo nhóm vấn đề, không chia tiểu mục hay tách mỗi bài riêng.
-Khung chính I–VI giống bàiHUFLIT; giữ cách đánh số và thứ tự mụcIV theo layoutuser.
-Toàn văn ngoàiII không thay đổi, ngoại trừ neo bố cục trướcIII để giữ hình pipeline
-đúng vị trí. STYLE_REFERENCE_TINH.json ghi rõ nguồn đúng và lịch sử nhầm nguồn.
-V11 sửa sáu góp ý: ẩn thông tin tác giả, bỏ nhãn đầu trang, đổi tiêu đề; làm rõ
-quy tắc đánh giá TEST; thay cách gọi ablation ngân hàng bằng đánh giá khối căn
-chỉnh ngữ nghĩa và thông tin prompt. Mô tả trực tiếp cơ chế ởI/II/III và giữ
-citation liên quan; không thêm nhận định nguyên bản cho các toán tử nền.
-V12 dùng tóm tắt rút gọn của người dùng, chỉ giữCIDEr132,85/CHAIRs4,04%,
-gộp câu kết trùng ý và ghi học tăng cường dựa trênbeamsearch đúng biến thểđãchạy.
-Hai công trình cóNguyễnVănThịnh được bổ sung ởII:OD-VR-Cap2024 vàRGTranCNet2026.
-THINH_REFERENCES.json ghiDOI,primaryPDF/CrossrefSHA,phạmvi mệnhđề và chênhlệch
-nămRGTranCNet(online2025,finalissue2026). Danhmục25nguồn đánh sốlại theo citeđầu.
-Giữ font thamkhảo9pt,giãndòng9,6pt,itemsep0 đểkhôngtràn mộtmục sangtranglẻ.
-Không đónggói toàn văn hai bài thamkhảo trongZIP; khôngthêm điểm so sánh mới.
-V13 thêm nguồn tổng quanAl-Malla/Hamdoun/Ghneim2026 ởcuốicâuđịnhnghĩamởđầuI.
-Câu văn vànội dungkhác giữnguyên.26tài liệuđánh sốlạitheociteđầu; hai bàiThịnh
-vẫntrongII. INTRODUCTION_CITATION.json ghi nguồn vàphạmvi mệnhđề hỗtrợ.
-Giữfontthamkhảo9pt,giãndòng9,4ptđể26nguồn khôngtràntranglẻ.
-Các giới hạn được giữ đầy đủ; bản PDF/ZIP V6–V12 không sửa.
-
-Bảng table_rerank.tex — D/DC/DCO cùng5000TEST×5beams, nguồn mô hình
-v202 và kết quả chấm v223. Không tuning TEST, không train hoặc chạy scorer mới.
-D/DCO METEOR/SPICE được dùng lại có ghi nguồn; DC chấm mới đủ8metric.
-Không có kết quả RCA/B32. Không nhận đã chứng minh riêng mặt nạ M3 hoặc
-độ chính xác hành động/quan hệ. CE, bootstrap, ba seed và SCST giữ đúng phạm vi.
-EVIDENCE_MANIFEST.json lưu nguồn nội bộ; LITERATURE_COMPARISON.json lưu
-nguồn công bố; CHECKS.json và LAYOUT_AUDIT.json ghi kiểm tra và cấu trúc.
+MỤC III
+3.1. Kiến trúc tổng quan và biểu diễn thị giác.
+3.2. Xây dựng ngân hàng ngữ nghĩa (M1).
+3.3. Căn chỉnh thị giác–ngữ nghĩa (M2): tổng hợp ngân hàng, cosine reweighting,
+     self/cross-attention, residual/LayerNorm/FFN, cổng và ba khối căn chỉnh.
+3.4. Bộ thích nghi prompt có ràng buộc vùng (M3).
+3.5. Giải mã và lựa chọn chú thích; Thuật toán 1 là suy luận.
+3.6. Chiến lược huấn luyện CE và beam-mean SCST; Thuật toán 2 là huấn luyện.
+M2 đối chiếu mã model.py và bank_layers.py của final pipeline; cổng là một
+hệ số cho mỗi patch, được dùng chung cho 512 chiều.
+13 công thức, 2 thuật toán, 6 bảng và 4 hình: pipeline, M3, hai hình định tính.
+Không thêm phụ lục M1/M2. Assets gốc vẫn giữ để dùng về sau.
+Các kết quả, cấu hình và giới hạn giữ nguyên; chỉ sửa câu dẫn bảng công trình
+để không nói đã phân tích ở II đang trống. 26 tài liệu vẫn giữ để viết tiếp;
+cần rà thứ tự trích dẫn/mục chưa dẫn sau khi hoàn thiện I/II.
 
 CHỈNH TRÊN OVERLEAF
-1. New Project > Upload Project, chọn ZIP này.
-2. Main document: main.tex. Compiler: XeLaTeX. Recompile.
-3. Nội dung: main.tex; sáu bảng: table_*.tex; tài liệu: references.tex;
-   kiểu trình bày: journal-layout.sty. Nguồn UTF-8.
-4. Local: tectonic main.tex hoặc xelatex main.tex hai lần; không pdfLaTeX.
+New Project > Upload Project, chọn ZIP. Main document: main.tex.
+Compiler: XeLaTeX. Nội dung: main.tex; bảng: table_*.tex; tài liệu: references.tex;
+kiểu trình bày: journal-layout.sty. Nguồn UTF-8.
+Local: tectonic main.tex hoặc xelatex main.tex hai lần; không pdfLaTeX.
 
 FONT VÀ HÌNH
-PDF dùng Cambria cài trên máy. ZIP không chứa font Microsoft.
-Nguồn có fallback TeX Gyre Termes; đổi font có thể đổi phân trang.
-Nếu có quyền sử dụng, có thể thêm fonts/cambria.ttc, cambriab.ttf,
-cambriai.ttf, cambriaz.ttf theo hướng dẫn trong journal-layout.sty.
-figures/pipeline.pdf là hình tổng quan vector; có SVG/draw.io để chỉnh.
-M3 giữ ở thân bài; M1/M2 trong phụ lục; ảnh định tính giữ caption gốc.
+PDF dùng Cambria cài trên máy; ZIP không chứa font Microsoft.
+Có fallback TeX Gyre Termes; đổi font có thể đổi phân trang.
+Nếu có quyền sử dụng, thêm fonts/cambria.ttc, cambriab.ttf, cambriai.ttf,
+cambriaz.ttf theo journal-layout.sty. Sơ đồ tổng quan ở figures/pipeline.pdf,
+có SVG/draw.io để chỉnh sửa. Caption định tính giữ nguyên từ kết quả đã lưu.
 
-Đây là bản thảo hoàn thiện nội dung để tác giả/thầy rà soát. Không tự nhận
-đã đáp ứng template/quy định nộp bài hiện hành của một tạp chí cụ thể.
-FLOPs và độ trễ end-to-end có kiểm soát chưa đo; không bổ sung số ước lượng.
-Giữ nguyên các bản PDF/ZIP đã giao trước V7.
+KIỂM TRA VÀ BẰNG CHỨNG
+CHECKS.json ghi kiểm tra nguồn/bất biến/PDF và duyệt đủ 12 trang.
+EVIDENCE_MANIFEST.json lưu nguồn kết quả; LITERATURE_COMPARISON.json lưu
+nguồn công bố; LAYOUT_AUDIT.json ghi cấu trúc và các phần đang để trống.
+THINH_REFERENCES.json và INTRODUCTION_CITATION.json giữ bằng chứng nguồn
+đã kiểm trước đó. Không chạy model/Torch/scorer/Java/Kaggle.
+DELIVERY.json ở repo, không nằm trong ZIP để tránh hash tự tham chiếu.
+Đây là bản đang biên soạn, chưa phải bản nộp hoàn chỉnh.

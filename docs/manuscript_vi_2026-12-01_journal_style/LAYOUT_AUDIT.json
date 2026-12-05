@@ -9,23 +9,23 @@
     ],
     [
       "Abstract: motivation / method / results / findings",
-      "Abstract"
+      "Heading retained; content intentionally empty at user request"
     ],
     [
       "Introduction: problem / importance / prior / gap / approach / contributions / layout",
-      "I"
+      "Heading retained; content intentionally empty at user request"
     ],
     [
       "Related work: analyze methods introduced in I",
-      "II, five continuous paragraphs; all four methods in Table1 retained"
+      "Heading retained; content intentionally empty at user request"
     ],
     [
       "Pipeline and each component",
-      "III.1–III.4; M3 at3.3; Figures1,2; no M1/M2 figure appendix"
+      "III.1 overview/visual,III.2 M1,III.3 full M2,III.4 M3; Figures1,2"
     ],
     [
       "Training and inference algorithms",
-      "III.5–III.6; Algorithms1,2 anchored beside relevant text"
+      "III.5 decoder/inference;III.6 training; Algorithms1,2"
     ],
     [
       "Data / implementation / metrics",
@@ -61,7 +61,7 @@
     ],
     [
       "References",
-      "VI,26sources in first-citation order; introduction survey verified using Crossref+primarypublisherHTML"
+      "VI,26 sources retained; final citation order pending I/II"
     ]
   ],
   "style": "Inspired by supplied sample, not a verbatim journal template; Roman sections and decimal subsections to match explicit4.1 requirement",
@@ -70,8 +70,8 @@
     "Controlled end-to-end latency"
   ],
   "author_details": "Author block intentionally empty; add after content approval",
-  "version": 13,
-  "prose_revision": "Citation added after opening definition/application sentence; sentence itself and all scientific content retained",
+  "version": 14,
+  "prose_revision": "Full M2 verified against source, separate M1/M2/M3; front sections intentionally blank",
   "method_schematics": [
     "pipeline",
     "M3"
@@ -83,11 +83,22 @@
   "authors_in_current_pdf": "Intentionally omitted until final version at user request",
   "bibliography_count": 26,
   "added_references_verification": "THINH_REFERENCES.json",
-  "abstract_results": {
-    "CIDEr": 132.85,
-    "CHAIRs_percent": 4.04,
-    "stage": "beam-mean SCST followed by reranking"
-  },
+  "abstract_results": null,
   "bibliography_spacing": "9pt font,9.4pt leading,itemsep0; all26entries fit final page",
-  "opening_sentence_source": "INTRODUCTION_CITATION.json"
+  "opening_sentence_source": "INTRODUCTION_CITATION.json",
+  "front_sections_status": "Abstract, keywords, I, II empty per user; previous prose in V13 Downloads",
+  "bibliography_status": "26 existing entries retained for draft; citation ordering/unused items pending completion of I/II",
+  "m2_implementation_source": {
+    "path": "experiments/csa_paper/model.py",
+    "sha256": "139edbb1b73caf3dadaf5c960b25542e282f88baf2ce9bdf141de922ceacbc09",
+    "identical_to": "baseline_final_pipeline/final_pipeline/xe/bank_layers.py",
+    "verified": [
+      "bank softmax/projected weighted sum",
+      "cosine epsilon1e-6/temperature0.1/patch then prototype softmax",
+      "self/cross attention with residual LN FFN",
+      "one scalar gate per patch, no bias",
+      "object1(V,Pn),object2(V1,T1),relation(Vo,Pv)"
+    ],
+    "no_model_execution": true
+  }
 }

@@ -242,13 +242,13 @@
   "baseline_seed": 42,
   "full_SCST_seed": 43,
   "matched_seed_SCST": false,
-  "version": 13,
+  "version": 14,
   "rerank_result_version": "ducanh3/notebook7bc83c4c76/223",
   "rerank_checkpoint_source": "ducanh3/notebook7bc83c4c76/202",
   "no_spatial_mask_ablation": true,
   "author_names_and_emails": "Intentionally omitted from current manuscript and PDF metadata; add at final stage",
   "writing_style_reference": "STYLE_REFERENCE_TINH.json; actual HUFLIT paper; previous thesis source retained as correction history",
-  "prose_revision": "Citation added after opening definition/application sentence; sentence itself and all scientific content retained",
+  "prose_revision": "Full M2 verified against source, separate M1/M2/M3; front sections intentionally blank",
   "method_schematics": [
     "pipeline",
     "M3"
@@ -258,10 +258,21 @@
   "authors_in_current_pdf": "Intentionally omitted until final version at user request",
   "bibliography_count": 26,
   "added_references_verification": "THINH_REFERENCES.json",
-  "abstract_results": {
-    "CIDEr": 132.85,
-    "CHAIRs_percent": 4.04,
-    "stage": "beam-mean SCST followed by reranking"
-  },
-  "opening_sentence_source": "INTRODUCTION_CITATION.json"
+  "abstract_results": null,
+  "opening_sentence_source": "INTRODUCTION_CITATION.json",
+  "front_sections_status": "Abstract, keywords, I, II empty per user; previous prose in V13 Downloads",
+  "bibliography_status": "26 existing entries retained for draft; citation ordering/unused items pending completion of I/II",
+  "m2_implementation_source": {
+    "path": "experiments/csa_paper/model.py",
+    "sha256": "139edbb1b73caf3dadaf5c960b25542e282f88baf2ce9bdf141de922ceacbc09",
+    "identical_to": "baseline_final_pipeline/final_pipeline/xe/bank_layers.py",
+    "verified": [
+      "bank softmax/projected weighted sum",
+      "cosine epsilon1e-6/temperature0.1/patch then prototype softmax",
+      "self/cross attention with residual LN FFN",
+      "one scalar gate per patch, no bias",
+      "object1(V,Pn),object2(V1,T1),relation(Vo,Pv)"
+    ],
+    "no_model_execution": true
+  }
 }
