@@ -1,23 +1,19 @@
 {
   "date": "2026-12-05",
-  "version": 7,
+  "version": 8,
   "status": "PASS",
-  "checks_count": 65,
+  "checks_count": 32,
   "checks": [
     {
-      "check": "Unchanged journal-layout.sty",
+      "check": "equation: 10 blocks unchanged",
       "passed": true
     },
     {
-      "check": "Unchanged references.tex",
+      "check": "algorithm: 2 blocks unchanged",
       "passed": true
     },
     {
-      "check": "Unchanged table_published.tex",
-      "passed": true
-    },
-    {
-      "check": "Unchanged table_scst.tex",
+      "check": "figure: 5 blocks unchanged",
       "passed": true
     },
     {
@@ -29,7 +25,7 @@
       "passed": true
     },
     {
-      "check": "Unchanged table_seeds.tex",
+      "check": "Unchanged table_published.tex",
       "passed": true
     },
     {
@@ -37,260 +33,113 @@
       "passed": true
     },
     {
-      "check": "Unchanged LITERATURE_COMPARISON.json",
+      "check": "Unchanged table_scst.tex",
       "passed": true
     },
     {
-      "check": "Unchanged approved figure coco_127556.jpg",
+      "check": "Unchanged table_seeds.tex",
       "passed": true
     },
     {
-      "check": "Unchanged approved figure coco_39430.jpg",
+      "check": "Unchanged references.tex",
       "passed": true
     },
     {
-      "check": "Unchanged approved figure coco_39516.jpg",
+      "check": "Unchanged journal-layout.sty",
       "passed": true
     },
     {
-      "check": "Unchanged approved figure coco_7288.jpg",
+      "check": "Unchanged coco_127556.jpg",
       "passed": true
     },
     {
-      "check": "Unchanged approved figure m1.png",
+      "check": "Unchanged coco_39430.jpg",
       "passed": true
     },
     {
-      "check": "Unchanged approved figure m2.png",
+      "check": "Unchanged coco_39516.jpg",
       "passed": true
     },
     {
-      "check": "Unchanged approved figure m3.png",
+      "check": "Unchanged coco_7288.jpg",
       "passed": true
     },
     {
-      "check": "Unchanged approved figure pipeline.drawio",
+      "check": "Unchanged m1.png",
       "passed": true
     },
     {
-      "check": "Unchanged approved figure pipeline.pdf",
+      "check": "Unchanged m2.png",
       "passed": true
     },
     {
-      "check": "Unchanged approved figure pipeline.png",
+      "check": "Unchanged m3.png",
       "passed": true
     },
     {
-      "check": "Unchanged approved figure pipeline.svg",
+      "check": "Unchanged pipeline.drawio",
       "passed": true
     },
     {
-      "check": "Preserved equation blocks",
+      "check": "Unchanged pipeline.pdf",
       "passed": true
     },
     {
-      "check": "Preserved algorithm blocks",
+      "check": "Unchanged pipeline.png",
       "passed": true
     },
     {
-      "check": "Preserved figure blocks",
+      "check": "Unchanged pipeline.svg",
       "passed": true
     },
     {
-      "check": "All labels unique and cross references defined",
+      "check": "No unsupported person/bicycle demonstration",
       "passed": true
     },
     {
-      "check": "All23references retained in citation order",
+      "check": "Numeric literals unchanged, excluding repeated module names",
       "passed": true
     },
     {
-      "check": "Six result tables",
+      "check": "Citations and reference labels unchanged",
       "passed": true
     },
     {
-      "check": "Four contributions retained",
+      "check": "Scientific limits retained",
       "passed": true
     },
     {
-      "check": "Title and authors unchanged",
+      "check": "No overflow/missing-glyph/undefined-reference errors",
       "passed": true
     },
     {
-      "check": "Both emails retained",
+      "check": "PDF 14 pages",
       "passed": true
     },
     {
-      "check": "Dataset/implementation/metric setup unchanged",
+      "check": "PDF no unresolved references/replacement glyph",
       "passed": true
     },
     {
-      "check": "Evidence SHA baseline",
+      "check": "PDF hypothetical example removed and method anchors present",
       "passed": true
     },
     {
-      "check": "Evidence SHA m2",
+      "check": "Preserved Bai_bao_chu_thich_anh_v7.pdf",
       "passed": true
     },
     {
-      "check": "Evidence SHA zero",
-      "passed": true
-    },
-    {
-      "check": "Evidence SHA full42",
-      "passed": true
-    },
-    {
-      "check": "Evidence SHA full43",
-      "passed": true
-    },
-    {
-      "check": "Evidence SHA baseline_scst",
-      "passed": true
-    },
-    {
-      "check": "Evidence SHA seed_ce",
-      "passed": true
-    },
-    {
-      "check": "Evidence SHA seed_rerank",
-      "passed": true
-    },
-    {
-      "check": "Evidence SHA bootstrap",
-      "passed": true
-    },
-    {
-      "check": "Evidence SHA rerank_components",
-      "passed": true
-    },
-    {
-      "check": "Qualitative image 39516",
-      "passed": true
-    },
-    {
-      "check": "Qualitative image 7288",
-      "passed": true
-    },
-    {
-      "check": "Qualitative image 127556",
-      "passed": true
-    },
-    {
-      "check": "Qualitative image 39430",
-      "passed": true
-    },
-    {
-      "check": "Compared method introduced and discussed smallcap",
-      "passed": true
-    },
-    {
-      "check": "Compared method introduced and discussed osic",
-      "passed": true
-    },
-    {
-      "check": "Compared method introduced and discussed vipcap",
-      "passed": true
-    },
-    {
-      "check": "Compared method introduced and discussed vrst",
-      "passed": true
-    },
-    {
-      "check": "Seed variance, historicalTEST, parameters and mask limits retained",
-      "passed": true
-    },
-    {
-      "check": "No additional RCA or LLM method imported",
-      "passed": true
-    },
-    {
-      "check": "Object hallucination scope retained",
-      "passed": true
-    },
-    {
-      "check": "Rerank reuse and no significance claim retained",
-      "passed": true
-    },
-    {
-      "check": "Fourpointone and IV layout unchanged",
-      "passed": true
-    },
-    {
-      "check": "Correct Tinh reference SHA",
-      "passed": true
-    },
-    {
-      "check": "Reference used for writing only",
-      "passed": true
-    },
-    {
-      "check": "No overflow, missing glyph or unresolved reference",
-      "passed": true
-    },
-    {
-      "check": "14page draft retained",
-      "passed": true
-    },
-    {
-      "check": "No unresolved reference/replacement glyph",
-      "passed": true
-    },
-    {
-      "check": "PDF author metadata retained",
-      "passed": true
-    },
-    {
-      "check": "Final score and emails visible in PDF",
-      "passed": true
-    },
-    {
-      "check": "V6 delivery preserved Bai_bao_chu_thich_anh_v6.pdf",
-      "passed": true
-    },
-    {
-      "check": "V6 delivery preserved Bai_bao_chu_thich_anh_v6_LaTeX.zip",
-      "passed": true
-    },
-    {
-      "check": "Final build and source invariants rechecked after prose refinement",
-      "passed": true
-    },
-    {
-      "check": "Final wording/pagination refinements retain14pages and source invariants",
-      "passed": true
-    },
-    {
-      "check": "Final slot wording avoids orphan continuation; equations/algorithms/figures unchanged",
+      "check": "Preserved Bai_bao_chu_thich_anh_v7_LaTeX.zip",
       "passed": true
     }
   ],
   "pages": 14,
-  "pdf_sha256": "60bef59fb82aacb83a3f89d859336851c614d08d5a503abde2dce5235ba30ca3",
-  "writing_style_reference": "STYLE_REFERENCE_TINH.json",
-  "revision": "Prose only; no tables, equations, algorithms, figures, reference entries, authors or scientific results changed",
+  "pdf_sha256": "abf80e7bc768b4b0cf3b1a4c70d05670efff9b97de11859507f42c6fc6f2c9d4",
+  "revision": "Academic prose; removes unsupported hypothetical example; scientific contents unchanged",
   "compiler": "Tectonic0.17.0; Cambria",
   "models_or_scorers_executed": false,
-  "final_renders_changed": [
-    "page-02.png",
-    "page-03.png",
-    "page-04.png",
-    "page-05.png",
-    "page-09.png",
-    "page-10.png",
-    "page-12.png"
-  ],
-  "latest_changed_renders": [
-    "page-04.png",
-    "page-05.png",
-    "page-06.png",
-    "page-07.png",
-    "page-08.png",
-    "page-09.png",
-    "page-10.png"
-  ],
+  "notes": "Known nonfatal package/font warnings retained; no PDF replacement glyphs. Text assets normalized for CRLF when comparing Git blobs.",
   "visual_review": {
-    "reviewed": true,
     "pages": [
       1,
       2,
@@ -307,7 +156,8 @@
       13,
       14
     ],
-    "renderer": "Poppler, 105 dpi",
-    "notes": "All 14 pages inspected across the editing rounds; changed pages reinspected after final compile. No clipping, broken equations, missing figures or undefined references observed."
+    "reviewed": true,
+    "renderer": "Poppler, 100 dpi",
+    "notes": "All 14 final pages inspected; no clipping/overlap/broken figures or equations observed."
   }
 }

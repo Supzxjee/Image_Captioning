@@ -1,21 +1,21 @@
 {
   "date": "2026-12-05",
-  "version": 7,
-  "status": "DRAFT_PROSE_REVISION_COMPLETE",
+  "version": 8,
+  "status": "ACADEMIC_PROSE_REVISION_COMPLETE",
   "files": [
     {
-      "path": "C:\\Users\\leduc\\Downloads\\Bai_bao_chu_thich_anh_v7.pdf",
-      "size": 1674178,
-      "sha256": "60bef59fb82aacb83a3f89d859336851c614d08d5a503abde2dce5235ba30ca3"
+      "path": "C:\\Users\\leduc\\Downloads\\Bai_bao_chu_thich_anh_v8.pdf",
+      "size": 1674501,
+      "sha256": "abf80e7bc768b4b0cf3b1a4c70d05670efff9b97de11859507f42c6fc6f2c9d4"
     },
     {
-      "path": "C:\\Users\\leduc\\Downloads\\Bai_bao_chu_thich_anh_v7_LaTeX.zip",
-      "size": 3547336,
-      "sha256": "c1aaeb157387f97f339bc44031d6be1c9a759cda76447ec120240079b5871269"
+      "path": "C:\\Users\\leduc\\Downloads\\Bai_bao_chu_thich_anh_v8_LaTeX.zip",
+      "size": 3547690,
+      "sha256": "7eb78079da6dbc563efc67dabca85646e17edbfeca7020555eb8502d63156f8f"
     }
   ],
   "pdf_pages": 14,
-  "checks_count": 65,
+  "checks_count": 32,
   "visual_review_pages": [
     1,
     2,
@@ -33,11 +33,8 @@
     14
   ],
   "source_zip_integrity": "PASS",
-  "all_latex_inputs_present": true,
-  "no_bundled_Microsoft_fonts": true,
   "source_pdf_and_maintex_match": true,
-  "previous_v6_downloads_preserved": true,
-  "models_or_scorers_executed": false,
-  "writing_style_reference": "STYLE_REFERENCE_TINH.json",
-  "notes": "Prose revision from selected sections of Tinh thesis; evidence and claims preserved. Not certification of a current journal submission template."
+  "all_latex_inputs_present": true,
+  "previous_v7_downloads_preserved": true,
+  "models_or_scorers_executed": false
 }

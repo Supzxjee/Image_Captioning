@@ -1,4 +1,4 @@
-BẢN THẢO LATEX V7 — BIÊN TẬP CÂU CHỮ — 05/12/2026
+BẢN THẢO LATEX V8 — VĂN PHONG HỌC THUẬT — 05/12/2026
 
 Đã bổ sung tác giả Lê Đức Anh, Nguyễn Văn Thịnh và email người dùng cung cấp.
 Đơn vị: Trường Đại học Sư phạm Thành phố Hồ Chí Minh, theo ngữ cảnh dự án.
@@ -17,7 +17,8 @@ Nguyễn Trung Tính: vấn đề → vai trò thành phần → cơ chế → �
 so sánh → số liệu → ý nghĩa. Chỉ viết lại lời văn, không sao chép câu, mô hình
 hoặc kết quả của tài liệu. STYLE_REFERENCE_TINH.json lưu phạm vi và nguồn.
 Giữ nguyên6bảng,10công thức,2thuật toán,23nguồn, hình và8caption của V6.
-Các giới hạn nghiên cứu được giữ đầy đủ; bản PDF/ZIP V6 không sửa.
+V8 loại bỏ ví dụ giả định người–xe đạp và chuẩn hóa lời văn học thuật.
+Các giới hạn nghiên cứu được giữ đầy đủ; bản PDF/ZIP V6 và V7 không sửa.
 
 Bảng table_rerank.tex — D/DC/DCO cùng5000TEST×5beams, nguồn mô hình
 v202 và kết quả chấm v223. Không tuning TEST, không train hoặc chạy scorer mới.

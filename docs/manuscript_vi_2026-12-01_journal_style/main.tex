@@ -121,7 +121,7 @@ Quá trình căn chỉnh được tổ chức theo thứ tự đối tượng r�
 
 \subsection{Bộ thích nghi prompt có ràng buộc vùng}
 \label{sec:adapter}
-Ngân hàng ở M1/M2 cung cấp ngữ nghĩa chung, còn prompt từ detector thể hiện các đối tượng và tương tác được dự đoán trong từng ảnh. M3 có nhiệm vụ đưa nguồn thông tin riêng này vào hai bộ nhớ đã hình thành. Để thực hiện, mô-đun kết hợp prompt với đặc trưng ROI và hình học thành slot, sau đó dùng mặt nạ để quy định những patch được nhận thông tin từ slot đó. Hình~\ref{fig:m3} trình bày hai nhánh cập nhật đối tượng và quan hệ.
+M1/M2 cung cấp biểu diễn ngữ nghĩa chung từ ngân hàng, trong khi prompt từ detector biểu diễn các đối tượng và tương tác được dự đoán trong từng ảnh. M3 tích hợp thông tin ngữ nghĩa riêng ảnh vào hai bộ nhớ bằng cách hợp nhất embedding prompt, đặc trưng ROI và thông tin hình học thành slot. Mặt nạ không gian giới hạn tương tác giữa mỗi slot và các patch thuộc vùng liên kết. Hình~\ref{fig:m3} trình bày hai nhánh cập nhật đối tượng và quan hệ.
 
 \begin{figure}[H]
 \centering\includegraphics[width=\linewidth]{figures/m3.png}
@@ -132,20 +132,20 @@ Ngân hàng ở M1/M2 cung cấp ngữ nghĩa chung, còn prompt từ detector t
 \subsubsection*{Liên kết prompt với vùng ảnh}
 UPT~\cite{upt} cung cấp các dự đoán tương tác người–đối tượng cùng box của hai thực thể tham gia. Để sử dụng các dự đoán này với hệ ROI trong dữ liệu đặc trưng, mỗi box UPT được ghép với box YOLO cùng lớp có IoU $\geq0{,}5$. ROI YOLO đã liên kết xác định vùng lấy đặc trưng, còn hình học box UPT được giữ trong biểu diễn prompt. Những liên kết không đạt điều kiện được loại; mỗi ảnh giữ tối đa 8 slot đối tượng và 3 slot quan hệ.
 
-Trong ví dụ minh họa ``a person riding a bicycle'', hai prompt ``a person'', ``a bicycle'' liên kết với hai ROI tương ứng; prompt quan hệ giữ cặp đầu mút người–xe đạp. Ví dụ dùng để giải thích cơ chế, không đại diện cho một dự đoán đã được xác nhận đúng.
+Prompt đối tượng được liên kết với ROI của thực thể tương ứng, trong khi prompt quan hệ được liên kết với cặp ROI chủ thể–đối tượng. Các liên kết này xác định nguồn đặc trưng vùng và phạm vi cập nhật của từng slot trong bộ nhớ thị giác.
 
 \subsubsection*{Hợp nhất chữ, vùng và hình học thành slot}
-Để kết hợp ngữ nghĩa với nội dung vùng, M3 ghép véc-tơ chữ, đặc trưng ROI và hình học thành slot. Bộ mã hóa chữ CLIP đóng băng tạo $t_o,t_r\in\R^{512}$. Trọng số $w_i(b)$ lấy theo diện tích giao giữa ROI $b$ và ô patch $i$, chuẩn hóa sao cho $\sum_iw_i(b)=1$ trên miền tọa độ cache patch. Hai nhánh cùng lấy đặc trưng từ $V_o$ gốc trước cập nhật M3:
+M3 tạo slot bằng cách nối embedding prompt với đặc trưng ROI và thông tin hình học. Bộ mã hóa văn bản CLIP đóng băng tạo $t_o,t_r\in\R^{512}$, lần lượt là embedding của prompt đối tượng và prompt quan hệ. Trọng số $w_i(b)$ lấy theo diện tích giao giữa ROI $b$ và ô patch $i$, chuẩn hóa sao cho $\sum_iw_i(b)=1$ trên miền tọa độ cache patch. Hai nhánh cùng lấy đặc trưng từ $V_o$ gốc trước cập nhật M3:
 \begin{equation}
 u(b)=\sum_{i=1}^{196}w_i(b)V_{o,i},\qquad
 z_o=f_o\bigl([t_o;u(b);\gamma_o]\bigr),\quad
 z_r=f_r\bigl([t_r;u(b_s);u(b_o);\gamma_r]\bigr).
 \label{eq:slots}
 \end{equation}
-Ở nhánh đối tượng, $f_o$ nhận véc-tơ chữ, một véc-tơ ROI và hình học $\gamma_o\in\R^4$. Ở nhánh quan hệ, $f_r$ nhận véc-tơ chữ, hai véc-tơ ROI chủ thể–đối tượng và hình học cặp $\gamma_r\in\R^8$. Hai MLP có ReLU ánh xạ lần lượt 1028 và 1544 chiều về 512 chiều để tạo slot. Với ví dụ người–xe đạp, slot quan hệ vì vậy đồng thời chứa nội dung ``riding'', đặc trưng hai vùng và vị trí của các thực thể tham gia.
+Ở nhánh đối tượng, $f_o$ nhận véc-tơ chữ, một véc-tơ ROI và hình học $\gamma_o\in\R^4$. Ở nhánh quan hệ, $f_r$ nhận véc-tơ chữ, hai véc-tơ ROI chủ thể–đối tượng và hình học cặp $\gamma_r\in\R^8$. Hai MLP có ReLU ánh xạ lần lượt 1028 và 1544 chiều về 512 chiều để tạo slot. Slot quan hệ kết hợp biểu diễn ngữ nghĩa của tương tác với đặc trưng thị giác và vị trí của hai thực thể tham gia.
 
 \subsubsection*{Cập nhật bộ nhớ bằng chú ý chéo có mặt nạ}
-Sau khi hình thành các slot, M3 sử dụng chú ý chéo để bổ sung thông tin vào bộ nhớ thị giác. Các patch của $V_o$ hoặc $V_r$ đóng vai trò query; $Z_o$ hoặc $Z_r$ là key/value. Mặt nạ $M_{ij}$ xác định phạm vi tương tác: giá trị bằng 0 nếu slot $j$ hợp lệ và patch $i$ giao dương với ROI liên kết, bằng $-\infty$ ở các vị trí còn lại. Với quan hệ, vùng hỗ trợ là hợp hai ROI đầu mút. Do đó, slot người–xe đạp được phép cập nhật các patch giao với ít nhất một trong hai ROI.
+Sau khi hình thành các slot, M3 sử dụng chú ý chéo để bổ sung thông tin vào bộ nhớ thị giác. Các patch của $V_o$ hoặc $V_r$ đóng vai trò query; $Z_o$ hoặc $Z_r$ là key/value. Mặt nạ $M_{ij}$ xác định phạm vi tương tác: giá trị bằng 0 nếu slot $j$ hợp lệ và patch $i$ giao dương với ROI liên kết, bằng $-\infty$ ở các vị trí còn lại. Đối với slot quan hệ, vùng hỗ trợ được xác định bằng hợp của hai ROI chủ thể và đối tượng; chỉ các patch giao với ít nhất một ROI trong cặp được tham gia tương tác.
 
 Thông tin attention được cộng dư vào đúng bộ nhớ tương ứng:
 \begin{equation}
@@ -153,9 +153,9 @@ V'_o=V_o+\Attn(V_o,Z_o,Z_o;M_o),\qquad
 V'_r=V_r+\Attn(V_r,Z_r,Z_r;M_r).
 \label{eq:m3}
 \end{equation}
-Nhánh đối tượng dùng $V_o$ làm query và kết nối dư; nhánh quan hệ dùng $V_r$, dù các vector ROI của nó vẫn lấy từ $V_o$ gốc. Query không có slot hợp lệ nhận cập nhật bằng 0; khi tính attention, hệ thống giữ một key an toàn rồi xóa phần cập nhật ở query đó. Phép chiếu đầu ra của bộ thích nghi được khởi tạo bằng 0 để nhánh bổ sung ban đầu không đổi bộ nhớ.
+Nhánh đối tượng sử dụng $V_o$ làm query và kết nối dư, còn nhánh quan hệ sử dụng $V_r$; đặc trưng ROI của cả hai nhánh được trích từ $V_o$ trước cập nhật. Với query không có slot hợp lệ, một key tạm được duy trì để tránh hàng attention rỗng, sau đó phần cập nhật tương ứng được đặt bằng 0. Phép chiếu đầu ra của bộ thích nghi được khởi tạo bằng 0, bảo toàn bộ nhớ đầu vào tại thời điểm khởi tạo.
 
-Kết quả của M3 là hai bộ nhớ $V'_o,V'_r\in\R^{196\times512}$, giữ nguyên số patch và chiều biểu diễn để sử dụng trong decoder. Mặt nạ điều khiển phạm vi cập nhật theo các liên kết đã có; chất lượng thông tin bổ sung vẫn phụ thuộc vào độ đúng của prompt và box đầu vào.
+Kết quả của M3 là hai bộ nhớ $V'_o,V'_r\in\R^{196\times512}$, giữ nguyên số patch và chiều biểu diễn để sử dụng trong decoder. Mặt nạ ràng buộc phạm vi cập nhật theo liên kết ROI; chất lượng biểu diễn bổ sung phụ thuộc vào độ chính xác của prompt và box đầu vào.
 
 \subsection{Giải mã chú thích từ hai bộ nhớ}
 Hai bộ nhớ sau căn chỉnh được sử dụng đồng thời trong quá trình sinh chú thích. Transformer Decoder gồm ba lớp; mỗi lớp thực hiện masked self-attention trên caption prefix và hai cross-attention song song đến $V'_o,V'_r$. Các cổng độc lập xác định mức đóng góp của hai nhánh vào trạng thái giải mã. Với trạng thái prefix $H_t$ và embedding từ trước đó $e_t$, phép hợp nhất có dạng:
@@ -262,12 +262,12 @@ Chất lượng caption được đánh giá bằng BLEU-1, BLEU-4~\cite{bleu}, 
 \Needspace{68mm}
 \subsection{Kết quả định lượng}
 \subsubsection*{Đối chiếu các công trình công bố}
-Bảng~\ref{tab:published} tổng hợp kết quả MS COCO Karpathy TEST của bốn công trình giai đoạn 2023--2025 đã được phân tích ở Mục II. Chỉ lấy hàng kết quả của chính phương pháp trong bài gốc và cấu hình một mô hình; không dùng điểm ensemble hoặc kết quả máy chủ COCO c5/c40. Hai nhóm được tách theo CE và tối ưu CIDEr. Các số của công trình khác là kết quả tác giả công bố, không phải kết quả chúng tôi chạy lại.
+Bảng~\ref{tab:published} tổng hợp kết quả MS COCO Karpathy TEST của bốn công trình giai đoạn 2023--2025 đã được phân tích ở Mục II. Chỉ lấy hàng kết quả của chính phương pháp trong bài gốc và cấu hình một mô hình; không dùng điểm ensemble hoặc kết quả máy chủ COCO c5/c40. Hai nhóm được tách theo CE và tối ưu CIDEr. Các số liệu đối chiếu được trích từ công bố gốc, không phải từ thực nghiệm tái lập trong nghiên cứu này.
 
 \input{table_published.tex}
 Ở nhóm CE trong Bảng~\ref{tab:published}, mô hình đầy đủ đạt 121,64 CIDEr, cao hơn SmallCap GPT-2 Base (119,7) và thấp hơn ViPCap (122,9), OSIC (124,2), VRST (125,0). Sau SCST, kết quả đạt 132,55 CIDEr và tăng lên 132,85 khi xếp hạng lại; OSIC và VRST lần lượt đạt 137,2 và 138,9 ở nhóm tối ưu CIDEr. Các số liệu đặt kết quả đề xuất trong bối cảnh của những phương pháp đã công bố. Đối với mục tiêu hạn chế ảo giác, phần đánh giá sử dụng đối chứng nội bộ ở Bảng~\ref{tab:scst}, do các hàng công bố được trích không cung cấp CHAIR tương ứng.
 
-Những khác biệt trong điều kiện học cần được giữ rõ. SmallCap và ViPCap sử dụng decoder ngôn ngữ tiền huấn luyện và caption truy hồi; OSIC tối ưu biểu diễn thị giác một giai đoạn; VRST kết hợp hai nguồn đặc trưng thị giác. Lịch học cũng khác: OSIC báo cáo 15 epoch CE và 15 epoch SCST, VRST dùng 20 và 30 epoch, còn chúng tôi dùng 10 và 2 epoch. Số epoch không quy đổi trực tiếp thành lượng tính toán hoặc lợi thế cơ chế. Bảng này cung cấp bối cảnh kết quả, không phải xếp hạng dưới cùng ngân sách hay bằng chứng nhân quả cho M3.
+Việc đối chiếu kết quả cần xét đến khác biệt về kiến trúc và điều kiện huấn luyện. SmallCap và ViPCap sử dụng decoder ngôn ngữ tiền huấn luyện và caption truy hồi; OSIC tối ưu biểu diễn thị giác một giai đoạn; VRST kết hợp hai nguồn đặc trưng thị giác. Lịch học cũng khác: OSIC báo cáo 15 epoch CE và 15 epoch SCST, VRST sử dụng 20 và 30 epoch, trong khi nghiên cứu này sử dụng lần lượt 10 và 2 epoch. Số epoch không quy đổi trực tiếp thành lượng tính toán hoặc lợi thế cơ chế. Do đó, bảng đối chiếu cung cấp bối cảnh thực nghiệm, chưa cho phép kết luận về thứ hạng với cùng ngân sách tính toán hoặc đóng góp riêng của M3.
 
 \subsubsection*{So sánh trong cùng hệ thống}
 
@@ -280,7 +280,7 @@ Trên checkpoint đầy đủ epoch 2, xếp hạng lại đưa CIDEr lên 132,8
 
 \FloatBarrier
 \subsection{Kết quả định tính}
-Phân tích định tính được thực hiện để làm rõ những thay đổi trong nội dung câu mà các điểm số tổng hợp chưa thể hiện đầy đủ. Hình~\ref{fig:qual-ce} và~\ref{fig:qual-rr} sử dụng các ảnh được chọn có chủ đích, bao gồm cả trường hợp cải thiện và phát sinh lỗi. Các caption giữ nguyên từ đầu ra đã lưu, và ảnh được xem trực tiếp khi chuẩn bị bản thảo. Đây là các ví dụ minh họa, không phải nghiên cứu đánh giá mù hoặc đồng thuận nhiều người chấm.
+Phân tích định tính khảo sát sự thay đổi về nội dung chú thích khi bổ sung M3 và áp dụng xếp hạng lại. Hình~\ref{fig:qual-ce} và~\ref{fig:qual-rr} trình bày các mẫu được chọn có chủ đích, bao gồm trường hợp cải thiện và phát sinh lỗi; caption được giữ nguyên từ đầu ra mô hình. Việc đối chiếu trực tiếp với ảnh hỗ trợ diễn giải từng trường hợp, nhưng không thay thế đánh giá mù hoặc đánh giá với nhiều người gán nhãn.
 
 \begin{figure}[H]
 \centering
@@ -302,7 +302,7 @@ Full: \emph{a toilet with a phone attached to the tank}
 \label{fig:qual-ce}
 \end{figure}
 
-Ở ảnh 39430, khác biệt chính nằm ở lớp đối tượng: M2 sử dụng ``cows'', trong khi Full mô tả đúng là ``sheep''. Tuy vậy, câu Full còn thiếu chi tiết hai con cừu nhìn qua tường, và baseline CE cũng đã nhận ra cừu ở trường hợp này. Ảnh 7288 cho thấy chiều thay đổi ngược lại. M2 mô tả bồn cầu với nắp mở, còn Full thêm ``phone'' mặc dù bộ phận bên cạnh là bảng điều khiển. Hai trường hợp minh họa việc bổ sung prompt có thể hỗ trợ nhận diện nội dung, nhưng cũng có thể đưa thêm chi tiết sai vào câu.
+Ở ảnh 39430, khác biệt chính nằm ở lớp đối tượng: M2 sử dụng ``cows'', trong khi Full mô tả đúng là ``sheep''. Tuy vậy, câu Full còn thiếu chi tiết hai con cừu nhìn qua tường, và baseline CE cũng đã nhận ra cừu ở trường hợp này. Trường hợp ảnh 7288 cho thấy lỗi phát sinh sau khi bổ sung M3. M2 mô tả bồn cầu với nắp mở, còn Full thêm ``phone'' mặc dù bộ phận bên cạnh là bảng điều khiển. Hai trường hợp cho thấy ảnh hưởng khác nhau của M3 đối với nội dung chú thích: mô hình nhận diện đúng lớp đối tượng ở một mẫu nhưng bổ sung chi tiết không được ảnh hỗ trợ ở mẫu còn lại.
 
 \begin{figure}[H]
 \centering
@@ -324,7 +324,7 @@ Rerank: \emph{a gray cat eating an apple on the floor}
 \label{fig:qual-rr}
 \end{figure}
 
-Ở ảnh 39516, câu được chọn thay ``fork'' bằng ``spoon'', phù hợp với chiếc thìa trước đĩa bánh. Ngược lại, ở ảnh 127556, việc thay ``food'' bằng ``apple'' bổ sung một lớp đối tượng không được ảnh hỗ trợ; cả hai caption còn bỏ qua bàn tay giữ thức ăn. Hai trường hợp minh họa việc xếp hạng lại có thể chọn câu phù hợp hơn nhưng cũng có thể ưu tiên chi tiết sai.
+Ở ảnh 39516, câu được chọn thay ``fork'' bằng ``spoon'', phù hợp với chiếc thìa trước đĩa bánh. Ngược lại, ở ảnh 127556, việc thay ``food'' bằng ``apple'' bổ sung một lớp đối tượng không được ảnh hỗ trợ; cả hai caption còn bỏ qua bàn tay giữ thức ăn. Các kết quả này cho thấy xếp hạng lại có thể lựa chọn chú thích phù hợp hơn, đồng thời vẫn có nguy cơ ưu tiên ứng viên chứa chi tiết không chính xác.
 
 \Needspace{68mm}
 \subsection{Đánh giá ảnh hưởng của các thành phần}
@@ -332,7 +332,7 @@ Rerank: \emph{a gray cat eating an apple on the floor}
 \input{table_ablation.tex}
 Để đánh giá ảnh hưởng của ngân hàng và prompt, Bảng~\ref{tab:ablation} so sánh các cấu hình dùng seed 42, 10 epoch CE và cùng quy tắc chọn checkpoint bằng VALID. Cấu hình M2 bổ sung ngân hàng và các khối căn chỉnh lên baseline. Cấu hình ``M2 + M3, chữ 0'' giữ kiến trúc bộ thích nghi, đặc trưng vùng, liên kết ROI và hình học, nhưng đặt embedding prompt bằng 0 trong cả huấn luyện và đánh giá. Đối chứng này xem xét phần thông tin chữ trong M3, thay vì chỉ vô hiệu hóa mô-đun ở thời điểm suy luận.
 
-Khi bổ sung M2, CIDEr tăng từ 119,96 lên 121,41 và CHAIRs giảm từ 5,22\% xuống 4,70\%. Với đầy đủ M3, kết quả đạt 121,64 CIDEr và CHAIRs 3,96\%. So với M2, Full tăng nhẹ CIDEr và giảm CHAIRs; tuy nhiên, M2 vẫn có BLEU-4, METEOR và SPICE nhỉnh hơn Full. Khi giữ kiến trúc M3 và chỉ thay nội dung chữ, Full cao hơn cấu hình chữ 0 là 0,458 điểm CIDEr và thấp hơn 0,56 điểm phần trăm CHAIRs. Các so sánh này được phân tích cùng khoảng bất định để tránh diễn giải chênh lệch của một lượt chạy thành kết luận chắc chắn về thành phần.
+Khi bổ sung M2, CIDEr tăng từ 119,96 lên 121,41 và CHAIRs giảm từ 5,22\% xuống 4,70\%. Với đầy đủ M3, kết quả đạt 121,64 CIDEr và CHAIRs 3,96\%. So với M2, Full cải thiện CIDEr và CHAIRs, trong khi M2 đạt BLEU-4, METEOR và SPICE cao hơn. Khi giữ kiến trúc M3 và chỉ thay nội dung chữ, Full cao hơn cấu hình chữ 0 là 0,458 điểm CIDEr và thấp hơn 0,56 điểm phần trăm CHAIRs. Độ bất định của các chênh lệch được phân tích bằng bootstrap; kết quả từ một lượt huấn luyện chưa đủ để xác lập đóng góp độc lập của từng thành phần.
 
 \input{table_bootstrap.tex}
 Bảng~\ref{tab:bootstrap} dùng 100.000 mẫu paired bootstrap trên cùng 5.000 ảnh và điểm đã lưu, giữ cố định document frequencies của CIDEr. Chênh lệch là full trừ đối chứng; CHAIR tính bằng điểm phần trăm. Với full–chữ 0, khoảng 95\% của CIDEr là $[-1{,}005;1{,}938]$, còn CHAIRs là $[-1{,}120;0]$. Do đó, chưa đủ cơ sở khẳng định chắc chắn lợi ích riêng của embedding chữ. Với full–M2, hai khoảng 95\% CHAIR loại trừ 0, nhưng không còn loại trừ 0 khi điều chỉnh Bonferroni cho sáu phép so sánh. Kết quả ủng hộ một xu hướng ở cấp hệ thống, không xác lập nguyên nhân riêng do prompt chữ hoặc chứng minh hai cấu hình tương đương.
@@ -340,13 +340,13 @@ Bảng~\ref{tab:bootstrap} dùng 100.000 mẫu paired bootstrap trên cùng 5.00
 \Needspace{100mm}
 \subsubsection*{Các tín hiệu dùng để xếp hạng lại}
 \input{table_rerank.tex}
-Ablation ở Bảng~\ref{tab:rerank-components} nhằm xác định điểm đối tượng bổ sung được gì ngoài điểm decoder và CLIP. Phép so sánh giữ cố định checkpoint Full seed 43 sau SCST epoch 2, 5.000 ảnh và 25.000 ứng viên. Nhánh $D$ chọn theo điểm decoder; $D+C$ bổ sung CLIP với trọng số $3/7,4/7$; $D+C+O$ áp dụng công thức~(\ref{eq:rerank}). Caption tham chiếu chỉ được dùng để chấm sau lựa chọn. Không có bước huấn luyện, sinh lại caption hoặc điều chỉnh trọng số từ TEST trong phép phân tích này.
+Ablation ở Bảng~\ref{tab:rerank-components} đánh giá ảnh hưởng bổ sung của điểm nhất quán đối tượng khi đã sử dụng điểm decoder và CLIP. Phép so sánh giữ cố định checkpoint Full seed 43 sau SCST epoch 2, 5.000 ảnh và 25.000 ứng viên. Nhánh $D$ chọn theo điểm decoder; $D+C$ bổ sung CLIP với trọng số $3/7,4/7$; $D+C+O$ áp dụng công thức~(\ref{eq:rerank}). Caption tham chiếu chỉ được dùng để chấm sau lựa chọn. Không có bước huấn luyện, sinh lại caption hoặc điều chỉnh trọng số từ TEST trong phép phân tích này.
 
 Khi thêm CLIP, SPICE tăng 0,427 điểm và CHAIRs giảm từ 5,42\% xuống 4,94\%, trong khi CIDEr giảm nhẹ 0,040 điểm và BLEU-4 giảm 0,490 điểm. Như vậy, điểm ảnh–văn bản hỗ trợ lựa chọn theo một số khía cạnh, nhưng chưa tạo ra mức tăng đồng thời trên các độ đo. Việc bổ sung $O$, với tỷ lệ $D:C=3:4$ được giữ nguyên, cải thiện tiếp CIDEr 0,346 điểm và giảm CHAIRs 0,90 điểm phần trăm, tương đương mức giảm tương đối 18,22\%. CHAIRi cũng giảm từ 3,235\% xuống 2,688\%. Kết quả cho thấy điểm nhất quán đối tượng cung cấp tín hiệu lựa chọn bổ sung ngoài điểm CLIP trên tập ứng viên đang xét.
 
 Sự khác biệt giữa $D+C$ và $D+C+O$ tập trung ở 172 ảnh được đổi caption. Theo CHAIR, 47 caption chuyển từ có sang không có cờ ảo giác, còn 2 caption chuyển theo chiều ngược lại; số caption bị gắn cờ giảm ròng 45, từ 247 xuống 202. Độ dài trung bình gần như không đổi, từ 8,993 sang 8,988 từ. Số đối tượng tham chiếu được nhắc đúng giảm nhẹ từ 7.459 xuống 7.453. Do đó, lợi ích quan sát chủ yếu nằm ở việc hạn chế các đối tượng bị gắn cờ trong câu được chọn, thay vì tăng độ bao phủ đối tượng.
 
-Về cách tính kết quả, nhánh $D+C$ được chấm mới đủ tám độ đo. Hai nhánh $D$ và $D+C+O$ được đối chiếu lại caption, thứ hạng, nguồn bộ chấm, BLEU, CIDEr, ROUGE và CHAIR; METEOR và SPICE được dùng lại từ kết quả tương ứng đã xác minh. Mức tăng CIDEr của ablation rerank chưa được kiểm định ý nghĩa thống kê và chỉ phản ánh một checkpoint. Phạm vi của phép so sánh là quy tắc lựa chọn câu, tách biệt với các đối chứng huấn luyện M3.
+Nhánh $D+C$ được đánh giá lại trên cả tám độ đo. Hai nhánh $D$ và $D+C+O$ được đối chiếu lại caption, thứ hạng, nguồn bộ chấm, BLEU, CIDEr, ROUGE và CHAIR; METEOR và SPICE được dùng lại từ kết quả tương ứng đã xác minh. Mức tăng CIDEr của ablation rerank chưa được kiểm định ý nghĩa thống kê và chỉ phản ánh một checkpoint. Phạm vi của phép so sánh là quy tắc lựa chọn câu, tách biệt với các đối chứng huấn luyện M3.
 
 \Needspace{48mm}
 \subsubsection*{Độ biến thiên qua seed}
@@ -358,7 +358,7 @@ Bảng~\ref{tab:seeds} khảo sát độ biến thiên của mô hình đầy đ
 \subsection{Chi phí tính toán và khả năng tái lập}
 Chi phí mô hình được xem xét trước hết qua số tham số có thể học. Baseline có 29.553.424 tham số, M2-only có 49.239.288 và Full có 53.183.736. Cách đếm chỉ bao gồm mô hình chú thích ảnh; CLIP, UPT và YOLO đóng băng được tách khỏi số tham số học, còn ngân hàng cố định được lưu dưới dạng buffer. Dung lượng tăng khi bổ sung M2/M3 là một khác biệt cần tính đến khi diễn giải hiệu quả thực nghiệm; các cấu hình này không cân bằng tổng tham số.
 
-Hai epoch SCST của baseline có thời gian worker 20.227,83 giây, khoảng 5,62 giờ. Hai lượt epoch của Full ghi tổng 22.654,33 giây, khoảng 6,29 giờ. Worker giải mã TEST dài nhất tương ứng 163,56 và 197,80 giây; worker CLIP cho rerank Full dài nhất 93,71 giây. Những thời gian này được thu ở các phiên và công việc khác nhau, chưa gồm chuẩn bị dữ liệu, tải tài nguyên, Java scorer hoặc cách tính quota GPU. Chúng mô tả các lượt đã chạy, không phải benchmark tốc độ có kiểm soát. FLOPs và độ trễ end-to-end ở cùng môi trường chưa được đo, nên bài không đưa ra kết luận về tối ưu hiệu suất.
+Hai epoch SCST của baseline có thời gian worker 20.227,83 giây, khoảng 5,62 giờ. Hai lượt epoch của Full ghi tổng 22.654,33 giây, khoảng 6,29 giờ. Worker giải mã TEST dài nhất tương ứng 163,56 và 197,80 giây; worker CLIP cho rerank Full dài nhất 93,71 giây. Những thời gian này được thu ở các phiên và công việc khác nhau, chưa gồm chuẩn bị dữ liệu, tải tài nguyên, Java scorer hoặc cách tính quota GPU. Các số liệu này phản ánh thời gian thực hiện của những phiên đã ghi nhận, chưa cấu thành một phép so sánh tốc độ có kiểm soát. FLOPs và độ trễ end-to-end ở cùng môi trường chưa được đo, nên bài không đưa ra kết luận về tối ưu hiệu suất.
 
 Để tránh trích đặc trưng lặp lại trong huấn luyện, patch và dữ liệu ngữ nghĩa được lưu trong cache. Caption, năm beam, điểm số và nguồn checkpoint của mỗi lượt cũng được bảo toàn, cho phép khôi phục phần chấm CPU mà không sinh câu lại. Các tập VALID/TEST và nguồn tham chiếu được kiểm tra theo ID; các bộ chấm sử dụng cùng tài nguyên phiên bản. Riêng thông tin nguồn đầy đủ về phiên bản bộ tạo cache YOLO ban đầu chưa được khôi phục, nên khả năng tái lập thành phần này vẫn còn giới hạn.
 
@@ -375,7 +375,7 @@ Bài báo đã trình bày một phương pháp chú thích ảnh kết hợp ng
 
 Thực nghiệm trên TEST5000 cho thấy Full sau hai epoch SCST đạt 132,55 CIDEr và CHAIRs 5,42\%, so với 128,40 và 7,18\% của baseline cùng lịch SCST. Xếp hạng lại đưa kết quả lên 132,85 CIDEr và CHAIRs 4,04\%. Đặc biệt, khi giữ cố định tập ứng viên và bổ sung điểm đối tượng ngoài decoder và CLIP, CHAIRs giảm từ 4,94\% xuống 4,04\%, CIDEr tăng 0,346 điểm; theo CHAIR có 47 caption bỏ cờ và 2 caption mới bị gắn cờ. Các đối chứng, phân tích bootstrap và ba seed sau CE cung cấp thêm căn cứ để đánh giá lợi ích của hệ thống cùng các giới hạn về seed, dung lượng và phạm vi dữ liệu.
 
-Hướng phát triển tiếp theo tập trung vào đối chứng đồng seed và ngân sách, tách ảnh hưởng của mặt nạ vùng, cũng như đánh giá liên kết prompt–vùng và lỗi quan hệ. Bên cạnh đó, việc kiểm tra trên một tập chưa được dùng trong phát triển sẽ giúp đánh giá khả năng khái quát của phương pháp. Những hướng này nối tiếp trực tiếp các giới hạn thực nghiệm hiện tại.
+Hướng phát triển tiếp theo tập trung vào đối chứng đồng seed và ngân sách, tách ảnh hưởng của mặt nạ vùng, cũng như đánh giá liên kết prompt–vùng và lỗi quan hệ. Bên cạnh đó, việc kiểm tra trên một tập chưa được dùng trong phát triển sẽ giúp đánh giá khả năng khái quát của phương pháp. Các đánh giá bổ sung này nhằm xác định đóng góp độc lập của từng thành phần và phạm vi khái quát của kết quả.
 
 \FloatBarrier
 \patchcmd{\thebibliography}{\section*{\refname}}{\section{\refname}}{}{}
