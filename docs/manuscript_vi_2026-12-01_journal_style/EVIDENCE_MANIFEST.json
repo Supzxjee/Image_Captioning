@@ -242,13 +242,13 @@
   "baseline_seed": 42,
   "full_SCST_seed": 43,
   "matched_seed_SCST": false,
-  "version": 16,
+  "version": 17,
   "rerank_result_version": "ducanh3/notebook7bc83c4c76/223",
   "rerank_checkpoint_source": "ducanh3/notebook7bc83c4c76/202",
   "no_spatial_mask_ablation": true,
   "author_names_and_emails": "Intentionally omitted from current manuscript and PDF metadata; add at final stage",
   "writing_style_reference": "STYLE_REFERENCE_TINH.json; actual HUFLIT paper; previous thesis source retained as correction history",
-  "prose_revision": "Condensed redundant prose and removed duplicate pseudocode; all13equations,6tables,4figures and8exact qualitative captions retained; full M2 mechanisms preserved",
+  "prose_revision": "Full academic prose revision: explicit semantic-vector operations, definitions, complete sentences and consistent terminology; six principal numbered equations; numerical results unchanged",
   "method_schematics": [
     "pipeline",
     "M3"
@@ -276,6 +276,6 @@
     "no_model_execution": true
   },
   "algorithm_count": 0,
-  "numbered_equations": 13,
+  "numbered_equations": 6,
   "pdf_pages": 8
 }

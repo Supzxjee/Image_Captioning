@@ -57,7 +57,7 @@
     ],
     [
       "Training and inference",
-      "III.5–III.6, equations/prose; duplicate pseudocode removed"
+      "III.5–III.6; prose and main scoring/beam-loss equations; no algorithm table"
     ]
   ],
   "style": "Inspired by supplied sample, not a verbatim journal template; Roman sections and decimal subsections to match explicit4.1 requirement",
@@ -66,8 +66,8 @@
     "Controlled end-to-end latency"
   ],
   "author_details": "Author block intentionally empty; add after content approval",
-  "version": 16,
-  "prose_revision": "Condensed redundant prose and removed duplicate pseudocode; all13equations,6tables,4figures and8exact qualitative captions retained; full M2 mechanisms preserved",
+  "version": 17,
+  "prose_revision": "Full academic prose revision: explicit semantic-vector operations, definitions, complete sentences and consistent terminology; six principal numbered equations; numerical results unchanged",
   "method_schematics": [
     "pipeline",
     "M3"
@@ -98,7 +98,8 @@
     "no_model_execution": true
   },
   "algorithm_count": 0,
-  "numbered_equations": 13,
+  "numbered_equations": 6,
   "pdf_pages": 8,
-  "compact_layout": "Cambria10pt and margins unchanged; paragraph gap3pt,display gaps7pt,method figures95percentwidth; M3 float confined before3.5"
+  "compact_layout": "Cambria10pt and margins unchanged; paragraph gap3pt,display gaps7pt,method figures95percentwidth; M3 float confined before3.5",
+  "equation_policy": "Six principal displays: semantic aggregation,cosine reweighting,M3slots,M3masked update,combined rerank score,beamSCST. Standard projection/Transformer/CE explained in prose."
 }

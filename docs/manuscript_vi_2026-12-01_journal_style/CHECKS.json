@@ -1,99 +1,115 @@
 {
   "date": "2026-12-06",
-  "version": 16,
+  "version": 17,
   "status": "PASS",
-  "checks_count": 31,
+  "checks_count": 43,
   "checks": [
     {
-      "check": "Eight pages instead of eleven",
+      "check": "Six numbered equations",
       "passed": true
     },
     {
-      "check": "All 13 numbered equations unchanged",
+      "check": "Unchanged essential formula eq:aggregation",
       "passed": true
     },
     {
-      "check": "Four figure assets unchanged",
+      "check": "Unchanged essential formula eq:cosine",
       "passed": true
     },
     {
-      "check": "All eight exact qualitative captions unchanged",
+      "check": "Unchanged essential formula eq:slots",
       "passed": true
     },
     {
-      "check": "Four figure captions unchanged",
+      "check": "Unchanged essential formula eq:m3",
       "passed": true
     },
     {
-      "check": "Unchanged table_ablation.tex",
+      "check": "Unchanged essential formula eq:scst",
       "passed": true
     },
     {
-      "check": "Unchanged table_bootstrap.tex",
+      "check": "Preserved combined scoring expression \\sum_{c\\in S_k\\cap\\mathcal D}d(c)-|S_k\\mathbin{\\backslash}\\mathcal D|",
       "passed": true
     },
     {
-      "check": "Unchanged table_published.tex",
+      "check": "Preserved combined scoring expression O_k=\\frac{q_k+1}{2}",
       "passed": true
     },
     {
-      "check": "Unchanged table_rerank.tex",
+      "check": "Preserved combined scoring expression 0{,}3\\widetilde D_k+0{,}4\\widetilde C_k+0{,}3O_k",
       "passed": true
     },
     {
-      "check": "Unchanged table_scst.tex",
+      "check": "Other seven numbered equations intentionally replaced/merged",
       "passed": true
     },
     {
-      "check": "Unchanged table_seeds.tex",
+      "check": "All numeric values unchanged table_ablation.tex",
       "passed": true
     },
     {
-      "check": "Font/margin stylesheet unchanged",
+      "check": "All bolded results unchanged table_ablation.tex",
       "passed": true
     },
     {
-      "check": "Six separate method sections retained",
+      "check": "All numeric values unchanged table_bootstrap.tex",
       "passed": true
     },
     {
-      "check": "Only duplicate pseudocode removed",
+      "check": "All bolded results unchanged table_bootstrap.tex",
       "passed": true
     },
     {
-      "check": "All cross references resolve",
+      "check": "All numeric values unchanged table_published.tex",
       "passed": true
     },
     {
-      "check": "No duplicate labels",
+      "check": "All bolded results unchanged table_published.tex",
       "passed": true
     },
     {
-      "check": "M2 complete aggregation",
+      "check": "All numeric values unchanged table_rerank.tex",
       "passed": true
     },
     {
-      "check": "M2 complete cosine",
+      "check": "All bolded results unchanged table_rerank.tex",
       "passed": true
     },
     {
-      "check": "M2 complete attention",
+      "check": "All numeric values unchanged table_scst.tex",
       "passed": true
     },
     {
-      "check": "M2 complete gate and hierarchy",
+      "check": "All bolded results unchanged table_scst.tex",
       "passed": true
     },
     {
-      "check": "M3 technical safeguards",
+      "check": "All numeric values unchanged table_seeds.tex",
       "passed": true
     },
     {
-      "check": "Training and inference preserved",
+      "check": "All bolded results unchanged table_seeds.tex",
       "passed": true
     },
     {
-      "check": "Experimental limitations retained",
+      "check": "Eight saved English captions unchanged",
+      "passed": true
+    },
+    {
+      "check": "Same figure inputs/sizes",
+      "passed": true
+    },
+    {
+      "check": "No algorithm table",
+      "passed": true
+    },
+    {
+      "check": "Same empty front sections",
+      "passed": true
+    },
+    {
+      "check": "No citations or bibliography",
       "passed": true
     },
     {
@@ -101,19 +117,47 @@
       "passed": true
     },
     {
-      "check": "Front sections still empty",
+      "check": "Concrete semantic-vector description",
       "passed": true
     },
     {
-      "check": "No citation commands or bibliography",
+      "check": "M2 complete mechanisms retained",
       "passed": true
     },
     {
-      "check": "No unresolved markers or missing-glyph replacements",
+      "check": "M3 constraints retained",
       "passed": true
     },
     {
-      "check": "All text blocks inside pages",
+      "check": "Training conditions retained",
+      "passed": true
+    },
+    {
+      "check": "Limitations retained",
+      "passed": true
+    },
+    {
+      "check": "Ambiguous shorthand removed",
+      "passed": true
+    },
+    {
+      "check": "All cross references resolve",
+      "passed": true
+    },
+    {
+      "check": "Labels unique",
+      "passed": true
+    },
+    {
+      "check": "Eight pages",
+      "passed": true
+    },
+    {
+      "check": "No unresolved markers/replacement glyphs",
+      "passed": true
+    },
+    {
+      "check": "All text blocks within pages",
       "passed": true
     },
     {
@@ -121,25 +165,30 @@
       "passed": true
     },
     {
-      "check": "V15 Downloads preserved",
+      "check": "Font/margin stylesheet unchanged",
       "passed": true
     },
     {
-      "check": "Final eight pages visually inspected",
+      "check": "V16 Downloads preserved",
+      "passed": true
+    },
+    {
+      "check": "Final eight pages visually inspected; pages1–2 match initial inspected render",
       "passed": true
     }
   ],
   "pages": 8,
-  "previous_pages": 11,
-  "numbered_equations": 13,
+  "numbered_equations": 6,
   "algorithm_blocks": 0,
   "table_count": 6,
   "figure_count": 4,
   "bibliography_count": 0,
   "title": "Kết hợp đặc trưng thị giác và prompt đối tượng–quan hệ có ràng buộc vùng trong chú thích ảnh",
+  "pdf_sha256": "245a614e3d487be02b037ce251a139478ad6df886d75e2514224e9498168c75e",
   "models_or_scorers_executed": false,
+  "scope": "Academic prose rewrite throughout method/results/captions; six main numbered equations; no pseudocode",
   "compiler": "Tectonic0.17.0; Cambria10pt; same margins",
-  "scope": "Condensed redundant prose; removed two duplicate algorithm blocks; retained full M2 and all result tables",
+  "nonfatal_compiler_warnings": "Existing font path/Fontconfig/package-comment warnings; no overfull, missing glyphs or undefined references",
   "visual_review": {
     "reviewed": true,
     "pages": [
@@ -152,18 +201,7 @@
       7,
       8
     ],
-    "renderer": "Poppler100dpi"
-  },
-  "layout_changes": [
-    "paragraph spacing5pt to3pt",
-    "display gaps7pt",
-    "method figures95percentwidth",
-    "M3 floats within its own subsection",
-    "removed oversized Needspace directives"
-  ],
-  "source_chars_before": 37501,
-  "source_chars_after": 24436,
-  "source_reduction_percent": 34.84,
-  "nonfatal_compiler_warnings": "Known font/package warnings and one underfull paragraph; no overfull boxes/missing glyphs/undefined references",
-  "pdf_sha256": "8d6cf96208ed464a5561e35f08a28ef19f2353da1533cc906fa27190e624fa95"
+    "renderer": "Poppler100dpi",
+    "unchanged_pair_1_2_verified": true
+  }
 }

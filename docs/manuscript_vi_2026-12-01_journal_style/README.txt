@@ -1,46 +1,39 @@
-BẢN THẢO LATEX V16 — BẢN RÚT GỌN 8 TRANG — 06/12/2026
+BẢN THẢO LATEX V17 — CHỈNH VĂN PHONG VÀ GIẢM CÔNG THỨC — 06/12/2026
 
-Tóm tắt, Từ khóa, I và II chỉ giữ tiêu đề, nội dung để trống theo ảnh user.
-Bản V13 trong Downloads giữ nguyên nội dung trước khi để trống.
-Tên bài: Kết hợp đặc trưng thị giác và prompt đối tượng–quan hệ có ràng buộc vùng trong chú thích ảnh.
-Tác giả/đơn vị/email/PDFauthor tiếp tục để trống.
+Tên bài: Kết hợp đặc trưng thị giác và prompt đối tượng–quan hệ có ràng buộc
+vùng trong chú thích ảnh.
+Tóm tắt, Từ khóa, I và II để trống theo yêu cầu. Tác giả/đơn vị/email cũng
+để trống. PDF không hiển thị citation hoặc danh mục tài liệu tham khảo.
 
-MỤC III
-3.1. Kiến trúc tổng quan và biểu diễn thị giác.
-3.2. Xây dựng ngân hàng ngữ nghĩa (M1).
-3.3. Căn chỉnh thị giác–ngữ nghĩa (M2): tổng hợp ngân hàng, cosine reweighting,
-     self/cross-attention, residual/LayerNorm/FFN, cổng và ba khối căn chỉnh.
-3.4. Bộ thích nghi prompt có ràng buộc vùng (M3).
-3.5. Giải mã và lựa chọn chú thích.
-3.6. Chiến lược huấn luyện CE và beam-mean SCST.
-M2 đối chiếu mã model.py và bank_layers.py của final pipeline; cổng là một
-hệ số cho mỗi patch, được dùng chung cho 512 chiều.
-13 công thức, 6 bảng và 4 hình: pipeline, M3, hai hình định tính.
-Bỏ hai thuật toán lặp lại văn/công thức; rút nguồn34,84%, giữ đầy đủM2.
-Cỡ chữ10pt và lề giữ nguyên; rút khoảng đoạn/công thức và dàn hình phù hợp.
-Không thêm phụ lục M1/M2. Assets gốc vẫn giữ để dùng về sau.
-Các kết quả, cấu hình và giới hạn giữ nguyên; chỉ sửa câu dẫn bảng công trình
-để không nói đã phân tích ở II đang trống. Đã bỏ mọi citation và danh mục tham khảo khỏi PDF theo yêu cầu.
-Nguồn lịch sử references.tex vẫn ở repo nhưng không nằm trong ZIP V16.
+V17 viết lại toàn phần phương pháp, phân tích kết quả và chú thích hình/bảng:
+mô tả cụ thể các véc-tơ, ma trận và phép xử lý; định nghĩa các thuật ngữ cần
+thiết; bỏ câu ghi chú, cách liệt kê bằng dấu gạch chéo và mũi tên.
+M1/M2/M3 vẫn tách riêng. M2 giữ đủ phép tạo véc-tơ đại diện bằng trọng số học,
+điều chỉnh theo tương đồng cosine, chú ý nội bộ/chú ý chéo, FFN, kết nối dư,
+LayerNorm, cổng từng patch và ba khối tạo hai bộ nhớ đối tượng/quan hệ.
 
-CHỈNH TRÊN OVERLEAF
-New Project > Upload Project, chọn ZIP. Main document: main.tex.
-Compiler: XeLaTeX. Nội dung: main.tex; bảng: table_*.tex;
-kiểu trình bày: journal-layout.sty. Nguồn UTF-8.
-Local: tectonic main.tex hoặc xelatex main.tex hai lần; không pdfLaTeX.
+Theo chỉ đạo mới, chỉ giữ sáu công thức đánh số:
+1. Tổng hợp các véc-tơ ngữ nghĩa.
+2. Điều chỉnh các véc-tơ đại diện theo ảnh.
+3. Tạo slot đối tượng và quan hệ.
+4. Cập nhật hai bộ nhớ bằng chú ý có mặt nạ.
+5. Điểm nhất quán đối tượng và lựa chọn chú thích cuối.
+6. Mục tiêu huấn luyện beam SCST.
+Các phép chiếu, khối Transformer chuẩn, cổng và CE được mô tả bằng văn xuôi
+với ký hiệu cần thiết. Không có bảng thuật toán.
 
-FONT VÀ HÌNH
-PDF dùng Cambria cài trên máy; ZIP không chứa font Microsoft.
-Có fallback TeX Gyre Termes; đổi font có thể đổi phân trang.
-Nếu có quyền sử dụng, thêm fonts/cambria.ttc, cambriab.ttf, cambriai.ttf,
-cambriaz.ttf theo journal-layout.sty. Sơ đồ tổng quan ở figures/pipeline.pdf,
-có SVG/draw.io để chỉnh sửa. Caption định tính giữ nguyên từ kết quả đã lưu.
+PDF tám trang; font Cambria10pt và lề không đổi. Sáu bảng giữ nguyên mọi giá
+trị và vị trí tô đậm. Bốn hình, tám chú thích tiếng Anh và các giới hạn thực
+nghiệm được giữ. Bản V16 trong Downloads không thay đổi.
+CHECKS.json ghi kiểm tra nguồn/toán/số liệu/PDF và duyệt đủ tám trang.
+EVIDENCE_MANIFEST.json, LITERATURE_COMPARISON.json giữ nguồn bằng chứng;
+LAYOUT_AUDIT.json ghi cấu trúc. Không chạy model/Torch/scorer/Java/Kaggle.
 
-KIỂM TRA VÀ BẰNG CHỨNG
-CHECKS.json ghi kiểm tra nguồn/bất biến/PDF và duyệt đủ 8 trang.
-EVIDENCE_MANIFEST.json lưu nguồn kết quả; LITERATURE_COMPARISON.json lưu
-nguồn công bố; LAYOUT_AUDIT.json ghi cấu trúc và các phần đang để trống.
-THINH_REFERENCES.json và INTRODUCTION_CITATION.json giữ bằng chứng nguồn
-đã kiểm trước đó. Không chạy model/Torch/scorer/Java/Kaggle.
-DELIVERY.json ở repo, không nằm trong ZIP để tránh hash tự tham chiếu.
-Đây là bản đang biên soạn, chưa phải bản nộp hoàn chỉnh.
+CHỈNH LATEX
+Overleaf: New Project > Upload Project, chọn ZIP; main document: main.tex;
+compiler: XeLaTeX. Nội dung ở main.tex, sáu bảng ở table_*.tex, kiểu trình
+bày ở journal-layout.sty. Nguồn UTF-8. Local dùng Tectonic hoặc XeLaTeX.
+ZIP không chứa font Microsoft. Fallback TeX Gyre Termes có thể đổi phân trang.
+Sơ đồ tổng quan figures/pipeline.pdf có SVG/draw.io để chỉnh; M3 là hình PNG.
+Nguồn tham khảo lịch sử references.tex vẫn ở repo, không nằm trong ZIP này.
+DELIVERY.json ở repo, không đóng gói để tránh hash tự tham chiếu.
