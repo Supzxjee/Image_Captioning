@@ -1,4 +1,4 @@
-BẢN THẢO LATEX V9 — PHƯƠNG PHÁP VÀ SƠ ĐỒ TINH GỌN — 05/12/2026
+BẢN THẢO LATEX V10 — TỔNG HỢP CÔNG TRÌNH LIÊN QUAN — 05/12/2026
 
 Đã bổ sung tác giả Lê Đức Anh, Nguyễn Văn Thịnh và email người dùng cung cấp.
 Đơn vị: Trường Đại học Sư phạm Thành phố Hồ Chí Minh, theo ngữ cảnh dự án.
@@ -7,7 +7,7 @@ PaperAffiliation, PaperEmail trước PaperTitleBlock trong main.tex.
 
 Nội dung theo paper layout.docx và yêu cầu bảng công trình công bố tại4.1:
 I. Giới thiệu với bốn đóng góp (hai thiết kế/tích hợp và hai nhóm thực nghiệm).
-II. Công trình liên quan, bao gồm các phương pháp ở bảng đối chiếu4.1.
+II. Công trình liên quan:5đoạn văn xuôi theo hướng nghiên cứu, gồm các phương pháp ở4.1.
 III. M1/M2, M3 prompt gắn vùng, decoder, CE/beam SCST và rerank; hai thuật toán.
 IV. Thiết lập;4.1 định lượng;4.2 định tính;4.3 ablation/seed;4.4 chi phí;4.5 giới hạn.
 V. Kết luận;VI. Tài liệu tham khảo.
@@ -22,7 +22,12 @@ V9 viết MụcIII theo văn phong phương pháp nghiên cứu, rút khoảng30
 ngoài công thức/thuật toán; không giảm các thiết lập cần tái lập. Giữ hai sơ đồ
 phương pháp: pipeline vàM3. Bỏ phụ lục hìnhM1/M2 khỏi PDF; assets gốc vẫn
 được lưu để dùng trong luận văn. Hai hình định tính giữ nguyên.
-Các giới hạn được giữ đầy đủ; bản PDF/ZIP V6–V8 không sửa.
+V10 dùng đúng bài HUFLIT của Tính `1.+412.pdf` (DOI412), không phải khóa luận.
+II được viết lại theo nhóm vấn đề, không chia tiểu mục hay tách mỗi bài riêng.
+Khung chính I–VI giống bàiHUFLIT; giữ cách đánh số và thứ tự mụcIV theo layoutuser.
+Toàn văn ngoàiII không thay đổi, ngoại trừ neo bố cục trướcIII để giữ hình pipeline
+đúng vị trí. STYLE_REFERENCE_TINH.json ghi rõ nguồn đúng và lịch sử nhầm nguồn.
+Các giới hạn được giữ đầy đủ; bản PDF/ZIP V6–V9 không sửa.
 
 Bảng table_rerank.tex — D/DC/DCO cùng5000TEST×5beams, nguồn mô hình
 v202 và kết quả chấm v223. Không tuning TEST, không train hoặc chạy scorer mới.

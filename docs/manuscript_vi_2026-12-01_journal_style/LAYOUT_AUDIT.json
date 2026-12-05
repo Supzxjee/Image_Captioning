@@ -17,11 +17,11 @@
     ],
     [
       "Related work: analyze methods introduced in I",
-      "II, including all four methods in Table1"
+      "II, five continuous paragraphs; all four methods in Table1 retained"
     ],
     [
       "Pipeline and each component",
-      "III.1–III.4; M3 at3.3; Figures1,2; Appendix Figure5"
+      "III.1–III.4; M3 at3.3; Figures1,2; no M1/M2 figure appendix"
     ],
     [
       "Training and inference algorithms",
@@ -70,11 +70,13 @@
     "Controlled end-to-end latency"
   ],
   "author_details": "Lê Đức Anh; Nguyễn Văn Thịnh; emails user-provided; HCMUE affiliation",
-  "version": 9,
-  "prose_revision": "Research-method style, reduced background explanation; M1/M2 figure appendix omitted; evidence unchanged",
+  "version": 10,
+  "prose_revision": "Section II rewritten as five continuous thematic paragraphs; source corrected to actual HUFLIT article412, not thesis",
   "method_schematics": [
     "pipeline",
     "M3"
   ],
-  "qualitative_figures_retained": 2
+  "qualitative_figures_retained": 2,
+  "writing_style_reference": "STYLE_REFERENCE_TINH.json; actual HUFLIT paper; previous thesis source retained as correction history",
+  "huflit_structure_comparison": "Same six main sections I–VI; manuscript retains decimal numbering and cost4.4 per user layout, HUFLIT uses letters and puts cost before results."
 }

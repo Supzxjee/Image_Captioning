@@ -1,15 +1,27 @@
 {
   "date": "2026-12-05",
-  "version": 9,
+  "version": 10,
   "status": "PASS",
-  "checks_count": 34,
+  "checks_count": 35,
   "checks": [
     {
-      "check": "All 10 equation blocks unchanged",
+      "check": "Content outside Section II unchanged; one layout-only Needspace added before III",
       "passed": true
     },
     {
-      "check": "All 2 algorithm blocks unchanged",
+      "check": "Five continuous related-work paragraphs without subsections",
+      "passed": true
+    },
+    {
+      "check": "10 equation blocks unchanged",
+      "passed": true
+    },
+    {
+      "check": "2 algorithm blocks unchanged",
+      "passed": true
+    },
+    {
+      "check": "4 figure blocks unchanged",
       "passed": true
     },
     {
@@ -89,64 +101,56 @@
       "passed": true
     },
     {
-      "check": "Two qualitative figures and all eight saved captions unchanged",
+      "check": "Citation keys and first-occurrence order unchanged",
       "passed": true
     },
     {
-      "check": "Exactly two method figures and two qualitative figures",
+      "check": "Four published comparison methods analyzed in II",
       "passed": true
     },
     {
-      "check": "M1/M2 appendix and all references removed",
+      "check": "No thesis-only methods imported",
       "passed": true
     },
     {
-      "check": "All experimental setup, quantitative/qualitative analyses, limitations and conclusion text unchanged",
+      "check": "Unique labels and all references resolve",
       "passed": true
     },
     {
-      "check": "No unsupported hypothetical person/bicycle example",
+      "check": "Correct HUFLIT PDF source SHA",
       "passed": true
     },
     {
-      "check": "Unique labels and all figure/table/equation/section references resolve",
+      "check": "Historical thesis source correction explicit",
       "passed": true
     },
     {
-      "check": "Citation key set unchanged",
+      "check": "No overflow/missing glyph/undefined reference errors",
       "passed": true
     },
     {
-      "check": "All model implementation settings retained",
+      "check": "No unresolved reference/replacement glyph in PDF",
       "passed": true
     },
     {
-      "check": "No figures deleted from repository",
+      "check": "Preserved Bai_bao_chu_thich_anh_v9.pdf",
       "passed": true
     },
     {
-      "check": "No overflow/missing glyph/undefined references",
+      "check": "Preserved Bai_bao_chu_thich_anh_v9_LaTeX.zip",
       "passed": true
     },
     {
-      "check": "No unresolved references/replacement glyphs in PDF",
-      "passed": true
-    },
-    {
-      "check": "Preserved Bai_bao_chu_thich_anh_v8.pdf",
-      "passed": true
-    },
-    {
-      "check": "Preserved Bai_bao_chu_thich_anh_v8_LaTeX.zip",
+      "check": "Final layout anchor preserves method overview and pipeline before3.2",
       "passed": true
     }
   ],
   "pages": 12,
-  "pdf_sha256": "788110e7709019c809fae9bd8c412d3020f143705126935ba985d6e79a3e2f4b",
+  "pdf_sha256": "5ee5420440d2788ec937c186ec321409bf0bbe6753802b993922d2058c5a87fd",
   "models_or_scorers_executed": false,
-  "scope": "Research-method prose and schematic reduction; equations/algorithms/results unchanged",
+  "scope": "Section II prose only; source correction to actual HUFLIT article; main section structure audited",
   "compiler": "Tectonic0.17.0; Cambria",
-  "nonfatal_compiler_warnings": "Existing font configuration and algorithm.sty package warnings; no missing PDF glyphs or undefined references",
+  "nonfatal_compiler_warnings": "Existing fonts/package warnings; no observed PDF replacement glyphs or undefined references",
   "visual_review": {
     "reviewed": true,
     "pages": [
@@ -163,7 +167,14 @@
       11,
       12
     ],
+    "newly_inspected": [
+      2,
+      3
+    ],
+    "other_pages": "Final renders byte-identical to V9 pages already inspected; page3 reinspected for method placement",
     "renderer": "Poppler, 100 dpi",
-    "notes": "All 12 final pages inspected; figures/tables/equations legible, no clipping or broken references."
+    "changed_renders_vs_v9": [
+      "page-02.png"
+    ]
   }
 }

@@ -242,13 +242,13 @@
   "baseline_seed": 42,
   "full_SCST_seed": 43,
   "matched_seed_SCST": false,
-  "version": 9,
+  "version": 10,
   "rerank_result_version": "ducanh3/notebook7bc83c4c76/223",
   "rerank_checkpoint_source": "ducanh3/notebook7bc83c4c76/202",
   "no_spatial_mask_ablation": true,
   "author_names_and_emails": "User supplied04/12; affiliation HCMUE from project context; no corresponding-author role inferred",
-  "writing_style_reference": "STYLE_REFERENCE_TINH.json; rhetoric only, no scientific claims/results imported",
-  "prose_revision": "Research-method style, reduced background explanation; M1/M2 figure appendix omitted; evidence unchanged",
+  "writing_style_reference": "STYLE_REFERENCE_TINH.json; actual HUFLIT paper; previous thesis source retained as correction history",
+  "prose_revision": "Section II rewritten as five continuous thematic paragraphs; source corrected to actual HUFLIT article412, not thesis",
   "method_schematics": [
     "pipeline",
     "M3"

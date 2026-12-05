@@ -10,6 +10,8 @@ Cập nhật: 05/12/2026, giờ Việt Nam. File này là bản tóm tắt để
 
 ## Hiện đang ở đâu
 
+- **V10 phầnII05/12 COMPLETE.** User làmrõ nguồnTính là bàiHUFLIT DOI412/local `1.+412.pdf`, khôngphảithesisV7; STYLE_REFERENCE ghiđúngnguồn/lịchsử. II gồm5đoạn theonhóm, khôngtiểumục; giữcitationorder/4côngtrình4.1. NgoàiIIchỉ thêmNeedspace trướcIII đểneo hình. Hai bàicùng6mụcI–VI, khácphânmục/thứtựchi phíIV; giữlayoutuser.35checksPASS,PDF12trang;trang2/3xemcuối,11trang byte-identicalV9 đãkiểm. Downloads `Bai_bao_chu_thich_anh_v10.pdf` và `Bai_bao_chu_thich_anh_v10_LaTeX.zip`,receipt/checksởmanuscript;V9giữnguyên. Khôngmodel/scorer/Kaggle/Sheet.
+
 - **V9 biên tập bài báo05/12 COMPLETE.** MụcIII mô tả trực tiếp cơ chế/ràngbuộc/mụctiêu, giảm30,8% lời văn ngoài côngthức/thuậttoán; giữ thiếtlập cần táilập và giớihạn. Hai sơ đồ phươngpháp pipeline+M3; bỏ phụlụcM1/M2, giữassetgốc và hai hình địnhtính.10côngthức/2thuậttoán/6bảng/23nguồn/8caption và toàn vănIV–kếtluận giữnguyên.34checks PASS;PDF12trang render/xem đủ. Downloads `Bai_bao_chu_thich_anh_v9.pdf` và `Bai_bao_chu_thich_anh_v9_LaTeX.zip`, receipt/checks ở thưmụcmanuscript;V8 giữnguyên. Khôngmodel/scorer/Kaggle/Sheet.
 
 - **V8 văn phong học thuật05/12 COMPLETE theo user.** Bỏ ví dụ giả định người–xe đạp và hai diễn giải phụ thuộc;21chỉnh sửa văn phong trung tính phương pháp/kết quả. Giữ6bảng/10công thức/2thuật toán/hình/23nguồn/caption/số liệu/giới hạn.32checks PASS, PDF14trang render/xem đầy đủ. Downloads `Bai_bao_chu_thich_anh_v8.pdf` và `Bai_bao_chu_thich_anh_v8_LaTeX.zip`; receipt/checks trong thư mục manuscript. V7 giữnguyên. Khôngmôhình/scorer/Kaggle/Sheet.

@@ -1,55 +1,114 @@
 {
   "date": "2026-12-05",
-  "source": "C:/Users/leduc/Downloads/18-11/4801104136_NguyenTrungTinh_Thesis-v1_edit.pdf",
-  "sha256": "bff1acc7e94e2affe6fb5dc760a8e62cc5e690cdc545e98fc53359d3f962b83b",
-  "pages": 80,
+  "source": "C:/Users/leduc/Downloads/1.+412.pdf",
+  "title": "Kết hợp biểu diễn thị giác đa backbone và ngữ nghĩa mở rộng từ mô hình ngôn ngữ lớn trong chú thích ảnh",
+  "authors": [
+    "Nguyễn Trung Tính",
+    "Nguyễn Văn Thịnh"
+  ],
+  "url": "https://hjs.huflit.edu.vn/index.php/hjs/article/view/412",
+  "doi": "10.71091/2354-113X/412",
+  "sha256": "702dd3dd620c5cbaf0249204158c1c0513248779ec1fe865cf7ace06ff2ec05b",
+  "pages": 14,
   "pages_read_for_style": [
+    2,
+    3
+  ],
+  "heading_inventory_pages": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
     10,
     11,
-    14,
-    15,
-    16,
-    17,
-    18,
-    32,
-    33,
-    34,
-    35,
-    36,
-    37,
-    38,
-    39,
-    40,
-    41,
-    42,
-    43,
-    44,
-    45,
-    59,
-    60,
-    61,
-    62,
-    63,
-    73,
-    74
+    12,
+    13,
+    14
   ],
   "pages_visually_inspected": [
-    33,
-    59,
-    60
+    2,
+    3
   ],
-  "scope": "Writing patterns only; not a replication or verification of reference experimental claims",
+  "scope": "Actual HUFLIT article requested by user; related-work organization and section structure only. No scientific claims, mechanisms or numbers imported.",
+  "source_correction": "Earlier V7 used the thesis by mistake; preserved below as historical record, not represented as the HUFLIT article.",
+  "previous_style_reference_thesis": {
+    "date": "2026-12-05",
+    "source": "C:/Users/leduc/Downloads/18-11/4801104136_NguyenTrungTinh_Thesis-v1_edit.pdf",
+    "sha256": "bff1acc7e94e2affe6fb5dc760a8e62cc5e690cdc545e98fc53359d3f962b83b",
+    "pages": 80,
+    "pages_read_for_style": [
+      10,
+      11,
+      14,
+      15,
+      16,
+      17,
+      18,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      59,
+      60,
+      61,
+      62,
+      63,
+      73,
+      74
+    ],
+    "pages_visually_inspected": [
+      33,
+      59,
+      60
+    ],
+    "scope": "Writing patterns only; not a replication or verification of reference experimental claims",
+    "lessons": [
+      "Explain why each component is needed before defining its computation",
+      "Connect input, role, mechanism and downstream output",
+      "Organize related work by approach and connect it to the current research question",
+      "Lead result analysis with the comparison question, then numerical changes and interpretation",
+      "Use connected prose; retain all evidence limitations without repeating defensive wording"
+    ],
+    "not_transferred": [
+      "Reference architectures/LLMs",
+      "Reference numerical results",
+      "Unverified superiority or causal claims",
+      "Verbatim prose"
+    ]
+  },
   "lessons": [
-    "Explain why each component is needed before defining its computation",
-    "Connect input, role, mechanism and downstream output",
-    "Organize related work by approach and connect it to the current research question",
-    "Lead result analysis with the comparison question, then numerical changes and interpretation",
-    "Use connected prose; retain all evidence limitations without repeating defensive wording"
+    "Continuous prose organized by research direction",
+    "Synthesize multiple works in each thematic paragraph",
+    "Conclude with bounded positioning of current study, rather than repeated per-paper comparison"
   ],
-  "not_transferred": [
-    "Reference architectures/LLMs",
-    "Reference numerical results",
-    "Unverified superiority or causal claims",
-    "Verbatim prose"
-  ]
+  "structure_comparison": {
+    "same_main_sections": [
+      "I. Giới thiệu",
+      "II. Công trình liên quan",
+      "III. Phương pháp đề xuất",
+      "IV. Thực nghiệm",
+      "V. Kết luận",
+      "VI. Tài liệu tham khảo"
+    ],
+    "differences": [
+      "HUFLIT uses A/B/C and nested 1/2 headings; manuscript retains user-layout decimal numbering",
+      "HUFLIT puts computational cost before results; manuscript places it in4.4 after results/ablations",
+      "Related work now continuous prose in both; paper-specific technical contents remain different"
+    ]
+  }
 }
