@@ -10,6 +10,8 @@ Cập nhật: 05/12/2026, giờ Việt Nam. File này là bản tóm tắt để
 
 ## Hiện đang ở đâu
 
+- **V12 tóm tắt/tríchdẫn05/12 COMPLETE.** AbstractuserhaiđiểmcuốiCIDEr132,85/CHAIRs4,04%,gộpýkếttrùngvànêuRLbeamsearch. ThêmOD-VR-Cap2024[12]/RGTranCNet2026[13] ởII và25refsđúngciteorder;Crossref+primaryPDFđãkiểm,trang1haiPDFđãxem,ghiTHINH_REFERENCES.json(RGonline2025/issue2026).41checksPASS;PDF12trangđãrender/xem;thamkhảo9pt/lead9,6đủ25nguồn. Title/authorV11giữ,khôngdiễnđạt kếthừaCSA/khôngthêmđiểmso. Downloads `Bai_bao_chu_thich_anh_v12.pdf` và `Bai_bao_chu_thich_anh_v12_LaTeX.zip`,receipt/checksởmanuscript;V11giữnguyên. Khôngmodels/scorer/Kaggle/Sheet.
+
 - **V11 sửa6gópý05/12 COMPLETE.** Author/đơnvị/email/PDFauthortrống đểthêmcuối; bỏnhãnđầutrang. Tên: Chú thích ảnh bằng căn chỉnh prompt đối tượng–quan hệ theo vùng và xếp hạng lại. LàmrõtrọngsốTESTgiữcốđịnhvàđốichứngM2khôngcôlậpbank; bỏcácdiễnđạt kếthừaCSA, giữcitationliênquan,khôngtăngclaim.37checksPASS;PDF12trang,bảytrangthayđổiđãxem,nămtrangbyte-identicalV10đãkiểm. Downloads `Bai_bao_chu_thich_anh_v11.pdf` và `Bai_bao_chu_thich_anh_v11_LaTeX.zip`,receipt/checksởmanuscript;V10giữnguyên. Khôngmodel/scorer/Kaggle/Sheet.
 
 - **V10 phầnII05/12 COMPLETE.** User làmrõ nguồnTính là bàiHUFLIT DOI412/local `1.+412.pdf`, khôngphảithesisV7; STYLE_REFERENCE ghiđúngnguồn/lịchsử. II gồm5đoạn theonhóm, khôngtiểumục; giữcitationorder/4côngtrình4.1. NgoàiIIchỉ thêmNeedspace trướcIII đểneo hình. Hai bàicùng6mụcI–VI, khácphânmục/thứtựchi phíIV; giữlayoutuser.35checksPASS,PDF12trang;trang2/3xemcuối,11trang byte-identicalV9 đãkiểm. Downloads `Bai_bao_chu_thich_anh_v10.pdf` và `Bai_bao_chu_thich_anh_v10_LaTeX.zip`,receipt/checksởmanuscript;V9giữnguyên. Khôngmodel/scorer/Kaggle/Sheet.

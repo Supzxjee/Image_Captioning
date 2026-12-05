@@ -1,23 +1,26 @@
 {
   "date": "2026-12-05",
-  "version": 11,
-  "status": "SIX_PDF_COMMENTS_COMPLETE",
-  "title": "Chú thích ảnh bằng căn chỉnh prompt đối tượng–quan hệ theo vùng và xếp hạng lại",
-  "authors_omitted": true,
+  "version": 12,
+  "status": "USER_ABSTRACT_AND_TWO_THINH_CITATIONS_COMPLETE",
   "files": [
     {
-      "path": "C:\\Users\\leduc\\Downloads\\Bai_bao_chu_thich_anh_v11.pdf",
-      "size": 1229141,
-      "sha256": "85177c24c49b4b46b567a244b91d14a1cfafe59bce4640990086d873a58ec1f6"
+      "path": "C:\\Users\\leduc\\Downloads\\Bai_bao_chu_thich_anh_v12.pdf",
+      "size": 1229717,
+      "sha256": "3c934d4def1f1aceb80d11ba547e57a93b7866c0d88650252cb1c626c30df671"
     },
     {
-      "path": "C:\\Users\\leduc\\Downloads\\Bai_bao_chu_thich_anh_v11_LaTeX.zip",
-      "size": 3141817,
-      "sha256": "9d3cfe23e030c1c8c09122456a8f8127adaba11bb76f2842413cedf8d074b9d3"
+      "path": "C:\\Users\\leduc\\Downloads\\Bai_bao_chu_thich_anh_v12_LaTeX.zip",
+      "size": 3145467,
+      "sha256": "a0d4c4b680e7393602450b19636f85d262fdaebaac59528e8d99def9044fc4b7"
     }
   ],
   "pdf_pages": 12,
-  "checks_count": 37,
+  "checks_count": 41,
+  "bibliography_count": 25,
+  "added_verified_references": [
+    "odvrcap",
+    "rgtrancnet"
+  ],
   "visual_review_pages": [
     1,
     2,
@@ -35,6 +38,6 @@
   "source_zip_integrity": "PASS",
   "all_latex_inputs_and_graphics_present": true,
   "source_pdf_and_maintex_match": true,
-  "previous_v10_downloads_preserved": true,
+  "previous_v11_downloads_preserved": true,
   "models_or_scorers_executed": false
 }

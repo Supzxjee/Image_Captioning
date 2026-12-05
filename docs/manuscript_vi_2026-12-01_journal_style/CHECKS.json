@@ -1,8 +1,8 @@
 {
   "date": "2026-12-05",
-  "version": 11,
+  "version": 12,
   "status": "PASS",
-  "checks_count": 37,
+  "checks_count": 41,
   "checks": [
     {
       "check": "10 equation blocks unchanged",
@@ -41,7 +41,7 @@
       "passed": true
     },
     {
-      "check": "Unchanged references.tex",
+      "check": "Unchanged journal-layout.sty",
       "passed": true
     },
     {
@@ -89,47 +89,59 @@
       "passed": true
     },
     {
-      "check": "Only style edit removes first-page draft label",
+      "check": "All method, experiment and conclusion source unchanged",
       "passed": true
     },
     {
-      "check": "Author block and contact details blank",
+      "check": "All23 old bibliography entries retained verbatim",
       "passed": true
     },
     {
-      "check": "No inheritance wording in manuscript",
+      "check": "All25 bibliography entries cited and in first-occurrence order",
       "passed": true
     },
     {
-      "check": "No bank-isolated-ablation wording",
+      "check": "Only two requested references added",
       "passed": true
     },
     {
-      "check": "TEST statement clarified and exposure limitation retained",
+      "check": "Abstract contains only final CIDEr and CHAIRs results",
       "passed": true
     },
     {
-      "check": "Relevant CSA citation preserved in related work and method",
+      "check": "Abstract identifies beam-search reinforcement learning",
       "passed": true
     },
     {
-      "check": "Citation keys and first-occurrence order unchanged",
+      "check": "Title and empty author block preserved",
       "passed": true
     },
     {
-      "check": "All experimental and conclusion numeric values unchanged",
+      "check": "No inheritance wording reintroduced",
       "passed": true
     },
     {
-      "check": "Scientific limitations retained",
+      "check": "Both new works discussed only in II",
       "passed": true
     },
     {
-      "check": "All references resolve",
+      "check": "Verified DOI and primary-PDF SHA odvrcap",
       "passed": true
     },
     {
-      "check": "No overflow/missing glyph/undefined reference errors",
+      "check": "Verified DOI and primary-PDF SHA rgtrancnet",
+      "passed": true
+    },
+    {
+      "check": "RGTranCNet print-year discrepancy documented",
+      "passed": true
+    },
+    {
+      "check": "All cross-references resolve",
+      "passed": true
+    },
+    {
+      "check": "No overflow/missing glyph/undefined citation/reference errors",
       "passed": true
     },
     {
@@ -137,28 +149,32 @@
       "passed": true
     },
     {
-      "check": "PDF author metadata empty and contacts absent",
+      "check": "PDF author remains blank",
       "passed": true
     },
     {
-      "check": "PDF title metadata matches new title",
+      "check": "Preserved Bai_bao_chu_thich_anh_v11.pdf",
       "passed": true
     },
     {
-      "check": "Preserved Bai_bao_chu_thich_anh_v10.pdf",
+      "check": "Preserved Bai_bao_chu_thich_anh_v11_LaTeX.zip",
       "passed": true
     },
     {
-      "check": "Preserved Bai_bao_chu_thich_anh_v10_LaTeX.zip",
+      "check": "Final bibliography retains9pt font and all25 entries fit on final page",
+      "passed": true
+    },
+    {
+      "check": "Final compacted PDF12pages without overflow or unresolved citations",
       "passed": true
     }
   ],
   "pages": 12,
-  "pdf_sha256": "85177c24c49b4b46b567a244b91d14a1cfafe59bce4640990086d873a58ec1f6",
+  "pdf_sha256": "3c934d4def1f1aceb80d11ba547e57a93b7866c0d88650252cb1c626c30df671",
   "models_or_scorers_executed": false,
-  "scope": "Six user PDF comments; author/header/title and wording only; sources and scientific results retained",
+  "scope": "User abstract and two verified Thinh references; bibliography reordering; method and results unchanged",
   "compiler": "Tectonic0.17.0; Cambria",
-  "nonfatal_compiler_warnings": "Known font/package warnings; no missing PDF glyphs or unresolved references",
+  "nonfatal_compiler_warnings": "Existing font/package warnings; no missing glyphs or undefined references",
   "visual_review": {
     "reviewed": true,
     "pages": [
@@ -175,51 +191,10 @@
       11,
       12
     ],
-    "newly_inspected": [
-      1,
-      2,
-      3,
-      5,
-      6,
-      7,
-      9
-    ],
-    "other_pages": "Final renders byte-identical to already visually inspected V10 pages",
     "renderer": "Poppler, 100 dpi",
-    "changed_renders_vs_v10": [
-      "page-01.png",
-      "page-02.png",
-      "page-03.png",
-      "page-05.png",
-      "page-06.png",
-      "page-07.png",
-      "page-09.png"
-    ]
+    "notes": "All pages inspected; final page12 reinspected after bibliography leading adjustment. Final pages1–11 byte-identical to inspected renders.",
+    "bibliography_font_size_pt": 9,
+    "bibliography_leading_pt": 9.6
   },
-  "comments_addressed": [
-    {
-      "comment": 1,
-      "change": "Author, affiliation, email macros and PDFauthor left empty; add at final stage"
-    },
-    {
-      "comment": 2,
-      "change": "First-page draft label removed"
-    },
-    {
-      "comment": 3,
-      "change": "New title emphasizing region-linked prompt alignment and reranking"
-    },
-    {
-      "comment": 4,
-      "change": "Explained fixed scoring rules and unchanged rerank weights during evaluation, without adjustment by TEST score"
-    },
-    {
-      "comment": 5,
-      "change": "Replaced bank-ablation wording with semantic alignment block and prompt-information evaluation; does not imply isolated-bank ablation"
-    },
-    {
-      "comment": 6,
-      "change": "Removed all inheritance statements in I,II,III; neutral descriptions and relevant citations retained"
-    }
-  ]
+  "verified_added_references": "THINH_REFERENCES.json"
 }

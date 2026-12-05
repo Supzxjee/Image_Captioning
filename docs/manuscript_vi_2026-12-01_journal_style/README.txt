@@ -1,4 +1,4 @@
-BẢN THẢO LATEX V11 — SỬA GÓP Ý TRANG ĐẦU — 05/12/2026
+BẢN THẢO LATEX V12 — TÓM TẮT VÀ TRÍCH DẪN BỔ SUNG — 05/12/2026
 
 Khối tác giả, đơn vị và email được để trống theo yêu cầu, sẽ bổ sung ở bản cuối.
 PDFauthor cũng để trống; nhãn đầu trang đầu đã bỏ. Để thêm thông tin sau này,
@@ -31,7 +31,14 @@ V11 sửa sáu góp ý: ẩn thông tin tác giả, bỏ nhãn đầu trang, đ�
 quy tắc đánh giá TEST; thay cách gọi ablation ngân hàng bằng đánh giá khối căn
 chỉnh ngữ nghĩa và thông tin prompt. Mô tả trực tiếp cơ chế ởI/II/III và giữ
 citation liên quan; không thêm nhận định nguyên bản cho các toán tử nền.
-Các giới hạn được giữ đầy đủ; bản PDF/ZIP V6–V10 không sửa.
+V12 dùng tóm tắt rút gọn của người dùng, chỉ giữCIDEr132,85/CHAIRs4,04%,
+gộp câu kết trùng ý và ghi học tăng cường dựa trênbeamsearch đúng biến thểđãchạy.
+Hai công trình cóNguyễnVănThịnh được bổ sung ởII:OD-VR-Cap2024 vàRGTranCNet2026.
+THINH_REFERENCES.json ghiDOI,primaryPDF/CrossrefSHA,phạmvi mệnhđề và chênhlệch
+nămRGTranCNet(online2025,finalissue2026). Danhmục25nguồn đánh sốlại theo citeđầu.
+Giữ font thamkhảo9pt,giãndòng9,6pt,itemsep0 đểkhôngtràn mộtmục sangtranglẻ.
+Không đónggói toàn văn hai bài thamkhảo trongZIP; khôngthêm điểm so sánh mới.
+Các giới hạn được giữ đầy đủ; bản PDF/ZIP V6–V11 không sửa.
 
 Bảng table_rerank.tex — D/DC/DCO cùng5000TEST×5beams, nguồn mô hình
 v202 và kết quả chấm v223. Không tuning TEST, không train hoặc chạy scorer mới.
