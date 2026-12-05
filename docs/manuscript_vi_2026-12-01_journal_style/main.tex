@@ -48,7 +48,7 @@ Trong các công trình liên quan, hai hướng đáng chú ý là bổ sung ng
 
 Với prompt đối tượng–quan hệ riêng ảnh, vấn đề cần giải quyết là xác định nội dung chữ liên quan đến vùng thị giác nào. Tên đối tượng và hành động cung cấp chỉ dẫn ngữ nghĩa, nhưng chưa chỉ ra vị trí hoặc cặp thực thể được đề cập. Do đó, việc hợp nhất cần kết hợp chữ với liên kết vùng. Ở đầu ra, beam search lựa chọn theo xác suất sinh, còn tối ưu CIDEr bằng SCST~\cite{scst} không trực tiếp ràng buộc việc nhắc đối tượng được ảnh hỗ trợ. Hai vấn đề này dẫn đến cách tiếp cận gồm căn chỉnh prompt trong biểu diễn và đánh giá lại ứng viên sau giải mã.
 
-Để giải quyết hai vấn đề trên, nghiên cứu đề xuất phương pháp chú thích ảnh với \emph{bộ thích nghi prompt có ràng buộc vùng}. Trước hết, ngân hàng danh từ–động từ từ TRAIN được kết hợp với đặc trưng CLIP để tạo bộ nhớ đối tượng và quan hệ. Tiếp theo, véc-tơ prompt riêng ảnh được ghép cùng ROI và hình học thành slot; mặt nạ không gian xác định các patch được nhận cập nhật. Transformer Decoder sử dụng hai bộ nhớ đã bổ sung ngữ nghĩa để sinh ứng viên. Cuối cùng, hệ thống kết hợp điểm decoder, độ phù hợp ảnh–văn bản và tính nhất quán đối tượng để chọn chú thích đầu ra.
+Nghiên cứu đề xuất phương pháp chú thích ảnh với \emph{bộ thích nghi prompt có ràng buộc vùng}. Ngân hàng danh từ–động từ từ TRAIN được kết hợp với đặc trưng CLIP để xây dựng bộ nhớ đối tượng và quan hệ. Embedding prompt riêng ảnh, đặc trưng ROI và hình học được hợp nhất thành slot; chú ý chéo có mặt nạ giới hạn tương tác giữa slot và các patch liên kết. Hai bộ nhớ sau cập nhật được sử dụng bởi Transformer Decoder. Chú thích cuối được lựa chọn từ các ứng viên bằng điểm decoder, độ phù hợp ảnh–văn bản và tính nhất quán đối tượng.
 
 Những đóng góp chính của nghiên cứu gồm hai nội dung thiết kế kỹ thuật và hai nhóm đánh giá thực nghiệm sau:
 \begin{itemize}
@@ -82,94 +82,94 @@ SCST~\cite{scst} tối ưu phần thưởng mức câu thông qua xác suất si
 
 \section{Phương pháp đề xuất}
 \subsection{Tổng quan}
-Phương pháp được xây dựng nhằm đưa thông tin đối tượng–quan hệ của từng ảnh vào bộ nhớ thị giác trước khi sinh chú thích, đồng thời bổ sung tiêu chí lựa chọn ở đầu ra. Với ảnh $I$, mô hình sinh caption $y=(y_1,\ldots,y_L)$ theo phân phối tự hồi quy $p_\theta(y\mid I)$. Quá trình này gồm biểu diễn thị giác–ngữ nghĩa, căn chỉnh prompt gắn vùng, giải mã và xếp hạng lại.
+Với ảnh $I$, mô hình ước lượng phân phối tự hồi quy $p_\theta(y\mid I)$ của chú thích $y=(y_1,\ldots,y_L)$. Kiến trúc gồm nền thị giác–ngữ nghĩa, bộ thích nghi prompt có ràng buộc vùng và decoder hai nhánh, kết hợp xếp hạng lại ở đầu ra.
 
-Hình~\ref{fig:pipeline} trình bày luồng xử lý tổng thể. Ảnh được CLIP mã hóa thành các patch; M2 kết hợp chúng với ngân hàng do M1 xây dựng từ TRAIN để tạo bộ nhớ đối tượng $V_o$ và quan hệ $V_r$. Song song với nhánh này, các dự đoán đối tượng–quan hệ được chuyển thành prompt cùng liên kết ROI. M3 tiếp nhận hai nguồn thông tin, hợp nhất chữ, vùng và hình học để tạo $V'_o,V'_r$ cho decoder. Tập caption sinh ra sau đó được xếp hạng để chọn đầu ra cuối cùng. Phần nền M1/M2 được trình bày trước, làm cơ sở cho cơ chế prompt–vùng ở Mục~\ref{sec:adapter}.
+Hình~\ref{fig:pipeline} trình bày kiến trúc tổng thể. M1 xây dựng ngân hàng ngữ nghĩa từ TRAIN; M2 căn chỉnh ngân hàng với patch CLIP để tạo $V_o,V_r$. M3 bổ sung prompt riêng ảnh cùng liên kết ROI, tạo hai bộ nhớ $V'_o,V'_r$ phục vụ giải mã. Bước xếp hạng lại kết hợp xác suất sinh với bằng chứng ảnh–văn bản và đối tượng.
 
 \begin{figure}[!htbp]
 \centering\includegraphics[width=\linewidth]{figures/pipeline.pdf}
-\caption{Kiến trúc tổng quan với năm khối trên luồng chính. M1 cấp ngân hàng cho M2; nhánh prompt riêng ảnh cung cấp embedding và liên kết ROI cho M3. M3 được tô nổi để chỉ vị trí bộ thích nghi prompt–vùng ảnh. Chi tiết M3 ở Hình~\ref{fig:m3}; M1 và M2 ở Hình~\ref{fig:m1m2} trong phụ lục.}
+\caption{Kiến trúc tổng thể. M1/M2 xây dựng nền thị giác–ngữ nghĩa; M3 tích hợp prompt đối tượng–quan hệ có liên kết ROI. Decoder và xếp hạng lại thực hiện sinh và lựa chọn chú thích.}
 \label{fig:pipeline}
 \end{figure}
 
 \subsection{Nền thị giác–ngữ nghĩa}
-\textbf{Biểu diễn ảnh.} Để giữ thông tin vị trí cho việc gắn prompt với vùng ảnh, hệ thống sử dụng các token mức patch của CLIP ViT-B/16 đóng băng. Với ảnh 224 $\times$ 224, bộ mã hóa tạo 197 token. Token CLS được loại bỏ, còn 196 patch trên lưới 14 $\times$ 14 được chiếu tuyến tính từ 768 về 512 chiều:
+\textbf{Biểu diễn ảnh.} Bộ mã hóa CLIP ViT-B/16 đóng băng biểu diễn ảnh 224 $\times$ 224 thành 197 token. Sau khi loại CLS, 196 patch trên lưới 14 $\times$ 14 được chiếu từ 768 về 512 chiều:
 \begin{equation}
 X=\operatorname{CLIP}_{v}(I)_{\text{patch}}\in\R^{196\times768},\qquad
 V=XW_p+b_p\in\R^{196\times512}.
 \label{eq:visual}
 \end{equation}
-Trong đó, $W_p$ và $b_p$ là các tham số của phép chiếu có thể học. Mỗi hàng của $V$ biểu diễn một vị trí trên lưới ảnh. Việc giữ nguyên cấu trúc lưới qua M2 và M3 cho phép xác định những patch liên quan đến từng ROI và quy định nơi nhận cập nhật từ prompt.
+Trong đó, $W_p,b_p$ là tham số có thể học; chỉ số hàng của $V$ được giữ tương ứng với vị trí patch để xác định liên kết ROI trong M3.
 
-\textbf{Ngân hàng ngữ nghĩa (M1).} Ngân hàng cung cấp các mục ngữ nghĩa chung của miền chú thích ảnh trước khi bổ sung thông tin riêng cho từng ảnh. Caption TRAIN được gán nhãn từ loại và đưa về từ gốc bằng spaCy \texttt{en\_core\_web\_sm}; những lemma có tần suất ít nhất 5 được giữ lại và loại trùng. Danh từ và động từ lần lượt được đặt vào hai mẫu ``a photo of a \{lemma\}'' và ``a photo contains the action of \{lemma\}''. Bộ mã hóa chữ CLIP cùng chuẩn hóa $L_2$ tạo các ngân hàng cố định $B_n\in\R^{5269\times512}$ và $B_v\in\R^{1594\times512}$. Mỗi hàng lưu véc-tơ của một prompt, làm đầu vào cho cơ chế tổng hợp ngữ nghĩa ở M2.
+\textbf{Ngân hàng ngữ nghĩa (M1).} Danh từ và động từ được trích từ caption TRAIN bằng POS tagging và lemmatization với spaCy \texttt{en\_core\_web\_sm}, lọc tần suất tối thiểu 5 và loại trùng. Hai mẫu ``a photo of a \{lemma\} và ``a photo contains the action of \{lemma\} được mã hóa bằng CLIP và chuẩn hóa $L_2$, tạo ngân hàng cố định $B_n\in\R^{5269	imes512}$ và $B_v\in\R^{1594	imes512}$.
 
-\textbf{Căn chỉnh theo tầng (M2).} Để đưa ngân hàng vào quá trình tương tác với ảnh, M2 kế thừa cơ chế tổng hợp có thể học của CSA-Net~\cite{csa}. Thay vì dùng trực tiếp toàn bộ mục ngân hàng, mỗi ma trận $B\in\R^{M\times d}$ được tổng hợp thành $K=150$ prototype với $d=512$:
+\textbf{Căn chỉnh theo tầng (M2).} Cơ chế tổng hợp và căn chỉnh được kế thừa từ CSA-Net~\cite{csa}. Với $B\in\R^{M\times d}$, $d=512$, ngân hàng được tổng hợp thành $K=150$ prototype:
 \begin{equation}
 A=\operatorname{softmax}_{M}\!\bigl(f_a(BW_a)\bigr),\qquad
 P=A^\top(BW_b)\in\R^{K\times d}.
 \label{eq:aggregation}
 \end{equation}
-Trong đó, $W_a\in\R^{d\times K}$ và $W_b\in\R^{d\times d}$ là các ma trận chiếu; $f_a$ là MLP hai lớp $K\!\rightarrow\!K\!\rightarrow\!K$ có ReLU. Softmax theo các hàng ngân hàng xác định mức đóng góp của từng mục vào mỗi prototype. Nhờ đó, số hàng ngữ nghĩa được giảm còn $K$, trong khi chiều biểu diễn 512 được giữ nguyên; mỗi prototype là một tổ hợp học được, không tương ứng cố định với một lemma.
+Trong đó, $W_a\in\R^{d\times K}$, $W_b\in\R^{d\times d}$ là các ma trận chiếu và $f_a$ là MLP hai lớp $K\!\rightarrow\!K\!\rightarrow\!K$ có ReLU; softmax được chuẩn hóa theo $M$ mục ngân hàng.
 
-Các prototype tiếp tục được hiệu chỉnh theo mức tương đồng với ảnh. Với $s_{ji}=\cos(p_j,v_i)$, đặt $a_{ji}=\operatorname{softmax}_i(s_{ji}/0{,}1)$, $r_j=\sum_i a_{ji}s_{ji}$ và $t_j=\operatorname{softmax}_j(r_j)p_j$. Trong mỗi khối, self-attention và FFN tạo biểu diễn thị giác $H$; cross-attention dùng $H$ làm query và $T=(t_j)$ làm key/value để tạo $C$. Attention đi kèm kết nối dư, LayerNorm và FFN. Cổng học được kết hợp hai nhánh:
+Prototype được hiệu chỉnh theo tương đồng thị giác: $s_{ji}=\cos(p_j,v_i)$, $a_{ji}=\operatorname{softmax}_i(s_{ji}/0{,}1)$, $r_j=\sum_i a_{ji}s_{ji}$ và $t_j=\operatorname{softmax}_j(r_j)p_j$. Trong mỗi khối căn chỉnh, self-attention và FFN tạo $H$; cross-attention sử dụng $H$ làm query, $T=(t_j)$ làm key/value để tạo $C$, kết hợp kết nối dư và LayerNorm. Phép hợp nhất có cổng được xác định bởi
 \begin{equation}
 G=\sigma\bigl([H;C]W_g\bigr),\qquad
 V_{\mathrm{out}}=G\odot H+(1-G)\odot C.
 \label{eq:m2gate}
 \end{equation}
-Quá trình căn chỉnh được tổ chức theo thứ tự đối tượng rồi đến quan hệ. Hai khối đối tượng nối tiếp tạo $V_o$; khối thứ hai sử dụng bộ nhớ và prototype đã hiệu chỉnh từ khối thứ nhất. Tiếp theo, khối quan hệ kết hợp $V_o$ với prototype động từ để tạo $V_r$. Hai đầu ra đều có kích thước 196 $\times$ 512, cung cấp nền thị giác–ngữ nghĩa cho M3. Các phép tổng hợp và attention được học qua mục tiêu caption, không sử dụng thêm loss giám sát liên kết vùng bằng box chuẩn. Hình~\ref{fig:m1m2} trong phụ lục minh họa chi tiết M1 và M2.
+Hai khối căn chỉnh đối tượng nối tiếp tạo $V_o$; khối thứ hai sử dụng bộ nhớ và prototype đã hiệu chỉnh của khối thứ nhất. Khối quan hệ căn chỉnh $V_o$ với prototype động từ để tạo $V_r$. Cả hai bộ nhớ có kích thước 196 $\times$ 512. M2 được học bằng mục tiêu chú thích ảnh, không bổ sung giám sát liên kết vùng từ box chuẩn.
 
 \subsection{Bộ thích nghi prompt có ràng buộc vùng}
 \label{sec:adapter}
-M1/M2 cung cấp biểu diễn ngữ nghĩa chung từ ngân hàng, trong khi prompt từ detector biểu diễn các đối tượng và tương tác được dự đoán trong từng ảnh. M3 tích hợp thông tin ngữ nghĩa riêng ảnh vào hai bộ nhớ bằng cách hợp nhất embedding prompt, đặc trưng ROI và thông tin hình học thành slot. Mặt nạ không gian giới hạn tương tác giữa mỗi slot và các patch thuộc vùng liên kết. Hình~\ref{fig:m3} trình bày hai nhánh cập nhật đối tượng và quan hệ.
+Bộ thích nghi M3 hợp nhất embedding prompt, đặc trưng ROI và hình học thành slot, sau đó cập nhật riêng $V_o,V_r$ bằng chú ý chéo có mặt nạ vùng (Hình~\ref{fig:m3}). Thiết kế này ràng buộc phạm vi tương tác của prompt theo liên kết không gian với ảnh.
 
 \begin{figure}[H]
 \centering\includegraphics[width=\linewidth]{figures/m3.png}
-\caption{M3 cập nhật bộ nhớ bằng slot prompt và mặt nạ liên kết vùng. Cả hai nhánh pooling đều đọc $V_o$ gốc; nhánh quan hệ dùng $V_r$ làm query và kết nối dư. Dấu cộng là phép cộng dư.}
+\caption{Bộ thích nghi prompt có ràng buộc vùng. Hai nhánh pooling sử dụng $V_o$ trước cập nhật; query và kết nối dư lần lượt sử dụng $V_o$ và $V_r$ ở nhánh đối tượng và quan hệ.}
 \label{fig:m3}
 \end{figure}
 
 \subsubsection*{Liên kết prompt với vùng ảnh}
-UPT~\cite{upt} cung cấp các dự đoán tương tác người–đối tượng cùng box của hai thực thể tham gia. Để sử dụng các dự đoán này với hệ ROI trong dữ liệu đặc trưng, mỗi box UPT được ghép với box YOLO cùng lớp có IoU $\geq0{,}5$. ROI YOLO đã liên kết xác định vùng lấy đặc trưng, còn hình học box UPT được giữ trong biểu diễn prompt. Những liên kết không đạt điều kiện được loại; mỗi ảnh giữ tối đa 8 slot đối tượng và 3 slot quan hệ.
+UPT~\cite{upt} dự đoán tương tác người–đối tượng và box của hai thực thể. Mỗi box UPT được ghép với box YOLO cùng lớp khi IoU $\geq0{,}5$; liên kết không đạt điều kiện bị loại. ROI YOLO xác định vùng trích đặc trưng, trong khi hình học UPT được giữ trong biểu diễn prompt. Mỗi ảnh có tối đa 8 slot đối tượng và 3 slot quan hệ.
 
-Prompt đối tượng được liên kết với ROI của thực thể tương ứng, trong khi prompt quan hệ được liên kết với cặp ROI chủ thể–đối tượng. Các liên kết này xác định nguồn đặc trưng vùng và phạm vi cập nhật của từng slot trong bộ nhớ thị giác.
+Prompt đối tượng gắn với một ROI, còn prompt quan hệ gắn với cặp ROI chủ thể–đối tượng. Các liên kết được sử dụng đồng thời trong trích đặc trưng và xác định mặt nạ attention.
 
 \subsubsection*{Hợp nhất chữ, vùng và hình học thành slot}
-M3 tạo slot bằng cách nối embedding prompt với đặc trưng ROI và thông tin hình học. Bộ mã hóa văn bản CLIP đóng băng tạo $t_o,t_r\in\R^{512}$, lần lượt là embedding của prompt đối tượng và prompt quan hệ. Trọng số $w_i(b)$ lấy theo diện tích giao giữa ROI $b$ và ô patch $i$, chuẩn hóa sao cho $\sum_iw_i(b)=1$ trên miền tọa độ cache patch. Hai nhánh cùng lấy đặc trưng từ $V_o$ gốc trước cập nhật M3:
+Bộ mã hóa văn bản CLIP đóng băng tạo embedding prompt đối tượng và quan hệ $t_o,t_r\in\R^{512}$. Đặc trưng ROI được tổng hợp từ $V_o$ trước cập nhật, với $w_i(b)$ tỷ lệ với diện tích giao giữa ROI $b$ và patch $i$, chuẩn hóa $\sum_iw_i(b)=1$ trong miền tọa độ cache patch. Hai loại slot được xác định bởi
 \begin{equation}
 u(b)=\sum_{i=1}^{196}w_i(b)V_{o,i},\qquad
 z_o=f_o\bigl([t_o;u(b);\gamma_o]\bigr),\quad
 z_r=f_r\bigl([t_r;u(b_s);u(b_o);\gamma_r]\bigr).
 \label{eq:slots}
 \end{equation}
-Ở nhánh đối tượng, $f_o$ nhận véc-tơ chữ, một véc-tơ ROI và hình học $\gamma_o\in\R^4$. Ở nhánh quan hệ, $f_r$ nhận véc-tơ chữ, hai véc-tơ ROI chủ thể–đối tượng và hình học cặp $\gamma_r\in\R^8$. Hai MLP có ReLU ánh xạ lần lượt 1028 và 1544 chiều về 512 chiều để tạo slot. Slot quan hệ kết hợp biểu diễn ngữ nghĩa của tương tác với đặc trưng thị giác và vị trí của hai thực thể tham gia.
+Trong đó, $\gamma_o\in\R^4$ và $\gamma_r\in\R^8$ biểu diễn hình học box và cặp box. Hai MLP $f_o,f_r$ sử dụng ReLU, lần lượt ánh xạ 1028 và 1544 chiều về 512 chiều.
 
 \subsubsection*{Cập nhật bộ nhớ bằng chú ý chéo có mặt nạ}
-Sau khi hình thành các slot, M3 sử dụng chú ý chéo để bổ sung thông tin vào bộ nhớ thị giác. Các patch của $V_o$ hoặc $V_r$ đóng vai trò query; $Z_o$ hoặc $Z_r$ là key/value. Mặt nạ $M_{ij}$ xác định phạm vi tương tác: giá trị bằng 0 nếu slot $j$ hợp lệ và patch $i$ giao dương với ROI liên kết, bằng $-\infty$ ở các vị trí còn lại. Đối với slot quan hệ, vùng hỗ trợ được xác định bằng hợp của hai ROI chủ thể và đối tượng; chỉ các patch giao với ít nhất một ROI trong cặp được tham gia tương tác.
+Mặt nạ $M_{ij}$ bằng 0 nếu slot $j$ hợp lệ và patch $i$ có diện tích giao dương với ROI liên kết, bằng $-\infty$ ở các vị trí còn lại. Vùng hỗ trợ của slot quan hệ là hợp hai ROI chủ thể–đối tượng. Với các slot $Z_o,Z_r$ làm key/value, hai bộ nhớ được cập nhật bằng
 
-Thông tin attention được cộng dư vào đúng bộ nhớ tương ứng:
+
 \begin{equation}
 V'_o=V_o+\Attn(V_o,Z_o,Z_o;M_o),\qquad
 V'_r=V_r+\Attn(V_r,Z_r,Z_r;M_r).
 \label{eq:m3}
 \end{equation}
-Nhánh đối tượng sử dụng $V_o$ làm query và kết nối dư, còn nhánh quan hệ sử dụng $V_r$; đặc trưng ROI của cả hai nhánh được trích từ $V_o$ trước cập nhật. Với query không có slot hợp lệ, một key tạm được duy trì để tránh hàng attention rỗng, sau đó phần cập nhật tương ứng được đặt bằng 0. Phép chiếu đầu ra của bộ thích nghi được khởi tạo bằng 0, bảo toàn bộ nhớ đầu vào tại thời điểm khởi tạo.
+Query và kết nối dư lần lượt sử dụng $V_o$ và $V_r$; pooling của cả hai nhánh vẫn sử dụng $V_o$ trước cập nhật. Với query không có slot hợp lệ, một key tạm tránh hàng attention rỗng và phần cập nhật sau đó được đặt bằng 0. Phép chiếu đầu ra khởi tạo bằng 0, bảo toàn bộ nhớ đầu vào tại thời điểm khởi tạo.
 
-Kết quả của M3 là hai bộ nhớ $V'_o,V'_r\in\R^{196\times512}$, giữ nguyên số patch và chiều biểu diễn để sử dụng trong decoder. Mặt nạ ràng buộc phạm vi cập nhật theo liên kết ROI; chất lượng biểu diễn bổ sung phụ thuộc vào độ chính xác của prompt và box đầu vào.
+Hai bộ nhớ $V'_o,V'_r\in\R^{196\times512}$ giữ nguyên cấu trúc patch. Mặt nạ chỉ giới hạn phạm vi cập nhật; chất lượng thông tin bổ sung phụ thuộc vào độ chính xác của prompt và box đầu vào.
 
 \subsection{Giải mã chú thích từ hai bộ nhớ}
-Hai bộ nhớ sau căn chỉnh được sử dụng đồng thời trong quá trình sinh chú thích. Transformer Decoder gồm ba lớp; mỗi lớp thực hiện masked self-attention trên caption prefix và hai cross-attention song song đến $V'_o,V'_r$. Các cổng độc lập xác định mức đóng góp của hai nhánh vào trạng thái giải mã. Với trạng thái prefix $H_t$ và embedding từ trước đó $e_t$, phép hợp nhất có dạng:
+Transformer Decoder gồm ba lớp, mỗi lớp kết hợp masked self-attention trên caption prefix với hai cross-attention song song đến $V'_o,V'_r$. Với trạng thái prefix $H_t$ và embedding token trước đó $e_t$, hai nhánh được hợp nhất qua các cổng độc lập:
 \begin{equation}
 c_o=\Attn(H_t,V'_o,V'_o),\quad c_r=\Attn(H_t,V'_r,V'_r),\quad
 h_t=\operatorname{FFNRes}\bigl(g_o\odot c_o+g_r\odot c_r\bigr),
 \label{eq:decoder}
 \end{equation}
-Trong đó $g_o=\sigma(W_o[c_o;e_t]+b_o)$, $g_r=\sigma(W_r[c_r;e_t]+b_r)$; $\operatorname{FFNRes}$ gồm FFN, kết nối dư và LayerNorm. Embedding từ được cộng mã hóa vị trí sin–cos cố định. Phép chiếu từ 512 chiều đến từ vựng cùng softmax tạo phân phối từ kế tiếp. Decoder vì vậy sử dụng thông tin đối tượng và quan hệ qua hai đường attention riêng ở mỗi thời điểm sinh câu.
+Trong đó $g_o=\sigma(W_o[c_o;e_t]+b_o)$, $g_r=\sigma(W_r[c_r;e_t]+b_r)$; $\operatorname{FFNRes}$ gồm FFN, kết nối dư và LayerNorm. Embedding được cộng mã hóa vị trí sin–cos cố định; phép chiếu từ 512 chiều đến từ vựng và softmax xác định phân phối token kế tiếp.
 
 \subsection{Huấn luyện mô hình}
-Mô hình được huấn luyện theo hai giai đoạn. Giai đoạn CE học phân phối từ dựa trên caption tham chiếu; giai đoạn beam SCST tiếp tục tối ưu phần thưởng CIDEr ở mức câu. Cả hai giai đoạn đều sử dụng cùng kiến trúc M2, M3 và decoder, trong khi CLIP và các bộ phát hiện giữ đóng băng. Thuật toán~\ref{alg:train} tóm tắt quy trình huấn luyện.
+Huấn luyện gồm cross-entropy (CE) và beam SCST~\cite{scst}; kiến trúc M2, M3 và decoder được giữ nguyên ở cả hai giai đoạn. CLIP và các bộ phát hiện được giữ đóng băng. Thuật toán~\ref{alg:train} trình bày quy trình tối ưu.
 
-Ở giai đoạn CE, cũng thường ký hiệu XE, caption tham chiếu dịch phải được đưa vào decoder theo teacher forcing. Với mặt nạ $m_t$ loại PAD, mục tiêu là
+Ở giai đoạn CE, caption tham chiếu dịch phải được sử dụng theo teacher forcing. Với $m_t$ là mặt nạ loại PAD, hàm mất mát là
 \begin{equation}
 \mathcal L_{\mathrm{CE}}=-\frac{\sum_t m_t\log p_\theta(y_t^*\mid y_{<t}^*,I)}{\sum_t m_t}.
 \label{eq:ce}
@@ -211,7 +211,7 @@ EOS đầu tiên được tính, các vị trí phía sau đóng góp 0; $\sg$ n
 \end{algorithm}
 
 \subsection{Sinh ứng viên và lựa chọn chú thích}
-Sau huấn luyện, beam search được sử dụng để sinh năm chú thích ứng viên trong chế độ eval, với tối đa 20 token mới kể cả EOS. Điểm decoder phản ánh khả năng sinh của từng câu, nhưng việc chọn đầu ra còn cần xét mức độ phù hợp với ảnh và các đối tượng được phát hiện. Vì vậy, hệ thống kết hợp ba tín hiệu trong bước xếp hạng lại: điểm decoder, độ phù hợp ảnh–văn bản và tính nhất quán đối tượng.
+Khi suy luận, beam search ở chế độ eval sinh năm ứng viên, mỗi câu có tối đa 20 token mới kể cả EOS. Xếp hạng lại sử dụng ba tín hiệu: điểm decoder, độ phù hợp ảnh–văn bản và tính nhất quán đối tượng.
 
 Điểm decoder $D_k$ là tổng log-probability chưa chuẩn hóa theo độ dài. Theo CLIPScore~\cite{clipscore}, điểm ảnh–văn bản là $C_k=2{,}5\max\{\cos(e_I,e_{y_k}),0\}$. Hai dãy điểm được min–max trong năm ứng viên; nếu các giá trị bằng nhau, toàn bộ điểm chuẩn hóa được đặt bằng 1.
 
@@ -383,13 +383,4 @@ Hướng phát triển tiếp theo tập trung vào đối chứng đồng seed 
 \interlinepenalty=10000
 \input{references.tex}
 \endgroup
-\clearpage
-\appendix
-\section{Sơ đồ ngân hàng và căn chỉnh theo tầng}
-\begin{figure}[!htbp]
-\centering\includegraphics[width=0.86\linewidth,height=90 mm,keepaspectratio]{figures/m1.png}\par\medskip
-\includegraphics[width=\linewidth,height=105 mm,keepaspectratio]{figures/m2.png}
-\caption{Chi tiết M1 (phía trên) và M2 (phía dưới). Các kích thước trên hình là số token/hàng và chiều embedding. Các ký hiệu tương ứng với Mục III.}
-\label{fig:m1m2}
-\end{figure}
 \end{document}

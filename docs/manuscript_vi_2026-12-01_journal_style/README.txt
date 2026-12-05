@@ -1,4 +1,4 @@
-BẢN THẢO LATEX V8 — VĂN PHONG HỌC THUẬT — 05/12/2026
+BẢN THẢO LATEX V9 — PHƯƠNG PHÁP VÀ SƠ ĐỒ TINH GỌN — 05/12/2026
 
 Đã bổ sung tác giả Lê Đức Anh, Nguyễn Văn Thịnh và email người dùng cung cấp.
 Đơn vị: Trường Đại học Sư phạm Thành phố Hồ Chí Minh, theo ngữ cảnh dự án.
@@ -10,7 +10,7 @@ I. Giới thiệu với bốn đóng góp (hai thiết kế/tích hợp và hai 
 II. Công trình liên quan, bao gồm các phương pháp ở bảng đối chiếu4.1.
 III. M1/M2, M3 prompt gắn vùng, decoder, CE/beam SCST và rerank; hai thuật toán.
 IV. Thiết lập;4.1 định lượng;4.2 định tính;4.3 ablation/seed;4.4 chi phí;4.5 giới hạn.
-V. Kết luận;VI. Tài liệu tham khảo; phụ lục M1/M2.
+V. Kết luận;VI. Tài liệu tham khảo.
 
 V7 học mạch diễn đạt từ các phần mở đầu, phương pháp và kết quả của khóa luận
 Nguyễn Trung Tính: vấn đề → vai trò thành phần → cơ chế → đầu ra; câu hỏi
@@ -18,7 +18,11 @@ so sánh → số liệu → ý nghĩa. Chỉ viết lại lời văn, không sa
 hoặc kết quả của tài liệu. STYLE_REFERENCE_TINH.json lưu phạm vi và nguồn.
 Giữ nguyên6bảng,10công thức,2thuật toán,23nguồn, hình và8caption của V6.
 V8 loại bỏ ví dụ giả định người–xe đạp và chuẩn hóa lời văn học thuật.
-Các giới hạn nghiên cứu được giữ đầy đủ; bản PDF/ZIP V6 và V7 không sửa.
+V9 viết MụcIII theo văn phong phương pháp nghiên cứu, rút khoảng30% lời văn
+ngoài công thức/thuật toán; không giảm các thiết lập cần tái lập. Giữ hai sơ đồ
+phương pháp: pipeline vàM3. Bỏ phụ lục hìnhM1/M2 khỏi PDF; assets gốc vẫn
+được lưu để dùng trong luận văn. Hai hình định tính giữ nguyên.
+Các giới hạn được giữ đầy đủ; bản PDF/ZIP V6–V8 không sửa.
 
 Bảng table_rerank.tex — D/DC/DCO cùng5000TEST×5beams, nguồn mô hình
 v202 và kết quả chấm v223. Không tuning TEST, không train hoặc chạy scorer mới.

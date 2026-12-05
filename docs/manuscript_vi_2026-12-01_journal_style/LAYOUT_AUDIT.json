@@ -70,6 +70,11 @@
     "Controlled end-to-end latency"
   ],
   "author_details": "Lê Đức Anh; Nguyễn Văn Thịnh; emails user-provided; HCMUE affiliation",
-  "version": 8,
-  "prose_revision": "Academic style; hypothetical person/bicycle example removed; results/mechanisms preserved"
+  "version": 9,
+  "prose_revision": "Research-method style, reduced background explanation; M1/M2 figure appendix omitted; evidence unchanged",
+  "method_schematics": [
+    "pipeline",
+    "M3"
+  ],
+  "qualitative_figures_retained": 2
 }

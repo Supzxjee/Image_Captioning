@@ -1,19 +1,15 @@
 {
   "date": "2026-12-05",
-  "version": 8,
+  "version": 9,
   "status": "PASS",
-  "checks_count": 32,
+  "checks_count": 34,
   "checks": [
     {
-      "check": "equation: 10 blocks unchanged",
+      "check": "All 10 equation blocks unchanged",
       "passed": true
     },
     {
-      "check": "algorithm: 2 blocks unchanged",
-      "passed": true
-    },
-    {
-      "check": "figure: 5 blocks unchanged",
+      "check": "All 2 algorithm blocks unchanged",
       "passed": true
     },
     {
@@ -93,53 +89,66 @@
       "passed": true
     },
     {
-      "check": "No unsupported person/bicycle demonstration",
+      "check": "Two qualitative figures and all eight saved captions unchanged",
       "passed": true
     },
     {
-      "check": "Numeric literals unchanged, excluding repeated module names",
+      "check": "Exactly two method figures and two qualitative figures",
       "passed": true
     },
     {
-      "check": "Citations and reference labels unchanged",
+      "check": "M1/M2 appendix and all references removed",
       "passed": true
     },
     {
-      "check": "Scientific limits retained",
+      "check": "All experimental setup, quantitative/qualitative analyses, limitations and conclusion text unchanged",
       "passed": true
     },
     {
-      "check": "No overflow/missing-glyph/undefined-reference errors",
+      "check": "No unsupported hypothetical person/bicycle example",
       "passed": true
     },
     {
-      "check": "PDF 14 pages",
+      "check": "Unique labels and all figure/table/equation/section references resolve",
       "passed": true
     },
     {
-      "check": "PDF no unresolved references/replacement glyph",
+      "check": "Citation key set unchanged",
       "passed": true
     },
     {
-      "check": "PDF hypothetical example removed and method anchors present",
+      "check": "All model implementation settings retained",
       "passed": true
     },
     {
-      "check": "Preserved Bai_bao_chu_thich_anh_v7.pdf",
+      "check": "No figures deleted from repository",
       "passed": true
     },
     {
-      "check": "Preserved Bai_bao_chu_thich_anh_v7_LaTeX.zip",
+      "check": "No overflow/missing glyph/undefined references",
+      "passed": true
+    },
+    {
+      "check": "No unresolved references/replacement glyphs in PDF",
+      "passed": true
+    },
+    {
+      "check": "Preserved Bai_bao_chu_thich_anh_v8.pdf",
+      "passed": true
+    },
+    {
+      "check": "Preserved Bai_bao_chu_thich_anh_v8_LaTeX.zip",
       "passed": true
     }
   ],
-  "pages": 14,
-  "pdf_sha256": "abf80e7bc768b4b0cf3b1a4c70d05670efff9b97de11859507f42c6fc6f2c9d4",
-  "revision": "Academic prose; removes unsupported hypothetical example; scientific contents unchanged",
-  "compiler": "Tectonic0.17.0; Cambria",
+  "pages": 12,
+  "pdf_sha256": "788110e7709019c809fae9bd8c412d3020f143705126935ba985d6e79a3e2f4b",
   "models_or_scorers_executed": false,
-  "notes": "Known nonfatal package/font warnings retained; no PDF replacement glyphs. Text assets normalized for CRLF when comparing Git blobs.",
+  "scope": "Research-method prose and schematic reduction; equations/algorithms/results unchanged",
+  "compiler": "Tectonic0.17.0; Cambria",
+  "nonfatal_compiler_warnings": "Existing font configuration and algorithm.sty package warnings; no missing PDF glyphs or undefined references",
   "visual_review": {
+    "reviewed": true,
     "pages": [
       1,
       2,
@@ -152,12 +161,9 @@
       9,
       10,
       11,
-      12,
-      13,
-      14
+      12
     ],
-    "reviewed": true,
     "renderer": "Poppler, 100 dpi",
-    "notes": "All 14 final pages inspected; no clipping/overlap/broken figures or equations observed."
+    "notes": "All 12 final pages inspected; figures/tables/equations legible, no clipping or broken references."
   }
 }

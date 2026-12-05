@@ -1,21 +1,21 @@
 {
   "date": "2026-12-05",
-  "version": 8,
-  "status": "ACADEMIC_PROSE_REVISION_COMPLETE",
+  "version": 9,
+  "status": "RESEARCH_PROSE_AND_FIGURE_REDUCTION_COMPLETE",
   "files": [
     {
-      "path": "C:\\Users\\leduc\\Downloads\\Bai_bao_chu_thich_anh_v8.pdf",
-      "size": 1674501,
-      "sha256": "abf80e7bc768b4b0cf3b1a4c70d05670efff9b97de11859507f42c6fc6f2c9d4"
+      "path": "C:\\Users\\leduc\\Downloads\\Bai_bao_chu_thich_anh_v9.pdf",
+      "size": 1232337,
+      "sha256": "788110e7709019c809fae9bd8c412d3020f143705126935ba985d6e79a3e2f4b"
     },
     {
-      "path": "C:\\Users\\leduc\\Downloads\\Bai_bao_chu_thich_anh_v8_LaTeX.zip",
-      "size": 3547690,
-      "sha256": "7eb78079da6dbc563efc67dabca85646e17edbfeca7020555eb8502d63156f8f"
+      "path": "C:\\Users\\leduc\\Downloads\\Bai_bao_chu_thich_anh_v9_LaTeX.zip",
+      "size": 3142099,
+      "sha256": "b32e39f1048f4cbb34cd0ec8d1fe7db7d96dfcc864ea81c60e731ae5fa942998"
     }
   ],
-  "pdf_pages": 14,
-  "checks_count": 32,
+  "pdf_pages": 12,
+  "checks_count": 34,
   "visual_review_pages": [
     1,
     2,
@@ -28,13 +28,11 @@
     9,
     10,
     11,
-    12,
-    13,
-    14
+    12
   ],
   "source_zip_integrity": "PASS",
+  "all_latex_inputs_and_graphics_present": true,
   "source_pdf_and_maintex_match": true,
-  "all_latex_inputs_present": true,
-  "previous_v7_downloads_preserved": true,
+  "previous_v8_downloads_preserved": true,
   "models_or_scorers_executed": false
 }
