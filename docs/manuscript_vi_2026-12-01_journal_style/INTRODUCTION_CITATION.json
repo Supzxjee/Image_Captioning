@@ -1,0 +1,27 @@
+{
+  "date": "2026-12-06",
+  "source_version": "V12",
+  "annotation_version": "V11 page1",
+  "key": "caption_survey",
+  "title": "A comprehensive survey on deep learning approaches for image captioning: a systematic review",
+  "authors": [
+    "Muhammad Abdelhadie Al-Malla",
+    "Omar Hamdoun",
+    "Nada Ghneim"
+  ],
+  "year": 2026,
+  "journal": "Journal of Big Data",
+  "volume": 13,
+  "article_number": 48,
+  "doi": "10.1186/s40537-026-01377-w",
+  "publisher_url": "https://link.springer.com/article/10.1186/s40537-026-01377-w",
+  "crossref_sha256": "a3c679e113c76f41e0d56c0b509c4e52ffd5c620990645015eae1586f409e5d9",
+  "verified": "Crossref metadata and full-text HTML supplied by publisher",
+  "support_locations": [
+    "Introduction: task and applications",
+    "Real-life application and general performance comparison / Table23: assistive technology, digital photo indexing, media tagging"
+  ],
+  "claim_scope": "Definition and application context only; no experimental scores or architecture borrowed",
+  "change": "Append citation after existing opening sentence; sentence itself unchanged",
+  "models_or_scorers_executed": false
+}

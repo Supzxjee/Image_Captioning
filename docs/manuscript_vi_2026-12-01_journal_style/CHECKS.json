@@ -1,9 +1,13 @@
 {
-  "date": "2026-12-05",
-  "version": 12,
+  "date": "2026-12-06",
+  "version": 13,
   "status": "PASS",
-  "checks_count": 41,
+  "checks_count": 32,
   "checks": [
+    {
+      "check": "Only main.tex change is opening-sentence citation",
+      "passed": true
+    },
     {
       "check": "10 equation blocks unchanged",
       "passed": true
@@ -89,31 +93,19 @@
       "passed": true
     },
     {
-      "check": "All method, experiment and conclusion source unchanged",
+      "check": "All25 existing reference contents unchanged",
       "passed": true
     },
     {
-      "check": "All23 old bibliography entries retained verbatim",
+      "check": "All26refs resolve in first-citation order; survey first",
       "passed": true
     },
     {
-      "check": "All25 bibliography entries cited and in first-occurrence order",
+      "check": "DOI/year/authors checked against publisher metadata",
       "passed": true
     },
     {
-      "check": "Only two requested references added",
-      "passed": true
-    },
-    {
-      "check": "Abstract contains only final CIDEr and CHAIRs results",
-      "passed": true
-    },
-    {
-      "check": "Abstract identifies beam-search reinforcement learning",
-      "passed": true
-    },
-    {
-      "check": "Title and empty author block preserved",
+      "check": "Abstract and two Thinh citations retained",
       "passed": true
     },
     {
@@ -121,60 +113,32 @@
       "passed": true
     },
     {
-      "check": "Both new works discussed only in II",
-      "passed": true
-    },
-    {
-      "check": "Verified DOI and primary-PDF SHA odvrcap",
-      "passed": true
-    },
-    {
-      "check": "Verified DOI and primary-PDF SHA rgtrancnet",
-      "passed": true
-    },
-    {
-      "check": "RGTranCNet print-year discrepancy documented",
-      "passed": true
-    },
-    {
       "check": "All cross-references resolve",
       "passed": true
     },
     {
-      "check": "No overflow/missing glyph/undefined citation/reference errors",
+      "check": "No overflow/missing glyph/undefined reference/citation errors",
       "passed": true
     },
     {
-      "check": "No unresolved reference/replacement glyph in PDF",
+      "check": "PDF12pages,all26references,blankauthor,no unresolved tokens",
       "passed": true
     },
     {
-      "check": "PDF author remains blank",
+      "check": "Preserved Bai_bao_chu_thich_anh_v12.pdf",
       "passed": true
     },
     {
-      "check": "Preserved Bai_bao_chu_thich_anh_v11.pdf",
-      "passed": true
-    },
-    {
-      "check": "Preserved Bai_bao_chu_thich_anh_v11_LaTeX.zip",
-      "passed": true
-    },
-    {
-      "check": "Final bibliography retains9pt font and all25 entries fit on final page",
-      "passed": true
-    },
-    {
-      "check": "Final compacted PDF12pages without overflow or unresolved citations",
+      "check": "Preserved Bai_bao_chu_thich_anh_v12_LaTeX.zip",
       "passed": true
     }
   ],
   "pages": 12,
-  "pdf_sha256": "3c934d4def1f1aceb80d11ba547e57a93b7866c0d88650252cb1c626c30df671",
+  "pdf_sha256": "82091c201636524205d79b16684f18e14d08bec259cfdc3be34bfb560da6ae65",
   "models_or_scorers_executed": false,
-  "scope": "User abstract and two verified Thinh references; bibliography reordering; method and results unchanged",
+  "scope": "One introduction sentence citation;26refs renumbered;all scientific content unchanged",
   "compiler": "Tectonic0.17.0; Cambria",
-  "nonfatal_compiler_warnings": "Existing font/package warnings; no missing glyphs or undefined references",
+  "nonfatal_compiler_warnings": "Known font/package warnings; no observed missing glyphs or undefined references",
   "visual_review": {
     "reviewed": true,
     "pages": [
@@ -191,10 +155,19 @@
       11,
       12
     ],
-    "renderer": "Poppler, 100 dpi",
-    "notes": "All pages inspected; final page12 reinspected after bibliography leading adjustment. Final pages1–11 byte-identical to inspected renders.",
+    "newly_inspected": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      12
+    ],
+    "other_pages": "Final pages8–11 byte-identical to previously inspected V12 renders",
+    "renderer": "Poppler,100dpi",
     "bibliography_font_size_pt": 9,
-    "bibliography_leading_pt": 9.6
-  },
-  "verified_added_references": "THINH_REFERENCES.json"
+    "bibliography_leading_pt": 9.4
+  }
 }

@@ -1,26 +1,23 @@
 {
-  "date": "2026-12-05",
-  "version": 12,
-  "status": "USER_ABSTRACT_AND_TWO_THINH_CITATIONS_COMPLETE",
+  "date": "2026-12-06",
+  "version": 13,
+  "status": "OPENING_DEFINITION_CITATION_COMPLETE",
   "files": [
     {
-      "path": "C:\\Users\\leduc\\Downloads\\Bai_bao_chu_thich_anh_v12.pdf",
-      "size": 1229717,
-      "sha256": "3c934d4def1f1aceb80d11ba547e57a93b7866c0d88650252cb1c626c30df671"
+      "path": "C:\\Users\\leduc\\Downloads\\Bai_bao_chu_thich_anh_v13.pdf",
+      "size": 1230100,
+      "sha256": "82091c201636524205d79b16684f18e14d08bec259cfdc3be34bfb560da6ae65"
     },
     {
-      "path": "C:\\Users\\leduc\\Downloads\\Bai_bao_chu_thich_anh_v12_LaTeX.zip",
-      "size": 3145467,
-      "sha256": "a0d4c4b680e7393602450b19636f85d262fdaebaac59528e8d99def9044fc4b7"
+      "path": "C:\\Users\\leduc\\Downloads\\Bai_bao_chu_thich_anh_v13_LaTeX.zip",
+      "size": 3147163,
+      "sha256": "f684bd0fd8b0c69e2c966db5dd1c56863296ffab1e643ffcdf5bf3dd86aebc05"
     }
   ],
   "pdf_pages": 12,
-  "checks_count": 41,
-  "bibliography_count": 25,
-  "added_verified_references": [
-    "odvrcap",
-    "rgtrancnet"
-  ],
+  "checks_count": 32,
+  "bibliography_count": 26,
+  "added_reference": "caption_survey",
   "visual_review_pages": [
     1,
     2,
@@ -38,6 +35,6 @@
   "source_zip_integrity": "PASS",
   "all_latex_inputs_and_graphics_present": true,
   "source_pdf_and_maintex_match": true,
-  "previous_v11_downloads_preserved": true,
+  "previous_v12_downloads_preserved": true,
   "models_or_scorers_executed": false
 }

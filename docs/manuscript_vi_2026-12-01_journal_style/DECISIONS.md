@@ -85,3 +85,9 @@ V12 dàntrang:hai nguồn mới làm ba tài liệu cuối tràn sang trang13. T
 V12 giãndòng10ptvẫncòn1mụcSPICEsangtrang13; chọn9,6ptcùngcỡchữ9pt để giữ25nguồn chungmộttrangthamkhảo, cầnkiểmrendercuối.
 
 V12 hoàn tất:abstracttheouserchuẩnUnicode,haiđiểmcuối132,85/4,04%,gộpcâukếttrùngý,dùngRLbeamsearch. Hai bàiThịnhởII[12][13] và25refsđúngciteorder;primaryPDF/CrossrefđãkiểmvàghiTHINH_REFERENCES.json,khôngsaochépkếtquả. Giữ10côngthức/2thuậttoán/6bảng/4hình vànguồnbodysauIII.41checksPASS;PDF12trangđãrender/xem,thamkhảo9pt/lead9,6đủ25nguồn. DownloadsV12PDF+LaTeXCRC/SHA/inputclosurePASS,V11giữnguyên. Khôngmodels/scorer/Java/Kaggle/Sheethoặcthựcnghiệmmới.
+
+## V13 — trích dẫn câu định nghĩa mở đầu06/12
+
+UserannotateV11trang1:câuđịnhnghĩa/ứngdụngchúthíchảnhcầncite. ÁpdụngtrênV12mớinhất,giữnguyênabstractuservà2citeThịnh. Thêm1nguồnAl-Malla,Hamdoun,Ghneim(2026),JournalofBigData13:48,DOI10.1186/s40537-026-01377-w;Crossrefpublishermetadata+SpringerfullHTMLđãkiểm. ĐịnhnghĩaởIntroduction;ứngdụngassistive/indexing/media taggingởReal-lifeapplication/Table23. Khôngtríchhiệunănghoặckhuyếnnghịhighstakestrongnguồn. Gắnngaysaucâuđầukhôngđổicâuchữ;26bibitemsđánhsốlạitheociteđầu. Giữphôngthamkhảo9pt,giãndòng9,4ptđểchứa26nguồnnếukhôngtràn. Khôngđổi10côngthức/2thuậttoán/6bảng/4hình/điểmsố/giớihạn. XuấtV13PDF+LaTeXriêng,giữV12;compile/render/QA.Khôngmodels/scorer/Kaggle/Sheet.
+
+V13 hoàn tất:câuđầugiữnguyênvăngắn[1]đúngnguồntổngquanAl-Mallaetal2026;26refsđúngciteorder,hai bàiThịnhgiữnguyênnộidung.32checksnguồn/bấtbiến/cite/PDFPASS;PDF12trang,8trangthayđổiđãxem,4trang8–11byte-identicalV12đãkiểm;thamkhảo9pt/lead9,4đủ26mục. DownloadsV13PDF+LaTeXCRC/SHA/inputclosurePASS,V12giữnguyên. Khôngmodels/scorer/Kaggle/Sheet.

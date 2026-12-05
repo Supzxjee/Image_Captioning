@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-05",
+  "date": "2026-12-06",
   "layout_path": "C:/Users/leduc/Downloads/paper layout.docx",
   "layout_sha256": "f305b5ad6bb166e023eeeca0530316451ad0891c8bde6ac08cf8e5a35a43589c",
   "criteria": [
@@ -61,7 +61,7 @@
     ],
     [
       "References",
-      "VI,25sources in first-citation order; two additions inII verified by Crossref+primaryPDF"
+      "VI,26sources in first-citation order; introduction survey verified using Crossref+primarypublisherHTML"
     ]
   ],
   "style": "Inspired by supplied sample, not a verbatim journal template; Roman sections and decimal subsections to match explicit4.1 requirement",
@@ -70,8 +70,8 @@
     "Controlled end-to-end latency"
   ],
   "author_details": "Author block intentionally empty; add after content approval",
-  "version": 12,
-  "prose_revision": "User-supplied short abstract, two final scores, beam-search RL naming; two verified Thinh references added inII",
+  "version": 13,
+  "prose_revision": "Citation added after opening definition/application sentence; sentence itself and all scientific content retained",
   "method_schematics": [
     "pipeline",
     "M3"
@@ -81,12 +81,13 @@
   "huflit_structure_comparison": "Same six main sections I–VI; manuscript retains decimal numbering and cost4.4 per user layout, HUFLIT uses letters and puts cost before results.",
   "title": "Chú thích ảnh bằng căn chỉnh prompt đối tượng–quan hệ theo vùng và xếp hạng lại",
   "authors_in_current_pdf": "Intentionally omitted until final version at user request",
-  "bibliography_count": 25,
+  "bibliography_count": 26,
   "added_references_verification": "THINH_REFERENCES.json",
   "abstract_results": {
     "CIDEr": 132.85,
     "CHAIRs_percent": 4.04,
     "stage": "beam-mean SCST followed by reranking"
   },
-  "bibliography_spacing": "9pt font retained,9.6pt leading,itemsep0; all25entries fit final page"
+  "bibliography_spacing": "9pt font,9.4pt leading,itemsep0; all26entries fit final page",
+  "opening_sentence_source": "INTRODUCTION_CITATION.json"
 }

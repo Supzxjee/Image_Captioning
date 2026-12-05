@@ -1,6 +1,6 @@
 # Trạng thái nghiên cứu — đọc trước khi tiếp tục
 
-Cập nhật: 05/12/2026, giờ Việt Nam. File này là bản tóm tắt để tiếp tục công việc; protocol và artifacts được dẫn bên dưới mới là nguồn chi tiết. Không cần đọc toàn bộ lịch sử chat.
+Cập nhật: 06/12/2026, giờ Việt Nam. File này là bản tóm tắt để tiếp tục công việc; protocol và artifacts được dẫn bên dưới mới là nguồn chi tiết. Không cần đọc toàn bộ lịch sử chat.
 
 ## Mục tiêu và cách làm việc
 
@@ -9,6 +9,8 @@ Cập nhật: 05/12/2026, giờ Việt Nam. File này là bản tóm tắt để
 - Không tự chạy mô hình/Torch/autograd local hoặc notebook Kaggle. Kiểm tra metadata/NumPy/static/mock được phép; ghi rõ giới hạn. Quy trình tại [AGENTS.md](AGENTS.md).
 
 ## Hiện đang ở đâu
+
+- **V13 citeđịnhnghĩa06/12 COMPLETE.** ÁpdụngcommentV11trênV12:thêmAl-Mallaetal2026surveyDOI10.1186/s40537-026-01377-w[1]saucâuđầuI,giữcâuvăn;Crossref+primarySpringerHTMLđãkiểm,ghiINTRODUCTION_CITATION.json.26refsđúngciteorder;abstractuser/hai bàiThịnh/bodysốliệugiữnguyên.32checksPASS;PDF12trang,8trangthayđổiđãxem,4trang8–11byte-identicalV12đãkiểm;refs9pt/lead9,4. Downloads `Bai_bao_chu_thich_anh_v13.pdf` và `Bai_bao_chu_thich_anh_v13_LaTeX.zip`,receipt/checksởmanuscript;V12giữnguyên.Khôngmodels/scorer/Kaggle/Sheet.
 
 - **V12 tóm tắt/tríchdẫn05/12 COMPLETE.** AbstractuserhaiđiểmcuốiCIDEr132,85/CHAIRs4,04%,gộpýkếttrùngvànêuRLbeamsearch. ThêmOD-VR-Cap2024[12]/RGTranCNet2026[13] ởII và25refsđúngciteorder;Crossref+primaryPDFđãkiểm,trang1haiPDFđãxem,ghiTHINH_REFERENCES.json(RGonline2025/issue2026).41checksPASS;PDF12trangđãrender/xem;thamkhảo9pt/lead9,6đủ25nguồn. Title/authorV11giữ,khôngdiễnđạt kếthừaCSA/khôngthêmđiểmso. Downloads `Bai_bao_chu_thich_anh_v12.pdf` và `Bai_bao_chu_thich_anh_v12_LaTeX.zip`,receipt/checksởmanuscript;V11giữnguyên. Khôngmodels/scorer/Kaggle/Sheet.
 

@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-05",
+  "date": "2026-12-06",
   "sources": {
     "baseline": {
       "path": "experiments/matched_visual_baseline/TEST_RESULT.json",
@@ -242,13 +242,13 @@
   "baseline_seed": 42,
   "full_SCST_seed": 43,
   "matched_seed_SCST": false,
-  "version": 12,
+  "version": 13,
   "rerank_result_version": "ducanh3/notebook7bc83c4c76/223",
   "rerank_checkpoint_source": "ducanh3/notebook7bc83c4c76/202",
   "no_spatial_mask_ablation": true,
   "author_names_and_emails": "Intentionally omitted from current manuscript and PDF metadata; add at final stage",
   "writing_style_reference": "STYLE_REFERENCE_TINH.json; actual HUFLIT paper; previous thesis source retained as correction history",
-  "prose_revision": "User-supplied short abstract, two final scores, beam-search RL naming; two verified Thinh references added inII",
+  "prose_revision": "Citation added after opening definition/application sentence; sentence itself and all scientific content retained",
   "method_schematics": [
     "pipeline",
     "M3"
@@ -256,11 +256,12 @@
   "qualitative_figures_retained": 2,
   "title": "Chú thích ảnh bằng căn chỉnh prompt đối tượng–quan hệ theo vùng và xếp hạng lại",
   "authors_in_current_pdf": "Intentionally omitted until final version at user request",
-  "bibliography_count": 25,
+  "bibliography_count": 26,
   "added_references_verification": "THINH_REFERENCES.json",
   "abstract_results": {
     "CIDEr": 132.85,
     "CHAIRs_percent": 4.04,
     "stage": "beam-mean SCST followed by reranking"
-  }
+  },
+  "opening_sentence_source": "INTRODUCTION_CITATION.json"
 }

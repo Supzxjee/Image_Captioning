@@ -1,4 +1,4 @@
-BẢN THẢO LATEX V12 — TÓM TẮT VÀ TRÍCH DẪN BỔ SUNG — 05/12/2026
+BẢN THẢO LATEX V13 — TRÍCH DẪN CÂU ĐỊNH NGHĨA — 06/12/2026
 
 Khối tác giả, đơn vị và email được để trống theo yêu cầu, sẽ bổ sung ở bản cuối.
 PDFauthor cũng để trống; nhãn đầu trang đầu đã bỏ. Để thêm thông tin sau này,
@@ -38,7 +38,11 @@ THINH_REFERENCES.json ghiDOI,primaryPDF/CrossrefSHA,phạmvi mệnhđề và ch�
 nămRGTranCNet(online2025,finalissue2026). Danhmục25nguồn đánh sốlại theo citeđầu.
 Giữ font thamkhảo9pt,giãndòng9,6pt,itemsep0 đểkhôngtràn mộtmục sangtranglẻ.
 Không đónggói toàn văn hai bài thamkhảo trongZIP; khôngthêm điểm so sánh mới.
-Các giới hạn được giữ đầy đủ; bản PDF/ZIP V6–V11 không sửa.
+V13 thêm nguồn tổng quanAl-Malla/Hamdoun/Ghneim2026 ởcuốicâuđịnhnghĩamởđầuI.
+Câu văn vànội dungkhác giữnguyên.26tài liệuđánh sốlạitheociteđầu; hai bàiThịnh
+vẫntrongII. INTRODUCTION_CITATION.json ghi nguồn vàphạmvi mệnhđề hỗtrợ.
+Giữfontthamkhảo9pt,giãndòng9,4ptđể26nguồn khôngtràntranglẻ.
+Các giới hạn được giữ đầy đủ; bản PDF/ZIP V6–V12 không sửa.
 
 Bảng table_rerank.tex — D/DC/DCO cùng5000TEST×5beams, nguồn mô hình
 v202 và kết quả chấm v223. Không tuning TEST, không train hoặc chạy scorer mới.
