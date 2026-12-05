@@ -107,3 +107,10 @@ V14 hoàn tất nội dung và dàn trang: M1/M2/M3 tách mục; M2 đủ tổng
 User yêu cầu xóa cả trích dẫn và đặt tên chính xác: Kết hợp đặc trưng thị giác và prompt đối tượng–quan hệ có ràng buộc vùng trong chú thích ảnh. Bỏ citation trong thân và bảng, bỏ danh mục tham khảo khỏi PDF; giữ file tài liệu gốc trong repo để tránh mất nguồn lịch sử, không đóng gói references.tex trong ZIP V15. Đổi cả tên hiển thị và metadata PDF; header dùng tên rút gọn tương ứng. Giữ các phần đầu trống như V14, giữ đủ M2 và nội dung/kết quả. Xuất V15 riêng, compile/render/kiểm; không model/scorer/Kaggle/Sheet.
 
 V15 hoàn tất: tên đúng user ở trang đầu/PDF metadata, header rút gọn tương ứng; bỏ 18 citation trong main và bảng, bỏ danh mục hiển thị. 25 kiểm tra PASS: giữ nguyên 13 công thức/2 thuật toán/4 hình, sáu bảng chỉ bỏ citation; nội dung/kết quả giữ. PDF11 trang đã render bằng Poppler100dpi và xem đủ. V14 Downloads giữ nguyên. Không model/scorer/Kaggle/Sheet.
+
+
+## V16 — rút gọn độ dài sau phản hồi 11 trang, 06/12
+
+User nhận xét 11 trang dài; mục tiêu biên tập khoảng8trang với cùng cỡ chữ/lề, không thay mô hình hoặc kết quả. Giữ đầy đủ13công thức, các toán tử/thứ tự/kích thước M2, sáu bảng nguyên số liệu, bốn hình và tám caption gốc. Bỏ hai thuật toán đang lặp lại quy trình đã mô tả bằng văn/công thức; rút câu diễn giải lặp ởIII/IV/kếtluận và các Needspace quá lớn. Giữ các giới hạn thực nghiệm quan trọng; tên mới/đầu mục trống/khôngcitation theo V15. Không thu nhỏ chữ để ép trang. Xuất V16 riêng sau compile/render/QA; V15 giữ. Khôngmodels/scorer/Kaggle/Sheet.
+
+V16 hoàn tất: 11→8trang; 46 đoạn được rút/gộp, nguồn giảm34,84%; bỏ hai thuật toán trùng nhưng giữ nguyên13côngthức/6bảng/4hình/8caption và đủ cơ chếM2. Font10pt/lề không đổi; khoảng đoạn5→3pt, khoảng công thức7pt, hai hình phươngpháp95%width, M3 float trong phạmvi trước3.5, bỏ Needspace lớn. Các giới hạn và thông tin huấn luyện/chọncheckpoint vẫn giữ. 31kiểmtraPASS; renderPoppler100dpi và xem đủ8trang; khôngoverfull/undefined/missingglyph, còn1underfullkhôngảnhhưởngnộidung. XuấtV16PDF/LaTeX riêng, V15giữ; khôngmodels/scorer/Kaggle/Sheet.

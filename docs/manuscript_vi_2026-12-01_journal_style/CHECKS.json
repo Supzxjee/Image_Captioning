@@ -1,91 +1,119 @@
 {
   "date": "2026-12-06",
-  "version": 15,
+  "version": 16,
   "status": "PASS",
-  "checks_count": 25,
+  "checks_count": 31,
   "checks": [
     {
-      "check": "Exact visible title",
+      "check": "Eight pages instead of eleven",
       "passed": true
     },
     {
-      "check": "Exact PDF metadata title",
+      "check": "All 13 numbered equations unchanged",
       "passed": true
     },
     {
-      "check": "No citations in main or tables",
+      "check": "Four figure assets unchanged",
       "passed": true
     },
     {
-      "check": "Bibliography excluded from document",
+      "check": "All eight exact qualitative captions unchanged",
       "passed": true
     },
     {
-      "check": "All equations unchanged",
+      "check": "Four figure captions unchanged",
       "passed": true
     },
     {
-      "check": "All algorithms unchanged",
+      "check": "Unchanged table_ablation.tex",
       "passed": true
     },
     {
-      "check": "All figures unchanged",
+      "check": "Unchanged table_bootstrap.tex",
       "passed": true
     },
     {
-      "check": "Only citation removal in table_ablation.tex",
+      "check": "Unchanged table_published.tex",
       "passed": true
     },
     {
-      "check": "Only citation removal in table_bootstrap.tex",
+      "check": "Unchanged table_rerank.tex",
       "passed": true
     },
     {
-      "check": "Only citation removal in table_published.tex",
+      "check": "Unchanged table_scst.tex",
       "passed": true
     },
     {
-      "check": "Only citation removal in table_rerank.tex",
+      "check": "Unchanged table_seeds.tex",
       "passed": true
     },
     {
-      "check": "Only citation removal in table_scst.tex",
+      "check": "Font/margin stylesheet unchanged",
       "passed": true
     },
     {
-      "check": "Only citation removal in table_seeds.tex",
+      "check": "Six separate method sections retained",
       "passed": true
     },
     {
-      "check": "All method prose unchanged apart from citations",
+      "check": "Only duplicate pseudocode removed",
       "passed": true
     },
     {
-      "check": "Full experimental prose and conclusion unchanged except citations",
+      "check": "All cross references resolve",
       "passed": true
     },
     {
-      "check": "Front sections remain empty",
+      "check": "No duplicate labels",
       "passed": true
     },
     {
-      "check": "No numeric citation markers in PDF",
+      "check": "M2 complete aggregation",
       "passed": true
     },
     {
-      "check": "No reference heading in PDF",
+      "check": "M2 complete cosine",
       "passed": true
     },
     {
-      "check": "No replacement glyphs or unresolved references",
+      "check": "M2 complete attention",
       "passed": true
     },
     {
-      "check": "PDF 11 pages",
+      "check": "M2 complete gate and hierarchy",
       "passed": true
     },
     {
-      "check": "Author still blank",
+      "check": "M3 technical safeguards",
+      "passed": true
+    },
+    {
+      "check": "Training and inference preserved",
+      "passed": true
+    },
+    {
+      "check": "Experimental limitations retained",
+      "passed": true
+    },
+    {
+      "check": "Title and author metadata unchanged",
+      "passed": true
+    },
+    {
+      "check": "Front sections still empty",
+      "passed": true
+    },
+    {
+      "check": "No citation commands or bibliography",
+      "passed": true
+    },
+    {
+      "check": "No unresolved markers or missing-glyph replacements",
+      "passed": true
+    },
+    {
+      "check": "All text blocks inside pages",
       "passed": true
     },
     {
@@ -93,23 +121,25 @@
       "passed": true
     },
     {
-      "check": "All text inside pages",
+      "check": "V15 Downloads preserved",
       "passed": true
     },
     {
-      "check": "V14 Downloads preserved",
-      "passed": true
-    },
-    {
-      "check": "All 11 rendered pages visually inspected",
+      "check": "Final eight pages visually inspected",
       "passed": true
     }
   ],
-  "pages": 11,
-  "pdf_sha256": "872140a45f93eacd18e61e628e520bbb47e6fa9bcf8851efdeb01e970bd59bbe",
-  "scope": "Remove citations and bibliography; exact requested title; other content unchanged",
-  "compiler": "Tectonic0.17.0; Cambria",
+  "pages": 8,
+  "previous_pages": 11,
+  "numbered_equations": 13,
+  "algorithm_blocks": 0,
+  "table_count": 6,
+  "figure_count": 4,
+  "bibliography_count": 0,
+  "title": "Kết hợp đặc trưng thị giác và prompt đối tượng–quan hệ có ràng buộc vùng trong chú thích ảnh",
   "models_or_scorers_executed": false,
+  "compiler": "Tectonic0.17.0; Cambria10pt; same margins",
+  "scope": "Condensed redundant prose; removed two duplicate algorithm blocks; retained full M2 and all result tables",
   "visual_review": {
     "reviewed": true,
     "pages": [
@@ -120,14 +150,20 @@
       5,
       6,
       7,
-      8,
-      9,
-      10,
-      11
+      8
     ],
-    "renderer": "Poppler100dpi; all paired renders inspected"
+    "renderer": "Poppler100dpi"
   },
-  "title": "Kết hợp đặc trưng thị giác và prompt đối tượng–quan hệ có ràng buộc vùng trong chú thích ảnh",
-  "removed_citations": 18,
-  "bibliography_count": 0
+  "layout_changes": [
+    "paragraph spacing5pt to3pt",
+    "display gaps7pt",
+    "method figures95percentwidth",
+    "M3 floats within its own subsection",
+    "removed oversized Needspace directives"
+  ],
+  "source_chars_before": 37501,
+  "source_chars_after": 24436,
+  "source_reduction_percent": 34.84,
+  "nonfatal_compiler_warnings": "Known font/package warnings and one underfull paragraph; no overfull boxes/missing glyphs/undefined references",
+  "pdf_sha256": "8d6cf96208ed464a5561e35f08a28ef19f2353da1533cc906fa27190e624fa95"
 }

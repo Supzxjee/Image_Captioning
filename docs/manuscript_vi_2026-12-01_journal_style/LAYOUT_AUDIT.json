@@ -24,10 +24,6 @@
       "III.1 overview/visual,III.2 M1,III.3 full M2,III.4 M3; Figures1,2"
     ],
     [
-      "Training and inference algorithms",
-      "III.5 decoder/inference;III.6 training; Algorithms1,2"
-    ],
-    [
       "Data / implementation / metrics",
       "IV unnumbered setup headings before4.1"
     ],
@@ -58,6 +54,10 @@
     [
       "Conclusion and future work",
       "V"
+    ],
+    [
+      "Training and inference",
+      "III.5–III.6, equations/prose; duplicate pseudocode removed"
     ]
   ],
   "style": "Inspired by supplied sample, not a verbatim journal template; Roman sections and decimal subsections to match explicit4.1 requirement",
@@ -66,8 +66,8 @@
     "Controlled end-to-end latency"
   ],
   "author_details": "Author block intentionally empty; add after content approval",
-  "version": 15,
-  "prose_revision": "Citation markers and rendered bibliography removed at user request; exact new title. Other content unchanged.",
+  "version": 16,
+  "prose_revision": "Condensed redundant prose and removed duplicate pseudocode; all13equations,6tables,4figures and8exact qualitative captions retained; full M2 mechanisms preserved",
   "method_schematics": [
     "pipeline",
     "M3"
@@ -96,5 +96,9 @@
       "object1(V,Pn),object2(V1,T1),relation(Vo,Pv)"
     ],
     "no_model_execution": true
-  }
+  },
+  "algorithm_count": 0,
+  "numbered_equations": 13,
+  "pdf_pages": 8,
+  "compact_layout": "Cambria10pt and margins unchanged; paragraph gap3pt,display gaps7pt,method figures95percentwidth; M3 float confined before3.5"
 }
