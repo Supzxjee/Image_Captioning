@@ -7,7 +7,7 @@
 \usepackage{caption,subcaption,placeins,titlesec,microtype,needspace}
 \usepackage[hidelinks,unicode]{hyperref}
 \usepackage{xurl}
-\hypersetup{pdftitle={Căn chỉnh prompt đối tượng–quan hệ bằng chú ý chéo có mặt nạ vùng cho chú thích ảnh},pdfauthor={Lê Đức Anh; Nguyễn Văn Thịnh}}
+\hypersetup{pdftitle={Chú thích ảnh bằng căn chỉnh prompt đối tượng–quan hệ theo vùng và xếp hạng lại},pdfauthor={}}
 \renewcommand{\abstractname}{Tóm tắt}
 \renewcommand{\figurename}{Hình}
 \renewcommand{\tablename}{Bảng}
@@ -30,12 +30,11 @@
 \newcommand{\rr}{reranking}
 
 \begin{document}
-% Author order and emails supplied by the authors on 04/12/2026.
-\renewcommand{\PaperAuthors}{Lê Đức Anh, Nguyễn Văn Thịnh}
-\renewcommand{\PaperAffiliation}{Trường Đại học Sư phạm Thành phố Hồ Chí Minh, Việt Nam}
-\renewcommand{\PaperEmail}{\href{mailto:4901104002@student.hcmue.edu.vn}{4901104002@student.hcmue.edu.vn}\quad
-\href{mailto:thinhnv@hcmue.edu.vn}{thinhnv@hcmue.edu.vn}}
-\PaperTitleBlock{Căn chỉnh prompt đối tượng–quan hệ bằng chú ý chéo có mặt nạ vùng cho chú thích ảnh}
+% Author information will be added in the final version.
+\renewcommand{\PaperAuthors}{}
+\renewcommand{\PaperAffiliation}{}
+\renewcommand{\PaperEmail}{}
+\PaperTitleBlock{Chú thích ảnh bằng căn chỉnh prompt đối tượng–quan hệ theo vùng và xếp hạng lại}
 \begin{abstract}
 Chú thích ảnh cần đồng thời mô tả được nội dung chính và hạn chế việc nhắc đến đối tượng không xuất hiện trong ảnh. Để đáp ứng yêu cầu này, bài báo trình bày một phương pháp kết hợp đặc trưng CLIP với ngân hàng ngữ nghĩa và prompt đối tượng–quan hệ gắn vùng. Các véc-tơ prompt, đặc trưng vùng và thông tin hình học được hợp nhất thành slot, sau đó bổ sung vào hai bộ nhớ đối tượng và quan hệ bằng chú ý chéo có mặt nạ. Transformer Decoder sinh năm chú thích ứng viên; hệ thống lựa chọn đầu ra bằng điểm decoder, độ phù hợp ảnh–văn bản và tính nhất quán đối tượng. Trên MS COCO Karpathy TEST5000, mô hình đầy đủ sau huấn luyện cross-entropy đạt CIDEr 121,64 và CHAIRs 3,96\%, so với 119,96 và 5,22\% của baseline cùng cấu trúc decoder. Sau hai epoch beam SCST và xếp hạng lại, kết quả đạt CIDEr 132,85 và CHAIRs 4,04\%. Phân tích trên cùng tập ứng viên cho thấy bổ sung điểm đối tượng ngoài decoder và CLIP giảm CHAIRs từ 4,94\% xuống 4,04\%, đồng thời tăng CIDEr từ 132,51 lên 132,85. Kết quả cho thấy lợi ích của cấu hình tích hợp và bước lựa chọn đầu ra; các đối chứng, ba seed sau CE và bootstrap được dùng để đánh giá độ ổn định và giới hạn của nhận định này.
 \end{abstract}
@@ -54,11 +53,11 @@ Những đóng góp chính của nghiên cứu gồm hai nội dung thiết kế
 \begin{itemize}
 \setlength\itemsep{1 pt}
 \item Thiết kế và tích hợp bộ thích nghi prompt có ràng buộc vùng: hợp nhất embedding chữ, đặc trưng ROI và hình học thành slot, rồi cập nhật riêng bộ nhớ đối tượng và quan hệ bằng chú ý chéo có mặt nạ và kết nối dư.
-\item Xây dựng cơ chế lựa chọn giữa năm caption bằng ba tín hiệu không cần tham chiếu: điểm decoder, độ phù hợp CLIP và tính nhất quán với các lớp đối tượng phát hiện. Chuẩn hóa điểm và quy tắc lựa chọn được cố định trước các lượt TEST được báo cáo.
-\item Đánh giá cấu hình tích hợp bằng đối chứng cùng cấu trúc decoder, ablation ngân hàng và nội dung prompt, ba seed sau CE và paired bootstrap; báo cáo tám độ đo cùng các ví dụ cải thiện và thất bại.
+\item Xây dựng cơ chế lựa chọn giữa năm caption bằng ba tín hiệu không cần tham chiếu: điểm decoder, độ phù hợp CLIP và tính nhất quán với các lớp đối tượng phát hiện. Quy tắc chuẩn hóa và trọng số xếp hạng được giữ cố định trong các lượt đánh giá.
+\item Đánh giá khối căn chỉnh ngữ nghĩa và thông tin prompt bằng các cấu hình đối chứng cùng cấu trúc decoder; khảo sát độ biến thiên của mô hình đầy đủ qua ba seed sau CE và độ bất định bằng paired bootstrap; báo cáo tám độ đo cùng các trường hợp cải thiện và thất bại.
 \item Phân tích sự đánh đổi giữa chất lượng caption và ảo giác qua CE, beam SCST và reranking; thực hiện ablation trên cùng tập ứng viên để đo lợi ích bổ sung của điểm đối tượng ngoài điểm CLIP.
 \end{itemize}
-Ngân hàng ngữ nghĩa, căn chỉnh theo tầng và decoder hai nhánh được kế thừa từ CSA-Net; CLIP, attention và SCST là các thành phần nền. Phạm vi đề xuất tập trung vào việc tổ chức prompt riêng ảnh, ràng buộc cập nhật theo vùng và kết hợp các tín hiệu lựa chọn đầu ra trong cùng hệ thống. Nghiên cứu không đề xuất một toán tử attention, nguyên lý reranking hoặc thuật toán học tăng cường mới. Phần còn lại của bài báo được tổ chức như sau: Mục II phân tích các công trình liên quan; Mục III trình bày phương pháp; Mục IV báo cáo thực nghiệm và thảo luận; Mục V nêu kết luận.
+Phạm vi nghiên cứu tập trung vào việc tổ chức prompt riêng ảnh, ràng buộc cập nhật theo vùng và kết hợp các tín hiệu lựa chọn đầu ra trong cùng hệ thống. Phần còn lại của bài báo được tổ chức như sau: Mục II phân tích các công trình liên quan; Mục III trình bày phương pháp; Mục IV báo cáo thực nghiệm và thảo luận; Mục V nêu kết luận.
 
 \section{Công trình liên quan}
 Các nghiên cứu về chú thích ảnh chủ yếu được xây dựng trên khung encoder–decoder, trong đó chất lượng đầu ra phụ thuộc vào biểu diễn thị giác, nguồn ngữ nghĩa bổ trợ và mục tiêu tối ưu. Các hướng liên quan đến nghiên cứu này gồm tăng cường biểu diễn ảnh, tích hợp ngữ nghĩa vào quá trình sinh chú thích, và đánh giá mức độ phù hợp của câu đầu ra. Việc phân biệt các hướng này cho phép xem xét riêng vai trò của biểu diễn, cơ chế hợp nhất và tiêu chí lựa chọn chú thích.
@@ -69,7 +68,7 @@ Bên cạnh đặc trưng ảnh, thông tin ngôn ngữ và cấu trúc đối t
 
 Một hướng khác xem xét mục tiêu tối ưu và tiêu chí đánh giá đầu ra. SCST~\cite{scst} tối ưu phần thưởng mức câu thông qua xác suất sinh, trong khi CLIPScore~\cite{clipscore} đánh giá độ phù hợp ảnh–văn bản mà không cần caption tham chiếu. CHAIR~\cite{chair} đo việc nhắc đến các lớp đối tượng không được chú giải hỗ trợ. Ba thành phần có vai trò khác nhau: tối ưu độ đo theo tham chiếu, đối sánh ảnh–văn bản và đánh giá ảo giác đối tượng. Do đó, mức tăng chất lượng caption không đồng nghĩa với mức giảm ảo giác; tương tự, điểm nhất quán dựa trên detector chỉ là tín hiệu hỗ trợ vì có thể bị ảnh hưởng bởi lỗi bỏ sót hoặc nhầm lớp.
 
-Từ các hướng nghiên cứu trên, bài báo tập trung vào việc liên kết prompt đối tượng–quan hệ riêng ảnh với biểu diễn vùng và kết hợp các tín hiệu lựa chọn đầu ra. Nền ngân hàng ngữ nghĩa, căn chỉnh theo tầng và decoder hai nhánh được kế thừa từ CSA-Net; phần thiết kế bổ sung là bộ thích nghi kết hợp embedding prompt, ROI và hình học với phạm vi cập nhật bị ràng buộc bởi mặt nạ không gian. Ở đầu ra, điểm decoder, độ phù hợp CLIP và tính nhất quán đối tượng được kết hợp trên cùng tập ứng viên. Thiết kế được đánh giá bằng đối chứng thành phần, phân tích độ bất định và các độ đo chất lượng caption cùng ảo giác đối tượng.
+Từ các hướng nghiên cứu trên, bài báo tập trung vào việc liên kết prompt đối tượng–quan hệ riêng ảnh với biểu diễn vùng và kết hợp các tín hiệu lựa chọn đầu ra. Mô hình kết hợp ngân hàng ngữ nghĩa, căn chỉnh theo tầng và decoder hai nhánh với bộ thích nghi prompt. Bộ thích nghi hợp nhất embedding prompt, ROI và hình học, đồng thời ràng buộc phạm vi cập nhật bằng mặt nạ không gian. Ở đầu ra, điểm decoder, độ phù hợp CLIP và tính nhất quán đối tượng được kết hợp trên cùng tập ứng viên. Thiết kế được đánh giá bằng đối chứng thành phần, phân tích độ bất định và các độ đo chất lượng caption cùng ảo giác đối tượng.
 
 \Needspace{100mm}
 \section{Phương pháp đề xuất}
@@ -95,7 +94,7 @@ Trong đó, $W_p,b_p$ là tham số có thể học; chỉ số hàng của $V$ 
 
 \textbf{Ngân hàng ngữ nghĩa (M1).} Danh từ và động từ được trích từ caption TRAIN bằng POS tagging và lemmatization với spaCy \texttt{en\_core\_web\_sm}, lọc tần suất tối thiểu 5 và loại trùng. Hai mẫu ``a photo of a \{lemma\} và ``a photo contains the action of \{lemma\} được mã hóa bằng CLIP và chuẩn hóa $L_2$, tạo ngân hàng cố định $B_n\in\R^{5269	imes512}$ và $B_v\in\R^{1594	imes512}$.
 
-\textbf{Căn chỉnh theo tầng (M2).} Cơ chế tổng hợp và căn chỉnh được kế thừa từ CSA-Net~\cite{csa}. Với $B\in\R^{M\times d}$, $d=512$, ngân hàng được tổng hợp thành $K=150$ prototype:
+\textbf{Căn chỉnh theo tầng (M2).} M2 tổng hợp ngân hàng ngữ nghĩa thành các prototype có thể học và căn chỉnh theo tầng đối tượng–quan hệ~\cite{csa}. Với $B\in\R^{M\times d}$, $d=512$, ngân hàng được tổng hợp thành $K=150$ prototype:
 \begin{equation}
 A=\operatorname{softmax}_{M}\!\bigl(f_a(BW_a)\bigr),\qquad
 P=A^\top(BW_b)\in\R^{K\times d}.
@@ -219,7 +218,7 @@ với $q_k=0$ nếu $S_k$ rỗng. Caption cuối được chọn bằng
 \left(0{,}3\widetilde D_k+0{,}4\widetilde C_k+0{,}3O_k\right).
 \label{eq:rerank}
 \end{equation}
-Trọng số được cố định trước các lượt TEST được báo cáo; nếu bằng điểm, ưu tiên thứ hạng beam ban đầu. Thuật toán~\ref{alg:infer} sử dụng ảnh và phát hiện đối tượng, không sử dụng caption tham chiếu để chọn câu. Điểm $O_k$ hỗ trợ lựa chọn giữa các ứng viên; detector bỏ sót có thể làm caption đúng bị phạt, nên điểm này không được dùng như bằng chứng xác nhận ảo giác hoặc bộ đánh giá quan hệ. Trong ablation, nhánh chỉ dùng decoder và CLIP giữ tỷ lệ $D:C=3:4$, tức trọng số $3/7$ và $4/7$ sau chuẩn hóa. Cách bỏ điểm đối tượng này giữ tỷ lệ hai tín hiệu còn lại, thay vì chuyển trọng số bị bỏ sang decoder.
+Các trọng số xếp hạng được giữ cố định khi đánh giá, không điều chỉnh theo kết quả TEST; nếu bằng điểm, ưu tiên thứ hạng beam ban đầu. Thuật toán~\ref{alg:infer} sử dụng ảnh và phát hiện đối tượng, không sử dụng caption tham chiếu để chọn câu. Điểm $O_k$ hỗ trợ lựa chọn giữa các ứng viên; detector bỏ sót có thể làm caption đúng bị phạt, nên điểm này không được dùng như bằng chứng xác nhận ảo giác hoặc bộ đánh giá quan hệ. Trong ablation, nhánh chỉ dùng decoder và CLIP giữ tỷ lệ $D:C=3:4$, tức trọng số $3/7$ và $4/7$ sau chuẩn hóa. Cách bỏ điểm đối tượng này giữ tỷ lệ hai tín hiệu còn lại, thay vì chuyển trọng số bị bỏ sang decoder.
 
 \begin{algorithm}[H]
 \caption{Suy luận và lựa chọn caption}\label{alg:infer}
@@ -320,9 +319,9 @@ Rerank: \emph{a gray cat eating an apple on the floor}
 
 \Needspace{68mm}
 \subsection{Đánh giá ảnh hưởng của các thành phần}
-\subsubsection*{Ngân hàng ngữ nghĩa và nội dung prompt}
+\subsubsection*{Khối căn chỉnh ngữ nghĩa và thông tin prompt}
 \input{table_ablation.tex}
-Để đánh giá ảnh hưởng của ngân hàng và prompt, Bảng~\ref{tab:ablation} so sánh các cấu hình dùng seed 42, 10 epoch CE và cùng quy tắc chọn checkpoint bằng VALID. Cấu hình M2 bổ sung ngân hàng và các khối căn chỉnh lên baseline. Cấu hình ``M2 + M3, chữ 0'' giữ kiến trúc bộ thích nghi, đặc trưng vùng, liên kết ROI và hình học, nhưng đặt embedding prompt bằng 0 trong cả huấn luyện và đánh giá. Đối chứng này xem xét phần thông tin chữ trong M3, thay vì chỉ vô hiệu hóa mô-đun ở thời điểm suy luận.
+Để đánh giá khối căn chỉnh ngữ nghĩa và thông tin prompt, Bảng~\ref{tab:ablation} so sánh các cấu hình dùng seed 42, 10 epoch CE và cùng quy tắc chọn checkpoint bằng VALID. Cấu hình M2 bổ sung ngân hàng và các khối căn chỉnh lên baseline. Cấu hình ``M2 + M3, chữ 0'' giữ kiến trúc bộ thích nghi, đặc trưng vùng, liên kết ROI và hình học, nhưng đặt embedding prompt bằng 0 trong cả huấn luyện và đánh giá. Đối chứng này xem xét phần thông tin chữ trong M3, thay vì chỉ vô hiệu hóa mô-đun ở thời điểm suy luận.
 
 Khi bổ sung M2, CIDEr tăng từ 119,96 lên 121,41 và CHAIRs giảm từ 5,22\% xuống 4,70\%. Với đầy đủ M3, kết quả đạt 121,64 CIDEr và CHAIRs 3,96\%. So với M2, Full cải thiện CIDEr và CHAIRs, trong khi M2 đạt BLEU-4, METEOR và SPICE cao hơn. Khi giữ kiến trúc M3 và chỉ thay nội dung chữ, Full cao hơn cấu hình chữ 0 là 0,458 điểm CIDEr và thấp hơn 0,56 điểm phần trăm CHAIRs. Độ bất định của các chênh lệch được phân tích bằng bootstrap; kết quả từ một lượt huấn luyện chưa đủ để xác lập đóng góp độc lập của từng thành phần.
 

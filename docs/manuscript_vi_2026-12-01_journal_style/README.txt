@@ -1,9 +1,9 @@
-BẢN THẢO LATEX V10 — TỔNG HỢP CÔNG TRÌNH LIÊN QUAN — 05/12/2026
+BẢN THẢO LATEX V11 — SỬA GÓP Ý TRANG ĐẦU — 05/12/2026
 
-Đã bổ sung tác giả Lê Đức Anh, Nguyễn Văn Thịnh và email người dùng cung cấp.
-Đơn vị: Trường Đại học Sư phạm Thành phố Hồ Chí Minh, theo ngữ cảnh dự án.
-Không suy đoán vai trò tác giả liên hệ. Có thể chỉnh ba macro PaperAuthors,
-PaperAffiliation, PaperEmail trước PaperTitleBlock trong main.tex.
+Khối tác giả, đơn vị và email được để trống theo yêu cầu, sẽ bổ sung ở bản cuối.
+PDFauthor cũng để trống; nhãn đầu trang đầu đã bỏ. Để thêm thông tin sau này,
+chỉnh PaperAuthors, PaperAffiliation, PaperEmail trong main.tex và PDFauthor.
+Tên bài: Chú thích ảnh bằng căn chỉnh prompt đối tượng–quan hệ theo vùng và xếp hạng lại.
 
 Nội dung theo paper layout.docx và yêu cầu bảng công trình công bố tại4.1:
 I. Giới thiệu với bốn đóng góp (hai thiết kế/tích hợp và hai nhóm thực nghiệm).
@@ -27,7 +27,11 @@ II được viết lại theo nhóm vấn đề, không chia tiểu mục hay t�
 Khung chính I–VI giống bàiHUFLIT; giữ cách đánh số và thứ tự mụcIV theo layoutuser.
 Toàn văn ngoàiII không thay đổi, ngoại trừ neo bố cục trướcIII để giữ hình pipeline
 đúng vị trí. STYLE_REFERENCE_TINH.json ghi rõ nguồn đúng và lịch sử nhầm nguồn.
-Các giới hạn được giữ đầy đủ; bản PDF/ZIP V6–V9 không sửa.
+V11 sửa sáu góp ý: ẩn thông tin tác giả, bỏ nhãn đầu trang, đổi tiêu đề; làm rõ
+quy tắc đánh giá TEST; thay cách gọi ablation ngân hàng bằng đánh giá khối căn
+chỉnh ngữ nghĩa và thông tin prompt. Mô tả trực tiếp cơ chế ởI/II/III và giữ
+citation liên quan; không thêm nhận định nguyên bản cho các toán tử nền.
+Các giới hạn được giữ đầy đủ; bản PDF/ZIP V6–V10 không sửa.
 
 Bảng table_rerank.tex — D/DC/DCO cùng5000TEST×5beams, nguồn mô hình
 v202 và kết quả chấm v223. Không tuning TEST, không train hoặc chạy scorer mới.

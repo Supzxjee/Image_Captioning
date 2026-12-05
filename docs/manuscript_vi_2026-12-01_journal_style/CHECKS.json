@@ -1,17 +1,9 @@
 {
   "date": "2026-12-05",
-  "version": 10,
+  "version": 11,
   "status": "PASS",
-  "checks_count": 35,
+  "checks_count": 37,
   "checks": [
-    {
-      "check": "Content outside Section II unchanged; one layout-only Needspace added before III",
-      "passed": true
-    },
-    {
-      "check": "Five continuous related-work paragraphs without subsections",
-      "passed": true
-    },
     {
       "check": "10 equation blocks unchanged",
       "passed": true
@@ -50,10 +42,6 @@
     },
     {
       "check": "Unchanged references.tex",
-      "passed": true
-    },
-    {
-      "check": "Unchanged journal-layout.sty",
       "passed": true
     },
     {
@@ -101,27 +89,43 @@
       "passed": true
     },
     {
+      "check": "Only style edit removes first-page draft label",
+      "passed": true
+    },
+    {
+      "check": "Author block and contact details blank",
+      "passed": true
+    },
+    {
+      "check": "No inheritance wording in manuscript",
+      "passed": true
+    },
+    {
+      "check": "No bank-isolated-ablation wording",
+      "passed": true
+    },
+    {
+      "check": "TEST statement clarified and exposure limitation retained",
+      "passed": true
+    },
+    {
+      "check": "Relevant CSA citation preserved in related work and method",
+      "passed": true
+    },
+    {
       "check": "Citation keys and first-occurrence order unchanged",
       "passed": true
     },
     {
-      "check": "Four published comparison methods analyzed in II",
+      "check": "All experimental and conclusion numeric values unchanged",
       "passed": true
     },
     {
-      "check": "No thesis-only methods imported",
+      "check": "Scientific limitations retained",
       "passed": true
     },
     {
-      "check": "Unique labels and all references resolve",
-      "passed": true
-    },
-    {
-      "check": "Correct HUFLIT PDF source SHA",
-      "passed": true
-    },
-    {
-      "check": "Historical thesis source correction explicit",
+      "check": "All references resolve",
       "passed": true
     },
     {
@@ -133,24 +137,28 @@
       "passed": true
     },
     {
-      "check": "Preserved Bai_bao_chu_thich_anh_v9.pdf",
+      "check": "PDF author metadata empty and contacts absent",
       "passed": true
     },
     {
-      "check": "Preserved Bai_bao_chu_thich_anh_v9_LaTeX.zip",
+      "check": "PDF title metadata matches new title",
       "passed": true
     },
     {
-      "check": "Final layout anchor preserves method overview and pipeline before3.2",
+      "check": "Preserved Bai_bao_chu_thich_anh_v10.pdf",
+      "passed": true
+    },
+    {
+      "check": "Preserved Bai_bao_chu_thich_anh_v10_LaTeX.zip",
       "passed": true
     }
   ],
   "pages": 12,
-  "pdf_sha256": "5ee5420440d2788ec937c186ec321409bf0bbe6753802b993922d2058c5a87fd",
+  "pdf_sha256": "85177c24c49b4b46b567a244b91d14a1cfafe59bce4640990086d873a58ec1f6",
   "models_or_scorers_executed": false,
-  "scope": "Section II prose only; source correction to actual HUFLIT article; main section structure audited",
+  "scope": "Six user PDF comments; author/header/title and wording only; sources and scientific results retained",
   "compiler": "Tectonic0.17.0; Cambria",
-  "nonfatal_compiler_warnings": "Existing fonts/package warnings; no observed PDF replacement glyphs or undefined references",
+  "nonfatal_compiler_warnings": "Known font/package warnings; no missing PDF glyphs or unresolved references",
   "visual_review": {
     "reviewed": true,
     "pages": [
@@ -168,13 +176,50 @@
       12
     ],
     "newly_inspected": [
+      1,
       2,
-      3
+      3,
+      5,
+      6,
+      7,
+      9
     ],
-    "other_pages": "Final renders byte-identical to V9 pages already inspected; page3 reinspected for method placement",
+    "other_pages": "Final renders byte-identical to already visually inspected V10 pages",
     "renderer": "Poppler, 100 dpi",
-    "changed_renders_vs_v9": [
-      "page-02.png"
+    "changed_renders_vs_v10": [
+      "page-01.png",
+      "page-02.png",
+      "page-03.png",
+      "page-05.png",
+      "page-06.png",
+      "page-07.png",
+      "page-09.png"
     ]
-  }
+  },
+  "comments_addressed": [
+    {
+      "comment": 1,
+      "change": "Author, affiliation, email macros and PDFauthor left empty; add at final stage"
+    },
+    {
+      "comment": 2,
+      "change": "First-page draft label removed"
+    },
+    {
+      "comment": 3,
+      "change": "New title emphasizing region-linked prompt alignment and reranking"
+    },
+    {
+      "comment": 4,
+      "change": "Explained fixed scoring rules and unchanged rerank weights during evaluation, without adjustment by TEST score"
+    },
+    {
+      "comment": 5,
+      "change": "Replaced bank-ablation wording with semantic alignment block and prompt-information evaluation; does not imply isolated-bank ablation"
+    },
+    {
+      "comment": 6,
+      "change": "Removed all inheritance statements in I,II,III; neutral descriptions and relevant citations retained"
+    }
+  ]
 }
