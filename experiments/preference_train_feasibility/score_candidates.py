@@ -16,13 +16,17 @@ from audit_common import (N,WEIGHT_SHA,RULE,SEED,digest,read,save,sha,jsonl,pair
 
 
 def load_chair(path):
+    path=Path(path).resolve()
+    sys.path.insert(0,str(path.parent))
     import chair
+    if Path(chair.__file__).resolve()!=path.with_name('chair.py'):
+        raise ValueError('Wrong CHAIR module; use the sealed cache source')
     class Reader(pickle.Unpickler):
         def find_class(self,module,name):
             if name == 'CHAIR' and module in ('chair','__main__'): return chair.CHAIR
             return super().find_class(module,name)
     # Only load cache whose member SHA was checked against the sealed original receipt.
-    return Reader(Path(path).open('rb')).load()
+    with path.open('rb') as stream:return Reader(stream).load()
 
 
 def fixed_compute(scorer, documents):

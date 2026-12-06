@@ -55,16 +55,16 @@ def run():
     # Standard-library tests deliberately cannot import Torch/scorers at host.
     result=subprocess.run([sys.executable,str(HERE/'test_audit.py')],capture_output=True,text=True)
     print(result.stderr)
-    check('12 stdlib regression checks',result.returncode==0 and 'Ran 12 tests' in result.stderr)
+    check('13 stdlib regression checks',result.returncode==0 and 'Ran 13 tests' in result.stderr)
     result=dict(status='HOST_STATIC_AND_STDLIB_PASS',checks=len(checks),passed=checks,
-        regression_tests=12,notebook_sha256=manifest['notebook_sha256'],
+        regression_tests=13,notebook_sha256=manifest['notebook_sha256'],
         model_or_cuda_executed=False,real_data_read=False,real_scorer_or_Java_executed=False,
         Kaggle_API_called=False,HTML_visual_browser_tested=False,
         pending=['Kaggle CUDA/runtime imports','exact private API access','mounted cache mapping and data checks',
                  'TRAIN reference/CHAIR union compatibility','actual scorer fixture and fixed-IDF values',
                  'real frozen beam generation','real offline image availability and human labels'])
     (HERE/'CHECKS.json').write_text(json.dumps(result,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
-    print(result['status'],result['checks'],'packaging checks +12 stdlib tests')
+    print(result['status'],result['checks'],'packaging checks +13 stdlib tests')
 
 
 if __name__=='__main__':run()

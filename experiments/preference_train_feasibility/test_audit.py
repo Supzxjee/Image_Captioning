@@ -3,6 +3,9 @@ import ast
 from copy import deepcopy
 import json
 from pathlib import Path
+import pickle
+import sys
+import tempfile
 import unittest
 from audit_common import (choose_ids,token_length,length_gap,pair_options,wilson,manual_outcome,
                           manual_sample,validate_beams,RULE)
@@ -84,6 +87,18 @@ class Checks(unittest.TestCase):
         for forbidden in ('torch.optim','loss.backward','model.train()'):self.assertNotIn(forbidden,s)
         source=(here/'score_candidates.py').read_text(encoding='utf-8')
         self.assertIn('training_documents',source);self.assertIn('113287',source)
+
+    def test_chair_source_resolves_from_preserved_asset_directory(self):
+        from score_candidates import load_chair
+        oldpath=sys.path[:];oldmodule=sys.modules.pop('chair',None)
+        try:
+            with tempfile.TemporaryDirectory(prefix='chair-import-fixture-') as tmp:
+                root=Path(tmp);(root/'chair.py').write_text('class CHAIR: pass\n',encoding='utf-8')
+                (root/'chair.pkl').write_bytes(pickle.dumps({'fixture_only':True}))
+                self.assertEqual(load_chair(root/'chair.pkl'),{'fixture_only':True})
+        finally:
+            sys.path[:]=oldpath;sys.modules.pop('chair',None)
+            if oldmodule is not None:sys.modules['chair']=oldmodule
 
 
 if __name__=='__main__':unittest.main(verbosity=2)

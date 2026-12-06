@@ -56,10 +56,10 @@
     "no automatic chosen/rejected labels in blind page",
     "review defaults unanswered",
     "offline review JavaScript parses",
-    "12 stdlib regression checks"
+    "13 stdlib regression checks"
   ],
-  "regression_tests": 12,
-  "notebook_sha256": "1d6f460a11d4d31107bac916699b174d0d4c69905eb8e41a21bd854131d3273d",
+  "regression_tests": 13,
+  "notebook_sha256": "05977b30edfd7c3b4fdef61672f1c9431e619b40d17e88518acecee1ce64ec0b",
   "model_or_cuda_executed": false,
   "real_data_read": false,
   "real_scorer_or_Java_executed": false,
