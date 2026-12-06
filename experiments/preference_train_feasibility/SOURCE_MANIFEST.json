@@ -1,0 +1,44 @@
+{
+  "notebook": "PREFERENCE_TRAIN5000_FULL_V202_BEAM5_2GPU.ipynb",
+  "notebook_sha256": "1d6f460a11d4d31107bac916699b174d0d4c69905eb8e41a21bd854131d3273d",
+  "notebook_bytes": 57209,
+  "code_bytes": 51553,
+  "payload_sha256": {
+    "csa_patch_model.py": "99b6441c4205b142256192cc3d840a905e00ecc1e730f30e1f5eb2c3cf8dc220",
+    "bank_layers.py": "139edbb1b73caf3dadaf5c960b25542e282f88baf2ce9bdf141de922ceacbc09",
+    "semantic_patch_model.py": "10a385859ea1389a71f14a7a76e16a6989feb73fd581ca89659eab50ec53a0f3",
+    "memory_fusion.py": "a70947e22263ddd27a7896a94cfb35cfff73102370288c53f86529964ea8f087",
+    "patch_model.py": "dfe6b1d83bfc1e3c7961268fb104bc1f4092129e7d9400841568a3204dc57a70",
+    "patch_beam.py": "53fcb5b22bb9f05d795fbd4f539cfd4ff0af39c1dea679f7df1a933edf2754be",
+    "cuda_runtime_guard.py": "640b5debc81607e3504930e4042571636cc3fbd525a6d0e5eb45abdd141fb773",
+    "CACHE_PARTS.json": "50632a1ea657604915fdfa9396320d5c1649df408a28b6b8003b0eab601f3519",
+    "semantic_data.py": "203de835a7576e2b82c91a532076d613d7c65b68ca3064870a7d746bcb1ec70b",
+    "full_epoch_data.py": "203e5600518761400bfe5af4ba8ac46a443e309ec40a4e8f2bd867be44887d44",
+    "coco_annotations.py": "1678a1165ff921fa45dd15a18c11ab9509dfd5b0e52eea7a45795fe18de9015a",
+    "audit_common.py": "7232f24ebb3b1ea3a62167f45604a87308c38f0c6b55c6783f6faa9ae947bffc",
+    "prepare_inputs.py": "2f90f1bd10372fb321dcd02890ce40ad320ed4fa3ba18a897b0eccc99b049589",
+    "generate_candidates.py": "fd218e9a4cd0132b58ccdfeaf4a8800a8dcd6f23ac8742b8280af7595ebf4bb4",
+    "score_candidates.py": "0ba464c5c2966f8264e6bb491cd07dee43f428fce4beac8fc8ccadf924ebc246",
+    "manual_review.py": "e3f39adcb8460e3d06a5ac38f3910457208862747452902bfc823ab92b38e64c",
+    "test_audit.py": "1a90c48b33588cb0e5e7e174a9c8ea5621d2aeda162c7fa1011f1bcc6fc98849",
+    "PROTOCOL.md": "b7f04749e470212cde83d629ba88594d5f31a81c2fed8dad460a8609917a809c"
+  },
+  "unchanged_parent_files": [
+    "csa_patch_model.py",
+    "bank_layers.py",
+    "semantic_patch_model.py",
+    "memory_fusion.py",
+    "patch_model.py",
+    "patch_beam.py",
+    "cuda_runtime_guard.py",
+    "CACHE_PARTS.json"
+  ],
+  "extracted_unchanged_blocks": [
+    "semantic_data.ARRAYS",
+    "semantic_data.SemanticContext",
+    "full_epoch_data.FullTrain"
+  ],
+  "metadata_import_change": "coco_annotations: audit_data.sha -> audit_common.sha; same SHA256 function",
+  "full_patch_copy": false,
+  "local_model_or_scorer_executed": false
+}
