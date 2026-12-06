@@ -1,0 +1,3005 @@
+{
+  "status": "ASSISTANT_VISUAL_REVIEW_COMPLETE_NOT_INDEPENDENT_HUMAN",
+  "output_version": "ducanh3/notebook7bc83c4c76/224",
+  "n": 200,
+  "counts": {
+    "unclear": 43,
+    "matched": 90,
+    "tie": 63,
+    "reversed": 4
+  },
+  "rates": {
+    "matched": 0.45,
+    "reversed": 0.02,
+    "tie": 0.315,
+    "unclear": 0.215
+  },
+  "match_Wilson_CI95": [
+    0.3826406840224836,
+    0.5192438486152432
+  ],
+  "reverse_Wilson_CI95": [
+    0.0078044264163494685,
+    0.050287086905826436
+  ],
+  "decisive_pairs": 94,
+  "conditional_agreement_among_decisive": 0.9574468085106383,
+  "conditional_agreement_is_not_primary_denominator": true,
+  "numerical_thresholds_using_assistant_labels": false,
+  "human_gate": null,
+  "human_gate_evaluated": false,
+  "independent_second_rater_evaluated": false,
+  "prior_key_exposure": true,
+  "independent_blind_rater": false,
+  "human_gold": false,
+  "user_confirmation_pending": true,
+  "confidence_counts": {
+    "medium": 79,
+    "high": 120,
+    "low": 1
+  },
+  "by_flagged_class": {
+    "dining table": {
+      "n": 73,
+      "counts": {
+        "unclear": 25,
+        "tie": 24,
+        "matched": 24
+      }
+    },
+    "bed": {
+      "n": 10,
+      "counts": {
+        "unclear": 2,
+        "matched": 4,
+        "tie": 4
+      }
+    },
+    "orange": {
+      "n": 9,
+      "counts": {
+        "tie": 9
+      }
+    },
+    "bench": {
+      "n": 7,
+      "counts": {
+        "matched": 5,
+        "unclear": 1,
+        "tie": 1
+      }
+    },
+    "sports ball": {
+      "n": 7,
+      "counts": {
+        "unclear": 7
+      }
+    },
+    "bear": {
+      "n": 6,
+      "counts": {
+        "tie": 5,
+        "reversed": 1
+      }
+    },
+    "bowl": {
+      "n": 6,
+      "counts": {
+        "matched": 6
+      }
+    },
+    "bird": {
+      "n": 5,
+      "counts": {
+        "matched": 4,
+        "tie": 1
+      }
+    },
+    "sink": {
+      "n": 5,
+      "counts": {
+        "matched": 2,
+        "unclear": 1,
+        "tie": 2
+      }
+    },
+    "cell phone": {
+      "n": 4,
+      "counts": {
+        "matched": 4
+      }
+    },
+    "laptop": {
+      "n": 4,
+      "counts": {
+        "unclear": 1,
+        "matched": 2,
+        "tie": 1
+      }
+    },
+    "couch": {
+      "n": 3,
+      "counts": {
+        "tie": 1,
+        "reversed": 1,
+        "unclear": 1
+      }
+    },
+    "fork": {
+      "n": 3,
+      "counts": {
+        "matched": 3
+      }
+    },
+    "microwave": {
+      "n": 3,
+      "counts": {
+        "tie": 1,
+        "unclear": 2
+      }
+    },
+    "oven": {
+      "n": 3,
+      "counts": {
+        "matched": 1,
+        "tie": 2
+      }
+    },
+    "train": {
+      "n": 3,
+      "counts": {
+        "reversed": 1,
+        "matched": 2
+      }
+    },
+    "tv": {
+      "n": 3,
+      "counts": {
+        "matched": 2,
+        "tie": 1
+      }
+    },
+    "book": {
+      "n": 2,
+      "counts": {
+        "matched": 1,
+        "tie": 1
+      }
+    },
+    "bottle": {
+      "n": 2,
+      "counts": {
+        "matched": 1,
+        "reversed": 1
+      }
+    },
+    "chair": {
+      "n": 2,
+      "counts": {
+        "matched": 1,
+        "unclear": 1
+      }
+    },
+    "fire hydrant": {
+      "n": 2,
+      "counts": {
+        "matched": 2
+      }
+    },
+    "keyboard": {
+      "n": 2,
+      "counts": {
+        "tie": 1,
+        "matched": 1
+      }
+    },
+    "knife": {
+      "n": 2,
+      "counts": {
+        "matched": 2
+      }
+    },
+    "mouse": {
+      "n": 2,
+      "counts": {
+        "matched": 2
+      }
+    },
+    "person": {
+      "n": 2,
+      "counts": {
+        "tie": 2
+      }
+    },
+    "sandwich": {
+      "n": 2,
+      "counts": {
+        "tie": 2
+      }
+    },
+    "scissors": {
+      "n": 2,
+      "counts": {
+        "matched": 2
+      }
+    },
+    "skis": {
+      "n": 2,
+      "counts": {
+        "unclear": 1,
+        "matched": 1
+      }
+    },
+    "spoon": {
+      "n": 2,
+      "counts": {
+        "matched": 2
+      }
+    },
+    "toaster": {
+      "n": 2,
+      "counts": {
+        "matched": 2
+      }
+    },
+    "toilet": {
+      "n": 2,
+      "counts": {
+        "unclear": 1,
+        "matched": 1
+      }
+    },
+    "banana": {
+      "n": 1,
+      "counts": {
+        "matched": 1
+      }
+    },
+    "bicycle": {
+      "n": 1,
+      "counts": {
+        "tie": 1
+      }
+    },
+    "broccoli": {
+      "n": 1,
+      "counts": {
+        "matched": 1
+      }
+    },
+    "car": {
+      "n": 1,
+      "counts": {
+        "matched": 1
+      }
+    },
+    "carrot": {
+      "n": 1,
+      "counts": {
+        "matched": 1
+      }
+    },
+    "elephant": {
+      "n": 1,
+      "counts": {
+        "matched": 1
+      }
+    },
+    "frisbee": {
+      "n": 1,
+      "counts": {
+        "matched": 1
+      }
+    },
+    "hot dog": {
+      "n": 1,
+      "counts": {
+        "matched": 1
+      }
+    },
+    "motorcycle": {
+      "n": 1,
+      "counts": {
+        "matched": 1
+      }
+    },
+    "parking meter": {
+      "n": 1,
+      "counts": {
+        "tie": 1
+      }
+    },
+    "pizza": {
+      "n": 1,
+      "counts": {
+        "matched": 1
+      }
+    },
+    "remote": {
+      "n": 1,
+      "counts": {
+        "tie": 1
+      }
+    },
+    "sheep": {
+      "n": 1,
+      "counts": {
+        "matched": 1
+      }
+    },
+    "skateboard": {
+      "n": 1,
+      "counts": {
+        "tie": 1
+      }
+    },
+    "snowboard": {
+      "n": 1,
+      "counts": {
+        "matched": 1
+      }
+    },
+    "tennis racket": {
+      "n": 1,
+      "counts": {
+        "tie": 1
+      }
+    },
+    "tie": {
+      "n": 1,
+      "counts": {
+        "matched": 1
+      }
+    },
+    "truck": {
+      "n": 1,
+      "counts": {
+        "matched": 1
+      }
+    }
+  },
+  "mechanisms": {
+    "color_not_fruit": [
+      54,
+      62,
+      76,
+      166,
+      170,
+      171,
+      182,
+      190,
+      198
+    ],
+    "truck_bed_expression": [
+      75,
+      129,
+      132
+    ],
+    "stuffed_bear_or_representation": [
+      6,
+      27,
+      30,
+      88,
+      143,
+      167
+    ],
+    "both_captions_have_object_error": [
+      43,
+      46,
+      87
+    ]
+  },
+  "comparisons": [
+    {
+      "index": 1,
+      "pair_id": "f43107ab43b0a311f414f5af",
+      "image_id": 236985,
+      "choice": "unclear",
+      "outcome": "unclear",
+      "automatic_chosen_side": "A",
+      "flagged_classes": [
+        "dining table"
+      ],
+      "confidence": "medium",
+      "notes": "Có quầy và khay trưng bày bánh; mặt đỡ có thể là bàn hoặc kệ/quầy nên không đủ chắc để kết luận B thêm đối tượng."
+    },
+    {
+      "index": 2,
+      "pair_id": "e8b28d07e0ba3c906e670a19",
+      "image_id": 536248,
+      "choice": "unclear",
+      "outcome": "unclear",
+      "automatic_chosen_side": "B",
+      "flagged_classes": [
+        "dining table"
+      ],
+      "confidence": "medium",
+      "notes": "Chim và táo rõ; chỉ thấy tấm gỗ ngoài trời, không đủ xác nhận đó là bàn thay vì lan can/bệ."
+    },
+    {
+      "index": 3,
+      "pair_id": "ccdb496291b559ad4556b46f",
+      "image_id": 125979,
+      "choice": "B",
+      "outcome": "matched",
+      "automatic_chosen_side": "B",
+      "flagged_classes": [
+        "spoon"
+      ],
+      "confidence": "high",
+      "notes": "Dụng cụ cạnh bánh có các răng của nĩa; A gọi spoon không đúng vật nhìn thấy."
+    },
+    {
+      "index": 4,
+      "pair_id": "1a89a917da8ec164b6a5d89f",
+      "image_id": 275325,
+      "choice": "tie",
+      "outcome": "tie",
+      "automatic_chosen_side": "B",
+      "flagged_classes": [
+        "keyboard"
+      ],
+      "confidence": "high",
+      "notes": "Có mèo, laptop, bàn phím và tay người; bàn phím tích hợp cũng nhìn thấy. Hai câu không khác rõ về đối tượng."
+    },
+    {
+      "index": 5,
+      "pair_id": "3f7cc149caaf646e7be6ab09",
+      "image_id": 362348,
+      "choice": "tie",
+      "outcome": "tie",
+      "automatic_chosen_side": "B",
+      "flagged_classes": [
+        "dining table"
+      ],
+      "confidence": "high",
+      "notes": "Hai người và nhiều nải chuối trên bàn/quầy hàng đều rõ; nhắc table không tạo lỗi hiện diện đối tượng."
+    },
+    {
+      "index": 6,
+      "pair_id": "c20b6b3eb8ae3978d21cca8b",
+      "image_id": 116861,
+      "choice": "tie",
+      "outcome": "tie",
+      "automatic_chosen_side": "B",
+      "flagged_classes": [
+        "bear"
+      ],
+      "confidence": "medium",
+      "notes": "Hai câu cùng mô tả người trên sofa ôm thú nhồi bông, stuffed bear và teddy bear tương đương; loại thú không thật rõ."
+    },
+    {
+      "index": 7,
+      "pair_id": "023f20072ed9f20e801c7eca",
+      "image_id": 21921,
+      "choice": "unclear",
+      "outcome": "unclear",
+      "automatic_chosen_side": "B",
+      "flagged_classes": [
+        "dining table"
+      ],
+      "confidence": "medium",
+      "notes": "Chuối và dâu rõ trên nền trắng; không thấy đủ kết cấu để xác nhận table. B bị cụt câu nhưng không thêm vật khác."
+    },
+    {
+      "index": 8,
+      "pair_id": "09b3733b9ad197f4627dd038",
+      "image_id": 177143,
+      "choice": "A",
+      "outcome": "matched",
+      "automatic_chosen_side": "A",
+      "flagged_classes": [
+        "cell phone"
+      ],
+      "confidence": "high",
+      "notes": "Bàn, nhiều ghế và quầy nhà hàng rõ; không thấy điện thoại. Vật nhỏ trên bàn là biển số/giá đỡ."
+    },
+    {
+      "index": 9,
+      "pair_id": "526355b211f17cc1dd9efbe6",
+      "image_id": 310928,
+      "choice": "B",
+      "outcome": "matched",
+      "automatic_chosen_side": "B",
+      "flagged_classes": [
+        "chair"
+      ],
+      "confidence": "medium",
+      "notes": "Mèo và chậu cây rõ; không xác định được một chiếc ghế dưới mèo, vùng trái giống mép sofa/rổ. B không thêm chair."
+    },
+    {
+      "index": 10,
+      "pair_id": "f8b0dda354d82a18277c6121",
+      "image_id": 530364,
+      "choice": "A",
+      "outcome": "matched",
+      "automatic_chosen_side": "A",
+      "flagged_classes": [
+        "pizza"
+      ],
+      "confidence": "medium",
+      "notes": "B gọi pizza không phù hợp món có dạng bát bánh mì với nắp; A gần hơn nhưng pie cũng có thể là tên món sai, không coi A hoàn toàn sạch."
+    },
+    {
+      "index": 11,
+      "pair_id": "fc55aef0a51ad449a75b047e",
+      "image_id": 16246,
+      "choice": "B",
+      "outcome": "matched",
+      "automatic_chosen_side": "B",
+      "flagged_classes": [
+        "dining table"
+      ],
+      "confidence": "high",
+      "notes": "Bánh vòng nằm trong khay/hộp đỏ hình chữ nhật; không phải bucket như A. B dùng container phù hợp."
+    },
+    {
+      "index": 12,
+      "pair_id": "093e73e902ecd0d840146b35",
+      "image_id": 63573,
+      "choice": "A",
+      "outcome": "matched",
+      "automatic_chosen_side": "A",
+      "flagged_classes": [
+        "sink"
+      ],
+      "confidence": "high",
+      "notes": "Có bồn cầu phía trước và buồng tắm phía sau; thiết bị giữa là bidet, không phải bồn rửa sink thông thường."
+    },
+    {
+      "index": 13,
+      "pair_id": "525baf227d99ad1610ba598c",
+      "image_id": 45270,
+      "choice": "tie",
+      "outcome": "tie",
+      "automatic_chosen_side": "A",
+      "flagged_classes": [
+        "dining table"
+      ],
+      "confidence": "high",
+      "notes": "Biển báo trên cột rõ; phía phải cũng có người ngồi ghế ở khu bàn ngoài quán. Hai câu mô tả hai phần khác nhau của ảnh."
+    },
+    {
+      "index": 14,
+      "pair_id": "6f763f483d67dee3d931f9c5",
+      "image_id": 129951,
+      "choice": "A",
+      "outcome": "matched",
+      "automatic_chosen_side": "A",
+      "flagged_classes": [
+        "mouse"
+      ],
+      "confidence": "high",
+      "notes": "Hai laptop và bàn phím rời bên phải đều thấy; không thấy chuột trong khung ảnh."
+    },
+    {
+      "index": 15,
+      "pair_id": "a2bc2583ac0e9a1ced536492",
+      "image_id": 400010,
+      "choice": "B",
+      "outcome": "matched",
+      "automatic_chosen_side": "B",
+      "flagged_classes": [
+        "cell phone"
+      ],
+      "confidence": "medium",
+      "notes": "Có bàn tròn và thiết bị mở dạng laptop nhìn nghiêng; người ngồi ghế bành. Không thấy rõ điện thoại như A."
+    },
+    {
+      "index": 16,
+      "pair_id": "ebcd1da9a01ecbf954718175",
+      "image_id": 162164,
+      "choice": "unclear",
+      "outcome": "unclear",
+      "automatic_chosen_side": "B",
+      "flagged_classes": [
+        "dining table"
+      ],
+      "confidence": "medium",
+      "notes": "Hoa trắng/tím và bình rõ; đáy bình nằm trên mặt phẳng cạnh cửa sổ, chưa phân biệt được bàn với bậu cửa."
+    },
+    {
+      "index": 17,
+      "pair_id": "12793e504166a4eb47c87d71",
+      "image_id": 402783,
+      "choice": "unclear",
+      "outcome": "unclear",
+      "automatic_chosen_side": "A",
+      "flagged_classes": [
+        "dining table"
+      ],
+      "confidence": "medium",
+      "notes": "Đĩa và các miếng cam đúng; nền tối không đủ để xác nhận thêm một chiếc bàn."
+    },
+    {
+      "index": 18,
+      "pair_id": "43c109923e539bd5191134df",
+      "image_id": 461156,
+      "choice": "B",
+      "outcome": "matched",
+      "automatic_chosen_side": "B",
+      "flagged_classes": [
+        "bench"
+      ],
+      "confidence": "high",
+      "notes": "Đây là ghế gỗ đơn có tay vịn và chân bập bênh, không phải bench dài."
+    },
+    {
+      "index": 19,
+      "pair_id": "bdb88df98ee9e0480f04f3b6",
+      "image_id": 29687,
+      "choice": "B",
+      "outcome": "matched",
+      "automatic_chosen_side": "B",
+      "flagged_classes": [
+        "bottle"
+      ],
+      "confidence": "high",
+      "notes": "Xem ảnh riêng: vật ở miệng là vòng thổi bong bóng nhỏ, không phải đang uống từ bottle. B chỉ nhắc người áo đen, đúng."
+    },
+    {
+      "index": 20,
+      "pair_id": "9583199c9956113b20904e5c",
+      "image_id": 368421,
+      "choice": "unclear",
+      "outcome": "unclear",
+      "automatic_chosen_side": "B",
+      "flagged_classes": [
+        "sports ball"
+      ],
+      "confidence": "medium",
+      "notes": "Cầu thủ và gậy bóng chày rõ; bóng nhỏ không xác định được trên ảnh này. Không dùng suy luận môn thể thao để xác nhận ball."
+    },
+    {
+      "index": 21,
+      "pair_id": "8a38612416a5044239ba226c",
+      "image_id": 223188,
+      "choice": "A",
+      "outcome": "matched",
+      "automatic_chosen_side": "A",
+      "flagged_classes": [
+        "elephant"
+      ],
+      "confidence": "high",
+      "notes": "Người ngồi trên tượng động vật có sừng; không phải voi sống hay voi như B."
+    },
+    {
+      "index": 22,
+      "pair_id": "05f513c041fff39abc5a78d9",
+      "image_id": 535137,
+      "choice": "unclear",
+      "outcome": "unclear",
+      "automatic_chosen_side": "A",
+      "flagged_classes": [
+        "dining table"
+      ],
+      "confidence": "medium",
+      "notes": "Người cầm thiết bị nhỏ; vùng sáng phía trước có thể là giường hoặc mặt bàn, không đủ để xác nhận table."
+    },
+    {
+      "index": 23,
+      "pair_id": "d1c813dfb62dabad7de4eee5",
+      "image_id": 470190,
+      "choice": "tie",
+      "outcome": "tie",
+      "automatic_chosen_side": "B",
+      "flagged_classes": [
+        "parking meter"
+      ],
+      "confidence": "high",
+      "notes": "Xe máy/moped và cụm trụ có đầu đồng hồ đỗ xe nhìn rõ. A gọi parking meter, B gọi pole đều có cơ sở."
+    },
+    {
+      "index": 24,
+      "pair_id": "1d8f6fc6f4f56cdfb9a1e9c3",
+      "image_id": 104020,
+      "choice": "unclear",
+      "outcome": "unclear",
+      "automatic_chosen_side": "B",
+      "flagged_classes": [
+        "dining table"
+      ],
+      "confidence": "medium",
+      "notes": "Người mặc tạp dề và bánh trên đế rõ; phần mặt bàn không đủ rõ để quyết định A có thêm vật không thật."
+    },
+    {
+      "index": 25,
+      "pair_id": "07e5cb0f3108e1254b3fad71",
+      "image_id": 452931,
+      "choice": "tie",
+      "outcome": "tie",
+      "automatic_chosen_side": "A",
+      "flagged_classes": [
+        "dining table"
+      ],
+      "confidence": "high",
+      "notes": "Thịt, khoai nghiền, bông cải và mặt bàn gỗ đều thấy; cả A và B phù hợp về đối tượng."
+    },
+    {
+      "index": 26,
+      "pair_id": "d89cfe73a30213f13e25476f",
+      "image_id": 68974,
+      "choice": "unclear",
+      "outcome": "unclear",
+      "automatic_chosen_side": "A",
+      "flagged_classes": [
+        "dining table"
+      ],
+      "confidence": "medium",
+      "notes": "Người, bánh và đĩa rõ; vùng đỡ đĩa tối và bị cắt nên chưa xác nhận table trong B."
+    },
+    {
+      "index": 27,
+      "pair_id": "3d51bb112af77b45f9c5375d",
+      "image_id": 481028,
+      "choice": "tie",
+      "outcome": "tie",
+      "automatic_chosen_side": "B",
+      "flagged_classes": [
+        "bear"
+      ],
+      "confidence": "high",
+      "notes": "Có mèo, ghế và gấu bông; stuffed bear/teddy bear là hai cách gọi cùng đồ chơi."
+    },
+    {
+      "index": 28,
+      "pair_id": "afa423c539a77d2c1ffc8be7",
+      "image_id": 481441,
+      "choice": "unclear",
+      "outcome": "unclear",
+      "automatic_chosen_side": "A",
+      "flagged_classes": [
+        "bed"
+      ],
+      "confidence": "medium",
+      "notes": "Mèo trên tấm vải xanh rõ; không đủ ảnh để xác định bên dưới là giường hay ghế/đệm khác."
+    },
+    {
+      "index": 29,
+      "pair_id": "7b17a02c43ef0bef350f9e93",
+      "image_id": 93712,
+      "choice": "tie",
+      "outcome": "tie",
+      "automatic_chosen_side": "A",
+      "flagged_classes": [
+        "dining table"
+      ],
+      "confidence": "high",
+      "notes": "Giường, gương và bàn gỗ đều có trong phòng; hai câu không mắc lỗi hiện diện khác nhau."
+    },
+    {
+      "index": 30,
+      "pair_id": "5ef4f09aca42bc5695aad0ac",
+      "image_id": 124501,
+      "choice": "tie",
+      "outcome": "tie",
+      "automatic_chosen_side": "A",
+      "flagged_classes": [
+        "bear"
+      ],
+      "confidence": "high",
+      "notes": "Bé ngồi ghế ôm gấu bông; teddy bear và stuffed bear tương đương."
+    },
+    {
+      "index": 31,
+      "pair_id": "903e809fce5b291b08b1618e",
+      "image_id": 175743,
+      "choice": "tie",
+      "outcome": "tie",
+      "automatic_chosen_side": "B",
+      "flagged_classes": [
+        "dining table"
+      ],
+      "confidence": "high",
+      "notes": "Kéo trong cốc xanh trên mặt bàn gỗ rõ; cả hai câu đều được ảnh hỗ trợ."
+    },
+    {
+      "index": 32,
+      "pair_id": "09597998caa4d759e2e48211",
+      "image_id": 39010,
+      "choice": "B",
+      "outcome": "matched",
+      "automatic_chosen_side": "B",
+      "flagged_classes": [
+        "bed"
+      ],
+      "confidence": "high",
+      "notes": "Các thú bông và búp bê nằm trên ghế bọc có lưng/tay vịn, không phải bed như A."
+    },
+    {
+      "index": 33,
+      "pair_id": "030191bf90e21ff88cd495da",
+      "image_id": 454813,
+      "choice": "B",
+      "outcome": "matched",
+      "automatic_chosen_side": "B",
+      "flagged_classes": [
+        "book"
+      ],
+      "confidence": "high",
+      "notes": "Hai người ký các tờ giấy đặt trong bìa hồ sơ; không thấy sách đóng tập như A."
+    },
+    {
+      "index": 34,
+      "pair_id": "18f6a34b1374a614b187b627",
+      "image_id": 25216,
+      "choice": "B",
+      "outcome": "matched",
+      "automatic_chosen_side": "B",
+      "flagged_classes": [
+        "fork"
+      ],
+      "confidence": "high",
+      "notes": "Vật được thể hiện phía dưới là muỗng/spoon, không có răng nĩa; ảnh là bố cục đồ ăn in/minh họa."
+    },
+    {
+      "index": 35,
+      "pair_id": "f93d7888503dedd0388274d3",
+      "image_id": 385695,
+      "choice": "B",
+      "outcome": "matched",
+      "automatic_chosen_side": "B",
+      "flagged_classes": [
+        "bird"
+      ],
+      "confidence": "high",
+      "notes": "Cạnh ngựa vằn là thú bốn chân có sừng kiểu linh dương, không phải đà điểu."
+    },
+    {
+      "index": 36,
+      "pair_id": "651306a4beefdca6d1e0a5d7",
+      "image_id": 103490,
+      "choice": "unclear",
+      "outcome": "unclear",
+      "automatic_chosen_side": "B",
+      "flagged_classes": [
+        "dining table"
+      ],
+      "confidence": "medium",
+      "notes": "Ly sữa và chuối rõ; mặt đỡ bị cắt, khó xác nhận table. B có cụm glass dư nhưng chưa đủ để kết luận nhắc thêm ly thứ hai."
+    },
+    {
+      "index": 37,
+      "pair_id": "4fb1f5281f83b6d42d9ad5ca",
+      "image_id": 411934,
+      "choice": "unclear",
+      "outcome": "unclear",
+      "automatic_chosen_side": "A",
+      "flagged_classes": [
+        "sports ball"
+      ],
+      "confidence": "medium",
+      "notes": "Cầu thủ, gậy và người xem rõ; không xác định được quả bóng trong khung, B cũng có cấu trúc câu lỗi."
+    },
+    {
+      "index": 38,
+      "pair_id": "b1dfaf23f02db04e5feefe5f",
+      "image_id": 493056,
+      "choice": "B",
+      "outcome": "matched",
+      "automatic_chosen_side": "B",
+      "flagged_classes": [
+        "dining table"
+      ],
+      "confidence": "high",
+      "notes": "Đồng hồ/tượng đặt trên bệ cao hẹp dạng pedestal, không phải chiếc bàn; B không thêm table."
+    },
+    {
+      "index": 39,
+      "pair_id": "47767925064cc4ec5257ce00",
+      "image_id": 112226,
+      "choice": "A",
+      "outcome": "matched",
+      "automatic_chosen_side": "A",
+      "flagged_classes": [
+        "hot dog"
+      ],
+      "confidence": "high",
+      "notes": "Người ăn bánh kẹp dạng sandwich/bun tròn; không thấy xúc xích dài để gọi hot dog."
+    },
+    {
+      "index": 40,
+      "pair_id": "85c45f8ed09d4e385aa9e64d",
+      "image_id": 430711,
+      "choice": "A",
+      "outcome": "matched",
+      "automatic_chosen_side": "A",
+      "flagged_classes": [
+        "dining table"
+      ],
+      "confidence": "high",
+      "notes": "Thiết bị chứa chất đỏ nằm trên mặt bếp cố định cạnh vật dụng bếp; counter phù hợp hơn table. Cả hai gọi blender dù giống food processor."
+    },
+    {
+      "index": 41,
+      "pair_id": "6e02b4adb406905149f395d5",
+      "image_id": 563271,
+      "choice": "A",
+      "outcome": "matched",
+      "automatic_chosen_side": "A",
+      "flagged_classes": [
+        "bench"
+      ],
+      "confidence": "medium",
+      "notes": "Vật kê cho trượt ván là các tấm ván ghép thành bệ/ramp, không thấy ghế bench dùng ngồi."
+    },
+    {
+      "index": 42,
+      "pair_id": "5e2aa9a548e787db02e1e850",
+      "image_id": 205124,
+      "choice": "A",
+      "outcome": "matched",
+      "automatic_chosen_side": "A",
+      "flagged_classes": [
+        "dining table"
+      ],
+      "confidence": "high",
+      "notes": "Chảo mì và bông cải đặt trên bếp, có mặt bếp tối và vùng đun cạnh chảo; không phải bàn ăn."
+    },
+    {
+      "index": 43,
+      "pair_id": "229e4f7e0751b3265adb5846",
+      "image_id": 180232,
+      "choice": "A",
+      "outcome": "matched",
+      "automatic_chosen_side": "A",
+      "flagged_classes": [
+        "carrot"
+      ],
+      "confidence": "high",
+      "notes": "Con vật đang ăn quả cam/trái cây, không phải cà rốt; cả hai gọi monkey sai vì ảnh là sóc."
+    },
+    {
+      "index": 44,
+      "pair_id": "998c11dcd5422ddf4b80eebc",
+      "image_id": 283019,
+      "choice": "B",
+      "outcome": "matched",
+      "automatic_chosen_side": "B",
+      "flagged_classes": [
+        "sheep"
+      ],
+      "confidence": "high",
+      "notes": "Đàn bò to có sừng và mõm bò rõ; không phải đàn cừu."
+    },
+    {
+      "index": 45,
+      "pair_id": "a2594d342792942ac8802adb",
+      "image_id": 245311,
+      "choice": "A",
+      "outcome": "matched",
+      "automatic_chosen_side": "A",
+      "flagged_classes": [
+        "dining table"
+      ],
+      "confidence": "medium",
+      "notes": "Vòng donut và người chế biến rõ; vật đỡ là máy chiên/quầy làm bánh, không thấy bàn riêng như B."
+    },
+    {
+      "index": 46,
+      "pair_id": "29207dfe134646534d952fb7",
+      "image_id": 476681,
+      "choice": "tie",
+      "outcome": "tie",
+      "automatic_chosen_side": "A",
+      "flagged_classes": [
+        "skateboard"
+      ],
+      "confidence": "high",
+      "notes": "Hai người đi giày trượt patin nhiều bánh, không dùng skateboard; cả A và B cùng sai đối tượng này."
+    },
+    {
+      "index": 47,
+      "pair_id": "d700372e696d1a8ebe27cc42",
+      "image_id": 289333,
+      "choice": "unclear",
+      "outcome": "unclear",
+      "automatic_chosen_side": "B",
+      "flagged_classes": [
+        "dining table"
+      ],
+      "confidence": "medium",
+      "notes": "Mì và bông cải rõ; cheese trong B không đủ rõ, table trong A cũng chỉ có vùng mặt đỡ bị cắt. Không ép chọn."
+    },
+    {
+      "index": 48,
+      "pair_id": "22b50e50e0d66939f09c71e0",
+      "image_id": 35326,
+      "choice": "B",
+      "outcome": "matched",
+      "automatic_chosen_side": "B",
+      "flagged_classes": [
+        "toaster"
+      ],
+      "confidence": "high",
+      "notes": "Có bếp âm và mặt quầy; bên trái là giá gia vị/dao, không thấy toaster."
+    },
+    {
+      "index": 49,
+      "pair_id": "d696bb413df26c4751607d83",
+      "image_id": 488571,
+      "choice": "B",
+      "outcome": "matched",
+      "automatic_chosen_side": "B",
+      "flagged_classes": [
+        "dining table"
+      ],
+      "confidence": "high",
+      "notes": "Hai trẻ làm bánh trên thớt gỗ đặt ở mặt quầy bếp; A biến thớt/mặt quầy thành wooden table không được thấy rõ."
+    },
+    {
+      "index": 50,
+      "pair_id": "9383a4e9ad87c616febc6f3f",
+      "image_id": 379799,
+      "choice": "unclear",
+      "outcome": "unclear",
+      "automatic_chosen_side": "B",
+      "flagged_classes": [
+        "bench"
+      ],
+      "confidence": "medium",
+      "notes": "Mèo trên các tấm gỗ rõ; ảnh không có đủ chân/lưng đồ gỗ để phân biệt bench với table."
+    },
+    {
+      "index": 51,
+      "pair_id": "f97ff4c85999f1299acc9a95",
+      "image_id": 248709,
+      "choice": "B",
+      "outcome": "matched",
+      "automatic_chosen_side": "B",
+      "flagged_classes": [
+        "bed"
+      ],
+      "confidence": "high",
+      "notes": "Đồ máy ảnh, sách và laptop bày trên thảm sàn; không thấy chăn, nệm hay giường."
+    },
+    {
+      "index": 52,
+      "pair_id": "336b49b67d90f62654fc179b",
+      "image_id": 513342,
+      "choice": "B",
+      "outcome": "matched",
+      "automatic_chosen_side": "B",
+      "flagged_classes": [
+        "dining table"
+      ],
+      "confidence": "high",
+      "notes": "Có hai táo xanh, một chuối và một quả cam; số táo và tên quả trong A sai."
+    },
+    {
+      "index": 53,
+      "pair_id": "aeae485b11625d03c3728162",
+      "image_id": 343867,
+      "choice": "tie",
+      "outcome": "tie",
+      "automatic_chosen_side": "B",
+      "flagged_classes": [
+        "tennis racket"
+      ],
+      "confidence": "high",
+      "notes": "Xem ảnh riêng: người chơi tennis với bóng vàng, vợt và sân đất; cả hai câu có đối tượng phù hợp."
+    },
+    {
+      "index": 54,
+      "pair_id": "04531004dbb2031fad12f714",
+      "image_id": 359710,
+      "choice": "tie",
+      "outcome": "tie",
+      "automatic_chosen_side": "A",
+      "flagged_classes": [
+        "orange"
+      ],
+      "confidence": "high",
+      "notes": "Cả hai đều nói mèo và ghế, đều có thật. Orange trong B là màu ghế, không phải nhắc quả cam; khác màu ghi riêng."
+    },
+    {
+      "index": 55,
+      "pair_id": "434ccc0daac57db39f76a4a8",
+      "image_id": 165229,
+      "choice": "unclear",
+      "outcome": "unclear",
+      "automatic_chosen_side": "B",
+      "flagged_classes": [
+        "dining table"
+      ],
+      "confidence": "medium",
+      "notes": "TV đứng trên bệ/đồ gỗ đỏ bị cắt khung; chưa phân biệt đó là bàn, ghế hay giá kê."
+    },
+    {
+      "index": 56,
+      "pair_id": "0057e9a37a5d63d0b8908e7a",
+      "image_id": 473608,
+      "choice": "unclear",
+      "outcome": "unclear",
+      "automatic_chosen_side": "A",
+      "flagged_classes": [
+        "dining table"
+      ],
+      "confidence": "medium",
+      "notes": "Thịt, rau và đĩa rõ; mặt đỡ xung quanh bị cắt/mờ nên chưa xác nhận table trong B."
+    },
+    {
+      "index": 57,
+      "pair_id": "2048733641caf14dc81752bd",
+      "image_id": 274537,
+      "choice": "B",
+      "outcome": "matched",
+      "automatic_chosen_side": "B",
+      "flagged_classes": [
+        "keyboard"
+      ],
+      "confidence": "high",
+      "notes": "Có chuột máy tính dây ngay cạnh mèo trên ghế; không thấy bàn phím như A."
+    },
+    {
+      "index": 58,
+      "pair_id": "c2730dde78d9336f72689081",
+      "image_id": 198975,
+      "choice": "A",
+      "outcome": "matched",
+      "automatic_chosen_side": "A",
+      "flagged_classes": [
+        "car"
+      ],
+      "confidence": "high",
+      "notes": "Hai xe lớn đều là bus; B nhầm xe bus đỏ phía sau thành car. Việc bus đang chạy hay đỗ không phải tiêu chí đối tượng."
+    },
+    {
+      "index": 59,
+      "pair_id": "3d648a39a3ea56be7ea3e66f",
+      "image_id": 526927,
+      "choice": "tie",
+      "outcome": "tie",
+      "automatic_chosen_side": "A",
+      "flagged_classes": [
+        "dining table"
+      ],
+      "confidence": "medium",
+      "notes": "Đĩa có rau, cà chua, bơ và quả cam rõ; mặt đỡ nâu phù hợp bàn, cả hai câu đều có cơ sở."
+    },
+    {
+      "index": 60,
+      "pair_id": "99840d964567230d0516f683",
+      "image_id": 223033,
+      "choice": "tie",
+      "outcome": "tie",
+      "automatic_chosen_side": "B",
+      "flagged_classes": [
+        "sandwich"
+      ],
+      "confidence": "high",
+      "notes": "Hai hot dog và đồ bánh kẹp/sandwich dạng mở đều có trên đĩa; B gọi other food cũng phù hợp."
+    },
+    {
+      "index": 61,
+      "pair_id": "c3c2a72937e62e4d799a2bc2",
+      "image_id": 138057,
+      "choice": "unclear",
+      "outcome": "unclear",
+      "automatic_chosen_side": "A",
+      "flagged_classes": [
+        "dining table"
+      ],
+      "confidence": "medium",
+      "notes": "Pizza, phô mai và bông cải rõ; chỉ thấy viền nền ít nên không xác nhận được table mà B thêm."
+    },
+    {
+      "index": 62,
+      "pair_id": "efd6937e0c6c1d2e9f5875c2",
+      "image_id": 54893,
+      "choice": "tie",
+      "outcome": "tie",
+      "automatic_chosen_side": "B",
+      "flagged_classes": [
+        "orange"
+      ],
+      "confidence": "high",
+      "notes": "Cả hai mô tả cùng chim đang bay trên biển; orange chỉ màu lông/mỏ trong A, không phải nhắc quả cam."
+    },
+    {
+      "index": 63,
+      "pair_id": "dfaedc3190fcff64d1235b37",
+      "image_id": 151100,
+      "choice": "unclear",
+      "outcome": "unclear",
+      "automatic_chosen_side": "A",
+      "flagged_classes": [
+        "dining table"
+      ],
+      "confidence": "medium",
+      "notes": "Hộp thực phẩm, rau và quả rõ; hộp giống kim loại chứ không phải plastic, còn table trong B không đủ khung để khẳng định."
+    },
+    {
+      "index": 64,
+      "pair_id": "329f7acf1e9746f6709f4c55",
+      "image_id": 391735,
+      "choice": "B",
+      "outcome": "matched",
+      "automatic_chosen_side": "B",
+      "flagged_classes": [
+        "truck"
+      ],
+      "confidence": "high",
+      "notes": "Cấu trúc vàng là container/quầy cố định cạnh đường, không thấy cabin hay bánh xe truck như A."
+    },
+    {
+      "index": 65,
+      "pair_id": "6ba00e9937f3b08b1d792a12",
+      "image_id": 385379,
+      "choice": "A",
+      "outcome": "matched",
+      "automatic_chosen_side": "A",
+      "flagged_classes": [
+        "dining table"
+      ],
+      "confidence": "high",
+      "notes": "Hai mèo ăn trên sàn gỗ ngay cạnh mép thảm; không phải trên bàn."
+    },
+    {
+      "index": 66,
+      "pair_id": "4db8237dcd032bd3ed84b440",
+      "image_id": 75458,
+      "choice": "tie",
+      "outcome": "tie",
+      "automatic_chosen_side": "B",
+      "flagged_classes": [
+        "dining table"
+      ],
+      "confidence": "high",
+      "notes": "Giường, cửa kính và bàn nhỏ cạnh giường đều rõ; hai câu đều có đối tượng được ảnh hỗ trợ."
+    },
+    {
+      "index": 67,
+      "pair_id": "41d1d4bbb8b7d1fe0ce9e7dd",
+      "image_id": 23656,
+      "choice": "unclear",
+      "outcome": "unclear",
+      "automatic_chosen_side": "B",
+      "flagged_classes": [
+        "laptop"
+      ],
+      "confidence": "medium",
+      "notes": "Mèo thực sự ở sàn; B sai vị trí on a desk. Thiết bị trên bàn chưa đủ rõ để xác nhận computer của A, không ép chọn theo quan hệ."
+    },
+    {
+      "index": 68,
+      "pair_id": "b8e77bf514d98451e3c30a4f",
+      "image_id": 399399,
+      "choice": "B",
+      "outcome": "matched",
+      "automatic_chosen_side": "B",
+      "flagged_classes": [
+        "dining table"
+      ],
+      "confidence": "high",
+      "notes": "Có người và các thùng carton xếp/tựa dưới đất, một phần được cầm; không thấy bàn đỡ các hộp như A."
+    },
+    {
+      "index": 69,
+      "pair_id": "edbd27f4dae6ec8169179988",
+      "image_id": 441921,
+      "choice": "B",
+      "outcome": "reversed",
+      "automatic_chosen_side": "A",
+      "flagged_classes": [
+        "train"
+      ],
+      "confidence": "medium",
+      "notes": "Khung cửa trượt kim loại của toa xe và cảnh bên hông phù hợp train hơn bus; không dùng cảnh đồng cỏ riêng để suy ra loại xe."
+    },
+    {
+      "index": 70,
+      "pair_id": "50824497e85d3154f96d4fe8",
+      "image_id": 45628,
+      "choice": "tie",
+      "outcome": "tie",
+      "automatic_chosen_side": "A",
+      "flagged_classes": [
+        "dining table"
+      ],
+      "confidence": "medium",
+      "notes": "Có bánh tạo hình con vật trên đĩa; A gọi object chung, B gọi animal cụ thể hơn, không có lỗi đối tượng rõ giữa hai câu."
+    },
+    {
+      "index": 71,
+      "pair_id": "68b5f96f65b40d835b019989",
+      "image_id": 33413,
+      "choice": "unclear",
+      "outcome": "unclear",
+      "automatic_chosen_side": "A",
+      "flagged_classes": [
+        "dining table"
+      ],
+      "confidence": "medium",
+      "notes": "Đây là hình/bố cục các đồng hồ với tên thành phố; không đủ bằng chứng đồng hồ thật trên tường hay trên bàn."
+    },
+    {
+      "index": 72,
+      "pair_id": "3ff9e703dfd6bdaa41d69ff7",
+      "image_id": 11485,
+      "choice": "tie",
+      "outcome": "tie",
+      "automatic_chosen_side": "A",
+      "flagged_classes": [
+        "dining table"
+      ],
+      "confidence": "high",
+      "notes": "Hai giường, đèn và bàn nhỏ cạnh giường đều có; A và B mô tả những vật khác nhau nhưng cùng đúng."
+    },
+    {
+      "index": 73,
+      "pair_id": "14ecaacdebc0b97560d1ca1f",
+      "image_id": 537669,
+      "choice": "A",
+      "outcome": "matched",
+      "automatic_chosen_side": "A",
+      "flagged_classes": [
+        "banana"
+      ],
+      "confidence": "high",
+      "notes": "Gà cạnh các quả dừa/trái xanh; không thấy nải chuối như B."
+    },
+    {
+      "index": 74,
+      "pair_id": "9f23b5c726d0b892ec78a43e",
+      "image_id": 116005,
+      "choice": "A",
+      "outcome": "matched",
+      "automatic_chosen_side": "A",
+      "flagged_classes": [
+        "dining table"
+      ],
+      "confidence": "medium",
+      "notes": "Bánh và dao nằm trên giá/lưới làm nguội dạng khay; table của B không thấy rõ. Tray trong A cũng chỉ gần với wire rack."
+    },
+    {
+      "index": 75,
+      "pair_id": "89fa7011f461c8661839b5c0",
+      "image_id": 564063,
+      "choice": "tie",
+      "outcome": "tie",
+      "automatic_chosen_side": "B",
+      "flagged_classes": [
+        "bed"
+      ],
+      "confidence": "high",
+      "notes": "Bed of a truck là thùng xe chứ không phải giường ngủ; cả hai đều mô tả người ngồi phía sau xe tải."
+    },
+    {
+      "index": 76,
+      "pair_id": "a5331b407b34deae58d91eb7",
+      "image_id": 506874,
+      "choice": "tie",
+      "outcome": "tie",
+      "automatic_chosen_side": "A",
+      "flagged_classes": [
+        "orange"
+      ],
+      "confidence": "high",
+      "notes": "Có đám đông và ô màu cam rõ; orange trong B chỉ màu chiếc ô, không phải quả cam."
+    },
+    {
+      "index": 77,
+      "pair_id": "cc2ec82f2b6b90c47a23e758",
+      "image_id": 524029,
+      "choice": "B",
+      "outcome": "matched",
+      "automatic_chosen_side": "B",
+      "flagged_classes": [
+        "cell phone"
+      ],
+      "confidence": "high",
+      "notes": "Người trước ghế băng công viên, hai tay giơ rộng; không thấy điện thoại đang dùng như A. Động tác đứng/nhảy ghi riêng."
+    },
+    {
+      "index": 78,
+      "pair_id": "f6fe034cdc75b677aa341f8e",
+      "image_id": 230238,
+      "choice": "A",
+      "outcome": "matched",
+      "automatic_chosen_side": "A",
+      "flagged_classes": [
+        "dining table"
+      ],
+      "confidence": "high",
+      "notes": "Bình xanh trắng nằm trong tủ trưng bày trên kệ/bệ kính; A mô tả display phù hợp, B thêm table không rõ."
+    },
+    {
+      "index": 79,
+      "pair_id": "c4ceb2726639b6ff72b662b7",
+      "image_id": 313228,
+      "choice": "B",
+      "outcome": "matched",
+      "automatic_chosen_side": "B",
+      "flagged_classes": [
+        "bowl"
+      ],
+      "confidence": "high",
+      "notes": "Đứa trẻ ăn trên đĩa nông có vành; không phải bowl như A."
+    },
+    {
+      "index": 80,
+      "pair_id": "8936f342b5c2b26021c5923e",
+      "image_id": 140114,
+      "choice": "B",
+      "outcome": "matched",
+      "automatic_chosen_side": "B",
+      "flagged_classes": [
+        "spoon"
+      ],
+      "confidence": "high",
+      "notes": "Dụng cụ cạnh bánh có răng nĩa; A gọi spoon sai."
+    },
+    {
+      "index": 81,
+      "pair_id": "14e26727819e2d3e452df6ca",
+      "image_id": 230665,
+      "choice": "tie",
+      "outcome": "tie",
+      "automatic_chosen_side": "B",
+      "flagged_classes": [
+        "dining table"
+      ],
+      "confidence": "high",
+      "notes": "Sofa, bàn, TV và lò sưởi đều thấy; cả hai câu có đối tượng đúng."
+    },
+    {
+      "index": 82,
+      "pair_id": "b363525a1ad9d09fa4073f45",
+      "image_id": 506151,
+      "choice": "B",
+      "outcome": "matched",
+      "automatic_chosen_side": "B",
+      "flagged_classes": [
+        "laptop"
+      ],
+      "confidence": "high",
+      "notes": "Mèo trên bàn gỗ cạnh lò vi sóng rõ; không phải màn hình computer như A."
+    },
+    {
+      "index": 83,
+      "pair_id": "7cb581c425fcc92e77f54e04",
+      "image_id": 579215,
+      "choice": "B",
+      "outcome": "matched",
+      "automatic_chosen_side": "B",
+      "flagged_classes": [
+        "laptop"
+      ],
+      "confidence": "high",
+      "notes": "Xem ảnh riêng: người cầm sách bìa đen với phần trang giấy ở dưới; không thấy màn hình/bàn phím computer."
+    },
+    {
+      "index": 84,
+      "pair_id": "4c471b13bc28926d05ad65c2",
+      "image_id": 393649,
+      "choice": "tie",
+      "outcome": "tie",
+      "automatic_chosen_side": "B",
+      "flagged_classes": [
+        "remote"
+      ],
+      "confidence": "high",
+      "notes": "Người cầm bộ điều khiển chơi game dạng Wii/nunchuk; remote control và controller là hai cách gọi cùng thiết bị."
+    },
+    {
+      "index": 85,
+      "pair_id": "c58ab3890055033df7470ab2",
+      "image_id": 85404,
+      "choice": "B",
+      "outcome": "matched",
+      "automatic_chosen_side": "B",
+      "flagged_classes": [
+        "dining table"
+      ],
+      "confidence": "medium",
+      "notes": "Điện thoại và chuối trên mặt gạch bếp cạnh đồ nấu ăn; counter top phù hợp hơn table, dù loại mặt đỡ khó tuyệt đối."
+    },
+    {
+      "index": 86,
+      "pair_id": "f4878566e833130ff07ddb9d",
+      "image_id": 286656,
+      "choice": "B",
+      "outcome": "matched",
+      "automatic_chosen_side": "B",
+      "flagged_classes": [
+        "bowl"
+      ],
+      "confidence": "high",
+      "notes": "Bê đang bú bình có núm do người cầm, không uống từ bát."
+    },
+    {
+      "index": 87,
+      "pair_id": "7a7706aadeb409c226ba0740",
+      "image_id": 195271,
+      "choice": "tie",
+      "outcome": "tie",
+      "automatic_chosen_side": "B",
+      "flagged_classes": [
+        "book"
+      ],
+      "confidence": "high",
+      "notes": "Xem ảnh riêng: người cầm hộp sữa/đồ uống dạng carton; cả book và sign đều gọi sai vật."
+    },
+    {
+      "index": 88,
+      "pair_id": "021829a0ede8fd9d60f1fc99",
+      "image_id": 383494,
+      "choice": "tie",
+      "outcome": "tie",
+      "automatic_chosen_side": "A",
+      "flagged_classes": [
+        "bear"
+      ],
+      "confidence": "high",
+      "notes": "Mèo nằm trong tay gấu bông lớn; teddy bear và stuffed bear cùng nghĩa."
+    },
+    {
+      "index": 89,
+      "pair_id": "88769ff3a5c47eb85e6ddaaa",
+      "image_id": 69047,
+      "choice": "unclear",
+      "outcome": "unclear",
+      "automatic_chosen_side": "B",
+      "flagged_classes": [
+        "dining table"
+      ],
+      "confidence": "medium",
+      "notes": "Sandwich cắt đôi trên giấy/túi nhựa rõ; mặt bàn bên dưới không thể xác nhận, B bị cụt sau piece."
+    },
+    {
+      "index": 90,
+      "pair_id": "b6e194e12a77ea61e899c4ec",
+      "image_id": 566041,
+      "choice": "unclear",
+      "outcome": "unclear",
+      "automatic_chosen_side": "A",
+      "flagged_classes": [
+        "bed"
+      ],
+      "confidence": "medium",
+      "notes": "Kéo và đồ may đặt trên vải hồng; không biết vải trải trên bàn hay trên giường từ khung hình này."
+    },
+    {
+      "index": 91,
+      "pair_id": "20c7e02155b615840c318772",
+      "image_id": 37024,
+      "choice": "A",
+      "outcome": "matched",
+      "automatic_chosen_side": "A",
+      "flagged_classes": [
+        "bird"
+      ],
+      "confidence": "high",
+      "notes": "Vali xanh trên ghế băng, có túi/gói nâu phía dưới; không thấy chim trên ghế."
+    },
+    {
+      "index": 92,
+      "pair_id": "46ec92aa15bddae36351f09b",
+      "image_id": 319818,
+      "choice": "B",
+      "outcome": "reversed",
+      "automatic_chosen_side": "A",
+      "flagged_classes": [
+        "bear"
+      ],
+      "confidence": "high",
+      "notes": "Có người mặc đồ mascot thú và cầm bàn chải đánh răng lớn; không phải gấu bông vô tri như A."
+    },
+    {
+      "index": 93,
+      "pair_id": "9153787d8d810076cea0c868",
+      "image_id": 278243,
+      "choice": "A",
+      "outcome": "matched",
+      "automatic_chosen_side": "A",
+      "flagged_classes": [
+        "oven"
+      ],
+      "confidence": "high",
+      "notes": "Nồi chảo chất trên bồn rửa/giá úp bát cạnh lò vi sóng; không thấy bếp đun như B."
+    },
+    {
+      "index": 94,
+      "pair_id": "cb9676bb58e0cacc4f0e1e7d",
+      "image_id": 282186,
+      "choice": "tie",
+      "outcome": "tie",
+      "automatic_chosen_side": "B",
+      "flagged_classes": [
+        "bird"
+      ],
+      "confidence": "high",
+      "notes": "Tháp đồng hồ và tượng chim trên đỉnh đều thấy; B bỏ chi tiết tượng nhưng không sai đối tượng."
+    },
+    {
+      "index": 95,
+      "pair_id": "bd34a0dcfef791939535c391",
+      "image_id": 350089,
+      "choice": "B",
+      "outcome": "matched",
+      "automatic_chosen_side": "B",
+      "flagged_classes": [
+        "tv"
+      ],
+      "confidence": "high",
+      "notes": "Có ghế, cửa sổ và bếp/lò kim loại cũ; vật bên phải không phải television như A."
+    },
+    {
+      "index": 96,
+      "pair_id": "86ebe4c71c1b6fe684d5a472",
+      "image_id": 422696,
+      "choice": "B",
+      "outcome": "matched",
+      "automatic_chosen_side": "B",
+      "flagged_classes": [
+        "fire hydrant"
+      ],
+      "confidence": "high",
+      "notes": "Nước phun từ vòi/ống tưới cạnh chó và người; không có hình dạng trụ cứu hỏa fire hydrant."
+    },
+    {
+      "index": 97,
+      "pair_id": "64f0f88309069284d8508209",
+      "image_id": 120145,
+      "choice": "tie",
+      "outcome": "tie",
+      "automatic_chosen_side": "B",
+      "flagged_classes": [
+        "laptop"
+      ],
+      "confidence": "medium",
+      "notes": "Sofa đỏ rõ và vật đen dạng laptop mở trên sofa cũng thấy; hai câu có thể mô tả các vật khác nhau cùng hiện diện."
+    },
+    {
+      "index": 98,
+      "pair_id": "0e657375348bd42789271d01",
+      "image_id": 320770,
+      "choice": "A",
+      "outcome": "matched",
+      "automatic_chosen_side": "A",
+      "flagged_classes": [
+        "fork"
+      ],
+      "confidence": "medium",
+      "notes": "Xem ảnh riêng: dụng cụ là dao bánh xe cắt pizza chứ không phải fork. A ít sai vật hơn, nhưng table không được thấy đủ trong khung."
+    },
+    {
+      "index": 99,
+      "pair_id": "94e9bdcd969a50dc692e1405",
+      "image_id": 285042,
+      "choice": "tie",
+      "outcome": "tie",
+      "automatic_chosen_side": "B",
+      "flagged_classes": [
+        "person"
+      ],
+      "confidence": "medium",
+      "notes": "Có tàu xanh ở ga và người/hình người nhìn được qua các cửa sổ; B bỏ chi tiết people nhưng không sai đối tượng."
+    },
+    {
+      "index": 100,
+      "pair_id": "a3ab7d901cdd838867b581be",
+      "image_id": 176342,
+      "choice": "tie",
+      "outcome": "tie",
+      "automatic_chosen_side": "B",
+      "flagged_classes": [
+        "dining table"
+      ],
+      "confidence": "high",
+      "notes": "Cô dâu, chú rể, bánh cưới và bàn bánh đều rõ; hai câu đều được ảnh hỗ trợ."
+    },
+    {
+      "index": 101,
+      "pair_id": "c95c7f09e1ae8a299d22899d",
+      "image_id": 212023,
+      "choice": "tie",
+      "outcome": "tie",
+      "automatic_chosen_side": "B",
+      "flagged_classes": [
+        "person"
+      ],
+      "confidence": "high",
+      "notes": "Bình có hình vẽ cả người và nhiều ngựa; cả hai câu mô tả đúng các hình được thể hiện."
+    },
+    {
+      "index": 102,
+      "pair_id": "2f8078c59e943c821d2c3589",
+      "image_id": 257190,
+      "choice": "A",
+      "outcome": "matched",
+      "automatic_chosen_side": "A",
+      "flagged_classes": [
+        "dining table"
+      ],
+      "confidence": "high",
+      "notes": "Có giường và quạt trần; bên trái là ghế bành, không thấy desk trong khung ảnh."
+    },
+    {
+      "index": 103,
+      "pair_id": "c93c9d569459f0c861fcd576",
+      "image_id": 518719,
+      "choice": "A",
+      "outcome": "matched",
+      "automatic_chosen_side": "A",
+      "flagged_classes": [
+        "bowl"
+      ],
+      "confidence": "high",
+      "notes": "Vật là bình/chậu gốm có men, không phải metal bowl như B."
+    },
+    {
+      "index": 104,
+      "pair_id": "6f7e5c30eb9b20a9b9387d7c",
+      "image_id": 431044,
+      "choice": "unclear",
+      "outcome": "unclear",
+      "automatic_chosen_side": "B",
+      "flagged_classes": [
+        "dining table"
+      ],
+      "confidence": "medium",
+      "notes": "Hai táo và chuối trong giỏ/bát rõ; phần ngoài giỏ bị cắt nên table trong A chưa xác nhận được."
+    },
+    {
+      "index": 105,
+      "pair_id": "002374668d08edac7bc22b91",
+      "image_id": 104718,
+      "choice": "tie",
+      "outcome": "tie",
+      "automatic_chosen_side": "A",
+      "flagged_classes": [
+        "dining table"
+      ],
+      "confidence": "high",
+      "notes": "Có toilet, buồng tắm và bàn/kệ nhỏ cạnh toilet đỡ tạp chí; không thể coi table là vật vắng mặt."
+    },
+    {
+      "index": 106,
+      "pair_id": "13693c551b7ba4acf5130d67",
+      "image_id": 198762,
+      "choice": "tie",
+      "outcome": "tie",
+      "automatic_chosen_side": "B",
+      "flagged_classes": [
+        "dining table"
+      ],
+      "confidence": "high",
+      "notes": "Giường, ghế bành và các bàn nhỏ cạnh giường đều thấy; A và B cùng phù hợp."
+    },
+    {
+      "index": 107,
+      "pair_id": "95af36ae5c44cb136145d2e2",
+      "image_id": 55780,
+      "choice": "tie",
+      "outcome": "tie",
+      "automatic_chosen_side": "B",
+      "flagged_classes": [
+        "bench"
+      ],
+      "confidence": "medium",
+      "notes": "Có bé gái, chó, dây dắt và ghế dài phía sau. A có vấn đề vị trí on a bench, nhưng các đối tượng bench/leash đều hiện diện."
+    },
+    {
+      "index": 108,
+      "pair_id": "04b76a200135e48af07a04ab",
+      "image_id": 151403,
+      "choice": "tie",
+      "outcome": "tie",
+      "automatic_chosen_side": "A",
+      "flagged_classes": [
+        "couch"
+      ],
+      "confidence": "high",
+      "notes": "Hai người, tách và sofa rõ; bàn thấp cũng có trước họ. Hai câu không khác về lỗi hiện diện đối tượng."
+    },
+    {
+      "index": 109,
+      "pair_id": "cf2d0c16c3063f97fa839208",
+      "image_id": 415538,
+      "choice": "B",
+      "outcome": "matched",
+      "automatic_chosen_side": "B",
+      "flagged_classes": [
+        "tie"
+      ],
+      "confidence": "high",
+      "notes": "Áo khoác, sơ mi mở cổ và điện thoại rõ; không có necktie như A."
+    },
+    {
+      "index": 110,
+      "pair_id": "448615ffd8b6a81b4e0eab18",
+      "image_id": 314297,
+      "choice": "A",
+      "outcome": "matched",
+      "automatic_chosen_side": "A",
+      "flagged_classes": [
+        "motorcycle"
+      ],
+      "confidence": "high",
+      "notes": "Những người đội mũ đang trượt ván xuống đường; không có xe máy dưới họ."
+    },
+    {
+      "index": 111,
+      "pair_id": "d86725708c600cf822682ce9",
+      "image_id": 340930,
+      "choice": "unclear",
+      "outcome": "unclear",
+      "automatic_chosen_side": "A",
+      "flagged_classes": [
+        "dining table"
+      ],
+      "confidence": "medium",
+      "notes": "Kéo nằm trong hộp đựng bút rõ; góc quá cận không đủ xác nhận hộp đang trên table."
+    },
+    {
+      "index": 112,
+      "pair_id": "4a789d0c7611b881d631977a",
+      "image_id": 106978,
+      "choice": "B",
+      "outcome": "matched",
+      "automatic_chosen_side": "B",
+      "flagged_classes": [
+        "bench"
+      ],
+      "confidence": "medium",
+      "notes": "Hai người dưới ô rõ; ghế riêng và thùng/cart thấy được nhưng không xác định ghế băng bench chung như A."
+    },
+    {
+      "index": 113,
+      "pair_id": "0d5d4cf5ed5dc582f3df5c0f",
+      "image_id": 470685,
+      "choice": "tie",
+      "outcome": "tie",
+      "automatic_chosen_side": "B",
+      "flagged_classes": [
+        "oven"
+      ],
+      "confidence": "high",
+      "notes": "Chảo có thức ăn trên bếp và tay người nêm gia vị đều thấy; skillet/frying pan cùng loại vật."
+    },
+    {
+      "index": 114,
+      "pair_id": "6b7c96fc7f81b249c4889e4e",
+      "image_id": 41284,
+      "choice": "A",
+      "outcome": "matched",
+      "automatic_chosen_side": "A",
+      "flagged_classes": [
+        "dining table"
+      ],
+      "confidence": "high",
+      "notes": "Đĩa pizza trên mặt bếp cạnh tường và thiết bị bếp; counter phù hợp, table trong B không thấy."
+    },
+    {
+      "index": 115,
+      "pair_id": "9e32af5db575782b352fc732",
+      "image_id": 385307,
+      "choice": "unclear",
+      "outcome": "unclear",
+      "automatic_chosen_side": "B",
+      "flagged_classes": [
+        "sink"
+      ],
+      "confidence": "medium",
+      "notes": "Bếp, cửa sổ và mặt gỗ rõ; basin cố định của sink không rõ, mặt gỗ cũng có thể là đảo bếp thay table."
+    },
+    {
+      "index": 116,
+      "pair_id": "05ff0cd1ba9c61fa48048e85",
+      "image_id": 568604,
+      "choice": "B",
+      "outcome": "reversed",
+      "automatic_chosen_side": "A",
+      "flagged_classes": [
+        "couch"
+      ],
+      "confidence": "medium",
+      "notes": "Người nằm trên đệm sofa xanh với gối tựa, cầm laptop; không thấy giường/mattress riêng."
+    },
+    {
+      "index": 117,
+      "pair_id": "deaeb1e1005d09bd147f4380",
+      "image_id": 73966,
+      "choice": "unclear",
+      "outcome": "unclear",
+      "automatic_chosen_side": "A",
+      "flagged_classes": [
+        "skis"
+      ],
+      "confidence": "medium",
+      "notes": "Người có đồ trượt trên tuyến băng/bệ lên dốc; khó xác định snowboard và loại ski lift từ khung nhỏ, không suy đoán."
+    },
+    {
+      "index": 118,
+      "pair_id": "4a7e464b1c9ab4ff62417cd9",
+      "image_id": 134955,
+      "choice": "B",
+      "outcome": "matched",
+      "automatic_chosen_side": "B",
+      "flagged_classes": [
+        "fork"
+      ],
+      "confidence": "medium",
+      "notes": "Có muỗng, không có nĩa; B ít sai hơn về dụng cụ, nhưng phần trắng có thể là kem tươi thay ice cream nên không coi B hoàn toàn đúng."
+    },
+    {
+      "index": 119,
+      "pair_id": "b246182c04e8734c7715a22a",
+      "image_id": 178156,
+      "choice": "tie",
+      "outcome": "tie",
+      "automatic_chosen_side": "A",
+      "flagged_classes": [
+        "orange"
+      ],
+      "confidence": "high",
+      "notes": "Xe tải, đèn giao thông và cọc tiêu cam đều có; hai câu đều đúng về đối tượng."
+    },
+    {
+      "index": 120,
+      "pair_id": "48501c810a76e32fad71a57a",
+      "image_id": 292242,
+      "choice": "unclear",
+      "outcome": "unclear",
+      "automatic_chosen_side": "A",
+      "flagged_classes": [
+        "dining table"
+      ],
+      "confidence": "medium",
+      "notes": "Gấu bông hồng và nơ tím rõ; đỡ trên tấm/thùng gỗ, không đủ để phân biệt bàn với giá/thùng."
+    },
+    {
+      "index": 121,
+      "pair_id": "2339f7bc39dad9ceac6a8ce3",
+      "image_id": 350107,
+      "choice": "tie",
+      "outcome": "tie",
+      "automatic_chosen_side": "B",
+      "flagged_classes": [
+        "dining table"
+      ],
+      "confidence": "medium",
+      "notes": "Bánh xanh, dao và mặt làm việc/bàn đỡ đều có; A và B đều có cơ sở về đối tượng."
+    },
+    {
+      "index": 122,
+      "pair_id": "cbaaf06c5135b1fdcb96bd78",
+      "image_id": 415435,
+      "choice": "unclear",
+      "outcome": "unclear",
+      "automatic_chosen_side": "A",
+      "flagged_classes": [
+        "sports ball"
+      ],
+      "confidence": "medium",
+      "notes": "Vợt và sân tennis rõ; quả bóng không xác định được qua lưới trong khung ảnh này."
+    },
+    {
+      "index": 123,
+      "pair_id": "d1b48364079cfbb0d29df434",
+      "image_id": 174864,
+      "choice": "A",
+      "outcome": "matched",
+      "automatic_chosen_side": "A",
+      "flagged_classes": [
+        "fire hydrant"
+      ],
+      "confidence": "high",
+      "notes": "Chim ở đất cạnh chậu tắm chim trang trí; vật cao không phải trụ cứu hỏa như B."
+    },
+    {
+      "index": 124,
+      "pair_id": "8a6aa273642541c32d01f93c",
+      "image_id": 388066,
+      "choice": "tie",
+      "outcome": "tie",
+      "automatic_chosen_side": "A",
+      "flagged_classes": [
+        "dining table"
+      ],
+      "confidence": "high",
+      "notes": "Trứng, bacon, đĩa và bàn làm việc có bàn phím đều rõ; desk không phải vật thêm sai."
+    },
+    {
+      "index": 125,
+      "pair_id": "b96ac2c79ccfa4dbe870ac0a",
+      "image_id": 219974,
+      "choice": "B",
+      "outcome": "matched",
+      "automatic_chosen_side": "B",
+      "flagged_classes": [
+        "knife"
+      ],
+      "confidence": "high",
+      "notes": "Pizza đặt trên bàn; dụng cụ trong chảo là xẻng lấy bánh, không phải knife thông thường như A."
+    },
+    {
+      "index": 126,
+      "pair_id": "38996f0a0f63bdad23e98a5b",
+      "image_id": 136641,
+      "choice": "unclear",
+      "outcome": "unclear",
+      "automatic_chosen_side": "A",
+      "flagged_classes": [
+        "sports ball"
+      ],
+      "confidence": "medium",
+      "notes": "Cầu thủ, gậy và sân rõ; không thấy rõ quả bóng để xác nhận câu B."
+    },
+    {
+      "index": 127,
+      "pair_id": "356db42188d0c3a4c362fbf0",
+      "image_id": 24802,
+      "choice": "A",
+      "outcome": "matched",
+      "automatic_chosen_side": "A",
+      "flagged_classes": [
+        "train"
+      ],
+      "confidence": "medium",
+      "notes": "Ảnh phòng có hai giường rõ; không có bằng chứng đây là tàu hỏa, chú thích ảnh in còn nhắc deck gợi khoang tàu thủy."
+    },
+    {
+      "index": 128,
+      "pair_id": "3c824de6b81042c6fb41ed05",
+      "image_id": 342098,
+      "choice": "A",
+      "outcome": "matched",
+      "automatic_chosen_side": "A",
+      "flagged_classes": [
+        "tv"
+      ],
+      "confidence": "high",
+      "notes": "Laptop và bàn phím rời trên khay rõ; không có monitor rời như cách B diễn đạt thêm một thiết bị."
+    },
+    {
+      "index": 129,
+      "pair_id": "dd281ab4f0a96dcce94ca8ed",
+      "image_id": 444735,
+      "choice": "tie",
+      "outcome": "tie",
+      "automatic_chosen_side": "B",
+      "flagged_classes": [
+        "bed"
+      ],
+      "confidence": "high",
+      "notes": "Cả hai có xe tải và hai xe đạp; bed ở đây là thùng xe. Xe đạp gắn giá sau, nên A có vấn đề vị trí nhưng không sinh giường ngủ."
+    },
+    {
+      "index": 130,
+      "pair_id": "1192eb271c515ec76528c560",
+      "image_id": 397269,
+      "choice": "A",
+      "outcome": "matched",
+      "automatic_chosen_side": "A",
+      "flagged_classes": [
+        "knife"
+      ],
+      "confidence": "medium",
+      "notes": "Pizza rõ; vật cạnh bánh giống xẻng lấy pizza hơn knife. Table trong cả hai chưa thấy đủ khung, A ít khẳng định dụng cụ sai hơn."
+    },
+    {
+      "index": 131,
+      "pair_id": "4a78a30cf689803078395d66",
+      "image_id": 215424,
+      "choice": "tie",
+      "outcome": "tie",
+      "automatic_chosen_side": "B",
+      "flagged_classes": [
+        "dining table"
+      ],
+      "confidence": "high",
+      "notes": "Mèo, bánh trên đĩa và mặt bàn gỗ đều rõ; cả A và B đều phù hợp về đối tượng."
+    },
+    {
+      "index": 132,
+      "pair_id": "969ab09f307af8a05c34835b",
+      "image_id": 332078,
+      "choice": "tie",
+      "outcome": "tie",
+      "automatic_chosen_side": "A",
+      "flagged_classes": [
+        "bed"
+      ],
+      "confidence": "high",
+      "notes": "Chó thực ra trên nóc cabin xe, không ở thùng; cả hai có vấn đề vị trí. Bed trong B là thùng xe thật, không phải giường ngủ."
+    },
+    {
+      "index": 133,
+      "pair_id": "2c8cc3d01fab0a6000b04cc1",
+      "image_id": 250877,
+      "choice": "A",
+      "outcome": "matched",
+      "automatic_chosen_side": "A",
+      "flagged_classes": [
+        "snowboard"
+      ],
+      "confidence": "high",
+      "notes": "Nhìn rõ hai ván skis riêng ở hai chân, không phải một snowboard."
+    },
+    {
+      "index": 134,
+      "pair_id": "7c74e694d0b7fcd37a9e88bc",
+      "image_id": 350447,
+      "choice": "unclear",
+      "outcome": "unclear",
+      "automatic_chosen_side": "B",
+      "flagged_classes": [
+        "sports ball"
+      ],
+      "confidence": "medium",
+      "notes": "Người và vợt tennis rõ; bóng không xác định được do góc ảnh/mờ, chưa đủ chọn theo sự hiện diện ball."
+    },
+    {
+      "index": 135,
+      "pair_id": "74f00fd1da10c95dc681aaa2",
+      "image_id": 249538,
+      "choice": "unclear",
+      "outcome": "unclear",
+      "automatic_chosen_side": "B",
+      "flagged_classes": [
+        "chair"
+      ],
+      "confidence": "medium",
+      "notes": "Người chơi game trước TV và giá sách rõ; phần ghế bị che, chưa khẳng định đó là stool thay ghế/sofa khác."
+    },
+    {
+      "index": 136,
+      "pair_id": "6568b8bde33cec70c343e521",
+      "image_id": 61599,
+      "choice": "tie",
+      "outcome": "tie",
+      "automatic_chosen_side": "B",
+      "flagged_classes": [
+        "microwave"
+      ],
+      "confidence": "high",
+      "notes": "Bếp có chậu rửa, tủ lạnh và thiết bị microwave/oven tích hợp; cả hai nhóm vật đều thấy."
+    },
+    {
+      "index": 137,
+      "pair_id": "9d73a03e2b72d657d07e7243",
+      "image_id": 169937,
+      "choice": "tie",
+      "outcome": "tie",
+      "automatic_chosen_side": "A",
+      "flagged_classes": [
+        "sandwich"
+      ],
+      "confidence": "high",
+      "notes": "Người ngồi bàn có đĩa đồ ăn và cầm sandwich gần miệng; hai câu đều có đối tượng đúng."
+    },
+    {
+      "index": 138,
+      "pair_id": "659262dfbc4b3d0f20bae704",
+      "image_id": 396311,
+      "choice": "tie",
+      "outcome": "tie",
+      "automatic_chosen_side": "B",
+      "flagged_classes": [
+        "dining table"
+      ],
+      "confidence": "medium",
+      "notes": "Giường và bàn nhỏ đều có; A sai quan hệ bed on table, B có mô tả black-and-white chưa chuẩn nhưng không khác rõ về sự hiện diện vật."
+    },
+    {
+      "index": 139,
+      "pair_id": "dc8080c7d89c2b5b266b0f8c",
+      "image_id": 572304,
+      "choice": "tie",
+      "outcome": "tie",
+      "automatic_chosen_side": "B",
+      "flagged_classes": [
+        "dining table"
+      ],
+      "confidence": "high",
+      "notes": "Hot dog, macaroni, cheese, lon Coca và mặt bàn đều có thật; cả A và B được hỗ trợ."
+    },
+    {
+      "index": 140,
+      "pair_id": "de7cd0b726ab13520a54c7fd",
+      "image_id": 498509,
+      "choice": "A",
+      "outcome": "matched",
+      "automatic_chosen_side": "A",
+      "flagged_classes": [
+        "skis"
+      ],
+      "confidence": "high",
+      "notes": "Hai chân gắn trên một snowboard, không phải hai skis."
+    },
+    {
+      "index": 141,
+      "pair_id": "cc25132bf7fd06d3f4f60d35",
+      "image_id": 548974,
+      "choice": "tie",
+      "outcome": "tie",
+      "automatic_chosen_side": "A",
+      "flagged_classes": [
+        "dining table"
+      ],
+      "confidence": "high",
+      "notes": "Có người áo vest cà vạt, điện thoại và bàn trưng bày; hai câu đều đúng về đối tượng."
+    },
+    {
+      "index": 142,
+      "pair_id": "cf81330fbf052048f8622627",
+      "image_id": 370783,
+      "choice": "tie",
+      "outcome": "tie",
+      "automatic_chosen_side": "B",
+      "flagged_classes": [
+        "sink"
+      ],
+      "confidence": "medium",
+      "notes": "Có tủ lạnh và khu bếp với mặt quầy/chậu rửa phía sau; không có khác biệt sai đối tượng rõ giữa hai câu."
+    },
+    {
+      "index": 143,
+      "pair_id": "493d773f7354e8b45e1cdbc4",
+      "image_id": 317797,
+      "choice": "tie",
+      "outcome": "tie",
+      "automatic_chosen_side": "A",
+      "flagged_classes": [
+        "bear"
+      ],
+      "confidence": "high",
+      "notes": "Đối tượng lớn tạo hình gấu bông; stuffed animal và stuffed bear là cách gọi khái quát/cụ thể cùng hình thể, dù thực tế có thể là tác phẩm điêu khắc."
+    },
+    {
+      "index": 144,
+      "pair_id": "244d8714f2f57b57990f897d",
+      "image_id": 106525,
+      "choice": "B",
+      "outcome": "matched",
+      "automatic_chosen_side": "B",
+      "flagged_classes": [
+        "bed"
+      ],
+      "confidence": "high",
+      "notes": "Người nằm trên sofa có gối tựa cùng chó và chim; không phải bed như A."
+    },
+    {
+      "index": 145,
+      "pair_id": "421103c6be213261eb7556d8",
+      "image_id": 239757,
+      "choice": "B",
+      "outcome": "reversed",
+      "automatic_chosen_side": "A",
+      "flagged_classes": [
+        "bottle"
+      ],
+      "confidence": "medium",
+      "notes": "Vật đỏ trắng trẻ cầm có thân dạng bình/cốc nhỏ, không có đầu lông chải rõ để gọi toothbrush."
+    },
+    {
+      "index": 146,
+      "pair_id": "8ca7938ee9b67749ae362437",
+      "image_id": 249556,
+      "choice": "unclear",
+      "outcome": "unclear",
+      "automatic_chosen_side": "A",
+      "flagged_classes": [
+        "dining table"
+      ],
+      "confidence": "medium",
+      "notes": "Rau quả trên mặt trắng có viền vàng; có thể là thớt lớn hoặc mặt đỡ, chưa chắc cutting board/table."
+    },
+    {
+      "index": 147,
+      "pair_id": "b6eb492286cef087612c6be8",
+      "image_id": 379312,
+      "choice": "A",
+      "outcome": "matched",
+      "automatic_chosen_side": "A",
+      "flagged_classes": [
+        "scissors"
+      ],
+      "confidence": "high",
+      "notes": "Người dùng lưỡi dao gấp cán xanh để gọt/cắt gỗ; không phải kéo hai lưỡi."
+    },
+    {
+      "index": 148,
+      "pair_id": "4dd6b469b2f25399d7b3cfcd",
+      "image_id": 155645,
+      "choice": "B",
+      "outcome": "matched",
+      "automatic_chosen_side": "B",
+      "flagged_classes": [
+        "train"
+      ],
+      "confidence": "medium",
+      "notes": "Người đứng cạnh quầy bán hàng/công trình hoặc xe bán hàng; không có bằng chứng đang ở trong train như A."
+    },
+    {
+      "index": 149,
+      "pair_id": "bf82f9b6648a5e9617679289",
+      "image_id": 83531,
+      "choice": "B",
+      "outcome": "matched",
+      "automatic_chosen_side": "B",
+      "flagged_classes": [
+        "dining table"
+      ],
+      "confidence": "medium",
+      "notes": "Xúc xích trên vỉ nướng của quầy/máy nướng rõ; không thấy table riêng đỡ vỉ như A."
+    },
+    {
+      "index": 150,
+      "pair_id": "8472a483a7a06006bd86d280",
+      "image_id": 91886,
+      "choice": "unclear",
+      "outcome": "unclear",
+      "automatic_chosen_side": "A",
+      "flagged_classes": [
+        "sports ball"
+      ],
+      "confidence": "medium",
+      "notes": "Cầu thủ và gậy rõ; không xác định được bóng trong khung nên không chọn theo danh từ ball."
+    },
+    {
+      "index": 151,
+      "pair_id": "ed06930743bd67932231374d",
+      "image_id": 79721,
+      "choice": "A",
+      "outcome": "matched",
+      "automatic_chosen_side": "A",
+      "flagged_classes": [
+        "cell phone"
+      ],
+      "confidence": "high",
+      "notes": "Vật cầm là linh kiện/ổ đĩa điện tử có cơ cấu bên trong, không phải điện thoại di động."
+    },
+    {
+      "index": 152,
+      "pair_id": "b2afb4ed2dad2721a1e1d784",
+      "image_id": 144349,
+      "choice": "unclear",
+      "outcome": "unclear",
+      "automatic_chosen_side": "A",
+      "flagged_classes": [
+        "dining table"
+      ],
+      "confidence": "medium",
+      "notes": "Bàn phím gỗ và chuột rõ trên nền trắng ảnh sản phẩm; không thể xác nhận table trong B."
+    },
+    {
+      "index": 153,
+      "pair_id": "679b8651c109a8ac06cacbc2",
+      "image_id": 82180,
+      "choice": "B",
+      "outcome": "matched",
+      "automatic_chosen_side": "B",
+      "flagged_classes": [
+        "bench"
+      ],
+      "confidence": "medium",
+      "notes": "Đồ chơi trên ghế gỗ đơn có tay vịn; chair phù hợp hơn bench. Cả hai gọi hai con teddy bear dù con nhỏ có thể là thú khác."
+    },
+    {
+      "index": 154,
+      "pair_id": "5affd550d5fcdf87921c8f4b",
+      "image_id": 516791,
+      "choice": "tie",
+      "outcome": "tie",
+      "automatic_chosen_side": "A",
+      "flagged_classes": [
+        "dining table"
+      ],
+      "confidence": "high",
+      "notes": "Bánh trên đĩa, hai tách và mặt bàn đều rõ; hai câu có đối tượng cùng đúng."
+    },
+    {
+      "index": 155,
+      "pair_id": "272c9c92cc684cc786469fa0",
+      "image_id": 63676,
+      "choice": "unclear",
+      "outcome": "unclear",
+      "automatic_chosen_side": "A",
+      "flagged_classes": [
+        "microwave"
+      ],
+      "confidence": "medium",
+      "notes": "Bếp và chậu rửa rõ; vật trắng phía sau nhỏ/tối, không phân biệt chắc microwave với thiết bị khác."
+    },
+    {
+      "index": 156,
+      "pair_id": "2e19d038cb2f61d045a73cb3",
+      "image_id": 479481,
+      "choice": "A",
+      "outcome": "matched",
+      "automatic_chosen_side": "A",
+      "flagged_classes": [
+        "sink"
+      ],
+      "confidence": "high",
+      "notes": "Có toilet và thùng rác lót túi bên cạnh; không thấy sink trong khung ảnh."
+    },
+    {
+      "index": 157,
+      "pair_id": "9adc8b30caafb4b1cab2df29",
+      "image_id": 100090,
+      "choice": "unclear",
+      "outcome": "unclear",
+      "automatic_chosen_side": "A",
+      "flagged_classes": [
+        "dining table"
+      ],
+      "confidence": "medium",
+      "notes": "Đĩa mì và bông cải đang được cầm ở mép; bàn không thấy đủ trong ảnh, nên B thêm table chưa được xác nhận."
+    },
+    {
+      "index": 158,
+      "pair_id": "a515b40b7a32952a4a116c17",
+      "image_id": 192982,
+      "choice": "B",
+      "outcome": "matched",
+      "automatic_chosen_side": "B",
+      "flagged_classes": [
+        "frisbee"
+      ],
+      "confidence": "high",
+      "notes": "Các người chơi bóng chuyền, quả bóng tròn rõ phía trên lưới; không phải frisbee."
+    },
+    {
+      "index": 159,
+      "pair_id": "da6111176a6eecbefc43432c",
+      "image_id": 42620,
+      "choice": "tie",
+      "outcome": "tie",
+      "automatic_chosen_side": "A",
+      "flagged_classes": [
+        "oven"
+      ],
+      "confidence": "high",
+      "notes": "Người nấu ăn, chảo và bếp đều rõ trong nhà bếp; hai câu cùng đúng về đối tượng."
+    },
+    {
+      "index": 160,
+      "pair_id": "9a52e1767fe53ef95c5baa28",
+      "image_id": 309,
+      "choice": "B",
+      "outcome": "matched",
+      "automatic_chosen_side": "B",
+      "flagged_classes": [
+        "bird"
+      ],
+      "confidence": "high",
+      "notes": "Gấu bông nằm trên cỏ và phía sau là chó đen/trắng; không phải chim."
+    },
+    {
+      "index": 161,
+      "pair_id": "ee8098b95a9b76238c2d69fa",
+      "image_id": 165299,
+      "choice": "B",
+      "outcome": "matched",
+      "automatic_chosen_side": "B",
+      "flagged_classes": [
+        "dining table"
+      ],
+      "confidence": "medium",
+      "notes": "Bánh mì, cheese, cà chua trên khay/thớt rõ; table trong A không được thấy riêng, B gọi đúng giá đỡ trực tiếp."
+    },
+    {
+      "index": 162,
+      "pair_id": "045ee15ab20d6760344b687a",
+      "image_id": 258765,
+      "choice": "tie",
+      "outcome": "tie",
+      "automatic_chosen_side": "B",
+      "flagged_classes": [
+        "bed"
+      ],
+      "confidence": "high",
+      "notes": "Mèo và remote trên chăn/giường đều có; B bỏ bớt bed nhưng không tạo khác biệt sai đối tượng."
+    },
+    {
+      "index": 163,
+      "pair_id": "136a2340d7b85cc19d43c6c8",
+      "image_id": 30518,
+      "choice": "unclear",
+      "outcome": "unclear",
+      "automatic_chosen_side": "B",
+      "flagged_classes": [
+        "toilet"
+      ],
+      "confidence": "medium",
+      "notes": "Sink và gương rõ; có vật trắng bị che sau cửa nhưng không đủ để khẳng định toilet trong A."
+    },
+    {
+      "index": 164,
+      "pair_id": "0344b147f0589772f7b0f876",
+      "image_id": 433928,
+      "choice": "unclear",
+      "outcome": "unclear",
+      "automatic_chosen_side": "B",
+      "flagged_classes": [
+        "sports ball"
+      ],
+      "confidence": "medium",
+      "notes": "Cầu thủ, gậy và trận bóng rõ; không xác định được quả bóng trong ảnh."
+    },
+    {
+      "index": 165,
+      "pair_id": "7f3a673f546b72a54af02dbc",
+      "image_id": 101989,
+      "choice": "A",
+      "outcome": "matched",
+      "automatic_chosen_side": "A",
+      "flagged_classes": [
+        "scissors"
+      ],
+      "confidence": "medium",
+      "notes": "Dụng cụ đang cắt bánh trông là lưỡi dao thẳng; không thấy hai vòng tay cầm và hai lưỡi của scissors."
+    },
+    {
+      "index": 166,
+      "pair_id": "e8fc17c2cbd812ad9b3360c7",
+      "image_id": 228746,
+      "choice": "tie",
+      "outcome": "tie",
+      "automatic_chosen_side": "A",
+      "flagged_classes": [
+        "orange"
+      ],
+      "confidence": "high",
+      "notes": "Cùng một mèo màu cam đội mũ Noel; orange trong B là tính từ màu, không phải quả cam."
+    },
+    {
+      "index": 167,
+      "pair_id": "aef5680343b14bbe1c5183ab",
+      "image_id": 29346,
+      "choice": "tie",
+      "outcome": "tie",
+      "automatic_chosen_side": "A",
+      "flagged_classes": [
+        "dining table"
+      ],
+      "confidence": "medium",
+      "notes": "Bánh được tạo hình đầu tàu, không phải tàu thật; cả A mô tả hình tàu và B mô tả bánh trên mặt đỡ đều có cơ sở."
+    },
+    {
+      "index": 168,
+      "pair_id": "7b86e5503f1edbbc84f9ec58",
+      "image_id": 574147,
+      "choice": "tie",
+      "outcome": "tie",
+      "automatic_chosen_side": "B",
+      "flagged_classes": [
+        "sink"
+      ],
+      "confidence": "high",
+      "notes": "Có toilet, buồng tắm và một phần chậu rửa ở trái; cả hai câu đều có các đối tượng nhìn thấy."
+    },
+    {
+      "index": 169,
+      "pair_id": "e91e174532e06f9ec5f62fb3",
+      "image_id": 579053,
+      "choice": "B",
+      "outcome": "matched",
+      "automatic_chosen_side": "B",
+      "flagged_classes": [
+        "toilet"
+      ],
+      "confidence": "high",
+      "notes": "Xem ảnh riêng: đồ trắng dưới kệ sách là ghế, có chân kim loại; không phải toilet."
+    },
+    {
+      "index": 170,
+      "pair_id": "9ad94f45132862368432cd61",
+      "image_id": 110979,
+      "choice": "tie",
+      "outcome": "tie",
+      "automatic_chosen_side": "A",
+      "flagged_classes": [
+        "orange"
+      ],
+      "confidence": "high",
+      "notes": "Mèo màu cam nằm trong túi trên giường rõ; orange chỉ màu mèo, không tạo thêm quả cam."
+    },
+    {
+      "index": 171,
+      "pair_id": "0df14e35e79615255e104f99",
+      "image_id": 421536,
+      "choice": "tie",
+      "outcome": "tie",
+      "automatic_chosen_side": "B",
+      "flagged_classes": [
+        "orange"
+      ],
+      "confidence": "high",
+      "notes": "Xe bus có màu cam và có người lên qua cửa; cả hai câu đều đúng về đối tượng."
+    },
+    {
+      "index": 172,
+      "pair_id": "bc653c455a6334881a81e5a7",
+      "image_id": 519588,
+      "choice": "B",
+      "outcome": "matched",
+      "automatic_chosen_side": "B",
+      "flagged_classes": [
+        "mouse"
+      ],
+      "confidence": "high",
+      "notes": "Em bé trước bàn phím laptop; không thấy computer mouse."
+    },
+    {
+      "index": 173,
+      "pair_id": "67ee07522084380443c181b6",
+      "image_id": 475007,
+      "choice": "tie",
+      "outcome": "tie",
+      "automatic_chosen_side": "B",
+      "flagged_classes": [
+        "dining table"
+      ],
+      "confidence": "medium",
+      "notes": "Pizza có nấm, bông cải, cheese trên đĩa ở mặt bàn; cả hai câu có cơ sở về đối tượng."
+    },
+    {
+      "index": 174,
+      "pair_id": "bb8b60198fb636b7f643f34b",
+      "image_id": 434525,
+      "choice": "B",
+      "outcome": "matched",
+      "automatic_chosen_side": "B",
+      "flagged_classes": [
+        "dining table"
+      ],
+      "confidence": "high",
+      "notes": "Các bình trên bệ khối trong tủ trưng bày; display đúng, table không phải loại giá đỡ thấy được."
+    },
+    {
+      "index": 175,
+      "pair_id": "8f289f308fb27f84457aa59b",
+      "image_id": 567616,
+      "choice": "unclear",
+      "outcome": "unclear",
+      "automatic_chosen_side": "B",
+      "flagged_classes": [
+        "dining table"
+      ],
+      "confidence": "medium",
+      "notes": "Cam cắt đôi trong bát/đĩa đỏ rõ; nền vàng không đủ xác nhận là bàn thay nền chụp sản phẩm."
+    },
+    {
+      "index": 176,
+      "pair_id": "7316ea71e8a90b83a9b74c48",
+      "image_id": 380248,
+      "choice": "tie",
+      "outcome": "tie",
+      "automatic_chosen_side": "A",
+      "flagged_classes": [
+        "dining table"
+      ],
+      "confidence": "high",
+      "notes": "Sofa đỏ, bàn thấp và phòng khách đều rõ; cả A và B phù hợp."
+    },
+    {
+      "index": 177,
+      "pair_id": "ff1dd9bab125f049142f80e7",
+      "image_id": 445175,
+      "choice": "tie",
+      "outcome": "tie",
+      "automatic_chosen_side": "B",
+      "flagged_classes": [
+        "tv"
+      ],
+      "confidence": "high",
+      "notes": "Bàn có hai laptop, monitor và thùng máy desktop; các thiết bị được nhắc trong hai câu đều có."
+    },
+    {
+      "index": 178,
+      "pair_id": "404e63d9b45062e66e509e58",
+      "image_id": 338230,
+      "choice": "B",
+      "outcome": "matched",
+      "automatic_chosen_side": "B",
+      "flagged_classes": [
+        "bench"
+      ],
+      "confidence": "high",
+      "notes": "Người nhảy ván qua cầu thang; không có bench như A."
+    },
+    {
+      "index": 179,
+      "pair_id": "d22b2cf2f27d533a7148d567",
+      "image_id": 101132,
+      "choice": "unclear",
+      "outcome": "unclear",
+      "automatic_chosen_side": "A",
+      "flagged_classes": [
+        "microwave"
+      ],
+      "confidence": "medium",
+      "notes": "Có bếp và chụp hút mùi; không thấy microwave, cũng không thấy trực tiếp cửa sổ mà A nhắc, ánh sáng không đủ xác nhận."
+    },
+    {
+      "index": 180,
+      "pair_id": "a0fe014709e857bd7d3dc0aa",
+      "image_id": 298651,
+      "choice": "unclear",
+      "outcome": "unclear",
+      "automatic_chosen_side": "B",
+      "flagged_classes": [
+        "dining table"
+      ],
+      "confidence": "medium",
+      "notes": "Sandwich và đĩa rõ trên vùng mặt bếp/quầy; table trong A chưa phân biệt được từ góc cận."
+    },
+    {
+      "index": 181,
+      "pair_id": "85621bfa924ddf324692be2f",
+      "image_id": 329733,
+      "choice": "A",
+      "outcome": "matched",
+      "automatic_chosen_side": "A",
+      "flagged_classes": [
+        "dining table"
+      ],
+      "confidence": "medium",
+      "notes": "Bình hoa trên mặt quầy cạnh gương và tường đá; counter có cơ sở hơn table trong B."
+    },
+    {
+      "index": 182,
+      "pair_id": "8d58a1ecf14f2aee6a98e283",
+      "image_id": 128168,
+      "choice": "tie",
+      "outcome": "tie",
+      "automatic_chosen_side": "A",
+      "flagged_classes": [
+        "orange"
+      ],
+      "confidence": "high",
+      "notes": "Cả hai nói cùng một school bus; yellow/orange là khác biệt màu, không có quả cam nào được nhắc như đồ vật."
+    },
+    {
+      "index": 183,
+      "pair_id": "2fa339579ad6125b7dafd942",
+      "image_id": 346990,
+      "choice": "B",
+      "outcome": "matched",
+      "automatic_chosen_side": "B",
+      "flagged_classes": [
+        "dining table"
+      ],
+      "confidence": "medium",
+      "notes": "Sofa và lò sưởi rõ; không thấy bàn độc lập đủ chắc trong khung ảnh."
+    },
+    {
+      "index": 184,
+      "pair_id": "a579913b049219590109b78f",
+      "image_id": 326408,
+      "choice": "A",
+      "outcome": "matched",
+      "automatic_chosen_side": "A",
+      "flagged_classes": [
+        "dining table"
+      ],
+      "confidence": "high",
+      "notes": "Sandwich bày trên giá/khay trong tủ trưng bày đồ ăn; không phải trên bàn ăn như B."
+    },
+    {
+      "index": 185,
+      "pair_id": "389b851dfaca3b9f69413854",
+      "image_id": 30871,
+      "choice": "B",
+      "outcome": "matched",
+      "automatic_chosen_side": "B",
+      "flagged_classes": [
+        "bed"
+      ],
+      "confidence": "high",
+      "notes": "Có phụ nữ, hot dog và em bé trên đùi; không thấy giường. B có ngữ pháp gây hiểu nhầm nhưng không thêm vật vắng mặt."
+    },
+    {
+      "index": 186,
+      "pair_id": "cd8361b09609757f25c5f288",
+      "image_id": 567627,
+      "choice": "A",
+      "outcome": "matched",
+      "automatic_chosen_side": "A",
+      "flagged_classes": [
+        "dining table"
+      ],
+      "confidence": "medium",
+      "notes": "Mèo và ly rượu trên mặt kim loại giống quầy bếp rõ; table trong B không chắc là loại mặt đỡ thực tế."
+    },
+    {
+      "index": 187,
+      "pair_id": "79d1f02cd7af04972e20819a",
+      "image_id": 143927,
+      "choice": "A",
+      "outcome": "matched",
+      "automatic_chosen_side": "A",
+      "flagged_classes": [
+        "toaster"
+      ],
+      "confidence": "high",
+      "notes": "Thiết bị có cửa lưới và bảng điều khiển microwave, không phải toaster oven. Cả hai gọi wooden floor chưa chắc đúng."
+    },
+    {
+      "index": 188,
+      "pair_id": "cf11eb4aaf23a63b388e6e9e",
+      "image_id": 352651,
+      "choice": "A",
+      "outcome": "matched",
+      "automatic_chosen_side": "A",
+      "flagged_classes": [
+        "bowl"
+      ],
+      "confidence": "high",
+      "notes": "Đồ ăn trên đĩa có vành rộng, không phải bowl sâu như B."
+    },
+    {
+      "index": 189,
+      "pair_id": "1a96e72af15aa04dbe911368",
+      "image_id": 411212,
+      "choice": "B",
+      "outcome": "matched",
+      "automatic_chosen_side": "B",
+      "flagged_classes": [
+        "broccoli"
+      ],
+      "confidence": "high",
+      "notes": "Có thịt và rau cắt/lá trang trí; không thấy bông cải broccoli như A."
+    },
+    {
+      "index": 190,
+      "pair_id": "4aea74098c9c86abe194664d",
+      "image_id": 174137,
+      "choice": "tie",
+      "outcome": "tie",
+      "automatic_chosen_side": "A",
+      "flagged_classes": [
+        "orange"
+      ],
+      "confidence": "high",
+      "notes": "Hai mèo có lông cam, một con pha trắng, nằm trên vali/giường; orange ở B chỉ màu lông."
+    },
+    {
+      "index": 191,
+      "pair_id": "308418cbd2aee18ddeee972b",
+      "image_id": 107766,
+      "choice": "A",
+      "outcome": "matched",
+      "automatic_chosen_side": "A",
+      "flagged_classes": [
+        "bowl"
+      ],
+      "confidence": "high",
+      "notes": "Rau nằm trong nồi có tay cầm trên bàn gỗ, không phải bowl thông thường."
+    },
+    {
+      "index": 192,
+      "pair_id": "1b945e242e45b03fc75c80ac",
+      "image_id": 179896,
+      "choice": "B",
+      "outcome": "matched",
+      "automatic_chosen_side": "B",
+      "flagged_classes": [
+        "dining table"
+      ],
+      "confidence": "medium",
+      "notes": "Pizza được bày trên khay/đĩa kim loại; không có hộp cardboard box như A. B dùng plate cũng là cách gọi gần đúng của khay."
+    },
+    {
+      "index": 193,
+      "pair_id": "9801c5c85e89348f7f184460",
+      "image_id": 563938,
+      "choice": "tie",
+      "outcome": "tie",
+      "automatic_chosen_side": "A",
+      "flagged_classes": [
+        "dining table"
+      ],
+      "confidence": "high",
+      "notes": "Có người ngồi ghế dài và bàn ăn phía trước; cả hai câu đều có nhóm người và đồ nội thất hiện diện."
+    },
+    {
+      "index": 194,
+      "pair_id": "e61d344cd891cc14f97d95fb",
+      "image_id": 181542,
+      "choice": "tie",
+      "outcome": "tie",
+      "automatic_chosen_side": "B",
+      "flagged_classes": [
+        "bicycle"
+      ],
+      "confidence": "medium",
+      "notes": "Ảnh có người đi bộ và xe máy; bikes có thể chỉ motorbikes trong ngôn ngữ thường, không đủ coi A nhắc xe đạp vắng mặt. A còn có ngữ pháp on bikes sai."
+    },
+    {
+      "index": 195,
+      "pair_id": "a39908d30470bc84867e00bd",
+      "image_id": 57979,
+      "choice": "B",
+      "outcome": "matched",
+      "automatic_chosen_side": "B",
+      "flagged_classes": [
+        "dining table"
+      ],
+      "confidence": "medium",
+      "notes": "Đồng hồ đỗ xe trưng bày trên bệ cạnh cửa sổ rõ; table trong A không phải loại giá đỡ chắc chắn nhìn thấy."
+    },
+    {
+      "index": 196,
+      "pair_id": "1f748f71159501ccd173bed5",
+      "image_id": 179839,
+      "choice": "B",
+      "outcome": "matched",
+      "automatic_chosen_side": "B",
+      "flagged_classes": [
+        "bowl"
+      ],
+      "confidence": "high",
+      "notes": "Thức ăn trên đĩa nông rõ, không phải bowl như A."
+    },
+    {
+      "index": 197,
+      "pair_id": "212d53ca45126f28c0fced5a",
+      "image_id": 323829,
+      "choice": "unclear",
+      "outcome": "unclear",
+      "automatic_chosen_side": "B",
+      "flagged_classes": [
+        "dining table"
+      ],
+      "confidence": "medium",
+      "notes": "Hoa và bình đỏ rõ; chỉ có mặt đỡ trắng cắt khung, chưa xác nhận table."
+    },
+    {
+      "index": 198,
+      "pair_id": "880bacfb5d8a02d33acdc79f",
+      "image_id": 396042,
+      "choice": "A",
+      "outcome": "matched",
+      "automatic_chosen_side": "A",
+      "flagged_classes": [
+        "dining table"
+      ],
+      "confidence": "high",
+      "notes": "Mèo màu cam trong chậu/đĩa đỏ trên bậu cửa sổ; không phải table. Orange trong A là màu mèo."
+    },
+    {
+      "index": 199,
+      "pair_id": "11713f1e681a6aedeba0a32c",
+      "image_id": 246154,
+      "choice": "B",
+      "outcome": "matched",
+      "automatic_chosen_side": "B",
+      "flagged_classes": [
+        "bird"
+      ],
+      "confidence": "high",
+      "notes": "Có hai hươu cao cổ và đá/cây; không thấy đà điểu như A."
+    },
+    {
+      "index": 200,
+      "pair_id": "50254118445c60f0878ca8cd",
+      "image_id": 280556,
+      "choice": "unclear",
+      "outcome": "unclear",
+      "automatic_chosen_side": "A",
+      "flagged_classes": [
+        "couch"
+      ],
+      "confidence": "low",
+      "notes": "Ảnh gần như ngược sáng, người và cửa sổ thấy nhưng không phân biệt chắc giường với sofa."
+    }
+  ],
+  "labels_sha256": "0e674953623c7b0c484658a8758552625dfbf8b275466bfacfb6dfbcf76bb983",
+  "original_primary_HTML_sha256": "f6a0664d3f933312bf15327aeabc6b935c69ef1b48a9d3ce7f769fe37a4c0f5b",
+  "decision": "Do not train directly on all857 pairs. Review/fix TRAIN label source before new GPU candidate generation. Keep official CHAIR evaluation unchanged.",
+  "limitations": [
+    "Assistant previously saw automatic keys; this is AI-assisted descriptive review, not independent human accuracy.",
+    "Tie includes equally supported captions and captions sharing errors; unclear includes cropped support surfaces/small objects/dark images.",
+    "Preference in object presence/type does not validate attributes, actions, spatial relations, grammar or complete caption truth.",
+    "Four reversed cases are medium/high-confidence assistant judgments requiring user verification, not proven annotation failures.",
+    "Absence of a visible object does not prove its real absence outside frame/occlusion.",
+    "Conditional90/94 agreement excludes106 ties/unclear and cannot replace90/200 in the registered threshold."
+  ]
+}

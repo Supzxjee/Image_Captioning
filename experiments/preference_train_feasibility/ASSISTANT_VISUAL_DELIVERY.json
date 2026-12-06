@@ -1,0 +1,39 @@
+{
+  "files": {
+    "PREFERENCE_TRAIN5000_V224_ASSISTANT_REVIEW.html": {
+      "path": "C:\\Users\\leduc\\Downloads\\PREFERENCE_TRAIN5000_V224_ASSISTANT_REVIEW.html",
+      "sha256": "b2f7a8d7e7d120e17ea3c227190a3751291edc8edb6ad37b63cc54d239647bec"
+    },
+    "PREFERENCE_TRAIN5000_V224_ASSISTANT_LABELS.json": {
+      "path": "C:\\Users\\leduc\\Downloads\\PREFERENCE_TRAIN5000_V224_ASSISTANT_LABELS.json",
+      "sha256": "0e674953623c7b0c484658a8758552625dfbf8b275466bfacfb6dfbcf76bb983"
+    }
+  },
+  "checks": [
+    "200 complete unique records",
+    "one record per image",
+    "all choices/notes/confidence supplied",
+    "explicit nonhuman/nonblind provenance",
+    "frozen SHA preserved",
+    "counts sum200",
+    "not passing or evaluating human gate",
+    "all200 UI seed entries",
+    "no hidden automatic key in UI",
+    "prefilled review JavaScript syntax",
+    "Downloads exact SHA PREFERENCE_TRAIN5000_V224_ASSISTANT_REVIEW.html",
+    "Downloads exact SHA PREFERENCE_TRAIN5000_V224_ASSISTANT_LABELS.json"
+  ],
+  "checks_passed": 12,
+  "human_gold": false,
+  "independent_rater": false,
+  "models_or_scorers_run": false,
+  "browser_QA": {
+    "images_loaded": 200,
+    "choices_prefilled": 200,
+    "notes_prefilled": 200,
+    "user_verified_initial": 0,
+    "checkbox_progress_test": "0 to 1 to 0 PASS",
+    "screenshot_inspected": true,
+    "original_blank_review_unchanged": true
+  }
+}

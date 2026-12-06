@@ -1,0 +1,54 @@
+{
+  "spreadsheet_id": "1XZ5iuyCs5JP8VE6dT7AYdVTiY1_nK4C_QdXs5ppw6FA",
+  "url": "https://docs.google.com/spreadsheets/d/1XZ5iuyCs5JP8VE6dT7AYdVTiY1_nK4C_QdXs5ppw6FA/edit#gid=20261105&range=A658:E668",
+  "range": "'Kết quả mới'!A658:E668",
+  "written_rows": [
+    [
+      "Đánh giá ảnh của trợ lý · 200 cặp TRAIN v224",
+      "Hoàn tất theo yêu cầu người dùng; không phải đánh giá mù độc lập của con người."
+    ],
+    [
+      "Nguồn",
+      "Ứng viên: ducanh3/notebook7bc83c4c76/v224; checkpoint Full v202. Giữ nguyên 200 ảnh đã chọn, mỗi ảnh một cặp."
+    ],
+    [
+      "Cùng chiều nhãn tự động",
+      "90/200 cặp (45,0%). Đây là mức xác nhận của trợ lý trên toàn bộ mẫu."
+    ],
+    [
+      "Ngược chiều nhãn tự động",
+      "4/200 cặp (2,0%); ưu tiên người dùng kiểm tra các cặp #69, #92, #116, #145."
+    ],
+    [
+      "Tương đương / không rõ",
+      "63/200 tương đương (31,5%); 43/200 không đủ bằng chứng (21,5%). Không coi tất cả các cặp này là nhãn sai."
+    ],
+    [
+      "Mẫu số và ngưỡng",
+      "90/94 = 95,74% chỉ tính các cặp có lựa chọn rõ ràng, không thay được 90/200 trong ngưỡng đã đăng ký. Chưa đánh giá ngưỡng bằng nhãn người chấm độc lập."
+    ],
+    [
+      "Dấu hiệu nhiễu",
+      "9 cặp orange đều tương đương do nghĩa màu sắc. Có truck bed, gấu đồ chơi và cả hai câu cùng sai. 73 cặp dining table: 24 cùng chiều, 24 tương đương, 25 không rõ."
+    ],
+    [
+      "Giới hạn",
+      "Trợ lý từng tiếp xúc khóa tự động; không phải human gold hay người chấm thứ hai. Ưu tiên đối tượng không xác nhận toàn bộ câu đúng về hành động, thuộc tính hoặc vị trí."
+    ],
+    [
+      "Quyết định đề xuất",
+      "Chưa huấn luyện DPO/SimPO từ toàn bộ 857 cặp. Kiểm tra và sửa quy tắc tạo nhãn TRAIN trước; giữ nguyên bộ CHAIR chính thức khi đánh giá mô hình."
+    ],
+    [
+      "Bàn giao",
+      "HTML có đủ 200 ảnh, lựa chọn và nhận xét; người dùng có thể sửa rồi xuất JSON. Trang chấm mù gốc và 50 cặp người chấm thứ hai vẫn trống. Không dùng thêm GPU."
+    ],
+    [
+      "Kiểm tra và báo cáo",
+      "12 kiểm tra cấu trúc/SHA/JavaScript PASS; đã mở trang có 200 ảnh. https://github.com/Supzxjee/Image_Captioning/blob/main/experiments/preference_train_feasibility/ASSISTANT_VISUAL_RESULT.md"
+    ]
+  ],
+  "readback_exact": true,
+  "nonempty_cells": 22,
+  "native_visual": "Opened exact A658 selection and saved status visible. Screenshot remained at earlier rows629–640 despite name-box navigation; new section visual fit unverified. Exact values and WRAP formats verified via connector."
+}
