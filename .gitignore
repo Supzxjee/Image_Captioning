@@ -1,4 +1,5 @@
 __pycache__/
+experiments/preference_train_feasibility/run1_review_cache/
 experiments/m3_rca/run1_review_cache/
 experiments/matched_visual_baseline/review_cache/
 experiments/matched_visual_baseline/test_review_cache/

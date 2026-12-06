@@ -1,0 +1,16 @@
+{
+  "output_version": "ducanh3/notebook7bc83c4c76/224",
+  "files": {
+    "review_primary.html": {
+      "path": "C:\\Users\\leduc\\Downloads\\PREFERENCE_TRAIN5000_V224_REVIEW.html",
+      "sha256": "f6a0664d3f933312bf15327aeabc6b935c69ef1b48a9d3ce7f769fe37a4c0f5b"
+    },
+    "review_second_rater.html": {
+      "path": "C:\\Users\\leduc\\Downloads\\PREFERENCE_TRAIN5000_V224_SECOND_RATER.html",
+      "sha256": "a8ae9cc8a7ff51477a286ad82fc561f00128b739d4fa40588b8d8d30fea31c49"
+    }
+  },
+  "labels_empty": true,
+  "manual_pair_ids_sha256": "00963e2c46f45258038334dcc64348bebdbca2090134682de44b50432bcd6e6d",
+  "browser_render_checked": false
+}
