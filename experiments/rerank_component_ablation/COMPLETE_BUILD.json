@@ -1,0 +1,12 @@
+{
+  "asset_commit": "9c5725bd85b6e85771bca867fde92a20629bcf97",
+  "notebook_bytes": 15189,
+  "notebook_sha256": "48b5c54c2b3f47773cd352437033193039b2d1eab0f78c3462d682ad36bdb062",
+  "download": "C:\\Users\\leduc\\Downloads\\RERANK_SEVEN_POLICIES_CE179_SCST202_CPU.ipynb",
+  "source_sha256": {
+    "complete_selection.py": "58c90855305d3572561c796d2ede1e60ad305ec6017f1e23b09e37bc5bda1165",
+    "score_complete.py": "9440d65f37bf2ca9766d9e405dc9747a9b688fdce00f845f54f82f9bb486b32b"
+  },
+  "scorers_run": false,
+  "CUDA_checked": false
+}

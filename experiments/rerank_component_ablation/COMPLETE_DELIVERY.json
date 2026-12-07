@@ -1,0 +1,12 @@
+{
+  "status": "PREPARED_NOT_EXECUTED",
+  "notebook_bytes": 15189,
+  "snapshot_compressed_bytes": 2098949,
+  "public_asset_GET_SHA_verified": true,
+  "historical_caption_replays": 30000,
+  "unit_tests": 4,
+  "code_AST": true,
+  "official_metrics_executed": false,
+  "Kaggle_executed": false,
+  "VALID_scope": "132 historical TUNE rows / legacy CONTROL180 PROMPT60; not current checkpoint sweep or proof of initial selection"
+}
