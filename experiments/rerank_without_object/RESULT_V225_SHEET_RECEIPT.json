@@ -1,0 +1,42 @@
+{
+  "spreadsheet_id": "1XZ5iuyCs5JP8VE6dT7AYdVTiY1_nK4C_QdXs5ppw6FA",
+  "range": "'Kết quả mới'!A679:E686",
+  "exact_readback": true,
+  "nonempty_cells": 16,
+  "content_only_update": true,
+  "rows": [
+    [
+      "Rerank D+C trên CE và SCST — COMPLETE v225",
+      "Output ducanh3/notebook7bc83c4c76/v225; user xác nhận. CE DC chấm mới đủ8metric; SCST reuse v223, không chấm lại."
+    ],
+    [
+      "Cùng lineage seed43",
+      "CE v179 best epoch8/candidates183; SCST epoch2 v202/ablation223. Mỗi checkpoint giữ riêng25.000 ứng viên trên cùng5.000 TEST; weights và normalization không đổi."
+    ],
+    [
+      "Quy tắc D+C",
+      "D:C=3:4, min–max từng ảnh, constant→1, tie beam sớm. Không O/detection/ROI/reference trong selector; references chỉ dùng đánh giá. Không tuning theo TEST."
+    ],
+    [
+      "SCST D so với DC — reuse v223",
+      "CIDEr132,5474 so với132,5074; CHAIRs5,42% so với4,94%; CHAIRi3,5580% so với3,2347%. Sửa75/phát sinh51, giảm ròng24 caption có cờ. Chưa kiểm định ý nghĩa thống kê."
+    ],
+    [
+      "CE D so với DC — mới v225",
+      "CIDEr121,9843 so với124,4583 (+2,4740); CHAIRs4,06% so với4,58% (+0,52pp); CHAIRi2,8035% so với3,0545%. Sửa51/phát sinh77 (+26 có cờ); length9,2884 so với9,6754; recall43,7127% so với44,9130%."
+    ],
+    [
+      "Kết luận và giới hạn",
+      "Giảm CHAIR không đồng nhất: CE xấu hơn, SCST tốt hơn khi bỏ O. Không tuyên bố D+C giảm ảo giác ở mọi giai đoạn; giữ DCO hiện tại. M3 vẫn dùng detector upstream; không loại bỏ pretraining overlap."
+    ],
+    [
+      "Kiểm tra",
+      "150 metadata/SHA/cohort/selection/metric-phase/per-image-mean/CHAIR-count/transition/CSV/reusechecks PASS;40textmembers cachedonce. Không model/scorer/Java/Kaggle local. Chưa sửa bài báo hoặc mở train mới."
+    ],
+    [
+      "Báo cáo đầy đủ",
+      "https://github.com/Supzxjee/Image_Captioning/blob/main/experiments/rerank_without_object/RESULT_V225.md"
+    ]
+  ],
+  "visual": "Native Sheet saved indicator and formula bar show COMPLETE v225 in selected A679:E686. Viewport remained on older rows647–656; new block fit unverified. Exact values and unchanged formatting verified via connector."
+}

@@ -19,3 +19,7 @@ DC không dùng YOLO trong *quy tắc rerank*, nhưng ứng viên của Full v�
 Tái dùng scorer/environment đã kiểm từ v223. Snapshot CE dựa trên text đã lưu, không download checkpoint qua API hoặc cần GPU. Notebook tự tải snapshot tại commit Git cố định, kiểm SHA nén/giải nén; toàn file và kernel source <1MB. Không cần Dataset/Secret hoặc input detector.
 
 Host kiểm 5000IDs/25000beam/CLIP/receipts/ref hashes, exact D caption và metric lịch sử; unit test selector không nhận O và không nhận reference, nonfinite/duplicates/missing rejected; AST/source closure/size/Download SHA. Người dùng chạy CPU để tính đủ8metric cho CE DC; D basic+CHAIR replay, D METEOR/SPICE reuse sau exact-caption/evaluator verification. Giữ nguồn SCST v223 dưới dạng reused. Output status không COMPLETE nếu thiếu phase; finally lưu reviewZIP/logs, không retry tự động. Chưa thay bài báo hay tuyên bố kết quả CE DC trước user-run.
+
+## Kết quả 07/12 — v225 COMPLETE
+
+Người dùng gửi ZIP và xác nhận output225, cùng notebook ducanh3/notebook7bc83c4c76. [Kết quả](RESULT_V225.md), [audit](RESULT_V225.json). CE D→DC: CIDEr121,9843→124,4583 nhưng CHAIRs4,06→4,58%, sửa51/phát sinh77; SCST reusev223 CHAIRs5,42→4,94%. Giả thuyết giảm CHAIR ở cả hai checkpoint không được ủng hộ đồng nhất. 150 metadata/SHA/selection/count checks PASS; không chạy model/scorer/Java local. Không đổi công thức/weights hoặc chọn lại checkpoint từ TEST; giữ DCO hiện tại và ghi rõ giới hạn M3 vẫn dùng detector upstream.

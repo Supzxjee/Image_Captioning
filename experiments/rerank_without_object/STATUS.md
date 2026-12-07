@@ -1,10 +1,10 @@
 # D+C trên CE và SCST — 07/12/2026
 
-**SCST đã có kết quả; CE DC chưa được chấm, đang chuẩn bị notebook CPU.** Không ghi các kiểm tra host là kết quả chấm mới.
+**COMPLETE v225; CE DC đã được chấm CPU, SCST reuse v223.** [Kết quả đầy đủ](RESULT_V225.md), [audit](RESULT_V225.json). CE DC tăng CIDEr nhưng tăng CHAIRs; SCST DC giảm CHAIRs. Giữ nguyên kết quả trái giả thuyết, không tune theo TEST. Nội dung chuẩn bị bên dưới được giữ làm lịch sử, không thay thế kết quả cuối.
 
 | Cấu hình Full B16 seed43 | CIDEr D | CIDEr DC | CHAIRs D | CHAIRs DC |
 |---|---:|---:|---:|---:|
-| CE v179, ứng viên v183 | 121,9843 | Chờ CPU | 4,06% | Chờ CPU |
+| CE v179, ứng viên v183 | 121,9843 | 124,4583 | 4,06% | 4,58% |
 | SCST epoch2 v202, đánh giá v223 | 132,5474 | 132,5074 | 5,42% | 4,94% |
 
 SCST D→DC giảm ròng 24/5.000 caption có cờ CHAIR: sửa 75, phát sinh 51; CHAIRs giảm 0,48 điểm phần trăm. CIDEr giảm 0,0400 điểm, không phải cải thiện mọi thang đo. Đây là kết quả đã audit từ v223, không tính mới trong lượt này; chưa có kết luận ý nghĩa thống kê. DCO vẫn tốt hơn DC về CHAIR ở lượt đó, nhưng lợi ích lựa chọn câu không chỉ xuất hiện khi có O.
