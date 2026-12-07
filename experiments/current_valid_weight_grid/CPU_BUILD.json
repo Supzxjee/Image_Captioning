@@ -1,0 +1,10 @@
+{
+  "asset_commit": "facdd40e7dea99072fd2bd07d764d9f33cb9088f",
+  "notebook_bytes": 20900,
+  "notebook_sha256": "1e0028ff4ca91159c76c3da1e7015da74933a6e00c69d1f45bca27d3cf40c8b3",
+  "download": "C:\\Users\\leduc\\Downloads\\VALID179_202_WEIGHT_GRID_CPU.ipynb",
+  "bundle_sha256": "3f34440dd7158b85973cc8e3aecd36826173c9f701282179eeabffa21acc192c",
+  "official_scorers_run": false,
+  "public_bundle_GET_SHA": true,
+  "synthetic_end_to_end_mock_PASS": true
+}

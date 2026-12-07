@@ -23,7 +23,7 @@ os.environ['PYTHONPATH']=str(SOURCE)+os.pathsep+str(DEPS)
 os.environ['OMP_NUM_THREADS']='1'
 '''
     wanted=('bleu/bleu.py','bleu/bleu_scorer.py','cider/cider.py','cider/cider_scorer.py','tokenizer/ptbtokenizer.py','tokenizer/stanford-corenlp-3.4.1.jar')
-    env=read(ROOT/'experiments/beam_scst_epoch2/run1_review_cache/environment.json')['evaluator_files']
+    env=read(ROOT/'experiments/beam_scst_epoch2/run1_review_cache/test/environment.json')['evaluator_files']
     constants=dict(SOURCES=sources,SOURCE_SHA256={n:hashlib.sha256(s.encode()).hexdigest() for n,s in sources.items()},BUNDLE_URL=f'https://raw.githubusercontent.com/Supzxjee/Image_Captioning/{commit}/experiments/current_valid_weight_grid/current_VALID_candidates.json.gz',BUNDLE_BYTES=bundle.stat().st_size,BUNDLE_SHA=r['bundle_sha256'],RAW_SHA=r['raw_sha256'],EVALUATOR_SHA={k:env[k] for k in wanted})
     setup+=''.join(k+'='+repr(v)+'\n' for k,v in constants.items())
     execute='''complete=False

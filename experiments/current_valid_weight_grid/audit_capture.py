@@ -1,5 +1,6 @@
 """Audit cached VALID metadata/selection only; never run captioner or metrics."""
-import gzip,hashlib,json,math,shutil
+import gzip,hashlib,json,math,shutil,re
+from collections import Counter
 from pathlib import Path
 from weight_calibration_data import choose,ORIGINAL,split_ids
 HERE=Path(__file__).resolve().parent;ROOT=HERE.parents[1];CACHE=HERE/'capture_review_cache'
@@ -55,7 +56,7 @@ def main():
     check('shared refs',data['arms']['CE43']['references']==data['arms']['SCST2_43']['references'])
     split=split_ids([r['coco_id'] for r in data['arms']['CE43']['records']]);check('split2000/3000',len(split['TUNE'])==2000 and len(split['CHECK'])==3000 and not set(split['TUNE'])&set(split['CHECK']))
     shutil.copy2(bundle,HERE/'current_VALID_candidates.json.gz')
-    result=dict(status='CAPTURE_COMPLETE_AUDITED_CPU_SWEEP_PENDING',date='2026-12-08',zip_sha256=inventory['zip_sha256'],bundle_sha256=receipt['sha256'],raw_sha256=receipt['raw_sha256'],capture_version=None,stages=summaries,checks_passed=len(checks),checks=checks,models_run_locally=False,scorers_run_locally=False)
+    result=dict(status='CAPTURE_COMPLETE_AUDITED_CPU_SWEEP_PENDING',date='2026-12-08',zip_sha256=inventory['zip_sha256'],bundle_sha256=receipt['sha256'],raw_sha256=receipt['raw_sha256'],capture_version=None,stages=summaries,checks_passed=len(checks),check_groups=dict(Counter(re.sub(r'/\d+$','/*',name) for name in checks)),models_run_locally=False,scorers_run_locally=False)
     (HERE/'CAPTURE_RESULT.json').write_text(json.dumps(result,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
     print('Capture metadata/selection audit PASS',len(checks),'checks; no scorer/model. Summary',json.dumps(summaries))
 
