@@ -1,0 +1,10 @@
+{
+  "commit": "b6e5739cf9ae06fc5abda6d8ea4d4f8bb3e659c2",
+  "notebook_sha256": "3def524a07811aa70ef14cb052c3aa5f4cacfdb016fbb029d7b6c6987fd9c239",
+  "bytes": 12178,
+  "models_run": false,
+  "Kaggle_run": false,
+  "public_asset_GET_SHA": true,
+  "all_cells_compile": true,
+  "unit_tests": 5
+}
