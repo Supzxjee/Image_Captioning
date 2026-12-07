@@ -1,0 +1,12 @@
+{
+  "status": "STATIC_AND_FIXTURE_PASS",
+  "unit_tests": 5,
+  "source_AST": true,
+  "selected_local_import_closure": true,
+  "VALID_only_override": true,
+  "checkpoint_checks_preserved": true,
+  "DO_can_win_fixture": true,
+  "no_model_or_scorer_run": true,
+  "no_Kaggle_run": true,
+  "CPU_source_pending": "Actual capture version and SHA required before notebook delivery; CPU implementation prepared"
+}
