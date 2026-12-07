@@ -1,6 +1,6 @@
 # Trạng thái nghiên cứu — đọc trước khi tiếp tục
 
-Cập nhật: 07/12/2026, giờ Việt Nam. File này là bản tóm tắt để tiếp tục công việc; protocol và artifacts được dẫn bên dưới mới là nguồn chi tiết. Không cần đọc toàn bộ lịch sử chat.
+Cập nhật: 08/12/2026, giờ Việt Nam. File này là bản tóm tắt để tiếp tục công việc; protocol và artifacts được dẫn bên dưới mới là nguồn chi tiết. Không cần đọc toàn bộ lịch sử chat.
 
 ## Mục tiêu và cách làm việc
 
@@ -10,7 +10,7 @@ Cập nhật: 07/12/2026, giờ Việt Nam. File này là bản tóm tắt để
 
 ## Hiện đang ở đâu
 
-- **Việc3 PREPARED 07/12.** [Notebook](experiments/rerank_component_ablation/RERANK_SEVEN_POLICIES_CE179_SCST202_CPU.ipynb), [protocol](experiments/rerank_component_ablation/COMPLETION_PROTOCOL.md). CPU/InternetON/khôngDatasetSecretGPU; C/O/DO/CO bổ sung, replay D/DC/DCO,4metric×14rows user tựchạy. Notebook15189bytes/kernel12785, snapshot2098949bytes pin9c5725b, publicGET/SHA+DownloadsSHA+4unit+AST+30000historicalcaptionchecks PASS; host khôngofficialscorer/model/Kaggle. Downloads có notebook, HISTORICAL_VALID_GRID_V190.csv (132rows/66weights×2legacyarms) và VALID_GRID_PROVENANCE.json. V190 chỉ giữ bộcũ theojointguards trênCONTROL180/PROMPT60; khôngproofinitialselection/optimalweights trên179/202. CurrentVALID5beam/scores chưađủnguồn, khônginferngầm/khônggánsốgiả. Chưa có điểmablationmới, chờuserreviewZIP; khôngsửamanuscript/Sheet chỉchochuẩnbịmã. [Delivery](experiments/rerank_component_ablation/COMPLETE_DELIVERY.json).
+- **Việc3 COMPLETE v226 08/12.** [Report](experiments/rerank_component_ablation/RESULT_SEVEN_V226.md), [audit](experiments/rerank_component_ablation/RESULT_SEVEN_V226.json). User output226, owner/slug tiếp nối ducanh3 context chưaAPIverify. 14rows/4metrics hoàn tất, 6D/DC/DCOcontrols khớp; 66ZIPtexts cachedonce/216SHA/source/selection5000/count/CIDErmean/CSVchecks PASS, khônglocalmodel/scorer/Java. CE D/C/O/DC/DO/CO/DCO C=121,984/120,348/119,775/124,458/121,949/120,534/124,364; CHs4,06/5,02/2,14/4,58/2,90/4,10/3,66%. SCST C=132,547/130,220/130,639/132,507/132,556/130,388/132,853; CHs5,42/5,22/2,52/4,94/3,78/4,02/4,04%. O-alone lowestCHs both nhưngqualitylower; SCST DO BLEU40,381> DCO40,041 và CHs3,78<4,04, DCOCIDEr cao nhất. Khôngclaim3scoresalwaysbest/individualalwayshelps hoặc tuneTEST. VALID không có mới; v190 vẫnlegacy/retainednotinitialselectionproof. Downloads Rerank_7_to_hop_v226.md/csv. Sheet A716:E720 exact10values/format PASS; nativeheader716fit, numericrows717–720capturefailed nên fit chưa xác nhận. Push kết quả kế tiếp; chưa sửa manuscript.
 
 - **McNemar TEST5000 COMPLETE 07/12.** [Report](experiments/detector_overlap_subsets/MCNEMAR_FULL5000.md), [JSON](experiments/detector_overlap_subsets/MCNEMAR_FULL5000.json). Cộng2nhóm và direct5000flags/ID unions khớp: M2→FullCE42 b132/c95, CHs4,70→3,96%, p exact2sided0,0166853/Holm3 cùng0,0166853; OCE43 b49/c3, CHs4,58→3,66%, p1,042677e−11/Holm3 2,085354e−11; OSCST43 b47/c2, CHs4,94→4,04%, p4,355627e−12/Holm3 1,306688e−11. 12checks+6unit PASS; khôngmodel/scorer/bootstrap/GPU/Kaggle. Ba wholeTESTtests hồi cứu, giữ riêng family6/CI phânnhóm và giới hạn4407trainexposure/oneM3seed/capacity; khôngsửabài. Downloads YOLO_overlap_MCNEMAR_FULL5000.md/csv. Sheet A710:E714 exact10values/format PASS; native namebox/header/count đúng, screenshotcapturefailed nên visualfit chưa xác nhận. Commit kế tiếp.
 

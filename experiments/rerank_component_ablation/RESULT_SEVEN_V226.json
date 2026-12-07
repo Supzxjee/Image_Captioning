@@ -1,0 +1,448 @@
+{
+  "status": "SEVEN_POLICIES_USER_RUN_AUDITED",
+  "date": "2026-12-08",
+  "output_version": 226,
+  "output_notebook": "ducanh3/notebook7bc83c4c76 (continuing user context, not independently API-verified)",
+  "zip_sha256": "21831da9e92d106e1ec88287a93c36b88d47d4f49115eb0e693463435faee4cf",
+  "metrics": {
+    "CE43": {
+      "D": {
+        "CIDEr": 1.2198431675475085,
+        "BLEU_4": 0.37790280281231137,
+        "CHAIRs": 0.0406,
+        "CHAIRi": 0.02803483941208492
+      },
+      "C": {
+        "CIDEr": 1.2034773911162269,
+        "BLEU_4": 0.35439137665336695,
+        "CHAIRs": 0.0502,
+        "CHAIRi": 0.03321410321921308
+      },
+      "O": {
+        "CIDEr": 1.1977476657007966,
+        "BLEU_4": 0.36964419358006945,
+        "CHAIRs": 0.0214,
+        "CHAIRi": 0.0152810879013038
+      },
+      "DC": {
+        "CIDEr": 1.2445832562593282,
+        "BLEU_4": 0.37460507510018615,
+        "CHAIRs": 0.0458,
+        "CHAIRi": 0.03054535920293655
+      },
+      "DO": {
+        "CIDEr": 1.2194945760957077,
+        "BLEU_4": 0.37658250964763434,
+        "CHAIRs": 0.029,
+        "CHAIRi": 0.020178448867536034
+      },
+      "CO": {
+        "CIDEr": 1.2053403368389366,
+        "BLEU_4": 0.35479430439920406,
+        "CHAIRs": 0.041,
+        "CHAIRi": 0.027437846193481902
+      },
+      "DCO": {
+        "CIDEr": 1.2436387660847645,
+        "BLEU_4": 0.3741711101557513,
+        "CHAIRs": 0.0366,
+        "CHAIRi": 0.02450915799183028
+      }
+    },
+    "SCST2_43": {
+      "D": {
+        "CIDEr": 1.3254743936271938,
+        "BLEU_4": 0.40355882805544446,
+        "CHAIRs": 0.0542,
+        "CHAIRi": 0.03557958259994971
+      },
+      "C": {
+        "CIDEr": 1.3021966715054127,
+        "BLEU_4": 0.3890614141965569,
+        "CHAIRs": 0.0522,
+        "CHAIRi": 0.03414634146341464
+      },
+      "O": {
+        "CIDEr": 1.3063893266416307,
+        "BLEU_4": 0.3971517334162064,
+        "CHAIRs": 0.0252,
+        "CHAIRi": 0.01749271137026239
+      },
+      "DC": {
+        "CIDEr": 1.3250740686389626,
+        "BLEU_4": 0.3986540479825809,
+        "CHAIRs": 0.0494,
+        "CHAIRi": 0.03234704112337011
+      },
+      "DO": {
+        "CIDEr": 1.3255618177889112,
+        "BLEU_4": 0.4038105528702929,
+        "CHAIRs": 0.0378,
+        "CHAIRi": 0.025034947261405514
+      },
+      "CO": {
+        "CIDEr": 1.3038793575392618,
+        "BLEU_4": 0.38979000519664425,
+        "CHAIRs": 0.0402,
+        "CHAIRi": 0.026671722917456706
+      },
+      "DCO": {
+        "CIDEr": 1.3285300941987233,
+        "BLEU_4": 0.40041319144443605,
+        "CHAIRs": 0.0404,
+        "CHAIRi": 0.026880363452801617
+      }
+    }
+  },
+  "counts": {
+    "CE43": {
+      "D": {
+        "flags": 203,
+        "hallucinated_mentions": 206,
+        "object_mentions": 7348,
+        "mean_words": 9.2884
+      },
+      "C": {
+        "flags": 251,
+        "hallucinated_mentions": 260,
+        "object_mentions": 7828,
+        "mean_words": 10.2272
+      },
+      "O": {
+        "flags": 107,
+        "hallucinated_mentions": 109,
+        "object_mentions": 7133,
+        "mean_words": 9.3838
+      },
+      "DC": {
+        "flags": 229,
+        "hallucinated_mentions": 233,
+        "object_mentions": 7628,
+        "mean_words": 9.6754
+      },
+      "DO": {
+        "flags": 145,
+        "hallucinated_mentions": 147,
+        "object_mentions": 7285,
+        "mean_words": 9.2872
+      },
+      "CO": {
+        "flags": 205,
+        "hallucinated_mentions": 213,
+        "object_mentions": 7763,
+        "mean_words": 10.2118
+      },
+      "DCO": {
+        "flags": 183,
+        "hallucinated_mentions": 186,
+        "object_mentions": 7589,
+        "mean_words": 9.6686
+      }
+    },
+    "SCST2_43": {
+      "D": {
+        "flags": 271,
+        "hallucinated_mentions": 283,
+        "object_mentions": 7954,
+        "mean_words": 8.7812
+      },
+      "C": {
+        "flags": 261,
+        "hallucinated_mentions": 273,
+        "object_mentions": 7995,
+        "mean_words": 9.2488
+      },
+      "O": {
+        "flags": 126,
+        "hallucinated_mentions": 132,
+        "object_mentions": 7546,
+        "mean_words": 8.8172
+      },
+      "DC": {
+        "flags": 247,
+        "hallucinated_mentions": 258,
+        "object_mentions": 7976,
+        "mean_words": 8.9934
+      },
+      "DO": {
+        "flags": 189,
+        "hallucinated_mentions": 197,
+        "object_mentions": 7869,
+        "mean_words": 8.7828
+      },
+      "CO": {
+        "flags": 201,
+        "hallucinated_mentions": 211,
+        "object_mentions": 7911,
+        "mean_words": 9.2382
+      },
+      "DCO": {
+        "flags": 202,
+        "hallucinated_mentions": 213,
+        "object_mentions": 7924,
+        "mean_words": 8.988
+      }
+    }
+  },
+  "checkpoints": {
+    "CE43": "a51e7ec21be68aa1cda9e0805bd6248add6199914a5c262fce138988066051a5",
+    "SCST2_43": "5373f5800109e8d24d56968a222f1b9424ceb119497a8e530212f76026de37cb"
+  },
+  "weights": {
+    "D": [
+      1,
+      0,
+      0
+    ],
+    "C": [
+      0,
+      1,
+      0
+    ],
+    "O": [
+      0,
+      0,
+      1
+    ],
+    "DC": [
+      0.42857142857142855,
+      0.5714285714285714,
+      0
+    ],
+    "DO": [
+      0.5,
+      0,
+      0.5
+    ],
+    "CO": [
+      0,
+      0.5714285714285714,
+      0.42857142857142855
+    ],
+    "DCO": [
+      0.3,
+      0.4,
+      0.3
+    ]
+  },
+  "checks_passed": 216,
+  "checks": [
+    "cache SHA result.json",
+    "cache SHA notebook.log",
+    "cache SHA source_receipt.json",
+    "cache SHA run_status.json",
+    "cache SHA metrics_x100.csv",
+    "cache SHA input_snapshot.json",
+    "cache SHA CE43/C_metrics.json",
+    "cache SHA CE43/CO_metrics.json",
+    "cache SHA CE43/DC_chair.json",
+    "cache SHA CE43/DO_chair.json",
+    "cache SHA CE43/DCO_captions.json",
+    "cache SHA CE43/CO_cider_per_image.json",
+    "cache SHA CE43/DC_metrics.json",
+    "cache SHA CE43/CO_captions.json",
+    "cache SHA CE43/O_captions.json",
+    "cache SHA CE43/CO_chair.json",
+    "cache SHA CE43/DO_metrics.json",
+    "cache SHA CE43/DCO_cider_per_image.json",
+    "cache SHA CE43/DC_captions.json",
+    "cache SHA CE43/C_chair.json",
+    "cache SHA CE43/DC_cider_per_image.json",
+    "cache SHA CE43/DO_cider_per_image.json",
+    "cache SHA CE43/C_cider_per_image.json",
+    "cache SHA CE43/DO_captions.json",
+    "cache SHA CE43/D_cider_per_image.json",
+    "cache SHA CE43/C_captions.json",
+    "cache SHA CE43/references_ptb.json",
+    "cache SHA CE43/D_chair.json",
+    "cache SHA CE43/DCO_metrics.json",
+    "cache SHA CE43/O_chair.json",
+    "cache SHA CE43/O_metrics.json",
+    "cache SHA CE43/O_cider_per_image.json",
+    "cache SHA CE43/D_captions.json",
+    "cache SHA CE43/DCO_chair.json",
+    "cache SHA CE43/D_metrics.json",
+    "cache SHA SCST2_43/C_metrics.json",
+    "cache SHA SCST2_43/CO_metrics.json",
+    "cache SHA SCST2_43/DC_chair.json",
+    "cache SHA SCST2_43/DO_chair.json",
+    "cache SHA SCST2_43/DCO_captions.json",
+    "cache SHA SCST2_43/CO_cider_per_image.json",
+    "cache SHA SCST2_43/DC_metrics.json",
+    "cache SHA SCST2_43/CO_captions.json",
+    "cache SHA SCST2_43/O_captions.json",
+    "cache SHA SCST2_43/CO_chair.json",
+    "cache SHA SCST2_43/DO_metrics.json",
+    "cache SHA SCST2_43/DCO_cider_per_image.json",
+    "cache SHA SCST2_43/DC_captions.json",
+    "cache SHA SCST2_43/C_chair.json",
+    "cache SHA SCST2_43/DC_cider_per_image.json",
+    "cache SHA SCST2_43/DO_cider_per_image.json",
+    "cache SHA SCST2_43/C_cider_per_image.json",
+    "cache SHA SCST2_43/DO_captions.json",
+    "cache SHA SCST2_43/D_cider_per_image.json",
+    "cache SHA SCST2_43/C_captions.json",
+    "cache SHA SCST2_43/references_ptb.json",
+    "cache SHA SCST2_43/D_chair.json",
+    "cache SHA SCST2_43/DCO_metrics.json",
+    "cache SHA SCST2_43/O_chair.json",
+    "cache SHA SCST2_43/O_metrics.json",
+    "cache SHA SCST2_43/O_cider_per_image.json",
+    "cache SHA SCST2_43/D_captions.json",
+    "cache SHA SCST2_43/DCO_chair.json",
+    "cache SHA SCST2_43/D_metrics.json",
+    "cache SHA source/score_complete.py",
+    "cache SHA source/complete_selection.py",
+    "snapshot seal",
+    "compressed seal",
+    "run COMPLETE",
+    "no model or weight tuning",
+    "source embedded complete_selection.py",
+    "source built complete_selection.py",
+    "source embedded score_complete.py",
+    "source built score_complete.py",
+    "scorer identity",
+    "selector identity",
+    "weight identities",
+    "5000 unique CE43",
+    "refs same cohort CE43",
+    "all seven policies CE43",
+    "caption IDs CE43/D",
+    "exact selection CE43/D",
+    "CHAIR IDs CE43/D",
+    "CHAIR captions CE43/D",
+    "finite metrics CE43/D",
+    "CHAIR counts CE43/D",
+    "CIDEr mean CE43/D",
+    "phase metric equality CE43/D",
+    "historical controls CE43/D",
+    "caption IDs CE43/C",
+    "exact selection CE43/C",
+    "CHAIR IDs CE43/C",
+    "CHAIR captions CE43/C",
+    "finite metrics CE43/C",
+    "CHAIR counts CE43/C",
+    "CIDEr mean CE43/C",
+    "phase metric equality CE43/C",
+    "caption IDs CE43/O",
+    "exact selection CE43/O",
+    "CHAIR IDs CE43/O",
+    "CHAIR captions CE43/O",
+    "finite metrics CE43/O",
+    "CHAIR counts CE43/O",
+    "CIDEr mean CE43/O",
+    "phase metric equality CE43/O",
+    "caption IDs CE43/DC",
+    "exact selection CE43/DC",
+    "CHAIR IDs CE43/DC",
+    "CHAIR captions CE43/DC",
+    "finite metrics CE43/DC",
+    "CHAIR counts CE43/DC",
+    "CIDEr mean CE43/DC",
+    "phase metric equality CE43/DC",
+    "historical controls CE43/DC",
+    "caption IDs CE43/DO",
+    "exact selection CE43/DO",
+    "CHAIR IDs CE43/DO",
+    "CHAIR captions CE43/DO",
+    "finite metrics CE43/DO",
+    "CHAIR counts CE43/DO",
+    "CIDEr mean CE43/DO",
+    "phase metric equality CE43/DO",
+    "caption IDs CE43/CO",
+    "exact selection CE43/CO",
+    "CHAIR IDs CE43/CO",
+    "CHAIR captions CE43/CO",
+    "finite metrics CE43/CO",
+    "CHAIR counts CE43/CO",
+    "CIDEr mean CE43/CO",
+    "phase metric equality CE43/CO",
+    "caption IDs CE43/DCO",
+    "exact selection CE43/DCO",
+    "CHAIR IDs CE43/DCO",
+    "CHAIR captions CE43/DCO",
+    "finite metrics CE43/DCO",
+    "CHAIR counts CE43/DCO",
+    "CIDEr mean CE43/DCO",
+    "phase metric equality CE43/DCO",
+    "historical controls CE43/DCO",
+    "5000 unique SCST2_43",
+    "refs same cohort SCST2_43",
+    "all seven policies SCST2_43",
+    "caption IDs SCST2_43/D",
+    "exact selection SCST2_43/D",
+    "CHAIR IDs SCST2_43/D",
+    "CHAIR captions SCST2_43/D",
+    "finite metrics SCST2_43/D",
+    "CHAIR counts SCST2_43/D",
+    "CIDEr mean SCST2_43/D",
+    "phase metric equality SCST2_43/D",
+    "historical controls SCST2_43/D",
+    "caption IDs SCST2_43/C",
+    "exact selection SCST2_43/C",
+    "CHAIR IDs SCST2_43/C",
+    "CHAIR captions SCST2_43/C",
+    "finite metrics SCST2_43/C",
+    "CHAIR counts SCST2_43/C",
+    "CIDEr mean SCST2_43/C",
+    "phase metric equality SCST2_43/C",
+    "caption IDs SCST2_43/O",
+    "exact selection SCST2_43/O",
+    "CHAIR IDs SCST2_43/O",
+    "CHAIR captions SCST2_43/O",
+    "finite metrics SCST2_43/O",
+    "CHAIR counts SCST2_43/O",
+    "CIDEr mean SCST2_43/O",
+    "phase metric equality SCST2_43/O",
+    "caption IDs SCST2_43/DC",
+    "exact selection SCST2_43/DC",
+    "CHAIR IDs SCST2_43/DC",
+    "CHAIR captions SCST2_43/DC",
+    "finite metrics SCST2_43/DC",
+    "CHAIR counts SCST2_43/DC",
+    "CIDEr mean SCST2_43/DC",
+    "phase metric equality SCST2_43/DC",
+    "historical controls SCST2_43/DC",
+    "caption IDs SCST2_43/DO",
+    "exact selection SCST2_43/DO",
+    "CHAIR IDs SCST2_43/DO",
+    "CHAIR captions SCST2_43/DO",
+    "finite metrics SCST2_43/DO",
+    "CHAIR counts SCST2_43/DO",
+    "CIDEr mean SCST2_43/DO",
+    "phase metric equality SCST2_43/DO",
+    "caption IDs SCST2_43/CO",
+    "exact selection SCST2_43/CO",
+    "CHAIR IDs SCST2_43/CO",
+    "CHAIR captions SCST2_43/CO",
+    "finite metrics SCST2_43/CO",
+    "CHAIR counts SCST2_43/CO",
+    "CIDEr mean SCST2_43/CO",
+    "phase metric equality SCST2_43/CO",
+    "caption IDs SCST2_43/DCO",
+    "exact selection SCST2_43/DCO",
+    "CHAIR IDs SCST2_43/DCO",
+    "CHAIR captions SCST2_43/DCO",
+    "finite metrics SCST2_43/DCO",
+    "CHAIR counts SCST2_43/DCO",
+    "CIDEr mean SCST2_43/DCO",
+    "phase metric equality SCST2_43/DCO",
+    "historical controls SCST2_43/DCO",
+    "CSV14 rows",
+    "CSV cells CE43/D",
+    "CSV cells CE43/C",
+    "CSV cells CE43/O",
+    "CSV cells CE43/DC",
+    "CSV cells CE43/DO",
+    "CSV cells CE43/CO",
+    "CSV cells CE43/DCO",
+    "CSV cells SCST2_43/D",
+    "CSV cells SCST2_43/C",
+    "CSV cells SCST2_43/O",
+    "CSV cells SCST2_43/DC",
+    "CSV cells SCST2_43/DO",
+    "CSV cells SCST2_43/CO",
+    "CSV cells SCST2_43/DCO"
+  ],
+  "models_or_official_scorers_run_locally": false
+}
