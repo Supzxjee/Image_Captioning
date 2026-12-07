@@ -1,0 +1,18 @@
+# D+C trên CE và SCST — 07/12/2026
+
+**SCST đã có kết quả; CE DC chưa được chấm, đang chuẩn bị notebook CPU.** Không ghi các kiểm tra host là kết quả chấm mới.
+
+| Cấu hình Full B16 seed43 | CIDEr D | CIDEr DC | CHAIRs D | CHAIRs DC |
+|---|---:|---:|---:|---:|
+| CE v179, ứng viên v183 | 121,9843 | Chờ CPU | 4,06% | Chờ CPU |
+| SCST epoch2 v202, đánh giá v223 | 132,5474 | 132,5074 | 5,42% | 4,94% |
+
+SCST D→DC giảm ròng 24/5.000 caption có cờ CHAIR: sửa 75, phát sinh 51; CHAIRs giảm 0,48 điểm phần trăm. CIDEr giảm 0,0400 điểm, không phải cải thiện mọi thang đo. Đây là kết quả đã audit từ v223, không tính mới trong lượt này; chưa có kết luận ý nghĩa thống kê. DCO vẫn tốt hơn DC về CHAIR ở lượt đó, nhưng lợi ích lựa chọn câu không chỉ xuất hiện khi có O.
+
+Để giữ lineage, chọn CE seed43 best epoch8 v179 — nguồn khởi đầu của SCST v202 — thay vì lấy CE seed42 của bảng chính. Mỗi checkpoint so D/DC trong chính tập ứng viên của nó; không coi CE và SCST có cùng câu ứng viên. Giữ tỷ lệ D:C=3:4, min–max từng ảnh, constant→all1, tie beam sớm, không tuning theo TEST.
+
+Notebook chấm mới tám thang đo cho CE DC; replay CE D basic/CHAIR, tái dùng CE D METEOR/SPICE sau kiểm caption/source/evaluator. Ghi riêng SCST v223 dưới khóa `SCST_reused`; cuối lượt xuất `comparison_ce_scst_x100.csv`, kết quả JSON, caption, metric phases, CHAIR counts/repairs/new flags, recall và độ dài.
+
+**Chỉ rerank không dùng detector.** M3 khi sinh các ứng viên Full vẫn dùng vùng từ detector. Kết quả không chứng minh toàn hệ thống detector-free, không loại bỏ ảnh hưởng giao ảnh tiền huấn luyện và không thay thế đối chứng kiến trúc M3. References chỉ dùng chấm, không tham gia selector; snapshot selector không chứa detection/ROI/O.
+
+Host kiểm 45 text members ZIP CE đúng SHA, worker/beam/CLIP/reference/nguồn lịch sử, 5.000 ID × 5 beam, exact top1 replay; bảy unit tests và bảy completion mocks PASS. Không chạy mô hình, CLIP, YOLO, Torch, scorer, Java hoặc Kaggle. Notebook chưa có điểm CE DC thực tế; người dùng chạy CPU/Internet ON, không Input/Secret/GPU. Không sửa bản thảo.

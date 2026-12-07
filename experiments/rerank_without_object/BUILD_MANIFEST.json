@@ -1,0 +1,42 @@
+{
+  "source_version": "ducanh3/notebook7bc83c4c76/179",
+  "checkpoint_sha256": "a51e7ec21be68aa1cda9e0805bd6248add6199914a5c262fce138988066051a5",
+  "candidate_output": "ducanh3/notebook7bc83c4c76/183",
+  "compressed_bytes": 1220178,
+  "compressed_sha256": "e3db698669e4c4a4df0e97f7c94627174801a28d84805906754fddfb49ea9117",
+  "snapshot_sha256": "f1d3942f30916509087f4be732f710b9f000bc2516aad987fd9e5f2c6140d07f",
+  "SCST_reused_source": "ducanh3/notebook7bc83c4c76/223",
+  "input_files_sha256": {
+    "experiments\\rerank_without_object\\ce_v183_review_cache\\worker0.json": "7cd90be59532f9aad4f9c791c8235c1c52238745ca9cc07d5860d6990f65f893",
+    "experiments\\rerank_without_object\\ce_v183_review_cache\\beams_rank0.json": "fcf3a57392af5f424508345a51dc1d5b0d5dfa25048d5c1a798a119c2c3e828c",
+    "experiments\\rerank_without_object\\ce_v183_review_cache\\rerank\\worker0.json": "38061ea803632a8f2d80fb5e6a230cc601316e267981512881f28cc69a489a94",
+    "experiments\\rerank_without_object\\ce_v183_review_cache\\rerank\\scores_rank0.jsonl": "3dc8890163197aed0372d1140e05e14ab5149afeccc6c016b96bccf1a7d42adf",
+    "experiments\\rerank_without_object\\ce_v183_review_cache\\worker1.json": "f76852b5b8c91652d37f28ef5c4555aee2ddd4a732b255cd81686f5af364dd54",
+    "experiments\\rerank_without_object\\ce_v183_review_cache\\beams_rank1.json": "2c8727f5991d18a7601d66b1813c48522bc12920bc961f057adfb353f25e71a1",
+    "experiments\\rerank_without_object\\ce_v183_review_cache\\rerank\\worker1.json": "b7841f9da2f1acbf3b36b9dc10a787ae86dfd8316141eceaa6cbb76b5a71a634",
+    "experiments\\rerank_without_object\\ce_v183_review_cache\\rerank\\scores_rank1.jsonl": "b0956df4cdb05c0a7269f39ff9b1e3481a11b52b3a8c075a0f016663436e572d",
+    "experiments\\rerank_without_object\\ce_v183_review_cache\\rerank\\result.json": "e8958c43aa4f378b7aca4a8d94efc339f7dd904dfdf5fd33f844971be2be222e",
+    "experiments\\rerank_without_object\\ce_v183_review_cache\\rerank\\decoder_rank0_captions.json": "f04dd012f4914c6de8626f0cb42abc1233d00b2d58a5471868835bd8877ba00e",
+    "experiments\\rerank_without_object\\ce_v183_review_cache\\test_references.json": "311ff29fc3dab1dde650a01b141c2498fbc44a4d7f96f63059dfffe0bdd6e776",
+    "experiments\\rerank_component_ablation\\RESULT_V223.json": "3b0e08c77cfedbd95a05af7c9b2f215193a246065642e38817a9577de3871a20",
+    "experiments\\rerank_without_object\\ce_v183_review_cache\\environment.json": "e1c1af3b8ee2d85836b6ec2f7477b044240ce4bd73d8c41c1aba6a3af73fb8d8"
+  },
+  "images": 5000,
+  "candidates": 25000,
+  "DC_selected_rank_histogram": {
+    "0": 2082,
+    "1": 1273,
+    "2": 868,
+    "3": 560,
+    "4": 217
+  },
+  "source_sha256": {
+    "ablation_data.py": "e45386b8c6b0c6bcf0ae99229aa307e23ca0447e42ce069617315570121ad2b0",
+    "test_ablation.py": "b018e5b2a930794f5f28f438165ab90f3b94645f9811f76e31b30ffeb0a6dcb6",
+    "cpu_common.py": "21edaa9f09f278b0d84ce768211204d1e0917dfc239b362de6224196d50ffa72",
+    "saved_quality_data.py": "f8a092506e3adf96292203190ea2f83de397d3028a3ddc6293d58fd360199a1e",
+    "score_ablation.py": "c02a814b1174a5c789890eba69c59bb9fcc1615b4d51594f05ef9ef5f79d4668"
+  },
+  "metrics_run_locally": false,
+  "models_run_locally": false
+}

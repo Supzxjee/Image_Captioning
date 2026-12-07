@@ -1,0 +1,21 @@
+{
+  "status": "STATIC_METADATA_COMPLETION_MOCK_PASS",
+  "images": 5000,
+  "candidates": 25000,
+  "source_files": 5,
+  "source_origin_hashes": 13,
+  "completion_mocks": [
+    "complete_mock",
+    "missing_spice",
+    "missing_metric",
+    "wrong_control",
+    "changed_caption",
+    "changed_tokens",
+    "wrong_evaluator"
+  ],
+  "selector_unit_tests": 7,
+  "models_executed": false,
+  "scorers_executed": false,
+  "Java_executed": false,
+  "Kaggle_executed": false
+}
