@@ -4,6 +4,17 @@ from pathlib import Path
 from weight_calibration_data import ORIGINAL,split_ids,grid,choose,chair_counts,metrics,fit,accept,guards,mean_cider
 
 def save(p,x):Path(p).write_text(json.dumps(x,ensure_ascii=False,indent=2,allow_nan=False)+'\n',encoding='utf-8')
+
+def guard_failures(candidate,baseline):
+    answer={}
+    for arm,b in baseline.items():
+        m=candidate[arm];failed=[]
+        for key in ('CIDEr','Recall'):
+            if m[key]<b[key]-1e-12:failed.append(key+' decreases')
+        for key in ('CHAIRs','CHAIRi'):
+            if m[key]>b[key]+1e-12:failed.append(key+' increases')
+        answer[arm]=failed
+    return answer
 def run(a):
     packed=a.bundle.read_bytes()
     if hashlib.sha256(packed).hexdigest()!=a.sha256:raise ValueError('Changed capture bundle; pin actual reviewed SHA')
@@ -58,13 +69,20 @@ def run(a):
     save(a.output/'selection_lock.json',dict(weights=selected['weights'],TUNE=selected['arms'],bundle_sha256=a.sha256,TEST_used=False))
     # Only now compute CHECK; never select another candidate from CHECK.
     check=score_split('CHECK');base=check(ORIGINAL);proposal=check(tuple(selected['weights']));do=check((0,.5))
-    save(a.output/'result.json',dict(status='CURRENT_VALID_WEIGHT_SWEEP_COMPLETE',selected=selected,accepted=accept(proposal,base),retained_weights=selected['weights'] if accept(proposal,base) else ORIGINAL,CHECK_original=base,CHECK_proposed=proposal,CHECK_DO=do,TUNE_unconstrained_best=max(table,key=lambda x:mean_cider(x['arms'])),test_used=False,retrospective_validation=True))
     baseline=next(x['arms'] for x in table if tuple(x['weights'])==ORIGINAL)
+    tune_do=next(x['arms'] for x in table if tuple(x['weights'])==(0,.5))
+    save(a.output/'result.json',dict(status='CURRENT_VALID_WEIGHT_SWEEP_COMPLETE',selected=selected,accepted=accept(proposal,base),retained_weights=selected['weights'] if accept(proposal,base) else ORIGINAL,CHECK_original=base,CHECK_proposed=proposal,CHECK_DO=do,TUNE_DO=tune_do,TUNE_DO_guard_failures=guard_failures(tune_do,baseline),CHECK_DO_guard_failures=guard_failures(do,base),TUNE_unconstrained_best=max(table,key=lambda x:mean_cider(x['arms'])),test_used=False,retrospective_validation=True,selection_lock_sha256=hashlib.sha256((a.output/'selection_lock.json').read_bytes()).hexdigest(),bundle_sha256=a.sha256))
     with (a.output/'weight_grid_x100.csv').open('w',encoding='utf-8-sig',newline='') as f:
-        w=csv.writer(f);w.writerow(['split','arm','D','C','O','CIDEr','BLEU4','CHAIRs','CHAIRi','Recall','joint_eligible'])
+        w=csv.writer(f);w.writerow(['split','arm','D','C','O','CIDEr','BLEU4','CHAIRs','CHAIRi','Recall','joint_eligible','failed_guards_for_arm'])
         for item in table:
             c,o=item['weights']
-            for arm,m in item['arms'].items():w.writerow(['TUNE',arm,round(1-c-o,10),c,o,*[100*m[k] for k in ('CIDEr','BLEU_4','CHAIRs','CHAIRi','Recall')],guards(item['arms'],baseline)])
+            failures=guard_failures(item['arms'],baseline)
+            for arm,m in item['arms'].items():w.writerow(['TUNE',arm,round(1-c-o,10),c,o,*[100*m[k] for k in ('CIDEr','BLEU_4','CHAIRs','CHAIRi','Recall')],guards(item['arms'],baseline),' | '.join(failures[arm])])
+    with (a.output/'CHECK_comparison_x100.csv').open('w',encoding='utf-8-sig',newline='') as f:
+        w=csv.writer(f);w.writerow(['policy','arm','D','C','O','CIDEr','BLEU4','CHAIRs','CHAIRi','Recall'])
+        for label,weights,groups in [('original',ORIGINAL,base),('selected',selected['weights'],proposal),('DO',(0,.5),do)]:
+            c,o=weights
+            for arm,m in groups.items():w.writerow([label,arm,round(1-c-o,10),c,o,*[100*m[k] for k in ('CIDEr','BLEU_4','CHAIRs','CHAIRi','Recall')]])
 
 if __name__=='__main__':
     p=argparse.ArgumentParser()

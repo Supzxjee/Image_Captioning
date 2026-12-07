@@ -78,3 +78,4 @@ experiments/rerank_without_object/run1_review_cache/
 experiments/detector_overlap_subsets/source_cache/
 experiments/detector_overlap_subsets/RUN_2B.log
 experiments/rerank_component_ablation/seven_review_cache/
+experiments/current_valid_weight_grid/capture_review_cache/
