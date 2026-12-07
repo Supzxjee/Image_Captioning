@@ -1,0 +1,14 @@
+{
+  "date": "2026-12-07",
+  "spreadsheet_id": "1XZ5iuyCs5JP8VE6dT7AYdVTiY1_nK4C_QdXs5ppw6FA",
+  "range": "'Kết quả mới'!A699:E708",
+  "exact_values_verified": 20,
+  "exact_readback": true,
+  "formats_verified": true,
+  "native_visual": {
+    "status": "PARTIAL",
+    "zoom": "100%",
+    "verified": "Name box A699:E708/formula header and20cell count. Screenshot after scrolling shows report header699 andO-CE row700 with wrapped content fitting cells.",
+    "not_verified": "Remaining rows701–708 fit: screenshot capture failed repeatedly after scrolling. Full values/formats readback PASS; no claim of full visual verification."
+  }
+}

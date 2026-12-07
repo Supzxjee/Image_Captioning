@@ -1,0 +1,696 @@
+{
+  "status": "2B_COMPLETE",
+  "date": "2026-12-07",
+  "groups": {
+    "val2017": {
+      "images": 593,
+      "seed": 20261207,
+      "comparisons": {
+        "O_CE43": {
+          "before_arm": "full_ce43_dc",
+          "after_arm": "full_ce43_dco",
+          "images": 593,
+          "flags": {
+            "both_flagged": 26,
+            "b": 5,
+            "c": 1,
+            "both_clear": 561,
+            "b_image_ids": [
+              69138,
+              73702,
+              159112,
+              224675,
+              540280
+            ],
+            "c_image_ids": [
+              64084
+            ]
+          },
+          "metrics": {
+            "CIDEr_x100": {
+              "before": 125.93653429878928,
+              "after": 125.6645103104443,
+              "difference": -0.27202398834498354,
+              "ci95_pointwise": [
+                -1.1609119496129277,
+                0.59146712201707
+              ]
+            },
+            "CHAIRs_percent": {
+              "before": 5.227655986509275,
+              "after": 4.5531197301854975,
+              "difference": -0.6745362563237771,
+              "ci95_pointwise": [
+                -1.5177065767284992,
+                0.0
+              ]
+            },
+            "CHAIRi_percent": {
+              "before": 3.369565217391304,
+              "after": 2.9572836801752467,
+              "difference": -0.41228153721605754,
+              "ci95_pointwise": [
+                -0.9530840851077301,
+                0.03979296189486206
+              ]
+            }
+          },
+          "exact_mcnemar_two_sided": 0.21875,
+          "exact_p_fraction": "7/32",
+          "mcnemar_holm_six": 0.65625,
+          "holm_reject_at_005": false
+        },
+        "O_SCST43": {
+          "before_arm": "full_scst43_dc",
+          "after_arm": "full_scst43_dco",
+          "images": 593,
+          "flags": {
+            "both_flagged": 21,
+            "b": 5,
+            "c": 1,
+            "both_clear": 566,
+            "b_image_ids": [
+              182417,
+              202001,
+              356424,
+              423971,
+              491497
+            ],
+            "c_image_ids": [
+              422998
+            ]
+          },
+          "metrics": {
+            "CIDEr_x100": {
+              "before": 135.89063288591475,
+              "after": 136.31412765249914,
+              "difference": 0.42349476658438334,
+              "ci95_pointwise": [
+                -1.0816933870890613,
+                1.9148596810720018
+              ]
+            },
+            "CHAIRs_percent": {
+              "before": 4.3844856661045535,
+              "after": 3.709949409780776,
+              "difference": -0.6745362563237776,
+              "ci95_pointwise": [
+                -1.5177065767284992,
+                0.0
+              ]
+            },
+            "CHAIRi_percent": {
+              "before": 2.9106029106029108,
+              "after": 2.5,
+              "difference": -0.41060291060291076,
+              "ci95_pointwise": [
+                -0.9322898521994272,
+                0.02133279917022103
+              ]
+            }
+          },
+          "exact_mcnemar_two_sided": 0.21875,
+          "exact_p_fraction": "7/32",
+          "mcnemar_holm_six": 0.65625,
+          "holm_reject_at_005": false
+        },
+        "M3_CE42": {
+          "before_arm": "m2_ce42",
+          "after_arm": "full_ce42_d",
+          "images": 593,
+          "flags": {
+            "both_flagged": 16,
+            "b": 13,
+            "c": 7,
+            "both_clear": 557,
+            "b_image_ids": [
+              1353,
+              8277,
+              57244,
+              144798,
+              224675,
+              328030,
+              383443,
+              414385,
+              423971,
+              446522,
+              523175,
+              541664,
+              570834
+            ],
+            "c_image_ids": [
+              25386,
+              45550,
+              69138,
+              196009,
+              217060,
+              263474,
+              332455
+            ]
+          },
+          "metrics": {
+            "CIDEr_x100": {
+              "before": 121.17462297752988,
+              "after": 122.18700453844124,
+              "difference": 1.0123815609113649,
+              "ci95_pointwise": [
+                -2.982896448200964,
+                4.942504830420023
+              ]
+            },
+            "CHAIRs_percent": {
+              "before": 4.8903878583473865,
+              "after": 3.87858347386172,
+              "difference": -1.0118043844856666,
+              "ci95_pointwise": [
+                -2.529510961214165,
+                0.5059021922428326
+              ]
+            },
+            "CHAIRi_percent": {
+              "before": 3.6488027366020526,
+              "after": 2.7027027027027026,
+              "difference": -0.9461000338993499,
+              "ci95_pointwise": [
+                -2.107128411187243,
+                0.20077172407588428
+              ]
+            }
+          },
+          "exact_mcnemar_two_sided": 0.26317596435546875,
+          "exact_p_fraction": "34495/131072",
+          "mcnemar_holm_six": 0.65625,
+          "holm_reject_at_005": false
+        }
+      }
+    },
+    "train2017": {
+      "images": 4407,
+      "seed": 20261208,
+      "comparisons": {
+        "O_CE43": {
+          "before_arm": "full_ce43_dc",
+          "after_arm": "full_ce43_dco",
+          "images": 4407,
+          "flags": {
+            "both_flagged": 154,
+            "b": 44,
+            "c": 2,
+            "both_clear": 4207,
+            "b_image_ids": [
+              19443,
+              24734,
+              28114,
+              29465,
+              48731,
+              51223,
+              66567,
+              101473,
+              104568,
+              113058,
+              134133,
+              134255,
+              142177,
+              148444,
+              154880,
+              157789,
+              163852,
+              177102,
+              194559,
+              197458,
+              199247,
+              203636,
+              226368,
+              248142,
+              253825,
+              281837,
+              314016,
+              353136,
+              363594,
+              372495,
+              384822,
+              386766,
+              402330,
+              417696,
+              430762,
+              432605,
+              438999,
+              472143,
+              481252,
+              495349,
+              511583,
+              540860,
+              558083,
+              560804
+            ],
+            "c_image_ids": [
+              298172,
+              576369
+            ]
+          },
+          "metrics": {
+            "CIDEr_x100": {
+              "before": 124.25941985261682,
+              "after": 124.18886508470356,
+              "difference": -0.07055476791325077,
+              "ci95_pointwise": [
+                -0.436414398708359,
+                0.28770359230009923
+              ]
+            },
+            "CHAIRs_percent": {
+              "before": 4.4928522804629,
+              "after": 3.5398230088495577,
+              "difference": -0.9530292716133424,
+              "ci95_pointwise": [
+                -1.2707056954844562,
+                -0.6580440208758791
+              ]
+            },
+            "CHAIRi_percent": {
+              "before": 3.0113297555158023,
+              "after": 2.3816656680647093,
+              "difference": -0.629664087451093,
+              "ci95_pointwise": [
+                -0.8329967989814777,
+                -0.4369837983817334
+              ]
+            }
+          },
+          "exact_mcnemar_two_sided": 3.0752289603697136e-11,
+          "exact_p_fraction": "541/17592186044416",
+          "mcnemar_holm_six": 1.5376144801848568e-10,
+          "holm_reject_at_005": true
+        },
+        "O_SCST43": {
+          "before_arm": "full_scst43_dc",
+          "after_arm": "full_scst43_dco",
+          "images": 4407,
+          "flags": {
+            "both_flagged": 179,
+            "b": 42,
+            "c": 1,
+            "both_clear": 4185,
+            "b_image_ids": [
+              19167,
+              23320,
+              58329,
+              65258,
+              66567,
+              68745,
+              101919,
+              110630,
+              110765,
+              134503,
+              163348,
+              184773,
+              184830,
+              194559,
+              207205,
+              211756,
+              263858,
+              274398,
+              292916,
+              299023,
+              319743,
+              333665,
+              340637,
+              356950,
+              398385,
+              404462,
+              423309,
+              430762,
+              432570,
+              432605,
+              434900,
+              451683,
+              469002,
+              478528,
+              483149,
+              484551,
+              490878,
+              491765,
+              502090,
+              543322,
+              560804,
+              575916
+            ],
+            "c_image_ids": [
+              152482
+            ]
+          },
+          "metrics": {
+            "CIDEr_x100": {
+              "before": 132.05216451512004,
+              "after": 132.38728599987053,
+              "difference": 0.33512148475048775,
+              "ci95_pointwise": [
+                0.06703589287549576,
+                0.6208233981635706
+              ]
+            },
+            "CHAIRs_percent": {
+              "before": 5.014749262536873,
+              "after": 4.084411164057182,
+              "difference": -0.930338098479691,
+              "ci95_pointwise": [
+                -1.2253233492171551,
+                -0.6580440208758791
+              ]
+            },
+            "CHAIRi_percent": {
+              "before": 3.2791559737667524,
+              "after": 2.713957495692131,
+              "difference": -0.5651984780746213,
+              "ci95_pointwise": [
+                -0.750747903895897,
+                -0.39275983400273934
+              ]
+            }
+          },
+          "exact_mcnemar_two_sided": 1.000444171950221e-11,
+          "exact_p_fraction": "11/1099511627776",
+          "mcnemar_holm_six": 6.002665031701326e-11,
+          "holm_reject_at_005": true
+        },
+        "M3_CE42": {
+          "before_arm": "m2_ce42",
+          "after_arm": "full_ce42_d",
+          "images": 4407,
+          "flags": {
+            "both_flagged": 87,
+            "b": 119,
+            "c": 88,
+            "both_clear": 4113,
+            "b_image_ids": [
+              9236,
+              9807,
+              14450,
+              30667,
+              39430,
+              44520,
+              45208,
+              46433,
+              48668,
+              48731,
+              51223,
+              60623,
+              64334,
+              76738,
+              78056,
+              81354,
+              83923,
+              90707,
+              95062,
+              98444,
+              103584,
+              115455,
+              124930,
+              125071,
+              125656,
+              126145,
+              127451,
+              131089,
+              134133,
+              134167,
+              136681,
+              139660,
+              140963,
+              148444,
+              159262,
+              167549,
+              173391,
+              183528,
+              183786,
+              194704,
+              198448,
+              202913,
+              203636,
+              205636,
+              215622,
+              224542,
+              242103,
+              248142,
+              249131,
+              267135,
+              268770,
+              282098,
+              286760,
+              295837,
+              296524,
+              298461,
+              298628,
+              299952,
+              302867,
+              307262,
+              309371,
+              315524,
+              316694,
+              318290,
+              321014,
+              327038,
+              329717,
+              333101,
+              338703,
+              348519,
+              348905,
+              354368,
+              355228,
+              358494,
+              360730,
+              361481,
+              375769,
+              377738,
+              380143,
+              384822,
+              386613,
+              386766,
+              393271,
+              396209,
+              406155,
+              419859,
+              427111,
+              436858,
+              448795,
+              449485,
+              451683,
+              454907,
+              459665,
+              463454,
+              481252,
+              484695,
+              503137,
+              508672,
+              509819,
+              512576,
+              516786,
+              520012,
+              522909,
+              523816,
+              537574,
+              537589,
+              542325,
+              545111,
+              549797,
+              551987,
+              552217,
+              553968,
+              554618,
+              555387,
+              558083,
+              558406,
+              565031,
+              578848,
+              579664
+            ],
+            "c_image_ids": [
+              7288,
+              15260,
+              18687,
+              28790,
+              34115,
+              36238,
+              39202,
+              50350,
+              58139,
+              58329,
+              59614,
+              65258,
+              72873,
+              91304,
+              98434,
+              105234,
+              110435,
+              110765,
+              114684,
+              115846,
+              117988,
+              120007,
+              127865,
+              139094,
+              140444,
+              149456,
+              150576,
+              157001,
+              157102,
+              161962,
+              166124,
+              167235,
+              173117,
+              176466,
+              181169,
+              181799,
+              196091,
+              197458,
+              199247,
+              206859,
+              209868,
+              226368,
+              230501,
+              245450,
+              250311,
+              273930,
+              281598,
+              281837,
+              286662,
+              298172,
+              315128,
+              316323,
+              324008,
+              324189,
+              324250,
+              329139,
+              333665,
+              337666,
+              340209,
+              354533,
+              358090,
+              360101,
+              379922,
+              386164,
+              388481,
+              408449,
+              423309,
+              423576,
+              424208,
+              434900,
+              439398,
+              458721,
+              462026,
+              469577,
+              477087,
+              491765,
+              495160,
+              495519,
+              502959,
+              515540,
+              543322,
+              548703,
+              556562,
+              556726,
+              564382,
+              569849,
+              571990,
+              575018
+            ]
+          },
+          "metrics": {
+            "CIDEr_x100": {
+              "before": 121.43624713761699,
+              "after": 121.56361441819676,
+              "difference": 0.12736728057977587,
+              "ci95_pointwise": [
+                -1.4048819588453312,
+                1.6606059855209123
+              ]
+            },
+            "CHAIRs_percent": {
+              "before": 4.674381665532108,
+              "after": 3.9709552983889265,
+              "difference": -0.7034263671431815,
+              "ci95_pointwise": [
+                -1.33877921488541,
+                -0.06807351940095252
+              ]
+            },
+            "CHAIRi_percent": {
+              "before": 3.2467532467532463,
+              "after": 2.815367864364598,
+              "difference": -0.43138538238864843,
+              "ci95_pointwise": [
+                -0.8852733498865795,
+                0.02629856614867154
+              ]
+            }
+          },
+          "exact_mcnemar_two_sided": 0.036800350011999355,
+          "exact_p_fraction": "473087059810628392875846526402862539689744347857473162223973/12855504354071922204335696738729300820177623950262342682411008",
+          "mcnemar_holm_six": 0.14720140004799742,
+          "holm_reject_at_005": false
+        }
+      }
+    }
+  },
+  "same_CI_audit": {
+    "n": 593,
+    "CE_b": 5,
+    "CE_c": 1,
+    "SCST_b": 5,
+    "SCST_c": 1,
+    "same_discordant_counts": true,
+    "same_image_delta_vector": false,
+    "common_b_ids": [],
+    "common_c_ids": [],
+    "exact_finite_bootstrap_ci95_pp": [
+      -1.5177065767284992,
+      0.0
+    ],
+    "exact_finite_bootstrap_ci99_1667_pp": [
+      -1.854974704890388,
+      0.3372681281618887
+    ],
+    "explanation": "Same n/b/c gives exactly the same marginal empirical bootstrap law for CHAIRs differences, even with different image IDs. Individual replicate deltas need not match. Finite-PMF computation is an audit of bootstrap percentiles, not an exact confidence-coverage guarantee or McNemar interval."
+  },
+  "M3_interaction": {
+    "CIDEr_x100": {
+      "difference_train_minus_val": -0.885014280331589,
+      "ci95_pointwise": [
+        -5.0954186748967825,
+        3.3849315478829407
+      ]
+    },
+    "CHAIRs_percent": {
+      "difference_train_minus_val": 0.30837801734248504,
+      "ci95_pointwise": [
+        -1.2871979309323542,
+        1.9395404597392378
+      ]
+    },
+    "CHAIRi_percent": {
+      "difference_train_minus_val": 0.5147146515107015,
+      "ci95_pointwise": [
+        -0.7162499616132664,
+        1.766233014591616
+      ]
+    }
+  },
+  "mcnemar": "Exact two-sided conditional binomial; no mid-p, no asymptotic correction",
+  "multiplicity": "Holm family of six new McNemar tests: four O and two M2–Full; differs from previous six bootstrap contrasts",
+  "bootstrap_replicates_per_group": 100000,
+  "bootstrap": "Paired images; PCG64 seeds20261207/08; percentile95 pointwise",
+  "source_input_sha256": "13362485621de390d971108d393d852001ce85e52fd04aec1bf0690b68a3d537",
+  "prior_result_sha256": "3f475e6ae8fc20f7a0159cfe64afa3c9b39bd2c939516e8a03868f861153861a",
+  "protocol_sha256": "a9d5b6396d16556a86521dfc367aa61788e069516e78a36a3e4eadede3350e3f",
+  "code_sha256": "94df36c836e829e4ce6aafffc6c936993cdb152f84bbe0dc994d49c6b38e617b",
+  "CPU_seconds": 42.889076399998885,
+  "model_inference": false,
+  "scorers_executed": false,
+  "limits": [
+    "Retrospective exposed TEST and one CE seed42 for M3; no training-seed variance.",
+    "593 val2017 images are detector-validation, not wholly clean or independently unseen.",
+    "M2 vs Full adds all M3 and 3944448 trainable parameters, not isolated text/mask/grounding; historical I/O staging differs.",
+    "CHAIR flags concern COCO object mentions only, not overall caption correctness.",
+    "CIDEr saved scores retain original full-TEST reference IDF; CHAIRi uses ratio of mention totals.",
+    "McNemar assesses CHAIRs binary paired flags only; not CIDEr or CHAIRi."
+  ]
+}

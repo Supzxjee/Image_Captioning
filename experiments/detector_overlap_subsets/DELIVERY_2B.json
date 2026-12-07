@@ -1,0 +1,22 @@
+{
+  "files": {
+    "RESULT_2B.md": {
+      "path": "C:\\Users\\leduc\\Downloads\\YOLO_overlap_RESULT_2B.md",
+      "sha256": "34febbe3ab85f8108ae15706821188d9dcb05a187954787397a17699d128bfd7"
+    },
+    "MCNEMAR_2B.csv": {
+      "path": "C:\\Users\\leduc\\Downloads\\YOLO_overlap_MCNEMAR_2B.csv",
+      "sha256": "55719bfdd5ba1fdb4d217f96d2886a85f4b5a4b159dee3c1457cf91eaa23e3e6"
+    },
+    "M2_FULL_EFFECTS_2B.csv": {
+      "path": "C:\\Users\\leduc\\Downloads\\YOLO_overlap_M2_FULL_EFFECTS_2B.csv",
+      "sha256": "4b6ee2da10417dc64e09803efc8543501268cbb3c7feb84791f9242d9c0b0251"
+    },
+    "B_C_IMAGE_IDS_2B.csv": {
+      "path": "C:\\Users\\leduc\\Downloads\\YOLO_overlap_B_C_IMAGE_IDS_2B.csv",
+      "sha256": "e3e9ea3667c2fb2e2c667fbb923065284d05a215a45b4f1bf72212016fcb07b8"
+    }
+  },
+  "models_executed": false,
+  "scorers_executed": false
+}
