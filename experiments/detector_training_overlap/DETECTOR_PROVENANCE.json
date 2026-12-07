@@ -1,0 +1,16 @@
+{
+  "date": "2026-12-07",
+  "variant": "YOLOv8m",
+  "official_checkpoint_name": "yolov8m.pt",
+  "pretrained_on_COCO": true,
+  "user_finetuned": false,
+  "evidence": "User explicitly confirmed YOLOv8m and pretrained COCO without retraining in this chat.",
+  "provenance_type": "user_confirmation_and_official_documentation",
+  "checkpoint_file_sha256": null,
+  "actual_checkpoint_binary_verified": false,
+  "official_standard_training_split": "COCO train2017",
+  "official_standard_validation_split": "COCO val2017",
+  "model_documentation": "https://docs.ultralytics.com/models/yolov8/",
+  "official_dataset_configuration": "https://github.com/ultralytics/ultralytics/blob/main/ultralytics/cfg/datasets/coco.yaml",
+  "training_manifest_per_image_of_actual_checkpoint_available": false
+}

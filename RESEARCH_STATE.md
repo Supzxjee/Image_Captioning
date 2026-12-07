@@ -1,6 +1,6 @@
 # Trạng thái nghiên cứu — đọc trước khi tiếp tục
 
-Cập nhật: 06/12/2026, giờ Việt Nam. File này là bản tóm tắt để tiếp tục công việc; protocol và artifacts được dẫn bên dưới mới là nguồn chi tiết. Không cần đọc toàn bộ lịch sử chat.
+Cập nhật: 07/12/2026, giờ Việt Nam. File này là bản tóm tắt để tiếp tục công việc; protocol và artifacts được dẫn bên dưới mới là nguồn chi tiết. Không cần đọc toàn bộ lịch sử chat.
 
 ## Mục tiêu và cách làm việc
 
@@ -9,6 +9,8 @@ Cập nhật: 06/12/2026, giờ Việt Nam. File này là bản tóm tắt để
 - Không tự chạy mô hình/Torch/autograd local hoặc notebook Kaggle. Kiểm tra metadata/NumPy/static/mock được phép; ghi rõ giới hạn. Quy trình tại [AGENTS.md](AGENTS.md).
 
 ## Hiện đang ở đâu
+
+- **Nguồn YOLO / giao ảnh TEST COMPLETE 07/12.** [Report](experiments/detector_training_overlap/RESULT.md), [ID membership](experiments/detector_training_overlap/TEST5000_SPLIT_MEMBERSHIP.csv). User xác nhận YOLOv8m pretrained COCO, không fine-tune. Nguồn Ultralytics train2017/val2017; actual cache v1 public tải SHA498825da…ec04c khớp pipeline, 123287 ảnh, không checkpoint metadata. TEST5000 giao train2017 **4407 (88,14%)**, val2017 **593 (11,86%)**, train2014-only **0**. Official train/val lists trực tiếp, independent HF annotation val crosscheck, ID/hash/unions18checks PASS; CSV5000rows PASS. Model variant/stock weights là user-confirmed, actual .pt SHA/producer code chưa có. Nêu detector pretraining exposure, không gọi toàn hệ thống unseen TEST; không suy decoder học TEST captions hoặc định lượng bias. Giữ kết quả/CHAIR, chưa sửa bài báo/train/GPU/Kaggle. Sheet A670:E677 exactreadback16cells/WRAP PASS; native selected nhưng screenshot viewport vẫn ở hàng trước, fit chưa xác nhận. Downloads audit.md/overlap.csv; commit kế tiếp.
 
 - **Khảo sát ưu tiên TRAIN v224; trợ lý đã chấm 200 cặp, 07/12.** [Report](experiments/preference_train_feasibility/ASSISTANT_VISUAL_RESULT.md), [labels](experiments/preference_train_feasibility/ASSISTANT_VISUAL_LABELS.json). Giữ mẫu 200 ảnh/khóa/857 cặp từ 285 ảnh, gate quy mô FAIL. Trợ lý xem đủ ảnh: 90 cùng chiều (45%), 4 ngược (2%), 63 tương đương (31,5%), 43 không rõ (21,5%). 90/94 chỉ có điều kiện, không thay 90/200. Prior key exposure=true; không phải human gold/người chấm mù độc lập, human gate và second50 vẫn PENDING. Orange 9/9 tie; truck bed/gấu đồ chơi và câu cùng sai cần xem lại nguồn nhãn TRAIN; giữ CHAIR đánh giá chính thức. Không gọi tất cả tie/unclear là nhãn sai. Downloads có HTML điền sẵn 200 nhận xét và JSON trợ lý, user có thể sửa/xác nhận; trang chấm mù gốc giữ trống. 12 static/SHA/JS checks PASS; browser 200 ảnh/nhãn/notes và checkbox 0→1→0 PASS. Không model/scorer/Kaggle/GPU. Sheet A658:E668 written/readback22 ô PASS; native visual fit phần mới chưa xác nhận. Next: user kiểm nhận xét, ưu tiên #69/#92/#116/#145; sửa nguồn nhãn TRAIN trước khi thêm ứng viên/DPO/SimPO, chưa triển khai hướng mới. Surveyquant/audit69checks và nguồn v224 giữ [RUN1_RESULT](experiments/preference_train_feasibility/RUN1_RESULT.md); code survey77a9725, auditcd4cd25, commit đánh giá kế tiếp.
 

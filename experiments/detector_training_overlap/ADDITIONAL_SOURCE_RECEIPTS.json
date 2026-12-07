@@ -1,0 +1,32 @@
+[
+  {
+    "file": "metadata0.json",
+    "url": "https://www.kaggle.com/api/v1/datasets/list/ducanh2403/objectdetectionecache",
+    "bytes": 455,
+    "sha256": "cb591df32a1f20552bf008f32e75f1f62a6f030b1e19352e056b6ac2ad9fb2d1"
+  },
+  {
+    "file": "metadata1.json",
+    "url": "https://www.kaggle.com/api/v1/datasets/view/ducanh2403/objectdetectionecache",
+    "bytes": 1827,
+    "sha256": "1fbeaa29aa99ca35fc59920551efbb37babc9081d5a2b7fcda1fcf8fee7c2644"
+  },
+  {
+    "file": "metadata2.json",
+    "url": "https://api.github.com/repos/ultralytics/assets/releases/tags/v0.0.0",
+    "bytes": 486024,
+    "sha256": "162f24991155938685ad82bc373bee0a0f3d2cbcb8b2ae5527739bb136f16299"
+  },
+  {
+    "file": "hf_coco_metadata.json",
+    "url": "https://huggingface.co/api/datasets/merve/coco/revision/main",
+    "bytes": 1914085,
+    "sha256": "67ee2013a70c0800047ab881463638d7b5a4605b64a443650c4cc393a0136fea"
+  },
+  {
+    "file": "instances_val2017.json",
+    "url": "https://huggingface.co/datasets/merve/coco/resolve/9e50abcdc1361852f34841af4939cbcd2d37c92f/annotations/instances_val2017.json",
+    "bytes": 19987840,
+    "sha256": "e8c7f7908f1d7278341fae127d0da654f102f11bd7b21d8aeefa635b8c810b6f"
+  }
+]

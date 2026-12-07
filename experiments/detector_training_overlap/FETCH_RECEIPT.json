@@ -1,0 +1,20 @@
+[
+  {
+    "name": "coco2017labels.zip",
+    "url": "https://github.com/ultralytics/assets/releases/download/v0.0.0/coco2017labels.zip",
+    "bytes": 48639045,
+    "sha256": "51a5175c894a7a1010f90eb4cba613473445f02633b684ed46c0292a997d0234"
+  },
+  {
+    "name": "objectdetectioncache.download",
+    "url": "https://www.kaggle.com/api/v1/datasets/download/ducanh2403/objectdetectionecache/objectdetectioncache.json?datasetVersionNumber=1",
+    "bytes": 80889164,
+    "sha256": "498825daf8f8773a1c92f4111dc4ccf1f4296343f952b486e0aa56caf82ec04c"
+  },
+  {
+    "name": "coco.yaml",
+    "url": "https://raw.githubusercontent.com/ultralytics/ultralytics/main/ultralytics/cfg/datasets/coco.yaml",
+    "bytes": 2583,
+    "sha256": "38ed1eb122fad6eed8e18dcf8da56a4b26db9c2064be41530485e2644fae9f7f"
+  }
+]

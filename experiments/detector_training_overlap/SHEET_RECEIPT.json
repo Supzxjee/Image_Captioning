@@ -1,0 +1,41 @@
+{
+  "spreadsheet_id": "1XZ5iuyCs5JP8VE6dT7AYdVTiY1_nK4C_QdXs5ppw6FA",
+  "range": "'Kết quả mới'!A670:E677",
+  "rows": [
+    [
+      "Nguồn detector và giao ảnh TEST",
+      "YOLOv8m pretrained COCO, không fine-tune; người dùng xác nhận 07/12/2026. Chưa kiểm SHA file trọng số thực tế."
+    ],
+    [
+      "Cache được xác minh",
+      "ducanh2403/objectdetectionecache v1; JSON 80.889.164 byte, SHA498825da…ec04c khớp pipeline M3/rerank; 123.287 ảnh, chỉ objects/label/bbox/conf, không có provenance checkpoint."
+    ],
+    [
+      "Tập detector chuẩn",
+      "Theo nguồn Ultralytics: COCO train2017 118.287 ảnh; val2017 5.000 ảnh. Không nhầm năm trong đường dẫn ảnh với split detector."
+    ],
+    [
+      "Giao Karpathy TEST với train2017",
+      "4.407/5.000 ảnh (88,14%). Đối chiếu trực tiếp danh sách train2017 từ gói nhãn chính thức; không chỉ suy từ phép bù."
+    ],
+    [
+      "Giao với val2017 / train2014",
+      "593/5.000 ảnh (11,86%) thuộc val2017; 0 thuộc train2014 gốc. Cả 5.000 ảnh TEST nằm trong val2014 gốc; COCO 2017 chia lại cùng tập ảnh."
+    ],
+    [
+      "Ý nghĩa giới hạn",
+      "Detector tiền huấn luyện có giao ảnh với TEST caption. Không khẳng định toàn hệ thống chưa tiếp xúc TEST; điều này không chứng minh decoder học caption TEST và chưa định lượng mức thiên lệch CIDEr/CHAIR."
+    ],
+    [
+      "Khuyến nghị",
+      "Công bố rõ nguồn YOLOv8m và mức giao ảnh; giữ kết quả, không tự sửa điểm/bản thảo. 593 ảnh val2017 không là holdout hoàn toàn mới với detector. Detector chỉ học Karpathy TRAIN là kiểm tra tương lai."
+    ],
+    [
+      "Kiểm tra và kết quả lưu",
+      "18 metadata/SHA/set-ID checks PASS, 5.000 dòng membership CSV; không model/GPU/Kaggle/scorer. https://github.com/Supzxjee/Image_Captioning/blob/main/experiments/detector_training_overlap/RESULT.md"
+    ]
+  ],
+  "exact_readback": true,
+  "cells": 16,
+  "visual": "Native Sheet opened exact A670:E677; formula bar shows new header and saved indicator, but rendered viewport remained at rows638–647. New-section fit unverified; exact values/WRAP verified via connector."
+}

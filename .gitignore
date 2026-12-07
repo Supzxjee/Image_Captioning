@@ -72,3 +72,4 @@ experiments/beam_scst_epoch1/speed_review_cache/
 
 experiments/beam_scst_epoch2/run1_review_cache/
 experiments/preference_train_feasibility/assistant_visual_review/
+experiments/detector_training_overlap/source/
