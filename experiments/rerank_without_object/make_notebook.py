@@ -168,5 +168,5 @@ WALL_HOURS=4 là giới hạn dừng CPU, không ETA. Mỗi30giây có heartbeat
 if __name__ == '__main__':
     parser = argparse.ArgumentParser(); parser.add_argument('--asset-commit')
     args = parser.parse_args()
-    if args.asset_commit: print(build(args.asset_commit))
+    if args.asset_commit: print(build(args.asset_commit).name)
     else: snapshot()

@@ -1,0 +1,11 @@
+{
+  "snapshot_public_GET_SHA_PASS": true,
+  "snapshot_url": "https://raw.githubusercontent.com/Supzxjee/Image_Captioning/e6bc9b588b8590fa9d142767b89729ff4440d542/experiments/rerank_without_object/ce179_dc_snapshot.json.gz",
+  "notebook_bytes": 36940,
+  "kernel_bytes": 33973,
+  "notebook_sha256": "59292ffbdeca44fd6ff898b0757e9eb7d6cc741112d4beb463ae22b8f05597f4",
+  "downloads_path": "C:\\Users\\leduc\\Downloads\\CE179_DC_RERANK_WITH_SCST223_COMPARISON_CPU.ipynb",
+  "Kaggle_executed": false,
+  "models_executed": false,
+  "metrics_executed": false
+}

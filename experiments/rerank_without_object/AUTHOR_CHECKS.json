@@ -14,6 +14,15 @@
     "wrong_evaluator"
   ],
   "selector_unit_tests": 7,
+  "download_mock_checks": [
+    "success",
+    "changed",
+    "truncated",
+    "oversized",
+    "wrong_raw",
+    "network"
+  ],
+  "notebook_checked": true,
   "models_executed": false,
   "scorers_executed": false,
   "Java_executed": false,

@@ -16,3 +16,7 @@ Notebook chấm mới tám thang đo cho CE DC; replay CE D basic/CHAIR, tái d�
 **Chỉ rerank không dùng detector.** M3 khi sinh các ứng viên Full vẫn dùng vùng từ detector. Kết quả không chứng minh toàn hệ thống detector-free, không loại bỏ ảnh hưởng giao ảnh tiền huấn luyện và không thay thế đối chứng kiến trúc M3. References chỉ dùng chấm, không tham gia selector; snapshot selector không chứa detection/ROI/O.
 
 Host kiểm 45 text members ZIP CE đúng SHA, worker/beam/CLIP/reference/nguồn lịch sử, 5.000 ID × 5 beam, exact top1 replay; bảy unit tests và bảy completion mocks PASS. Không chạy mô hình, CLIP, YOLO, Torch, scorer, Java hoặc Kaggle. Notebook chưa có điểm CE DC thực tế; người dùng chạy CPU/Internet ON, không Input/Secret/GPU. Không sửa bản thảo.
+
+## Notebook đã bàn giao
+
+`CE179_DC_RERANK_WITH_SCST223_COMPARISON_CPU.ipynb` tại Downloads: 36.940 byte, dưới giới hạn 1MB cả file và kernel source. Snapshot tải từ commit cố định `e6bc9b588b8590fa9d142767b89729ff4440d542`, public GET và SHA đã kiểm. Bảy unit tests, bảy completion mocks (gồm sáu từ chối output thiếu/sai), sáu download mocks và AST/source closure PASS. Xem `AUTHOR_CHECKS.json`, `BUILD_MANIFEST.json`, `DELIVERY.json`. Người dùng import notebook, CPU/Internet ON, không thêm Input/Secret; gửi `ce179_dc_with_scst223_cpu_review.zip` sau chạy. Chưa chạy scorer hoặc Kaggle.

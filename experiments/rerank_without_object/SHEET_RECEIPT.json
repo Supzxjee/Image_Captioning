@@ -1,0 +1,41 @@
+{
+  "spreadsheet_id": "1XZ5iuyCs5JP8VE6dT7AYdVTiY1_nK4C_QdXs5ppw6FA",
+  "range": "'Kết quả mới'!A679:E686",
+  "rows": [
+    [
+      "Rerank D+C trên CE và SCST",
+      "CE: PREPARED, chưa chấm DC. SCST: REUSED kết quả v223 đã audit. Không chạy mới mô hình/CLIP/YOLO hoặc scorer local."
+    ],
+    [
+      "Cùng lineage seed43",
+      "CE v179 best epoch8, ứng viên/CLIP v183; SCST epoch2 v202, ablation rerank v223. Mỗi checkpoint giữ nguyên 25.000 ứng viên/5.000 TEST."
+    ],
+    [
+      "Quy tắc D+C",
+      "D:C=3:4, min–max từng ảnh, constant→1, tie beam sớm. Không O; snapshot selector không chứa detection/ROI/GT/reference. References chỉ dùng evaluator."
+    ],
+    [
+      "SCST đã có kết quả D→DC",
+      "CIDEr 132,5474→132,5074 (−0,0400); CHAIRs 5,42→4,94% (−0,48 điểm phần trăm); sửa75/phát sinh51, giảm ròng24 caption có cờ. Không tuyên bố ý nghĩa thống kê."
+    ],
+    [
+      "CE đang chờ người dùng chạy CPU",
+      "D đã có CIDEr121,9843/CHAIRs4,06%; DC chưa có điểm. Notebook chấm đủ8metric DC, replay D basic/CHAIR; D METEOR/SPICE reuse sau source/caption/evaluator checks."
+    ],
+    [
+      "Phạm vi kết luận",
+      "Chỉ bỏ detector trong rerank. Full M3 vẫn dùng detector/ROI để sinh ứng viên; không loại bỏ pretraining overlap hay chứng minh hệ thống detector-free."
+    ],
+    [
+      "Bàn giao và kiểm tra",
+      "Notebook Downloads CE179_DC_RERANK_WITH_SCST223_COMPARISON_CPU.ipynb; CPU/Internet ON, không Input/Secret/GPU. 36.940bytes<1MB; 7unit/7completion/6download mocks, source/hash/replay và publicGET SHA PASS; chưa Kaggle/scorer."
+    ],
+    [
+      "Protocol / trạng thái",
+      "https://github.com/Supzxjee/Image_Captioning/blob/main/experiments/rerank_without_object/STATUS.md"
+    ]
+  ],
+  "exact_readback": true,
+  "nonempty_cells": 16,
+  "visual": "Native Sheet opened exact A679:E686 and formula bar shows new header. Rendered viewport remained at older rows647–656; new block visual fit unverified. Connector exact values and WRAP readback PASS."
+}

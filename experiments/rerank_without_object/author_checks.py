@@ -8,6 +8,8 @@ import json
 from pathlib import Path
 import sys
 import tempfile
+import urllib.request
+import urllib.error
 from unittest.mock import patch
 from make_notebook import sources, read, HERE
 
@@ -68,9 +70,38 @@ def main():
                 else:raise AssertionError('Accepted '+error)
         finally:sys.path.remove(temporary)
     assert 'torch' not in sys.modules and 'pycocoevalcap' not in sys.modules
+    notebook=HERE/'CE179_DC_RERANK_WITH_SCST223_COMPARISON_CPU.ipynb'
+    download_checks=[]
+    if notebook.exists():
+        nb=read(notebook);literal={}
+        for cell in nb['cells']:
+            if cell['cell_type']=='code':ast.parse(''.join(cell['source']));assert not cell['outputs'] and cell['execution_count'] is None
+        for node in ast.parse(''.join(nb['cells'][1]['source'])).body:
+            if isinstance(node,ast.Assign) and isinstance(node.targets[0],ast.Name) and node.targets[0].id in ('SOURCES','SOURCE_SHA256','SNAPSHOT_URL','SNAPSHOT_COMPRESSED_BYTES','SNAPSHOT_SHA256','COMPRESSED_SHA256'):
+                literal[node.targets[0].id]=ast.literal_eval(node.value)
+        assert literal['SOURCES']==src and literal['SOURCE_SHA256']==manifest['source_sha256']
+        assert manifest['asset_commit'] in literal['SNAPSHOT_URL']
+        assert notebook.stat().st_size<1000000 and sum(len(''.join(c['source']).encode()) for c in nb['cells'])<1000000
+        function=next(n for n in ast.parse(''.join(nb['cells'][2]['source'])).body if isinstance(n,ast.FunctionDef) and n.name=='fetch_snapshot')
+        scope=dict(urllib=urllib,gzip=gzip,hashlib=hashlib,**literal)
+        exec(compile(ast.Module(body=[function],type_ignores=[]),'fetch-mock','exec'),scope)
+        with contextlib.redirect_stdout(io.StringIO()):
+            for mode in ('success','changed','truncated','oversized','wrong_raw','network'):
+                scope['SNAPSHOT_SHA256']=literal['SNAPSHOT_SHA256'];content=packed
+                if mode=='changed':content=bytes([packed[0]^1])+packed[1:]
+                elif mode=='truncated':content=packed[:100]
+                elif mode=='oversized':content=packed+b'x'
+                elif mode=='wrong_raw':scope['SNAPSHOT_SHA256']='wrong'
+                kwargs=dict(side_effect=urllib.error.URLError('mock')) if mode=='network' else dict(return_value=io.BytesIO(content))
+                with patch('urllib.request.urlopen',**kwargs):
+                    try:value=scope['fetch_snapshot']()
+                    except (ValueError,urllib.error.URLError):assert mode!='success'
+                    else:assert mode=='success' and value==raw
+                download_checks.append(mode)
     report=dict(status='STATIC_METADATA_COMPLETION_MOCK_PASS',images=5000,candidates=25000,source_files=len(src),
                 source_origin_hashes=len(data['input_files_sha256']),completion_mocks=checks,
-                selector_unit_tests=7,models_executed=False,scorers_executed=False,Java_executed=False,Kaggle_executed=False)
+                selector_unit_tests=7,download_mock_checks=download_checks,notebook_checked=notebook.exists(),
+                models_executed=False,scorers_executed=False,Java_executed=False,Kaggle_executed=False)
     (HERE/'AUTHOR_CHECKS.json').write_text(json.dumps(report,indent=2)+'\n',encoding='utf-8')
     print('Author checks PASS: sources/hashes, seven completion mocks; no model/scorer execution.')
 
