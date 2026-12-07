@@ -1,0 +1,3 @@
+# McNemar toàn TEST5000 — 07/12/2026
+
+Theo yêu cầu mới: cộng b/c của val2017 và train2017 cho ba cặp M2-only CE42→Full CE42, DC→DCO CE43 và DC→DCO SCST43. Không thay kết quả phân nhóm hoặc mở thêm mô hình. Đối chiếu từng ô bảng ghép cặp/ID bất đồng với PAIRED_INPUT.csv đã khóa SHA. McNemar exact hai phía dùng helper Fraction đã kiểm ở 2b; b+c=0 thì p=1, không mid-p/chi-square. Báo p thô và Holm cho ba phép kiểm toàn5000 mới; không thay family6 của 2b. Phân tích hồi cứu, không suy độc lập detector vì 4407/5000 ảnh giao train2017. Chỉ thống kê cờ CHAIRs theo ảnh, không kiểm định CIDEr/CHAIRi hoặc phương sai seed; không bootstrap lại, không model/scorer/Kaggle/GPU, không sửa bản thảo. Lưu JSON/CSV/report và ghi registry hiện có.
