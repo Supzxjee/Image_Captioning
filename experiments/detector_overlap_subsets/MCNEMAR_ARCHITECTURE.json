@@ -1,0 +1,187 @@
+{
+  "status": "ARCHITECTURE_MCNEMAR_COMPLETE",
+  "date": "2026-12-08",
+  "scope": "CE seed42, fixed TEST5000; rerank DCO .3/.4/.3",
+  "rows": [
+    {
+      "comparison": "Baseline → Full",
+      "before": "baseline_ce42",
+      "after": "full_ce42_d",
+      "images": 5000,
+      "both_flagged": 99,
+      "b": 162,
+      "c": 99,
+      "both_clear": 4640,
+      "flagged_before": 261,
+      "flagged_after": 198,
+      "CHAIRs_before": 5.22,
+      "CHAIRs_after": 3.96,
+      "delta_pp": -1.26,
+      "p_exact": 0.00011578782725008508,
+      "p_exact_fraction": "13407314425536802630690036437789791190257839356819834335422044808747561903/115792089237316195423570985008687907853269984665640564039457584007913129639936",
+      "p_Holm3": 0.0003473634817502552,
+      "significant_Holm05": true
+    },
+    {
+      "comparison": "M2 → Full",
+      "before": "m2_ce42",
+      "after": "full_ce42_d",
+      "images": 5000,
+      "both_flagged": 103,
+      "b": 132,
+      "c": 95,
+      "both_clear": 4670,
+      "flagged_before": 235,
+      "flagged_after": 198,
+      "CHAIRs_before": 4.7,
+      "CHAIRs_after": 3.96,
+      "delta_pp": -0.74,
+      "p_exact": 0.016685315944247835,
+      "p_exact_fraction": "224917613990739944301931803011941408068684849621465730443786212025/13479973333575319897333507543509815336818572211270286240551805124608",
+      "p_Holm3": 0.016685315944247835,
+      "significant_Holm05": true
+    },
+    {
+      "comparison": "Full → Full + rerank",
+      "before": "full_ce42_d",
+      "after": "full_ce42_dco",
+      "images": 5000,
+      "both_flagged": 130,
+      "b": 68,
+      "c": 36,
+      "both_clear": 4766,
+      "flagged_before": 198,
+      "flagged_after": 166,
+      "CHAIRs_before": 3.96,
+      "CHAIRs_after": 3.32,
+      "delta_pp": -0.64,
+      "p_exact": 0.0022094328919877613,
+      "p_exact_fraction": "22406311453538226069440347085/10141204801825835211973625643008",
+      "p_Holm3": 0.004418865783975523,
+      "significant_Holm05": true
+    }
+  ],
+  "checks": [
+    "input SHA",
+    "5000 unique IDs",
+    "Baseline → Full four cells",
+    "Baseline → Full independent binomial recurrence",
+    "Baseline → Full historic counts",
+    "Baseline → Full matched seed42",
+    "M2 → Full four cells",
+    "M2 → Full independent binomial recurrence",
+    "M2 → Full historic counts",
+    "M2 → Full matched seed42",
+    "Full → Full + rerank four cells",
+    "Full → Full + rerank independent binomial recurrence",
+    "Full → Full + rerank historic counts",
+    "Full → Full + rerank matched seed42",
+    "M2 Full previous exact result reproduced",
+    "Full rerank same checkpoint"
+  ],
+  "checks_passed": 16,
+  "input_sha256": "13362485621de390d971108d393d852001ce85e52fd04aec1bf0690b68a3d537",
+  "protocol_sha256": "0fa68fde54107554838263e731c804c29a9ad8c97672686c0298964ca8cf284c",
+  "code_sha256": "329351f85a5f29223030424edfdd8ff55eba2f9756d331ed93ef26759b0ca858",
+  "sources": {
+    "baseline_ce42": {
+      "label": "Baseline CE seed42 · D",
+      "seed": 42,
+      "checkpoint_sha256": "1eade1fca3b872091b2f2a345a04d8141a887d3fcd1e5772e4952a495c5f4e6b",
+      "checkpoint_source": "ducanh3/notebook7bc83c4c76/188",
+      "output_source": "ducanh3/notebook7bc83c4c76/189",
+      "full_TEST_metrics": {
+        "CIDEr": 1.1996134429062517,
+        "CHAIRs": 0.0522,
+        "CHAIRi": 0.036854363611453625
+      },
+      "full_TEST_counts": {
+        "images": 5000,
+        "hallucinated_captions": 261,
+        "hallucinated_mentions": 269,
+        "object_mentions": 7299
+      },
+      "per_image_files_sha256": {
+        "cider_per_image.json": "2df3f1c2a79c51a37f58b019484af7e55cd530a1d0d516fcc8783f48d1099889",
+        "chair_output.json": "14d20628ad765a495a6badddc9739ccb15b20f37169e760511a26f5360ffd3a2",
+        "captions.json": "2e156ea91b916a9b2553335999f4aae1e31247def6066e44f147eaaa9b0cceb2",
+        "test_references.json": "311ff29fc3dab1dde650a01b141c2498fbc44a4d7f96f63059dfffe0bdd6e776"
+      }
+    },
+    "m2_ce42": {
+      "label": "M2-only CE seed42 · D",
+      "seed": 42,
+      "checkpoint_sha256": "3fe31a921742e841c0d3863aac9ab9f00b0cd6b46289f3cf36029ac1fa168226",
+      "checkpoint_source": "ducanh2403/2-vi-cai-kia-qua-nhieu/245",
+      "output_source": "ducanh2403/2-vi-cai-kia-qua-nhieu/248",
+      "full_TEST_metrics": {
+        "CIDEr": 1.2140521851223063,
+        "CHAIRs": 0.047,
+        "CHAIRi": 0.032947583390061264
+      },
+      "full_TEST_counts": {
+        "images": 5000,
+        "hallucinated_captions": 235,
+        "hallucinated_mentions": 242,
+        "object_mentions": 7345
+      },
+      "per_image_files_sha256": {
+        "cider_per_image.json": "52d6eda7c254bd82d07385e89217492a684fd456a50b42bae5f62e7d6b5ffa7f",
+        "chair_output.json": "f5c2d1b17daad1af8a99d92c02c39bcd53afc28317daeb278a80cff8e67dbaaa",
+        "captions.json": "1839c8f72e5cef670c2feaa9521515be3be201e5a8ef4379b4a4bf98e27a3919",
+        "test_references.json": "311ff29fc3dab1dde650a01b141c2498fbc44a4d7f96f63059dfffe0bdd6e776"
+      }
+    },
+    "full_ce42_d": {
+      "label": "Full CE seed42 · D",
+      "seed": 42,
+      "checkpoint_sha256": "b0c5bde0921a4c828ac094b264f502654224aa9365ee40cdce1c15c82fe9aeef",
+      "checkpoint_source": "csa_structure_per_caption_full_xe10_resume124177",
+      "output_source": null,
+      "full_TEST_metrics": {
+        "CIDEr": 1.2163754848645776,
+        "CHAIRs": 0.0396,
+        "CHAIRi": 0.028016946836135027
+      },
+      "full_TEST_counts": {
+        "images": 5000,
+        "hallucinated_captions": 198,
+        "hallucinated_mentions": 205,
+        "object_mentions": 7317
+      },
+      "per_image_files_sha256": {
+        "cider_per_image.json": "7aadf4ebfadcd60076dcb00935ad8f3545107c5459dc49d757c6c0a2c7f423da",
+        "chair_output.json": "2cc53fc91c625e47531470ca4ec51ef2c25820ef634c795816a12e85475d7c21",
+        "captions.json": "e5b58444e1fcff86a25344253138833d17e58a3560e9b2e6c622677645eb34bb",
+        "test_references.json": "311ff29fc3dab1dde650a01b141c2498fbc44a4d7f96f63059dfffe0bdd6e776"
+      }
+    },
+    "full_ce42_dco": {
+      "label": "Full CE seed42 · D+C+O",
+      "seed": 42,
+      "checkpoint_sha256": "b0c5bde0921a4c828ac094b264f502654224aa9365ee40cdce1c15c82fe9aeef",
+      "checkpoint_source": null,
+      "output_source": "historical audited CE42 rerank archive; version not restated",
+      "full_TEST_metrics": {
+        "CIDEr": 1.2523065111706522,
+        "CHAIRs": 0.0332,
+        "CHAIRi": 0.022655007949125595
+      },
+      "full_TEST_counts": {
+        "images": 5000,
+        "hallucinated_captions": 166,
+        "hallucinated_mentions": 171,
+        "object_mentions": 7548
+      },
+      "per_image_files_sha256": {
+        "rerank/clip_object_fixed_cider_per_image.json": "4ea70a0c43b4fd8afac88ccb25406155383eec438c111d6200133828d79ab4d0",
+        "rerank/clip_object_fixed_chair_output.json": "0d3005074ada25f63a2b358107cad96383f5163de4fd95e06a1ec45c63004095",
+        "rerank/clip_object_fixed_captions.json": "152ce1347cf30d1bebb98fd19f0270a90b66f5496ac60d79f1a093df9714482d",
+        "rerank/test_references.json": "311ff29fc3dab1dde650a01b141c2498fbc44a4d7f96f63059dfffe0bdd6e776"
+      }
+    }
+  },
+  "method": "Exact two-sided binomial McNemar; Holm for these three requested comparisons; distinct from prior test families",
+  "model_scorer_bootstrap_run": false,
+  "limitations": "Retrospective fixed captions, one seed, detector train overlap4407/val593, CHAIR annotation/lexicon noise; not isolated mask/text/capacity causal proof"
+}

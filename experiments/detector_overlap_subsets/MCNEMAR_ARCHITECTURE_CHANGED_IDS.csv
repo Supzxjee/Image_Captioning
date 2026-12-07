@@ -1,0 +1,593 @@
+﻿comparison,coco_id,transition,detector_split
+Baseline → Full,7288,c,train2017
+Baseline → Full,9236,b,train2017
+Baseline → Full,13466,b,train2017
+Baseline → Full,16249,b,val2017
+Baseline → Full,16928,b,train2017
+Baseline → Full,17756,b,train2017
+Baseline → Full,18412,b,train2017
+Baseline → Full,19308,b,train2017
+Baseline → Full,19443,b,train2017
+Baseline → Full,25386,c,val2017
+Baseline → Full,28790,c,train2017
+Baseline → Full,34115,c,train2017
+Baseline → Full,35498,b,train2017
+Baseline → Full,36238,c,train2017
+Baseline → Full,37705,b,train2017
+Baseline → Full,39202,c,train2017
+Baseline → Full,42190,b,train2017
+Baseline → Full,43613,b,train2017
+Baseline → Full,45550,c,val2017
+Baseline → Full,47886,b,train2017
+Baseline → Full,48668,b,train2017
+Baseline → Full,48731,b,train2017
+Baseline → Full,51540,b,train2017
+Baseline → Full,54959,c,train2017
+Baseline → Full,55772,b,train2017
+Baseline → Full,58139,c,train2017
+Baseline → Full,59614,c,train2017
+Baseline → Full,60623,b,train2017
+Baseline → Full,64710,b,train2017
+Baseline → Full,65258,c,train2017
+Baseline → Full,66568,c,train2017
+Baseline → Full,69138,c,val2017
+Baseline → Full,69795,c,val2017
+Baseline → Full,72873,c,train2017
+Baseline → Full,77181,b,train2017
+Baseline → Full,79545,c,train2017
+Baseline → Full,83477,b,train2017
+Baseline → Full,87199,b,train2017
+Baseline → Full,90365,b,train2017
+Baseline → Full,92177,c,val2017
+Baseline → Full,93353,b,val2017
+Baseline → Full,98434,c,train2017
+Baseline → Full,99747,b,train2017
+Baseline → Full,101919,c,train2017
+Baseline → Full,103485,b,train2017
+Baseline → Full,104568,c,train2017
+Baseline → Full,108495,b,val2017
+Baseline → Full,110765,c,train2017
+Baseline → Full,114684,c,train2017
+Baseline → Full,115162,c,train2017
+Baseline → Full,115846,c,train2017
+Baseline → Full,117988,c,train2017
+Baseline → Full,125071,b,train2017
+Baseline → Full,127451,b,train2017
+Baseline → Full,127865,c,train2017
+Baseline → Full,130516,c,train2017
+Baseline → Full,131497,c,train2017
+Baseline → Full,134133,b,train2017
+Baseline → Full,134167,b,train2017
+Baseline → Full,134255,b,train2017
+Baseline → Full,134503,b,train2017
+Baseline → Full,136642,b,train2017
+Baseline → Full,138965,b,train2017
+Baseline → Full,139094,c,train2017
+Baseline → Full,140444,c,train2017
+Baseline → Full,144333,b,val2017
+Baseline → Full,146855,b,train2017
+Baseline → Full,148444,b,train2017
+Baseline → Full,150576,c,train2017
+Baseline → Full,152482,c,train2017
+Baseline → Full,152598,c,train2017
+Baseline → Full,157102,c,train2017
+Baseline → Full,161008,b,val2017
+Baseline → Full,161112,b,train2017
+Baseline → Full,161736,b,train2017
+Baseline → Full,161962,c,train2017
+Baseline → Full,162634,b,train2017
+Baseline → Full,163684,b,train2017
+Baseline → Full,166124,c,train2017
+Baseline → Full,167235,c,train2017
+Baseline → Full,169757,c,train2017
+Baseline → Full,172911,b,train2017
+Baseline → Full,173117,c,train2017
+Baseline → Full,176466,c,train2017
+Baseline → Full,177102,b,train2017
+Baseline → Full,177838,b,train2017
+Baseline → Full,178578,c,train2017
+Baseline → Full,181169,c,train2017
+Baseline → Full,181799,c,train2017
+Baseline → Full,183014,b,train2017
+Baseline → Full,185930,b,train2017
+Baseline → Full,193021,b,train2017
+Baseline → Full,194306,c,train2017
+Baseline → Full,194704,b,train2017
+Baseline → Full,195353,b,train2017
+Baseline → Full,196009,c,val2017
+Baseline → Full,196091,c,train2017
+Baseline → Full,197458,c,train2017
+Baseline → Full,198448,b,train2017
+Baseline → Full,199247,c,train2017
+Baseline → Full,203629,c,val2017
+Baseline → Full,206859,c,train2017
+Baseline → Full,209868,c,train2017
+Baseline → Full,211756,b,train2017
+Baseline → Full,215471,b,train2017
+Baseline → Full,215622,b,train2017
+Baseline → Full,216006,c,train2017
+Baseline → Full,219657,b,train2017
+Baseline → Full,224742,b,train2017
+Baseline → Full,225546,b,train2017
+Baseline → Full,226629,b,train2017
+Baseline → Full,230501,c,train2017
+Baseline → Full,237399,c,train2017
+Baseline → Full,237501,b,train2017
+Baseline → Full,245450,c,train2017
+Baseline → Full,247184,b,train2017
+Baseline → Full,248142,b,train2017
+Baseline → Full,249131,b,train2017
+Baseline → Full,253825,b,train2017
+Baseline → Full,256094,b,train2017
+Baseline → Full,256941,b,val2017
+Baseline → Full,261182,b,train2017
+Baseline → Full,263474,c,val2017
+Baseline → Full,267349,b,train2017
+Baseline → Full,269395,b,train2017
+Baseline → Full,273772,c,train2017
+Baseline → Full,275881,b,train2017
+Baseline → Full,276055,b,val2017
+Baseline → Full,281598,c,train2017
+Baseline → Full,282098,b,train2017
+Baseline → Full,283203,b,train2017
+Baseline → Full,286662,c,train2017
+Baseline → Full,296284,b,val2017
+Baseline → Full,296524,b,train2017
+Baseline → Full,298172,c,train2017
+Baseline → Full,298628,b,train2017
+Baseline → Full,301827,b,train2017
+Baseline → Full,309371,b,train2017
+Baseline → Full,310618,b,train2017
+Baseline → Full,314016,b,train2017
+Baseline → Full,315128,c,train2017
+Baseline → Full,318290,b,train2017
+Baseline → Full,321014,b,train2017
+Baseline → Full,322482,b,train2017
+Baseline → Full,325153,b,train2017
+Baseline → Full,328301,b,train2017
+Baseline → Full,329139,c,train2017
+Baseline → Full,329717,b,train2017
+Baseline → Full,332455,c,val2017
+Baseline → Full,337506,c,train2017
+Baseline → Full,337666,c,train2017
+Baseline → Full,338703,b,train2017
+Baseline → Full,340209,c,train2017
+Baseline → Full,348905,b,train2017
+Baseline → Full,350522,b,train2017
+Baseline → Full,354368,b,train2017
+Baseline → Full,354533,c,train2017
+Baseline → Full,355228,b,train2017
+Baseline → Full,355453,c,train2017
+Baseline → Full,356950,c,train2017
+Baseline → Full,358090,c,train2017
+Baseline → Full,359465,b,train2017
+Baseline → Full,360101,c,train2017
+Baseline → Full,360730,b,train2017
+Baseline → Full,361481,b,train2017
+Baseline → Full,362368,b,train2017
+Baseline → Full,363793,b,train2017
+Baseline → Full,371957,c,train2017
+Baseline → Full,379922,c,train2017
+Baseline → Full,382089,b,train2017
+Baseline → Full,383443,b,val2017
+Baseline → Full,384822,b,train2017
+Baseline → Full,385508,b,train2017
+Baseline → Full,386164,c,train2017
+Baseline → Full,386613,b,train2017
+Baseline → Full,388027,b,train2017
+Baseline → Full,388481,c,train2017
+Baseline → Full,391214,b,train2017
+Baseline → Full,391915,b,train2017
+Baseline → Full,395402,b,train2017
+Baseline → Full,395752,c,train2017
+Baseline → Full,396209,b,train2017
+Baseline → Full,397404,b,train2017
+Baseline → Full,398385,c,train2017
+Baseline → Full,404088,b,train2017
+Baseline → Full,405440,c,train2017
+Baseline → Full,410482,b,train2017
+Baseline → Full,414385,b,val2017
+Baseline → Full,415020,b,train2017
+Baseline → Full,415880,b,train2017
+Baseline → Full,417284,b,train2017
+Baseline → Full,419859,b,train2017
+Baseline → Full,420069,c,val2017
+Baseline → Full,423309,c,train2017
+Baseline → Full,423576,c,train2017
+Baseline → Full,424208,c,train2017
+Baseline → Full,426578,b,train2017
+Baseline → Full,427111,b,train2017
+Baseline → Full,432570,c,train2017
+Baseline → Full,432605,b,train2017
+Baseline → Full,434900,c,train2017
+Baseline → Full,436858,b,train2017
+Baseline → Full,441147,b,train2017
+Baseline → Full,446522,b,val2017
+Baseline → Full,447789,b,val2017
+Baseline → Full,448795,b,train2017
+Baseline → Full,450399,b,val2017
+Baseline → Full,454907,b,train2017
+Baseline → Full,457054,c,train2017
+Baseline → Full,458721,c,train2017
+Baseline → Full,459590,b,train2017
+Baseline → Full,462026,c,train2017
+Baseline → Full,465585,b,val2017
+Baseline → Full,469577,c,train2017
+Baseline → Full,470513,b,train2017
+Baseline → Full,480000,b,train2017
+Baseline → Full,481252,b,train2017
+Baseline → Full,484415,b,val2017
+Baseline → Full,484695,b,train2017
+Baseline → Full,486568,b,train2017
+Baseline → Full,487741,b,train2017
+Baseline → Full,488219,b,train2017
+Baseline → Full,489624,b,train2017
+Baseline → Full,494077,b,train2017
+Baseline → Full,495160,c,train2017
+Baseline → Full,495349,b,train2017
+Baseline → Full,495519,c,train2017
+Baseline → Full,502090,b,train2017
+Baseline → Full,502959,c,train2017
+Baseline → Full,503137,b,train2017
+Baseline → Full,506310,b,val2017
+Baseline → Full,507352,b,train2017
+Baseline → Full,510955,b,train2017
+Baseline → Full,512760,c,train2017
+Baseline → Full,515540,c,train2017
+Baseline → Full,516813,b,train2017
+Baseline → Full,517967,b,train2017
+Baseline → Full,526955,b,train2017
+Baseline → Full,536158,b,train2017
+Baseline → Full,536183,b,train2017
+Baseline → Full,537574,b,train2017
+Baseline → Full,537991,b,val2017
+Baseline → Full,538819,b,train2017
+Baseline → Full,540860,c,train2017
+Baseline → Full,542089,b,val2017
+Baseline → Full,551974,b,train2017
+Baseline → Full,552217,b,train2017
+Baseline → Full,554291,b,val2017
+Baseline → Full,555763,c,train2017
+Baseline → Full,558083,b,train2017
+Baseline → Full,558137,b,train2017
+Baseline → Full,558406,b,train2017
+Baseline → Full,559364,b,train2017
+Baseline → Full,568132,b,train2017
+Baseline → Full,569849,c,train2017
+Baseline → Full,571876,c,train2017
+Baseline → Full,571990,c,train2017
+Baseline → Full,575367,b,train2017
+Baseline → Full,575904,b,train2017
+Baseline → Full,576369,c,train2017
+Baseline → Full,578698,b,train2017
+M2 → Full,1353,b,val2017
+M2 → Full,7288,c,train2017
+M2 → Full,8277,b,val2017
+M2 → Full,9236,b,train2017
+M2 → Full,9807,b,train2017
+M2 → Full,14450,b,train2017
+M2 → Full,15260,c,train2017
+M2 → Full,18687,c,train2017
+M2 → Full,25386,c,val2017
+M2 → Full,28790,c,train2017
+M2 → Full,30667,b,train2017
+M2 → Full,34115,c,train2017
+M2 → Full,36238,c,train2017
+M2 → Full,39202,c,train2017
+M2 → Full,39430,b,train2017
+M2 → Full,44520,b,train2017
+M2 → Full,45208,b,train2017
+M2 → Full,45550,c,val2017
+M2 → Full,46433,b,train2017
+M2 → Full,48668,b,train2017
+M2 → Full,48731,b,train2017
+M2 → Full,50350,c,train2017
+M2 → Full,51223,b,train2017
+M2 → Full,57244,b,val2017
+M2 → Full,58139,c,train2017
+M2 → Full,58329,c,train2017
+M2 → Full,59614,c,train2017
+M2 → Full,60623,b,train2017
+M2 → Full,64334,b,train2017
+M2 → Full,65258,c,train2017
+M2 → Full,69138,c,val2017
+M2 → Full,72873,c,train2017
+M2 → Full,76738,b,train2017
+M2 → Full,78056,b,train2017
+M2 → Full,81354,b,train2017
+M2 → Full,83923,b,train2017
+M2 → Full,90707,b,train2017
+M2 → Full,91304,c,train2017
+M2 → Full,95062,b,train2017
+M2 → Full,98434,c,train2017
+M2 → Full,98444,b,train2017
+M2 → Full,103584,b,train2017
+M2 → Full,105234,c,train2017
+M2 → Full,110435,c,train2017
+M2 → Full,110765,c,train2017
+M2 → Full,114684,c,train2017
+M2 → Full,115455,b,train2017
+M2 → Full,115846,c,train2017
+M2 → Full,117988,c,train2017
+M2 → Full,120007,c,train2017
+M2 → Full,124930,b,train2017
+M2 → Full,125071,b,train2017
+M2 → Full,125656,b,train2017
+M2 → Full,126145,b,train2017
+M2 → Full,127451,b,train2017
+M2 → Full,127865,c,train2017
+M2 → Full,131089,b,train2017
+M2 → Full,134133,b,train2017
+M2 → Full,134167,b,train2017
+M2 → Full,136681,b,train2017
+M2 → Full,139094,c,train2017
+M2 → Full,139660,b,train2017
+M2 → Full,140444,c,train2017
+M2 → Full,140963,b,train2017
+M2 → Full,144798,b,val2017
+M2 → Full,148444,b,train2017
+M2 → Full,149456,c,train2017
+M2 → Full,150576,c,train2017
+M2 → Full,157001,c,train2017
+M2 → Full,157102,c,train2017
+M2 → Full,159262,b,train2017
+M2 → Full,161962,c,train2017
+M2 → Full,166124,c,train2017
+M2 → Full,167235,c,train2017
+M2 → Full,167549,b,train2017
+M2 → Full,173117,c,train2017
+M2 → Full,173391,b,train2017
+M2 → Full,176466,c,train2017
+M2 → Full,181169,c,train2017
+M2 → Full,181799,c,train2017
+M2 → Full,183528,b,train2017
+M2 → Full,183786,b,train2017
+M2 → Full,194704,b,train2017
+M2 → Full,196009,c,val2017
+M2 → Full,196091,c,train2017
+M2 → Full,197458,c,train2017
+M2 → Full,198448,b,train2017
+M2 → Full,199247,c,train2017
+M2 → Full,202913,b,train2017
+M2 → Full,203636,b,train2017
+M2 → Full,205636,b,train2017
+M2 → Full,206859,c,train2017
+M2 → Full,209868,c,train2017
+M2 → Full,215622,b,train2017
+M2 → Full,217060,c,val2017
+M2 → Full,224542,b,train2017
+M2 → Full,224675,b,val2017
+M2 → Full,226368,c,train2017
+M2 → Full,230501,c,train2017
+M2 → Full,242103,b,train2017
+M2 → Full,245450,c,train2017
+M2 → Full,248142,b,train2017
+M2 → Full,249131,b,train2017
+M2 → Full,250311,c,train2017
+M2 → Full,263474,c,val2017
+M2 → Full,267135,b,train2017
+M2 → Full,268770,b,train2017
+M2 → Full,273930,c,train2017
+M2 → Full,281598,c,train2017
+M2 → Full,281837,c,train2017
+M2 → Full,282098,b,train2017
+M2 → Full,286662,c,train2017
+M2 → Full,286760,b,train2017
+M2 → Full,295837,b,train2017
+M2 → Full,296524,b,train2017
+M2 → Full,298172,c,train2017
+M2 → Full,298461,b,train2017
+M2 → Full,298628,b,train2017
+M2 → Full,299952,b,train2017
+M2 → Full,302867,b,train2017
+M2 → Full,307262,b,train2017
+M2 → Full,309371,b,train2017
+M2 → Full,315128,c,train2017
+M2 → Full,315524,b,train2017
+M2 → Full,316323,c,train2017
+M2 → Full,316694,b,train2017
+M2 → Full,318290,b,train2017
+M2 → Full,321014,b,train2017
+M2 → Full,324008,c,train2017
+M2 → Full,324189,c,train2017
+M2 → Full,324250,c,train2017
+M2 → Full,327038,b,train2017
+M2 → Full,328030,b,val2017
+M2 → Full,329139,c,train2017
+M2 → Full,329717,b,train2017
+M2 → Full,332455,c,val2017
+M2 → Full,333101,b,train2017
+M2 → Full,333665,c,train2017
+M2 → Full,337666,c,train2017
+M2 → Full,338703,b,train2017
+M2 → Full,340209,c,train2017
+M2 → Full,348519,b,train2017
+M2 → Full,348905,b,train2017
+M2 → Full,354368,b,train2017
+M2 → Full,354533,c,train2017
+M2 → Full,355228,b,train2017
+M2 → Full,358090,c,train2017
+M2 → Full,358494,b,train2017
+M2 → Full,360101,c,train2017
+M2 → Full,360730,b,train2017
+M2 → Full,361481,b,train2017
+M2 → Full,375769,b,train2017
+M2 → Full,377738,b,train2017
+M2 → Full,379922,c,train2017
+M2 → Full,380143,b,train2017
+M2 → Full,383443,b,val2017
+M2 → Full,384822,b,train2017
+M2 → Full,386164,c,train2017
+M2 → Full,386613,b,train2017
+M2 → Full,386766,b,train2017
+M2 → Full,388481,c,train2017
+M2 → Full,393271,b,train2017
+M2 → Full,396209,b,train2017
+M2 → Full,406155,b,train2017
+M2 → Full,408449,c,train2017
+M2 → Full,414385,b,val2017
+M2 → Full,419859,b,train2017
+M2 → Full,423309,c,train2017
+M2 → Full,423576,c,train2017
+M2 → Full,423971,b,val2017
+M2 → Full,424208,c,train2017
+M2 → Full,427111,b,train2017
+M2 → Full,434900,c,train2017
+M2 → Full,436858,b,train2017
+M2 → Full,439398,c,train2017
+M2 → Full,446522,b,val2017
+M2 → Full,448795,b,train2017
+M2 → Full,449485,b,train2017
+M2 → Full,451683,b,train2017
+M2 → Full,454907,b,train2017
+M2 → Full,458721,c,train2017
+M2 → Full,459665,b,train2017
+M2 → Full,462026,c,train2017
+M2 → Full,463454,b,train2017
+M2 → Full,469577,c,train2017
+M2 → Full,477087,c,train2017
+M2 → Full,481252,b,train2017
+M2 → Full,484695,b,train2017
+M2 → Full,491765,c,train2017
+M2 → Full,495160,c,train2017
+M2 → Full,495519,c,train2017
+M2 → Full,502959,c,train2017
+M2 → Full,503137,b,train2017
+M2 → Full,508672,b,train2017
+M2 → Full,509819,b,train2017
+M2 → Full,512576,b,train2017
+M2 → Full,515540,c,train2017
+M2 → Full,516786,b,train2017
+M2 → Full,520012,b,train2017
+M2 → Full,522909,b,train2017
+M2 → Full,523175,b,val2017
+M2 → Full,523816,b,train2017
+M2 → Full,537574,b,train2017
+M2 → Full,537589,b,train2017
+M2 → Full,541664,b,val2017
+M2 → Full,542325,b,train2017
+M2 → Full,543322,c,train2017
+M2 → Full,545111,b,train2017
+M2 → Full,548703,c,train2017
+M2 → Full,549797,b,train2017
+M2 → Full,551987,b,train2017
+M2 → Full,552217,b,train2017
+M2 → Full,553968,b,train2017
+M2 → Full,554618,b,train2017
+M2 → Full,555387,b,train2017
+M2 → Full,556562,c,train2017
+M2 → Full,556726,c,train2017
+M2 → Full,558083,b,train2017
+M2 → Full,558406,b,train2017
+M2 → Full,564382,c,train2017
+M2 → Full,565031,b,train2017
+M2 → Full,569849,c,train2017
+M2 → Full,570834,b,val2017
+M2 → Full,571990,c,train2017
+M2 → Full,575018,c,train2017
+M2 → Full,578848,b,train2017
+M2 → Full,579664,b,train2017
+Full → Full + rerank,17313,c,train2017
+Full → Full + rerank,39202,b,train2017
+Full → Full + rerank,43613,c,train2017
+Full → Full + rerank,48530,c,train2017
+Full → Full + rerank,48731,c,train2017
+Full → Full + rerank,48924,c,val2017
+Full → Full + rerank,54959,b,train2017
+Full → Full + rerank,56405,c,train2017
+Full → Full + rerank,79545,b,train2017
+Full → Full + rerank,84073,b,train2017
+Full → Full + rerank,91304,b,train2017
+Full → Full + rerank,98003,c,train2017
+Full → Full + rerank,98434,b,train2017
+Full → Full + rerank,110765,b,train2017
+Full → Full + rerank,127865,b,train2017
+Full → Full + rerank,131497,b,train2017
+Full → Full + rerank,136681,c,train2017
+Full → Full + rerank,138553,c,train2017
+Full → Full + rerank,149456,b,train2017
+Full → Full + rerank,150576,b,train2017
+Full → Full + rerank,157102,b,train2017
+Full → Full + rerank,165029,c,train2017
+Full → Full + rerank,166124,b,train2017
+Full → Full + rerank,169757,b,train2017
+Full → Full + rerank,173117,b,train2017
+Full → Full + rerank,177102,c,train2017
+Full → Full + rerank,192904,c,val2017
+Full → Full + rerank,196009,b,val2017
+Full → Full + rerank,196091,b,train2017
+Full → Full + rerank,197458,b,train2017
+Full → Full + rerank,206859,b,train2017
+Full → Full + rerank,209868,b,train2017
+Full → Full + rerank,215622,c,train2017
+Full → Full + rerank,221700,b,train2017
+Full → Full + rerank,224974,c,train2017
+Full → Full + rerank,226368,b,train2017
+Full → Full + rerank,227878,b,train2017
+Full → Full + rerank,239347,c,val2017
+Full → Full + rerank,249131,c,train2017
+Full → Full + rerank,253825,c,train2017
+Full → Full + rerank,259986,c,train2017
+Full → Full + rerank,263474,b,val2017
+Full → Full + rerank,268052,c,train2017
+Full → Full + rerank,268390,c,train2017
+Full → Full + rerank,268770,c,train2017
+Full → Full + rerank,274494,b,train2017
+Full → Full + rerank,276215,c,train2017
+Full → Full + rerank,286662,b,train2017
+Full → Full + rerank,298172,b,train2017
+Full → Full + rerank,299601,c,train2017
+Full → Full + rerank,316323,b,train2017
+Full → Full + rerank,317999,c,val2017
+Full → Full + rerank,321014,c,train2017
+Full → Full + rerank,323128,c,train2017
+Full → Full + rerank,332455,b,val2017
+Full → Full + rerank,337666,b,train2017
+Full → Full + rerank,340209,b,train2017
+Full → Full + rerank,353136,b,train2017
+Full → Full + rerank,354533,b,train2017
+Full → Full + rerank,356950,b,train2017
+Full → Full + rerank,371957,b,train2017
+Full → Full + rerank,379922,b,train2017
+Full → Full + rerank,386164,b,train2017
+Full → Full + rerank,391214,c,train2017
+Full → Full + rerank,404462,b,train2017
+Full → Full + rerank,405440,b,train2017
+Full → Full + rerank,408449,b,train2017
+Full → Full + rerank,410670,c,train2017
+Full → Full + rerank,424208,b,train2017
+Full → Full + rerank,430762,b,train2017
+Full → Full + rerank,432570,b,train2017
+Full → Full + rerank,434900,b,train2017
+Full → Full + rerank,439398,b,train2017
+Full → Full + rerank,443537,b,train2017
+Full → Full + rerank,447460,c,train2017
+Full → Full + rerank,458721,b,train2017
+Full → Full + rerank,462026,b,train2017
+Full → Full + rerank,469577,b,train2017
+Full → Full + rerank,475396,b,train2017
+Full → Full + rerank,477087,b,train2017
+Full → Full + rerank,478922,c,train2017
+Full → Full + rerank,484938,c,train2017
+Full → Full + rerank,488219,c,train2017
+Full → Full + rerank,490643,c,train2017
+Full → Full + rerank,491765,b,train2017
+Full → Full + rerank,495160,b,train2017
+Full → Full + rerank,495519,b,train2017
+Full → Full + rerank,501122,b,train2017
+Full → Full + rerank,502959,b,train2017
+Full → Full + rerank,504293,b,train2017
+Full → Full + rerank,504813,b,train2017
+Full → Full + rerank,515540,b,train2017
+Full → Full + rerank,526319,b,train2017
+Full → Full + rerank,531875,b,train2017
+Full → Full + rerank,537574,c,train2017
+Full → Full + rerank,540860,b,train2017
+Full → Full + rerank,543322,b,train2017
+Full → Full + rerank,546052,c,train2017
+Full → Full + rerank,552837,b,train2017
+Full → Full + rerank,556073,b,train2017
+Full → Full + rerank,556562,b,train2017
+Full → Full + rerank,564280,c,val2017
+Full → Full + rerank,569849,b,train2017
+Full → Full + rerank,571990,b,train2017
