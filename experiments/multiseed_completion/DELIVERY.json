@@ -1,0 +1,44 @@
+{
+  "folder": "C:\\Users\\leduc\\Downloads\\CE_SEEDS_SCST43",
+  "zip": "C:\\Users\\leduc\\Downloads\\CE_SEEDS_SCST43_NOTEBOOKS.zip",
+  "zip_bytes": 1208439,
+  "zip_sha256": "8d3623304296e526081c27b9d45e82a27f12ac6acd42fafeca612f1f3d86b02b",
+  "files": {
+    "BASELINE_CE_SEED43_RUN1_2GPU.ipynb": {
+      "path": "C:\\Users\\leduc\\Downloads\\CE_SEEDS_SCST43\\BASELINE_CE_SEED43_RUN1_2GPU.ipynb",
+      "sha256": "921b27fb11292f1faf04c4bf9c2fa9c91aff9cc775894230ed7a5aa3c4d124b2"
+    },
+    "BASELINE_CE_SEED43_RESUME_2GPU.ipynb": {
+      "path": "C:\\Users\\leduc\\Downloads\\CE_SEEDS_SCST43\\BASELINE_CE_SEED43_RESUME_2GPU.ipynb",
+      "sha256": "01e60d3220d9d9b394db30de50677f6d808d52a3c1b6746c053e3c681c7bedaa"
+    },
+    "BASELINE_CE_SEED44_RUN1_2GPU.ipynb": {
+      "path": "C:\\Users\\leduc\\Downloads\\CE_SEEDS_SCST43\\BASELINE_CE_SEED44_RUN1_2GPU.ipynb",
+      "sha256": "ccff4610adc8886c138d6bd7be8201dd2fbaefbef6419e9a7ad664bc4214a044"
+    },
+    "BASELINE_CE_SEED44_RESUME_2GPU.ipynb": {
+      "path": "C:\\Users\\leduc\\Downloads\\CE_SEEDS_SCST43\\BASELINE_CE_SEED44_RESUME_2GPU.ipynb",
+      "sha256": "4300529372999ac103cf7eb881c742e817bf3e70789ef5c1c193aec8cc1c76ba"
+    },
+    "M2_CE_SEED43_RUN1_2GPU.ipynb": {
+      "path": "C:\\Users\\leduc\\Downloads\\CE_SEEDS_SCST43\\M2_CE_SEED43_RUN1_2GPU.ipynb",
+      "sha256": "1a8311675f934750dffebb7d26840105fea92401574105eb988004daca825d3a"
+    },
+    "M2_CE_SEED43_RESUME_2GPU.ipynb": {
+      "path": "C:\\Users\\leduc\\Downloads\\CE_SEEDS_SCST43\\M2_CE_SEED43_RESUME_2GPU.ipynb",
+      "sha256": "14d380182e3af1c4a6bcb9c831e8c60df9e26be48042684c81fc6e86b4e2af48"
+    },
+    "M2_CE_SEED44_RUN1_2GPU.ipynb": {
+      "path": "C:\\Users\\leduc\\Downloads\\CE_SEEDS_SCST43\\M2_CE_SEED44_RUN1_2GPU.ipynb",
+      "sha256": "50df021daf4ff92b9d3f03f2a569b6b1d6c9c134edc033475d0c9d4b15144b1d"
+    },
+    "M2_CE_SEED44_RESUME_2GPU.ipynb": {
+      "path": "C:\\Users\\leduc\\Downloads\\CE_SEEDS_SCST43\\M2_CE_SEED44_RESUME_2GPU.ipynb",
+      "sha256": "96451ece0817f6614d168d8c595bb60ccb2148134fb0a83638c589bc94eda6ac"
+    },
+    "BASELINE_SEED43_BEAM_SCST2_VALID_TEST_2GPU.ipynb": {
+      "path": "C:\\Users\\leduc\\Downloads\\CE_SEEDS_SCST43\\BASELINE_SEED43_BEAM_SCST2_VALID_TEST_2GPU.ipynb",
+      "sha256": "d880602cfce2f9e664d747bf71dff7cccb30da82bb0673f6cdc91c138933fc0f"
+    }
+  }
+}

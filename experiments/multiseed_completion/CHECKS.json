@@ -1,0 +1,26 @@
+{
+  "status": "PREPARED_NOT_RUN",
+  "stdlib_tests_passed": 9,
+  "notebooks": 9,
+  "maximum_notebook_bytes": 770990,
+  "local_model_cuda_scorer_execution": false,
+  "code_payload_compiled": true,
+  "source_SHA_verified": true,
+  "CE_allowed_change": "seed in config; make_model seed guard42/43/44; metadata/API/redacting transport only",
+  "SCST_source": "future completed CE43 output SHA bound at runtime; first max VALID CIDEr",
+  "account_schedule": {
+    "1": [
+      "BaselineCE43",
+      "BaselineSCST43twoepochs",
+      "BaselineCE44"
+    ],
+    "2": [
+      "M2CE43run1",
+      "M2CE43resume"
+    ],
+    "3": [
+      "M2CE44run1",
+      "M2CE44resume"
+    ]
+  }
+}
