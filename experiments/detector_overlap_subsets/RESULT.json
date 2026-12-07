@@ -1,0 +1,854 @@
+{
+  "status": "DETECTOR_OVERLAP_SUBSET_BOOTSTRAP_COMPLETE",
+  "date": "2026-12-07",
+  "images": 5000,
+  "arms": [
+    "baseline_ce42",
+    "m2_ce42",
+    "full_ce42_d",
+    "full_ce42_dco",
+    "full_ce43_d",
+    "full_ce43_dc",
+    "full_ce43_dco",
+    "full_scst43_d",
+    "full_scst43_dc",
+    "full_scst43_dco",
+    "baseline_scst42"
+  ],
+  "replicates": 100000,
+  "rng": "PCG64; multinomial image counts equivalent to drawing n images with replacement",
+  "batch_size": 64,
+  "CI": "percentile; linear quantile",
+  "primary_family": "Four stratum-specific O CHAIRs differences + two train-minus-val CHAIRs interactions",
+  "primary_family_size": 6,
+  "adjusted_confidence_percent": 99.16666666666667,
+  "differences": "DCO minus DC; negative CHAIR favors O",
+  "groups": {
+    "val2017": {
+      "images": 593,
+      "seed": 20261207,
+      "metrics": {
+        "baseline_ce42": {
+          "CIDEr_x100": {
+            "point": 119.3124261647704,
+            "ci95_pointwise": [
+              112.93318718858187,
+              125.83217604342522
+            ]
+          },
+          "CHAIRs_percent": {
+            "point": 5.396290050590219,
+            "ci95_pointwise": [
+              3.709949409780776,
+              7.251264755480608
+            ]
+          },
+          "CHAIRi_percent": {
+            "point": 3.84180790960452,
+            "ci95_pointwise": [
+              2.581369248035915,
+              5.216426193118757
+            ]
+          },
+          "counts": {
+            "images": 593,
+            "hallucinated_captions": 32,
+            "hallucinated_mentions": 34,
+            "object_mentions": 885
+          }
+        },
+        "m2_ce42": {
+          "CIDEr_x100": {
+            "point": 121.17462297752988,
+            "ci95_pointwise": [
+              114.74653105661608,
+              127.7261594846403
+            ]
+          },
+          "CHAIRs_percent": {
+            "point": 4.8903878583473865,
+            "ci95_pointwise": [
+              3.204047217537943,
+              6.745362563237774
+            ]
+          },
+          "CHAIRi_percent": {
+            "point": 3.6488027366020526,
+            "ci95_pointwise": [
+              2.3755656108597285,
+              5.034345039362479
+            ]
+          },
+          "counts": {
+            "images": 593,
+            "hallucinated_captions": 29,
+            "hallucinated_mentions": 32,
+            "object_mentions": 877
+          }
+        },
+        "full_ce42_d": {
+          "CIDEr_x100": {
+            "point": 122.18700453844124,
+            "ci95_pointwise": [
+              115.7899928759504,
+              128.70708558681804
+            ]
+          },
+          "CHAIRs_percent": {
+            "point": 3.87858347386172,
+            "ci95_pointwise": [
+              2.360876897133221,
+              5.564924114671164
+            ]
+          },
+          "CHAIRi_percent": {
+            "point": 2.7027027027027026,
+            "ci95_pointwise": [
+              1.6647707277698351,
+              3.854625550660793
+            ]
+          },
+          "counts": {
+            "images": 593,
+            "hallucinated_captions": 23,
+            "hallucinated_mentions": 24,
+            "object_mentions": 888
+          }
+        },
+        "full_ce42_dco": {
+          "CIDEr_x100": {
+            "point": 125.10925277188814,
+            "ci95_pointwise": [
+              118.76367044056181,
+              131.57803940352784
+            ]
+          },
+          "CHAIRs_percent": {
+            "point": 4.215851602023609,
+            "ci95_pointwise": [
+              2.6981450252951094,
+              5.902192242833052
+            ]
+          },
+          "CHAIRi_percent": {
+            "point": 2.8938906752411575,
+            "ci95_pointwise": [
+              1.812366737739872,
+              4.090419806243272
+            ]
+          },
+          "counts": {
+            "images": 593,
+            "hallucinated_captions": 25,
+            "hallucinated_mentions": 27,
+            "object_mentions": 933
+          }
+        },
+        "full_ce43_d": {
+          "CIDEr_x100": {
+            "point": 122.57197089045171,
+            "ci95_pointwise": [
+              116.12513473402342,
+              129.10361168805093
+            ]
+          },
+          "CHAIRs_percent": {
+            "point": 4.3844856661045535,
+            "ci95_pointwise": [
+              2.866779089376054,
+              6.070826306913997
+            ]
+          },
+          "CHAIRi_percent": {
+            "point": 2.9579067121729237,
+            "ci95_pointwise": [
+              1.9122609673790776,
+              4.10958904109589
+            ]
+          },
+          "counts": {
+            "images": 593,
+            "hallucinated_captions": 26,
+            "hallucinated_mentions": 26,
+            "object_mentions": 879
+          }
+        },
+        "full_ce43_dc": {
+          "CIDEr_x100": {
+            "point": 125.93653429878928,
+            "ci95_pointwise": [
+              119.71662775619262,
+              132.21819931186548
+            ]
+          },
+          "CHAIRs_percent": {
+            "point": 5.227655986509275,
+            "ci95_pointwise": [
+              3.541315345699832,
+              7.082630691399664
+            ]
+          },
+          "CHAIRi_percent": {
+            "point": 3.369565217391304,
+            "ci95_pointwise": [
+              2.275189599133261,
+              4.55531453362256
+            ]
+          },
+          "counts": {
+            "images": 593,
+            "hallucinated_captions": 31,
+            "hallucinated_mentions": 31,
+            "object_mentions": 920
+          }
+        },
+        "full_ce43_dco": {
+          "CIDEr_x100": {
+            "point": 125.6645103104443,
+            "ci95_pointwise": [
+              119.49274034678619,
+              131.91267620664806
+            ]
+          },
+          "CHAIRs_percent": {
+            "point": 4.5531197301854975,
+            "ci95_pointwise": [
+              3.0354131534569984,
+              6.239460370994941
+            ]
+          },
+          "CHAIRi_percent": {
+            "point": 2.9572836801752467,
+            "ci95_pointwise": [
+              1.9271948608137044,
+              4.081632653061225
+            ]
+          },
+          "counts": {
+            "images": 593,
+            "hallucinated_captions": 27,
+            "hallucinated_mentions": 27,
+            "object_mentions": 913
+          }
+        },
+        "full_scst43_d": {
+          "CIDEr_x100": {
+            "point": 135.8949456267501,
+            "ci95_pointwise": [
+              129.23926333549898,
+              142.6365727987066
+            ]
+          },
+          "CHAIRs_percent": {
+            "point": 5.227655986509275,
+            "ci95_pointwise": [
+              3.541315345699832,
+              7.082630691399664
+            ]
+          },
+          "CHAIRi_percent": {
+            "point": 3.4482758620689653,
+            "ci95_pointwise": [
+              2.301255230125523,
+              4.695837780149413
+            ]
+          },
+          "counts": {
+            "images": 593,
+            "hallucinated_captions": 31,
+            "hallucinated_mentions": 33,
+            "object_mentions": 957
+          }
+        },
+        "full_scst43_dc": {
+          "CIDEr_x100": {
+            "point": 135.89063288591475,
+            "ci95_pointwise": [
+              129.4183722188609,
+              142.42745730585779
+            ]
+          },
+          "CHAIRs_percent": {
+            "point": 4.3844856661045535,
+            "ci95_pointwise": [
+              2.866779089376054,
+              6.070826306913997
+            ]
+          },
+          "CHAIRi_percent": {
+            "point": 2.9106029106029108,
+            "ci95_pointwise": [
+              1.8480492813141685,
+              4.075235109717868
+            ]
+          },
+          "counts": {
+            "images": 593,
+            "hallucinated_captions": 26,
+            "hallucinated_mentions": 28,
+            "object_mentions": 962
+          }
+        },
+        "full_scst43_dco": {
+          "CIDEr_x100": {
+            "point": 136.31412765249914,
+            "ci95_pointwise": [
+              129.78969519461967,
+              142.90093503702883
+            ]
+          },
+          "CHAIRs_percent": {
+            "point": 3.709949409780776,
+            "ci95_pointwise": [
+              2.1922428330522767,
+              5.227655986509275
+            ]
+          },
+          "CHAIRi_percent": {
+            "point": 2.5,
+            "ci95_pointwise": [
+              1.4957264957264957,
+              3.608247422680412
+            ]
+          },
+          "counts": {
+            "images": 593,
+            "hallucinated_captions": 22,
+            "hallucinated_mentions": 24,
+            "object_mentions": 960
+          }
+        },
+        "baseline_scst42": {
+          "CIDEr_x100": {
+            "point": 129.16561044364278,
+            "ci95_pointwise": [
+              122.65646396749557,
+              135.75849324021104
+            ]
+          },
+          "CHAIRs_percent": {
+            "point": 7.251264755480608,
+            "ci95_pointwise": [
+              5.227655986509275,
+              9.443507588532883
+            ]
+          },
+          "CHAIRi_percent": {
+            "point": 4.766839378238342,
+            "ci95_pointwise": [
+              3.4267912772585665,
+              6.2
+            ]
+          },
+          "counts": {
+            "images": 593,
+            "hallucinated_captions": 43,
+            "hallucinated_mentions": 46,
+            "object_mentions": 965
+          }
+        }
+      },
+      "comparisons_DCO_minus_DC": {
+        "CE43": {
+          "CIDEr_x100": {
+            "difference": -0.27202398834498354,
+            "ci95_pointwise": [
+              -1.1609119496129416,
+              0.5914671220170976
+            ]
+          },
+          "CHAIRs_percent": {
+            "difference": -0.6745362563237771,
+            "ci95_pointwise": [
+              -1.5177065767284992,
+              0.0
+            ],
+            "ci99_1667_bonferroni_six": [
+              -1.8549747048903882,
+              0.337268128161889
+            ]
+          },
+          "CHAIRi_percent": {
+            "difference": -0.41228153721605754,
+            "ci95_pointwise": [
+              -0.9530840851077301,
+              0.03979296189486206
+            ]
+          },
+          "paired_flags": {
+            "DC_flagged_DCO_clear": 5,
+            "DC_clear_DCO_flagged": 1,
+            "both_flagged": 26,
+            "both_clear": 561
+          }
+        },
+        "SCST43": {
+          "CIDEr_x100": {
+            "difference": 0.42349476658438334,
+            "ci95_pointwise": [
+              -1.0816933870891168,
+              1.9148596810720024
+            ]
+          },
+          "CHAIRs_percent": {
+            "difference": -0.6745362563237776,
+            "ci95_pointwise": [
+              -1.5177065767284992,
+              0.0
+            ],
+            "ci99_1667_bonferroni_six": [
+              -1.8549747048903882,
+              0.337268128161889
+            ]
+          },
+          "CHAIRi_percent": {
+            "difference": -0.41060291060291076,
+            "ci95_pointwise": [
+              -0.9322898521994272,
+              0.02133279917022103
+            ]
+          },
+          "paired_flags": {
+            "DC_flagged_DCO_clear": 5,
+            "DC_clear_DCO_flagged": 1,
+            "both_flagged": 21,
+            "both_clear": 566
+          }
+        }
+      }
+    },
+    "train2017": {
+      "images": 4407,
+      "seed": 20261208,
+      "metrics": {
+        "baseline_ce42": {
+          "CIDEr_x100": {
+            "point": 120.04866184193715,
+            "ci95_pointwise": [
+              117.71166451989434,
+              122.39241659389008
+            ]
+          },
+          "CHAIRs_percent": {
+            "point": 5.196278647606081,
+            "ci95_pointwise": [
+              4.560925799863853,
+              5.854322668481961
+            ]
+          },
+          "CHAIRi_percent": {
+            "point": 3.6638603055815406,
+            "ci95_pointwise": [
+              3.2089646686263387,
+              4.133673597595181
+            ]
+          },
+          "counts": {
+            "images": 4407,
+            "hallucinated_captions": 229,
+            "hallucinated_mentions": 235,
+            "object_mentions": 6414
+          }
+        },
+        "m2_ce42": {
+          "CIDEr_x100": {
+            "point": 121.43624713761699,
+            "ci95_pointwise": [
+              119.07112759190434,
+              123.79303773564962
+            ]
+          },
+          "CHAIRs_percent": {
+            "point": 4.674381665532108,
+            "ci95_pointwise": [
+              4.061719990923531,
+              5.3097345132743365
+            ]
+          },
+          "CHAIRi_percent": {
+            "point": 3.2467532467532463,
+            "ci95_pointwise": [
+              2.8242517267843437,
+              3.685620622222461
+            ]
+          },
+          "counts": {
+            "images": 4407,
+            "hallucinated_captions": 206,
+            "hallucinated_mentions": 210,
+            "object_mentions": 6468
+          }
+        },
+        "full_ce42_d": {
+          "CIDEr_x100": {
+            "point": 121.56361441819676,
+            "ci95_pointwise": [
+              119.23312345737216,
+              123.90171369945861
+            ]
+          },
+          "CHAIRs_percent": {
+            "point": 3.9709552983889265,
+            "ci95_pointwise": [
+              3.4036759700476518,
+              4.560925799863853
+            ]
+          },
+          "CHAIRi_percent": {
+            "point": 2.815367864364598,
+            "ci95_pointwise": [
+              2.4085224641037515,
+              3.2386799693016117
+            ]
+          },
+          "counts": {
+            "images": 4407,
+            "hallucinated_captions": 175,
+            "hallucinated_mentions": 181,
+            "object_mentions": 6429
+          }
+        },
+        "full_ce42_dco": {
+          "CIDEr_x100": {
+            "point": 125.246986315316,
+            "ci95_pointwise": [
+              122.94839325527184,
+              127.53946541612572
+            ]
+          },
+          "CHAIRs_percent": {
+            "point": 3.1994554118447924,
+            "ci95_pointwise": [
+              2.6775584297708193,
+              3.7213523939187656
+            ]
+          },
+          "CHAIRi_percent": {
+            "point": 2.1768707482993195,
+            "ci95_pointwise": [
+              1.8301810736205544,
+              2.5386826950739083
+            ]
+          },
+          "counts": {
+            "images": 4407,
+            "hallucinated_captions": 141,
+            "hallucinated_mentions": 144,
+            "object_mentions": 6615
+          }
+        },
+        "full_ce43_d": {
+          "CIDEr_x100": {
+            "point": 121.90524280365713,
+            "ci95_pointwise": [
+              119.5851867992768,
+              124.22935271553442
+            ]
+          },
+          "CHAIRs_percent": {
+            "point": 4.016337644656229,
+            "ci95_pointwise": [
+              3.4490583163149533,
+              4.6063081461311555
+            ]
+          },
+          "CHAIRi_percent": {
+            "point": 2.782501159375483,
+            "ci95_pointwise": [
+              2.390067162442103,
+              3.1903360693820657
+            ]
+          },
+          "counts": {
+            "images": 4407,
+            "hallucinated_captions": 177,
+            "hallucinated_mentions": 180,
+            "object_mentions": 6469
+          }
+        },
+        "full_ce43_dc": {
+          "CIDEr_x100": {
+            "point": 124.25941985261682,
+            "ci95_pointwise": [
+              121.96545086628724,
+              126.56438393505627
+            ]
+          },
+          "CHAIRs_percent": {
+            "point": 4.4928522804629,
+            "ci95_pointwise": [
+              3.902881778987974,
+              5.105513955071477
+            ]
+          },
+          "CHAIRi_percent": {
+            "point": 3.0113297555158023,
+            "ci95_pointwise": [
+              2.607910671018675,
+              3.4275428394196013
+            ]
+          },
+          "counts": {
+            "images": 4407,
+            "hallucinated_captions": 198,
+            "hallucinated_mentions": 202,
+            "object_mentions": 6708
+          }
+        },
+        "full_ce43_dco": {
+          "CIDEr_x100": {
+            "point": 124.18886508470356,
+            "ci95_pointwise": [
+              121.88988128565514,
+              126.48741022107085
+            ]
+          },
+          "CHAIRs_percent": {
+            "point": 3.5398230088495577,
+            "ci95_pointwise": [
+              2.995234853641933,
+              4.107102337190833
+            ]
+          },
+          "CHAIRi_percent": {
+            "point": 2.3816656680647093,
+            "ci95_pointwise": [
+              2.0221689634511684,
+              2.755728620638011
+            ]
+          },
+          "counts": {
+            "images": 4407,
+            "hallucinated_captions": 156,
+            "hallucinated_mentions": 159,
+            "object_mentions": 6676
+          }
+        },
+        "full_scst43_d": {
+          "CIDEr_x100": {
+            "point": 132.09700341659493,
+            "ci95_pointwise": [
+              129.72911805170472,
+              134.46196837935207
+            ]
+          },
+          "CHAIRs_percent": {
+            "point": 5.445881552076242,
+            "ci95_pointwise": [
+              4.787837531200363,
+              6.126616746085772
+            ]
+          },
+          "CHAIRi_percent": {
+            "point": 3.572959839931399,
+            "ci95_pointwise": [
+              3.137086377309841,
+              4.022412592600693
+            ]
+          },
+          "counts": {
+            "images": 4407,
+            "hallucinated_captions": 240,
+            "hallucinated_mentions": 250,
+            "object_mentions": 6997
+          }
+        },
+        "full_scst43_dc": {
+          "CIDEr_x100": {
+            "point": 132.05216451512004,
+            "ci95_pointwise": [
+              129.76117048078711,
+              134.33416974220088
+            ]
+          },
+          "CHAIRs_percent": {
+            "point": 5.014749262536873,
+            "ci95_pointwise": [
+              4.379396414794645,
+              5.672793283412752
+            ]
+          },
+          "CHAIRi_percent": {
+            "point": 3.2791559737667524,
+            "ci95_pointwise": [
+              2.8620247757368644,
+              3.7073863636363633
+            ]
+          },
+          "counts": {
+            "images": 4407,
+            "hallucinated_captions": 221,
+            "hallucinated_mentions": 230,
+            "object_mentions": 7014
+          }
+        },
+        "full_scst43_dco": {
+          "CIDEr_x100": {
+            "point": 132.38728599987053,
+            "ci95_pointwise": [
+              130.08944387339554,
+              134.68205388338885
+            ]
+          },
+          "CHAIRs_percent": {
+            "point": 4.084411164057182,
+            "ci95_pointwise": [
+              3.5171318357159067,
+              4.674381665532108
+            ]
+          },
+          "CHAIRi_percent": {
+            "point": 2.713957495692131,
+            "ci95_pointwise": [
+              2.330264672036824,
+              3.1114952463267067
+            ]
+          },
+          "counts": {
+            "images": 4407,
+            "hallucinated_captions": 180,
+            "hallucinated_mentions": 189,
+            "object_mentions": 6964
+          }
+        },
+        "baseline_scst42": {
+          "CIDEr_x100": {
+            "point": 128.29670886401584,
+            "ci95_pointwise": [
+              125.96287208337432,
+              130.63199823939684
+            ]
+          },
+          "CHAIRs_percent": {
+            "point": 7.170410710233719,
+            "ci95_pointwise": [
+              6.421601996823235,
+              7.941910596777853
+            ]
+          },
+          "CHAIRi_percent": {
+            "point": 4.68299711815562,
+            "ci95_pointwise": [
+              4.192479469817029,
+              5.191775669925053
+            ]
+          },
+          "counts": {
+            "images": 4407,
+            "hallucinated_captions": 316,
+            "hallucinated_mentions": 325,
+            "object_mentions": 6940
+          }
+        }
+      },
+      "comparisons_DCO_minus_DC": {
+        "CE43": {
+          "CIDEr_x100": {
+            "difference": -0.07055476791325077,
+            "ci95_pointwise": [
+              -0.4364143987083583,
+              0.28770359230009923
+            ]
+          },
+          "CHAIRs_percent": {
+            "difference": -0.9530292716133424,
+            "ci95_pointwise": [
+              -1.2707056954844562,
+              -0.6580440208758791
+            ],
+            "ci99_1667_bonferroni_six": [
+              -1.3841615611527116,
+              -0.5672793283412751
+            ]
+          },
+          "CHAIRi_percent": {
+            "difference": -0.629664087451093,
+            "ci95_pointwise": [
+              -0.8329967989814777,
+              -0.4369837983817334
+            ]
+          },
+          "paired_flags": {
+            "DC_flagged_DCO_clear": 44,
+            "DC_clear_DCO_flagged": 2,
+            "both_flagged": 154,
+            "both_clear": 4207
+          }
+        },
+        "SCST43": {
+          "CIDEr_x100": {
+            "difference": 0.33512148475048775,
+            "ci95_pointwise": [
+              0.06703589287549576,
+              0.6208233981635706
+            ]
+          },
+          "CHAIRs_percent": {
+            "difference": -0.930338098479691,
+            "ci95_pointwise": [
+              -1.2253233492171551,
+              -0.6580440208758791
+            ],
+            "ci99_1667_bonferroni_six": [
+              -1.3387792148854096,
+              -0.5672793283412751
+            ]
+          },
+          "CHAIRi_percent": {
+            "difference": -0.5651984780746213,
+            "ci95_pointwise": [
+              -0.750747903895897,
+              -0.39275983400273934
+            ]
+          },
+          "paired_flags": {
+            "DC_flagged_DCO_clear": 42,
+            "DC_clear_DCO_flagged": 1,
+            "both_flagged": 179,
+            "both_clear": 4185
+          }
+        }
+      }
+    }
+  },
+  "CHAIRs_interaction": {
+    "CE43": {
+      "difference_train_minus_val": -0.27849301528956527,
+      "ci95_pointwise": [
+        -1.0891763104152483,
+        0.6327508245161098
+      ],
+      "ci99_1667_bonferroni_six": [
+        -1.3485750670307972,
+        0.9829142736662622
+      ]
+    },
+    "SCST43": {
+      "difference_train_minus_val": -0.2558018421559134,
+      "ci95_pointwise": [
+        -1.0695846061244745,
+        0.6554419976497603
+      ],
+      "ci99_1667_bonferroni_six": [
+        -1.3356797460425343,
+        1.0154012989452998
+      ]
+    }
+  },
+  "input_sha256": "13362485621de390d971108d393d852001ce85e52fd04aec1bf0690b68a3d537",
+  "protocol_sha256": "3360762dafee882b4605f0f4c41f31de1bbe56e9e9fd4d3b1a8d246644176313",
+  "code_sha256": "0f3bebf7401508df349f14e4b8cf55874ef16db96859c8bc26ce3258afb470da",
+  "python": "3.13.14",
+  "numpy": "2.5.2",
+  "CPU_statistics_seconds": 53.21260480000092,
+  "model_inference": false,
+  "metric_scorers_run": false,
+  "Java_run": false,
+  "limits": [
+    "val2017 not in detector train2017 but used for detector validation; not completely clean.",
+    "Saved CIDEr has original full-TEST reference IDF; no subgroup IDF fitting or scorer execution.",
+    "Image bootstrap conditional on fixed checkpoints, candidates, scorers and split; not training-seed variance.",
+    "Different subgroup composition confounds exposure association; no causal leakage-effect claim.",
+    "Retrospective exposed TEST; pointwise95 intervals not simultaneous. Primary six-endpoint adjustment approximate."
+  ]
+}

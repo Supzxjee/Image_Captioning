@@ -1,0 +1,18 @@
+{
+  "files": {
+    "RESULT.md": {
+      "path": "C:\\Users\\leduc\\Downloads\\YOLO_overlap_RESULT.md",
+      "sha256": "fc658336b268cb93af15e5730136d4d5d956d3aa318cb5d0f47dad9f7037d1ea"
+    },
+    "METRICS_BY_SPLIT.csv": {
+      "path": "C:\\Users\\leduc\\Downloads\\YOLO_overlap_METRICS_BY_SPLIT.csv",
+      "sha256": "922865400cf300d0597edda8355807b5cfa8930a7bd11768536c7d51d000070a"
+    },
+    "O_EFFECTS_BY_SPLIT.csv": {
+      "path": "C:\\Users\\leduc\\Downloads\\YOLO_overlap_O_EFFECTS_BY_SPLIT.csv",
+      "sha256": "d89bf04a72f7800031620c37b1ebebc7dae1ce9963bab813d0cae28d974829ad"
+    }
+  },
+  "models_executed": false,
+  "scorers_executed": false
+}

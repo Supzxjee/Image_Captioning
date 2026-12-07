@@ -1,0 +1,363 @@
+{
+  "status": "SAVED_INPUTS_PAIRED_VERIFIED",
+  "images": 5000,
+  "groups": {
+    "val2017": 593,
+    "train2017": 4407
+  },
+  "arms": [
+    "baseline_ce42",
+    "m2_ce42",
+    "full_ce42_d",
+    "full_ce42_dco",
+    "full_ce43_d",
+    "full_ce43_dc",
+    "full_ce43_dco",
+    "full_scst43_d",
+    "full_scst43_dc",
+    "full_scst43_dco",
+    "baseline_scst42"
+  ],
+  "input_sha256": "13362485621de390d971108d393d852001ce85e52fd04aec1bf0690b68a3d537",
+  "subset_definition_sha256": "ce68676ae906f9527c441c2504a8b38b30842641c2321f5107503e9636a170c3",
+  "sources": {
+    "baseline_ce42": {
+      "label": "Baseline CE seed42 · D",
+      "seed": 42,
+      "checkpoint_sha256": "1eade1fca3b872091b2f2a345a04d8141a887d3fcd1e5772e4952a495c5f4e6b",
+      "checkpoint_source": "ducanh3/notebook7bc83c4c76/188",
+      "output_source": "ducanh3/notebook7bc83c4c76/189",
+      "full_TEST_metrics": {
+        "CIDEr": 1.1996134429062517,
+        "CHAIRs": 0.0522,
+        "CHAIRi": 0.036854363611453625
+      },
+      "full_TEST_counts": {
+        "images": 5000,
+        "hallucinated_captions": 261,
+        "hallucinated_mentions": 269,
+        "object_mentions": 7299
+      },
+      "per_image_files_sha256": {
+        "cider_per_image.json": "2df3f1c2a79c51a37f58b019484af7e55cd530a1d0d516fcc8783f48d1099889",
+        "chair_output.json": "14d20628ad765a495a6badddc9739ccb15b20f37169e760511a26f5360ffd3a2",
+        "captions.json": "2e156ea91b916a9b2553335999f4aae1e31247def6066e44f147eaaa9b0cceb2",
+        "test_references.json": "311ff29fc3dab1dde650a01b141c2498fbc44a4d7f96f63059dfffe0bdd6e776"
+      }
+    },
+    "m2_ce42": {
+      "label": "M2-only CE seed42 · D",
+      "seed": 42,
+      "checkpoint_sha256": "3fe31a921742e841c0d3863aac9ab9f00b0cd6b46289f3cf36029ac1fa168226",
+      "checkpoint_source": "ducanh2403/2-vi-cai-kia-qua-nhieu/245",
+      "output_source": "ducanh2403/2-vi-cai-kia-qua-nhieu/248",
+      "full_TEST_metrics": {
+        "CIDEr": 1.2140521851223063,
+        "CHAIRs": 0.047,
+        "CHAIRi": 0.032947583390061264
+      },
+      "full_TEST_counts": {
+        "images": 5000,
+        "hallucinated_captions": 235,
+        "hallucinated_mentions": 242,
+        "object_mentions": 7345
+      },
+      "per_image_files_sha256": {
+        "cider_per_image.json": "52d6eda7c254bd82d07385e89217492a684fd456a50b42bae5f62e7d6b5ffa7f",
+        "chair_output.json": "f5c2d1b17daad1af8a99d92c02c39bcd53afc28317daeb278a80cff8e67dbaaa",
+        "captions.json": "1839c8f72e5cef670c2feaa9521515be3be201e5a8ef4379b4a4bf98e27a3919",
+        "test_references.json": "311ff29fc3dab1dde650a01b141c2498fbc44a4d7f96f63059dfffe0bdd6e776"
+      }
+    },
+    "full_ce42_d": {
+      "label": "Full CE seed42 · D",
+      "seed": 42,
+      "checkpoint_sha256": "b0c5bde0921a4c828ac094b264f502654224aa9365ee40cdce1c15c82fe9aeef",
+      "checkpoint_source": "csa_structure_per_caption_full_xe10_resume124177",
+      "output_source": null,
+      "full_TEST_metrics": {
+        "CIDEr": 1.2163754848645776,
+        "CHAIRs": 0.0396,
+        "CHAIRi": 0.028016946836135027
+      },
+      "full_TEST_counts": {
+        "images": 5000,
+        "hallucinated_captions": 198,
+        "hallucinated_mentions": 205,
+        "object_mentions": 7317
+      },
+      "per_image_files_sha256": {
+        "cider_per_image.json": "7aadf4ebfadcd60076dcb00935ad8f3545107c5459dc49d757c6c0a2c7f423da",
+        "chair_output.json": "2cc53fc91c625e47531470ca4ec51ef2c25820ef634c795816a12e85475d7c21",
+        "captions.json": "e5b58444e1fcff86a25344253138833d17e58a3560e9b2e6c622677645eb34bb",
+        "test_references.json": "311ff29fc3dab1dde650a01b141c2498fbc44a4d7f96f63059dfffe0bdd6e776"
+      }
+    },
+    "full_ce42_dco": {
+      "label": "Full CE seed42 · D+C+O",
+      "seed": 42,
+      "checkpoint_sha256": "b0c5bde0921a4c828ac094b264f502654224aa9365ee40cdce1c15c82fe9aeef",
+      "checkpoint_source": null,
+      "output_source": "historical audited CE42 rerank archive; version not restated",
+      "full_TEST_metrics": {
+        "CIDEr": 1.2523065111706522,
+        "CHAIRs": 0.0332,
+        "CHAIRi": 0.022655007949125595
+      },
+      "full_TEST_counts": {
+        "images": 5000,
+        "hallucinated_captions": 166,
+        "hallucinated_mentions": 171,
+        "object_mentions": 7548
+      },
+      "per_image_files_sha256": {
+        "rerank/clip_object_fixed_cider_per_image.json": "4ea70a0c43b4fd8afac88ccb25406155383eec438c111d6200133828d79ab4d0",
+        "rerank/clip_object_fixed_chair_output.json": "0d3005074ada25f63a2b358107cad96383f5163de4fd95e06a1ec45c63004095",
+        "rerank/clip_object_fixed_captions.json": "152ce1347cf30d1bebb98fd19f0270a90b66f5496ac60d79f1a093df9714482d",
+        "rerank/test_references.json": "311ff29fc3dab1dde650a01b141c2498fbc44a4d7f96f63059dfffe0bdd6e776"
+      }
+    },
+    "full_ce43_d": {
+      "label": "Full CE seed43 · D",
+      "seed": 43,
+      "checkpoint_sha256": "a51e7ec21be68aa1cda9e0805bd6248add6199914a5c262fce138988066051a5",
+      "checkpoint_source": "ducanh3/notebook7bc83c4c76/179",
+      "output_source": "ducanh3/notebook7bc83c4c76/225",
+      "full_TEST_metrics": {
+        "CIDEr": 1.2198431675475085,
+        "CHAIRs": 0.0406,
+        "CHAIRi": 0.02803483941208492
+      },
+      "full_TEST_counts": {
+        "images": 5000,
+        "hallucinated_captions": 203,
+        "hallucinated_mentions": 206,
+        "object_mentions": 7348
+      },
+      "per_image_files_sha256": {
+        "D_cider_per_image.json": "a8d03ff18e7abacf1a5ace86ac0235820cd3d41c2be811ae597ae02613327e13",
+        "D_chair_output.json": "cf60a5537098674b24095ea433b48c778f5ab3778f8a29cabad5d17b328dd1e6",
+        "D_captions.json": "7c7333f695d64af90a0aff22bf4baea62e1adab2d60f157292e1b7ab89ca00fe",
+        "references.json": "311ff29fc3dab1dde650a01b141c2498fbc44a4d7f96f63059dfffe0bdd6e776"
+      }
+    },
+    "full_ce43_dc": {
+      "label": "Full CE seed43 · D+C",
+      "seed": 43,
+      "checkpoint_sha256": "a51e7ec21be68aa1cda9e0805bd6248add6199914a5c262fce138988066051a5",
+      "checkpoint_source": "ducanh3/notebook7bc83c4c76/179",
+      "output_source": "ducanh3/notebook7bc83c4c76/225",
+      "full_TEST_metrics": {
+        "CIDEr": 1.2445832562593282,
+        "CHAIRs": 0.0458,
+        "CHAIRi": 0.03054535920293655
+      },
+      "full_TEST_counts": {
+        "images": 5000,
+        "hallucinated_captions": 229,
+        "hallucinated_mentions": 233,
+        "object_mentions": 7628
+      },
+      "per_image_files_sha256": {
+        "DC_cider_per_image.json": "3603927f38af7006600955bf77c55942dd8e8e06c8e261ced144437a7ad68499",
+        "DC_chair_output.json": "e8290bf5ef9b62b136f06e9e7c3ff61d82bf8a6162cd48d8114f70b1e4d4ee45",
+        "DC_captions.json": "1585341e1ea39770a0b406f43d3f6d384da652cca41c556f359d18f56c1c4ce1",
+        "references.json": "311ff29fc3dab1dde650a01b141c2498fbc44a4d7f96f63059dfffe0bdd6e776"
+      }
+    },
+    "full_ce43_dco": {
+      "label": "Full CE seed43 · D+C+O",
+      "seed": 43,
+      "checkpoint_sha256": "a51e7ec21be68aa1cda9e0805bd6248add6199914a5c262fce138988066051a5",
+      "checkpoint_source": "ducanh3/notebook7bc83c4c76/179",
+      "output_source": "ducanh3/notebook7bc83c4c76/183",
+      "full_TEST_metrics": {
+        "CIDEr": 1.2436387660847645,
+        "CHAIRs": 0.0366,
+        "CHAIRi": 0.02450915799183028
+      },
+      "full_TEST_counts": {
+        "images": 5000,
+        "hallucinated_captions": 183,
+        "hallucinated_mentions": 186,
+        "object_mentions": 7589
+      },
+      "per_image_files_sha256": {
+        "clip_object_fixed_cider_per_image.json": "5e55e10cabdc345e6ecb991a536eeaf772e48465bb01155f15e5f37bbb063d41",
+        "clip_object_fixed_chair_output.json": "60a168b748c4f67eff65276a39f7907a2df0df8515f265b1373231c29278151e",
+        "clip_object_fixed_captions.json": "0b10460a5576a92acca6bd8c291312f639fc33d1a8f751f4fd7a6316851ea570",
+        "test_references.json": "311ff29fc3dab1dde650a01b141c2498fbc44a4d7f96f63059dfffe0bdd6e776"
+      }
+    },
+    "full_scst43_d": {
+      "label": "Full SCST2 seed43 · D",
+      "seed": 43,
+      "checkpoint_sha256": "5373f5800109e8d24d56968a222f1b9424ceb119497a8e530212f76026de37cb",
+      "checkpoint_source": "ducanh3/notebook7bc83c4c76/202",
+      "output_source": "ducanh3/notebook7bc83c4c76/223",
+      "full_TEST_metrics": {
+        "CIDEr": 1.3254743936271938,
+        "CHAIRs": 0.0542,
+        "CHAIRi": 0.03557958259994971
+      },
+      "full_TEST_counts": {
+        "images": 5000,
+        "hallucinated_captions": 271,
+        "hallucinated_mentions": 283,
+        "object_mentions": 7954
+      },
+      "per_image_files_sha256": {
+        "D_cider_per_image.json": "4fd32aed4cb4a920c5af4547147d3a70cd93c26658a621f28c27ae344bcc0b88",
+        "D_chair_output.json": "f0e525188b7af4127f63e8f99974d9c9022aca3016cc2082b337f87fdf1b6ba3",
+        "D_captions.json": "485fc08e559e3b46bb89f5e867831754333b4bffaf518297b627694f56b90f87",
+        "references.json": "311ff29fc3dab1dde650a01b141c2498fbc44a4d7f96f63059dfffe0bdd6e776"
+      }
+    },
+    "full_scst43_dc": {
+      "label": "Full SCST2 seed43 · D+C",
+      "seed": 43,
+      "checkpoint_sha256": "5373f5800109e8d24d56968a222f1b9424ceb119497a8e530212f76026de37cb",
+      "checkpoint_source": "ducanh3/notebook7bc83c4c76/202",
+      "output_source": "ducanh3/notebook7bc83c4c76/223",
+      "full_TEST_metrics": {
+        "CIDEr": 1.3250740686389626,
+        "CHAIRs": 0.0494,
+        "CHAIRi": 0.03234704112337011
+      },
+      "full_TEST_counts": {
+        "images": 5000,
+        "hallucinated_captions": 247,
+        "hallucinated_mentions": 258,
+        "object_mentions": 7976
+      },
+      "per_image_files_sha256": {
+        "DC_cider_per_image.json": "60c88cab5557c7f577a88bfc1557e3fb90b3805687cd064e471d4071e78c0208",
+        "DC_chair_output.json": "b11251f47c3f534fbde29182adbc3096f22268beccf09b6839a8f892e9c1bfa9",
+        "DC_captions.json": "6698cae01e5ad16131c26983c1c926c71afdbf7be0f08d578fd54e1ba510cfdb",
+        "references.json": "311ff29fc3dab1dde650a01b141c2498fbc44a4d7f96f63059dfffe0bdd6e776"
+      }
+    },
+    "full_scst43_dco": {
+      "label": "Full SCST2 seed43 · D+C+O",
+      "seed": 43,
+      "checkpoint_sha256": "5373f5800109e8d24d56968a222f1b9424ceb119497a8e530212f76026de37cb",
+      "checkpoint_source": "ducanh3/notebook7bc83c4c76/202",
+      "output_source": "ducanh3/notebook7bc83c4c76/223",
+      "full_TEST_metrics": {
+        "CIDEr": 1.3285300941987233,
+        "CHAIRs": 0.0404,
+        "CHAIRi": 0.026880363452801617
+      },
+      "full_TEST_counts": {
+        "images": 5000,
+        "hallucinated_captions": 202,
+        "hallucinated_mentions": 213,
+        "object_mentions": 7924
+      },
+      "per_image_files_sha256": {
+        "DCO_cider_per_image.json": "25de8c33b57cbbdac28de7db44e94bae6e8ebbdd27bc8c891c48589d0c0671e0",
+        "DCO_chair_output.json": "b73c1a3b0a3e787765f107491e89782ac3d74d6922692bac6c6119780c764243",
+        "DCO_captions.json": "e91856ca607cf7d6452e2e25347dc7ea1d6ffe5ccdd6cbaba4a3912ea225f02f",
+        "references.json": "311ff29fc3dab1dde650a01b141c2498fbc44a4d7f96f63059dfffe0bdd6e776"
+      }
+    },
+    "baseline_scst42": {
+      "label": "Baseline SCST2 seed42 · D",
+      "seed": 42,
+      "checkpoint_sha256": "b041118ec5abb3ca20ec29e3cb4a35915c22bba1cf927e46c03f8e7f487c9edd",
+      "checkpoint_source": "baseline SCST2 after CE v188",
+      "output_source": "user-reported version209; owner/slug not independently confirmed",
+      "full_TEST_metrics": {
+        "CIDEr": 1.283997605913597,
+        "CHAIRs": 0.0718,
+        "CHAIRi": 0.04693232131562303
+      },
+      "full_TEST_counts": {
+        "images": 5000,
+        "hallucinated_captions": 359,
+        "hallucinated_mentions": 371,
+        "object_mentions": 7905
+      },
+      "per_image_files_sha256": {
+        "TEST_epoch2/cider_per_image.json": "1cf19f1f3e9813c114761c652b5f890acaf2d5c361d1e86935c46ab414db9510",
+        "TEST_epoch2/chair_output.json": "a45b835af47139e6d47b6d02fe184f02b9f4c252185b73d95f2ee5d3901440d6",
+        "TEST_epoch2/captions.json": "6cc0ebcf5a5fbd91e7afb5b1054775ec031d443450694f9747f5bb47e46179eb",
+        "TEST_epoch2/test_references.json": "311ff29fc3dab1dde650a01b141c2498fbc44a4d7f96f63059dfffe0bdd6e776"
+      }
+    }
+  },
+  "source_hashes": {
+    "upt_alignment_publish/experiments/matched_visual_baseline/test_review_cache/result.json": "d8bc8d842dcc78657b5f1f3c78dae49f964376776029db47c5541d0d1660d63a",
+    "upt_alignment_publish/experiments/matched_visual_baseline/test_review_cache/cider_per_image.json": "2df3f1c2a79c51a37f58b019484af7e55cd530a1d0d516fcc8783f48d1099889",
+    "upt_alignment_publish/experiments/matched_visual_baseline/test_review_cache/chair_output.json": "14d20628ad765a495a6badddc9739ccb15b20f37169e760511a26f5360ffd3a2",
+    "upt_alignment_publish/experiments/matched_visual_baseline/test_review_cache/captions.json": "2e156ea91b916a9b2553335999f4aae1e31247def6066e44f147eaaa9b0cceb2",
+    "upt_alignment_publish/experiments/matched_visual_baseline/test_review_cache/test_references.json": "311ff29fc3dab1dde650a01b141c2498fbc44a4d7f96f63059dfffe0bdd6e776",
+    "upt_alignment_publish/experiments/bank_only_ablation/test_v245_review_cache/result.json": "2d7f3dbd28c7d61c810ba771fa6949ad87290a8e65aa767ed87c04cb9f104586",
+    "upt_alignment_publish/experiments/bank_only_ablation/test_v245_review_cache/cider_per_image.json": "52d6eda7c254bd82d07385e89217492a684fd456a50b42bae5f62e7d6b5ffa7f",
+    "upt_alignment_publish/experiments/bank_only_ablation/test_v245_review_cache/chair_output.json": "f5c2d1b17daad1af8a99d92c02c39bcd53afc28317daeb278a80cff8e67dbaaa",
+    "upt_alignment_publish/experiments/bank_only_ablation/test_v245_review_cache/captions.json": "1839c8f72e5cef670c2feaa9521515be3be201e5a8ef4379b4a4bf98e27a3919",
+    "upt_alignment_publish/experiments/bank_only_ablation/test_v245_review_cache/test_references.json": "311ff29fc3dab1dde650a01b141c2498fbc44a4d7f96f63059dfffe0bdd6e776",
+    "upt_alignment_publish/experiments/test_ablation_bootstrap/full_review_cache/result.json": "95f04b6de2e5afafdeaa91c5a1f21c0c86782bc7648bd55adc0ac0018d79e2ae",
+    "upt_alignment_publish/experiments/test_ablation_bootstrap/full_review_cache/cider_per_image.json": "7aadf4ebfadcd60076dcb00935ad8f3545107c5459dc49d757c6c0a2c7f423da",
+    "upt_alignment_publish/experiments/test_ablation_bootstrap/full_review_cache/chair_output.json": "2cc53fc91c625e47531470ca4ec51ef2c25820ef634c795816a12e85475d7c21",
+    "upt_alignment_publish/experiments/test_ablation_bootstrap/full_review_cache/captions.json": "e5b58444e1fcff86a25344253138833d17e58a3560e9b2e6c622677645eb34bb",
+    "upt_alignment_publish/experiments/test_ablation_bootstrap/full_review_cache/test_references.json": "311ff29fc3dab1dde650a01b141c2498fbc44a4d7f96f63059dfffe0bdd6e776",
+    "upt_alignment_publish/experiments/detector_overlap_subsets/source_cache/full42_rerank/rerank/result.json": "27fc0b4b676807a510a2278b1dbdf9a5994107212bee780fef856b56af789561",
+    "upt_alignment_publish/experiments/detector_overlap_subsets/source_cache/full42_rerank/rerank/clip_object_fixed_cider_per_image.json": "4ea70a0c43b4fd8afac88ccb25406155383eec438c111d6200133828d79ab4d0",
+    "upt_alignment_publish/experiments/detector_overlap_subsets/source_cache/full42_rerank/rerank/clip_object_fixed_chair_output.json": "0d3005074ada25f63a2b358107cad96383f5163de4fd95e06a1ec45c63004095",
+    "upt_alignment_publish/experiments/detector_overlap_subsets/source_cache/full42_rerank/rerank/clip_object_fixed_captions.json": "152ce1347cf30d1bebb98fd19f0270a90b66f5496ac60d79f1a093df9714482d",
+    "upt_alignment_publish/experiments/detector_overlap_subsets/source_cache/full42_rerank/rerank/test_references.json": "311ff29fc3dab1dde650a01b141c2498fbc44a4d7f96f63059dfffe0bdd6e776",
+    "upt_alignment_publish/experiments/rerank_without_object/run1_review_cache/result.json": "25484c0d088311a7729eee23e6a4247a7828ab5c9eb8795a59372ce6920ef994",
+    "upt_alignment_publish/experiments/rerank_without_object/run1_review_cache/D_cider_per_image.json": "a8d03ff18e7abacf1a5ace86ac0235820cd3d41c2be811ae597ae02613327e13",
+    "upt_alignment_publish/experiments/rerank_without_object/run1_review_cache/D_chair_output.json": "cf60a5537098674b24095ea433b48c778f5ab3778f8a29cabad5d17b328dd1e6",
+    "upt_alignment_publish/experiments/rerank_without_object/run1_review_cache/D_captions.json": "7c7333f695d64af90a0aff22bf4baea62e1adab2d60f157292e1b7ab89ca00fe",
+    "upt_alignment_publish/experiments/rerank_without_object/run1_review_cache/references.json": "311ff29fc3dab1dde650a01b141c2498fbc44a4d7f96f63059dfffe0bdd6e776",
+    "upt_alignment_publish/experiments/rerank_without_object/run1_review_cache/DC_cider_per_image.json": "3603927f38af7006600955bf77c55942dd8e8e06c8e261ced144437a7ad68499",
+    "upt_alignment_publish/experiments/rerank_without_object/run1_review_cache/DC_chair_output.json": "e8290bf5ef9b62b136f06e9e7c3ff61d82bf8a6162cd48d8114f70b1e4d4ee45",
+    "upt_alignment_publish/experiments/rerank_without_object/run1_review_cache/DC_captions.json": "1585341e1ea39770a0b406f43d3f6d384da652cca41c556f359d18f56c1c4ce1",
+    "upt_alignment_publish/experiments/rerank_without_object/ce_v183_review_cache/rerank/result.json": "e8958c43aa4f378b7aca4a8d94efc339f7dd904dfdf5fd33f844971be2be222e",
+    "upt_alignment_publish/experiments/rerank_without_object/ce_v183_review_cache/rerank/clip_object_fixed_cider_per_image.json": "5e55e10cabdc345e6ecb991a536eeaf772e48465bb01155f15e5f37bbb063d41",
+    "upt_alignment_publish/experiments/rerank_without_object/ce_v183_review_cache/rerank/clip_object_fixed_chair_output.json": "60a168b748c4f67eff65276a39f7907a2df0df8515f265b1373231c29278151e",
+    "upt_alignment_publish/experiments/rerank_without_object/ce_v183_review_cache/rerank/clip_object_fixed_captions.json": "0b10460a5576a92acca6bd8c291312f639fc33d1a8f751f4fd7a6316851ea570",
+    "upt_alignment_publish/experiments/rerank_without_object/ce_v183_review_cache/rerank/test_references.json": "311ff29fc3dab1dde650a01b141c2498fbc44a4d7f96f63059dfffe0bdd6e776",
+    "upt_alignment_publish/experiments/rerank_component_ablation/run_v2_review_cache/result.json": "177f81a22f2df807163e63659b75c0132e21781a833d0099502e1206f376d0ae",
+    "upt_alignment_publish/experiments/rerank_component_ablation/run_v2_review_cache/D_cider_per_image.json": "4fd32aed4cb4a920c5af4547147d3a70cd93c26658a621f28c27ae344bcc0b88",
+    "upt_alignment_publish/experiments/rerank_component_ablation/run_v2_review_cache/D_chair_output.json": "f0e525188b7af4127f63e8f99974d9c9022aca3016cc2082b337f87fdf1b6ba3",
+    "upt_alignment_publish/experiments/rerank_component_ablation/run_v2_review_cache/D_captions.json": "485fc08e559e3b46bb89f5e867831754333b4bffaf518297b627694f56b90f87",
+    "upt_alignment_publish/experiments/rerank_component_ablation/run_v2_review_cache/references.json": "311ff29fc3dab1dde650a01b141c2498fbc44a4d7f96f63059dfffe0bdd6e776",
+    "upt_alignment_publish/experiments/rerank_component_ablation/run_v2_review_cache/DC_cider_per_image.json": "60c88cab5557c7f577a88bfc1557e3fb90b3805687cd064e471d4071e78c0208",
+    "upt_alignment_publish/experiments/rerank_component_ablation/run_v2_review_cache/DC_chair_output.json": "b11251f47c3f534fbde29182adbc3096f22268beccf09b6839a8f892e9c1bfa9",
+    "upt_alignment_publish/experiments/rerank_component_ablation/run_v2_review_cache/DC_captions.json": "6698cae01e5ad16131c26983c1c926c71afdbf7be0f08d578fd54e1ba510cfdb",
+    "upt_alignment_publish/experiments/rerank_component_ablation/run_v2_review_cache/DCO_cider_per_image.json": "25de8c33b57cbbdac28de7db44e94bae6e8ebbdd27bc8c891c48589d0c0671e0",
+    "upt_alignment_publish/experiments/rerank_component_ablation/run_v2_review_cache/DCO_chair_output.json": "b73c1a3b0a3e787765f107491e89782ac3d74d6922692bac6c6119780c764243",
+    "upt_alignment_publish/experiments/rerank_component_ablation/run_v2_review_cache/DCO_captions.json": "e91856ca607cf7d6452e2e25347dc7ea1d6ffe5ccdd6cbaba4a3912ea225f02f",
+    "upt_alignment_publish/tmp/review_cache/baseline_parallel3_v188_beam_scst2_run1/archive_text.json": "ebfb049bbb13d05e432566a6f84fe5ae553af8f9aeb96ec416ac51590d813bfb",
+    "upt_alignment_publish/tmp/review_cache/baseline_parallel3_v188_beam_scst2_run1/archive_text.json::TEST_epoch2/result.json": "c23206a0feee10b74fd45b51efb77073437cbae3db6a27d1b9610589da0ff792",
+    "upt_alignment_publish/tmp/review_cache/baseline_parallel3_v188_beam_scst2_run1/archive_text.json::TEST_epoch2/cider_per_image.json": "1cf19f1f3e9813c114761c652b5f890acaf2d5c361d1e86935c46ab414db9510",
+    "upt_alignment_publish/tmp/review_cache/baseline_parallel3_v188_beam_scst2_run1/archive_text.json::TEST_epoch2/chair_output.json": "a45b835af47139e6d47b6d02fe184f02b9f4c252185b73d95f2ee5d3901440d6",
+    "upt_alignment_publish/tmp/review_cache/baseline_parallel3_v188_beam_scst2_run1/archive_text.json::TEST_epoch2/captions.json": "6cc0ebcf5a5fbd91e7afb5b1054775ec031d443450694f9747f5bb47e46179eb",
+    "upt_alignment_publish/tmp/review_cache/baseline_parallel3_v188_beam_scst2_run1/archive_text.json::TEST_epoch2/test_references.json": "311ff29fc3dab1dde650a01b141c2498fbc44a4d7f96f63059dfffe0bdd6e776"
+  },
+  "checks": [
+    "matched_visual_baseline/test_review_cache existing file seals PASS",
+    "bank_only_ablation/test_v245_review_cache existing file seals PASS",
+    "test_ablation_bootstrap/full_review_cache existing file seals PASS",
+    "rerank_without_object/run1_review_cache existing file seals PASS",
+    "rerank_without_object/ce_v183_review_cache existing file seals PASS",
+    "rerank_component_ablation/run_v2_review_cache existing file seals PASS",
+    "baseline_ce42: 5000 unique IDs, references/caption linkage, finite CIDEr, integer counts and all3 historical metrics PASS",
+    "m2_ce42: 5000 unique IDs, references/caption linkage, finite CIDEr, integer counts and all3 historical metrics PASS",
+    "full_ce42_d: 5000 unique IDs, references/caption linkage, finite CIDEr, integer counts and all3 historical metrics PASS",
+    "full_ce42_dco: 5000 unique IDs, references/caption linkage, finite CIDEr, integer counts and all3 historical metrics PASS",
+    "full_ce43_d: 5000 unique IDs, references/caption linkage, finite CIDEr, integer counts and all3 historical metrics PASS",
+    "full_ce43_dc: 5000 unique IDs, references/caption linkage, finite CIDEr, integer counts and all3 historical metrics PASS",
+    "full_ce43_dco: 5000 unique IDs, references/caption linkage, finite CIDEr, integer counts and all3 historical metrics PASS",
+    "full_scst43_d: 5000 unique IDs, references/caption linkage, finite CIDEr, integer counts and all3 historical metrics PASS",
+    "full_scst43_dc: 5000 unique IDs, references/caption linkage, finite CIDEr, integer counts and all3 historical metrics PASS",
+    "full_scst43_dco: 5000 unique IDs, references/caption linkage, finite CIDEr, integer counts and all3 historical metrics PASS",
+    "baseline_scst42: 5000 unique IDs, references/caption linkage, finite CIDEr, integer counts and all3 historical metrics PASS"
+  ],
+  "CIDEr_IDF": "Fixed original full TEST reference corpus; mean saved per-image score, no scorer rerun or subset-IDF fitting",
+  "model_inference": false,
+  "metric_scorers_run": false
+}

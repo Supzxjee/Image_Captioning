@@ -1,0 +1,16 @@
+{
+  "date": "2026-12-07",
+  "spreadsheet_id": "1XZ5iuyCs5JP8VE6dT7AYdVTiY1_nK4C_QdXs5ppw6FA",
+  "range": "'Kết quả mới'!A688:E697",
+  "rows": 10,
+  "exact_values_verified": 20,
+  "exact_readback": true,
+  "wrap_top_arial_verified": true,
+  "native_visual_check": {
+    "performed": true,
+    "zoom": "100%",
+    "note": "Name box A688:E697 and formula header verified. Initial canvas remained on old rows; scrolling displayed new report rows through697. Wrapped contents in sampled header/model/effect/interpretation/delivery views fit cells; no observed overlap."
+  },
+  "models_executed": false,
+  "scorers_executed": false
+}
