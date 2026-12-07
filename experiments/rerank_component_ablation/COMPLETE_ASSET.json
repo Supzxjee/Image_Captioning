@@ -1,0 +1,10 @@
+{
+  "compressed_sha256": "f13e4ba7727ab17d7718fcc5e62f4b25ad69f78ba5b212155932189342e98f31",
+  "raw_sha256": "142c831778bd08cc8408537f64c29e78eb0ae5a167118fe3cf287f8ee47bee11",
+  "compressed_bytes": 2098949,
+  "control_caption_checks": 20000,
+  "selection_sha256": "3e9fb51e776573473388c64d09c2734943c0f2f31b337e1c2887df4bddfc134b",
+  "object_score_sha256": "12578e39a363f4e4eea8a465c27e286edc3a6ba1492543fdc21f83ba4fa4cf1b",
+  "inference": false,
+  "scorers": false
+}

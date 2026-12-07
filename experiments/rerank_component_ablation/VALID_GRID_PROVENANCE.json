@@ -1,0 +1,17 @@
+{
+  "source_version": 190,
+  "archive_sha256": "48ce19c97c504de6ed7a0a5b9b93e70ae14a03959c48382369ee88703b2f80f3",
+  "grid_rules": 66,
+  "rows": 132,
+  "TUNE_images": 2000,
+  "CHECK_images": 3000,
+  "eligible_rules": 1,
+  "retained_weights_D_C_O": [
+    0.3,
+    0.4,
+    0.3
+  ],
+  "scope": "Legacy CONTROL180/PROMPT60, NOT current CE179 or SCST202",
+  "claim": "Historical validation retained an already fixed policy; not proof of initial selection or optimality on present checkpoints",
+  "cache_sha256": "92e10b653a358157013ade24631b8205b4e6eb19f42e1abb14f47b564f2bfd03"
+}

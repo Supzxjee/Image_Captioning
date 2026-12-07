@@ -1,0 +1,18 @@
+{
+  "status": "HOST_SELECTION_STATIC_PASS",
+  "checks": [
+    "CE43 DC5000 exact captions",
+    "SCST2_43 DC5000 exact captions",
+    "Historical source object_consistency.py",
+    "Historical source multiscore_reranking.py",
+    "AST complete_selection.py",
+    "AST score_complete.py",
+    "AST make_complete.py",
+    "AST test_complete.py"
+  ],
+  "unit_tests": 4,
+  "historical_caption_replays": 30000,
+  "official_scorers_run": false,
+  "models_run": false,
+  "notebook_Kaggle_run": false
+}
