@@ -1,5 +1,7 @@
 # Kiểm tra VALID/TEST từ lúc dùng M1–M2–M3
 
+> Bổ sung sau xác nhận của người thực hiện ngày 08/12: các lượt TEST định kỳ phục vụ báo cáo tuần. Không suy việc đánh giá TEST rồi phát triển tiếp thành bằng chứng đã dùng TEST chọn thiết kế. Báo cáo diễn giải cập nhật: [BAO_CAO_SU_DUNG_DU_LIEU_M1_M2_M3.md](BAO_CAO_SU_DUNG_DU_LIEU_M1_M2_M3.md). Timeline bên dưới giữ làm bằng chứng thứ tự, không phải kết luận nhân quả về động cơ lựa chọn.
+
 08/12/2026. Phạm vi: ngân hàng TRAIN(M1), encoder bank/visual(M2), promptgắnvùng(M3); phân biệt tiền thânROI05/11, patch-bankpromptđầutiên10/11 và kiến trúc per-captioncuối11–12/11. Khônggộpmọinhánhcũthànhmộtmôhìnhhoặcsuyquyếtđịnhchỉtừthứtựcommit.
 
 ## Kết luận đã kiểm
