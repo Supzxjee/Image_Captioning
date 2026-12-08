@@ -1,0 +1,18 @@
+{
+  "M2_CE_SEED43_RESUME_V231_API_2GPU.ipynb": {
+    "path": "C:\\Users\\leduc\\Downloads\\M2_CE_SEED43_RESUME_V231_API_2GPU.ipynb",
+    "bytes": 771583,
+    "sha256": "2c8d3793cabacef2432fe11b193c64f68831559339e15c2d0f5ca2780c779095",
+    "version": "ducanh3/notebook7bc83c4c76/231",
+    "training_payloads_unchanged": true,
+    "cells_compiled": true
+  },
+  "BASELINE_CE43_V1_BEAM_SCST2_VALID_TEST_2GPU.ipynb": {
+    "path": "C:\\Users\\leduc\\Downloads\\BASELINE_CE43_V1_BEAM_SCST2_VALID_TEST_2GPU.ipynb",
+    "bytes": 325276,
+    "sha256": "3f190a342045b1a745528cc5ce17e26b5b23baa3fb6def5a1932d30d63da8436",
+    "version": "ducanh2403/baseline-ce-seed43-fresh-ce10/1",
+    "training_payloads_unchanged": true,
+    "cells_compiled": true
+  }
+}

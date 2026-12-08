@@ -81,3 +81,7 @@ experiments/rerank_component_ablation/seven_review_cache/
 experiments/current_valid_weight_grid/capture_review_cache/
 
 experiments/current_valid_weight_grid/cpu_review_cache/
+
+experiments/multiseed_completion/baseline43_review_cache/
+
+experiments/multiseed_completion/m2_43_review_cache/
