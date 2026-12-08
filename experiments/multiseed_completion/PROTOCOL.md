@@ -16,3 +16,5 @@ Người dùng đính chính nguồn BaselineCE43 là v2 (không phải v1). Gi�
 
 
 08/12/2026 — Fix notebook serialization: Baseline CE43 V2 helper cell source was a character list. Normalize source to complete newline-terminated lines; retain joined code and all training payloads. Validate both standard joining and newline-joining readers before delivery. No model/Kaggle execution.
+
+08/12/2026 — Second SCST review: source auth passed, CE bind found no matching downloaded identity; no input_source files in ZIP. Do not infer wrong model or change seed/version silently. Prepare CPU-only inventory of exact Baseline CE43 v2 and v1, metadata only, no weights/model/scorer/GPU. Record names and matching recipe/best receipts; no latest fallback.

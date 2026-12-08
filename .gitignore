@@ -85,3 +85,7 @@ experiments/current_valid_weight_grid/cpu_review_cache/
 experiments/multiseed_completion/baseline43_review_cache/
 
 experiments/multiseed_completion/m2_43_review_cache/
+
+experiments/multiseed_completion/baseline43_scst_review_cache/
+
+experiments/multiseed_completion/baseline43_scst_review2_cache/

@@ -1,0 +1,16 @@
+{
+  "checks": [
+    "cell1 compile ''",
+    "cell1 compile '\\n'",
+    "cell2 compile ''",
+    "cell2 compile '\\n'",
+    "actual CE43 cached metadata matches",
+    "wrong seed rejected",
+    "partial CE rejected",
+    "empty output yields no match"
+  ],
+  "notebook_sha256": "66bbbe7342612f9510e2e655a4941acac014216cb1a7062fb3e9a7d09bb7ac8a",
+  "bytes": 14017,
+  "actual_API_execution": false,
+  "models_run": false
+}

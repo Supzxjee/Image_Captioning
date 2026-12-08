@@ -1,0 +1,72 @@
+{
+  "range": "'Kết quả mới'!C737:E737",
+  "after": {
+    "created_time": "2026-10-08T16:13:52.992Z",
+    "modified_time": "2026-12-08T16:03:34.990Z",
+    "spreadsheetId": "1XZ5iuyCs5JP8VE6dT7AYdVTiY1_nK4C_QdXs5ppw6FA",
+    "spreadsheetUrl": "https://docs.google.com/spreadsheets/d/1XZ5iuyCs5JP8VE6dT7AYdVTiY1_nK4C_QdXs5ppw6FA/edit",
+    "properties": {
+      "title": "Experiment_Registry_Image_Captioning",
+      "locale": "vi_VN",
+      "timeZone": "America/Los_Angeles"
+    },
+    "sheets": [
+      {
+        "properties": {
+          "sheetId": 20261105,
+          "title": "Kết quả mới",
+          "index": 1,
+          "sheetType": "GRID",
+          "gridProperties": {
+            "rowCount": 737,
+            "columnCount": 16,
+            "frozenRowCount": 4,
+            "frozenColumnCount": 2,
+            "hideGridlines": true
+          }
+        },
+        "data": [
+          {
+            "startRow": 736,
+            "rowData": [
+              {
+                "values": [
+                  {
+                    "userEnteredValue": {
+                      "stringValue": "Nguồn / kiểm tra / lượt tiếp"
+                    },
+                    "userEnteredFormat": {
+                      "verticalAlignment": "TOP",
+                      "wrapStrategy": "WRAP",
+                      "textFormat": {
+                        "fontFamily": "Arial",
+                        "fontSize": 10
+                      }
+                    }
+                  },
+                  {},
+                  {
+                    "userEnteredValue": {
+                      "stringValue": "Baseline SCST43 ZIP2: API preflight đã qua; bind không thấy identity CE đúng method/seed, chưa train/VALID/TEST. ZIP không có input_source; chưa rõ Output v2 rỗng hay tải thiếu. 43 kiểm tra source/status PASS. Đã giao probe CPU exact v2/v1, metadata-only; 8 static/fixture checks PASS. Chưa đổi nguồn hoặc recipe. M2 vẫn resume v231; seed44 sau quota. Chi tiết: experiments/multiseed_completion/BASELINE43_SCST_RUN2_REPORT.md."
+                    },
+                    "userEnteredFormat": {
+                      "verticalAlignment": "TOP",
+                      "wrapStrategy": "WRAP",
+                      "textFormat": {
+                        "fontFamily": "Arial",
+                        "fontSize": 10
+                      }
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "native_AX_text_verified": true,
+  "visual_screenshot_failed": true,
+  "visual_fit_unverified": true
+}
