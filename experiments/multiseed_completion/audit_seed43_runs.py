@@ -10,7 +10,7 @@ def main():
         if not ok:raise AssertionError(n)
         checks.append(n)
     def close(a,b):return math.isfinite(a) and abs(a-b)<1e-10
-    for arm,kind,version in [('baseline43','BASELINE','ducanh2403/baseline-ce-seed43-fresh-ce10/2'),('m2_43','M2','ducanh3/notebook7bc83c4c76/231')]:
+    for arm,kind,version in [('baseline43','BASELINE','ducanh2403/baseline-ce-seed43-fresh-ce10/3'),('m2_43','M2','ducanh3/notebook7bc83c4c76/231')]:
         c=P/(arm+'_review_cache');manifest=read(c/'ARCHIVE_MANIFEST.json');expected=build[f'{kind}_CE_SEED43_RUN1_2GPU.ipynb']['payload_sha256']
         for f in manifest['files']:check(arm+' zipcache '+f['name'],sha(c/f['name'])==f['sha256'])
         source=read(c/'source_receipt.json');check(arm+' expected source map',source['sha256']==expected)

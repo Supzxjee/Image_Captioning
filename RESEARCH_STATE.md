@@ -10,6 +10,8 @@ Cập nhật: 08/12/2026, giờ Việt Nam. File này là bản tóm tắt để
 
 ## Hiện đang ở đâu
 
+- **User đính chính Baseline CE43 là v3.** Đã giao BASELINE_CE43_V3_BEAM_SCST2_VALID_TEST_2GPU.ipynb ở Downloads, exact ducanh2403/baseline-ce-seed43-fresh-ce10/3. Giữ best8SHA1014204e… và toàn bộ training payload/recipe; source normalized, compile hai reader/Python payload PASS. V2 superseded; không cần probe v1/v2 trước. Actual API/binary verification chờ user chạy; chưa có SCST result. M2 vẫn v231.
+
 - **Baseline SCST43 ZIP2: SOURCE_BINDING_NO_MATCH, chưa train.** API preflight qua; bind không tìm identity method/seed. ZIP không có input_source; nguyên nhân nguồn rỗng/sai metadata/tải chưa xác định. Đã giao BASELINE_CE43_SOURCE_V1_V2_PROBE_CPU.ipynb ở Downloads, kiểm kê exact v2+v1/metadata-only, 8 static+fixturechecks PASS; user chạy CPU trước GPU. [Audit](experiments/multiseed_completion/BASELINE43_SCST_RUN2_AUDIT.json). Không tự đổi version, không model/scorer local.
 
 - **Baseline SCST43 ZIP: SOURCE_AUTH_BLOCKED, chưa train.** [Audit](experiments/multiseed_completion/BASELINE43_SCST_RUN1_AUDIT.json): nguồn CE v2 đúng, source hashes khớp; thiếu/không đọc được Kaggle Secret hoặc key đầu tiên dạng sk-. Chưa checkpoint/SCST/VALID/TEST, không có điểm mới. User bật Secret Kaggle hợp lệ rồi chạy lại V2 đã sửa source lines; không resume. Không model/scorer local.

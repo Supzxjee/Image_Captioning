@@ -1,0 +1,10 @@
+{
+  "path": "C:\\Users\\leduc\\Downloads\\BASELINE_CE43_V3_BEAM_SCST2_VALID_TEST_2GPU.ipynb",
+  "bytes": 325788,
+  "sha256": "65f7feb1085873732415397f8717f76a91f3111ab1f8ec116b6f27f494230ec5",
+  "version": "ducanh2403/baseline-ce-seed43-fresh-ce10/3",
+  "training_payloads_unchanged": true,
+  "cells_compiled_both_readers": true,
+  "source_lines_normalized": true,
+  "API_verified": false
+}
