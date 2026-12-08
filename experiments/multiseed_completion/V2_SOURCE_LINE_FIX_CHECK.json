@@ -1,0 +1,10 @@
+{
+  "notebook": "BASELINE_CE43_V2_BEAM_SCST2_VALID_TEST_2GPU.ipynb",
+  "sha256": "fb90f6bc1c762fe4821001b824fd187a2ce98dd076ae1ad897322c3abd7b5538",
+  "bytes": 325788,
+  "changed_cell": 2,
+  "joined_source_unchanged": true,
+  "standard_reader_compile": true,
+  "newline_reader_compile": true,
+  "kaggle_executed": false
+}

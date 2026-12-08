@@ -13,3 +13,6 @@ Cung cấp localfresh/resumenotebooks,nguồnAPIkhônglatest,guideDataset; khôn
 Người dùng xác nhận còn2tài khoản và đã chạy BaselineCE43/M2CE43. Nguồn Baseline ducanh2403/baseline-ce-seed43-fresh-ce10/v1 COMPLETE; M2 ducanh3/notebook7bc83c4c76/v231 PARTIALcap. Tiếp theo accountBaseline chạySCST43 từbest8; accountM2resumelatest231. Seed44xếpsautheoquota, khônggiảcòn3accounts. Chi tiết SEED43_RUN1_REPORT.md, khôngđổirecipe hoặcchọncheckpointtheoCHAIR.
 
 Người dùng đính chính nguồn BaselineCE43 là v2 (không phải v1). Giữ nguyên reviewZIP/best8SHA1014204e… và recipe; notebook SCST V2 thay SOURCE_VERSION=/2. V1 giữ trong lịch sử nhưng đã superseded, không dùng để chạy. M2v231 không đổi.
+
+
+08/12/2026 — Fix notebook serialization: Baseline CE43 V2 helper cell source was a character list. Normalize source to complete newline-terminated lines; retain joined code and all training payloads. Validate both standard joining and newline-joining readers before delivery. No model/Kaggle execution.
