@@ -1,0 +1,50 @@
+{
+  "date": "2026-12-09",
+  "workflow": "citation-verification",
+  "academic_search_MCP_available": false,
+  "fallback": "Web primary sources and prior verified local publication records",
+  "new_entries": [
+    {
+      "key": "rorpcap",
+      "status": "verified",
+      "primary_url": "https://arxiv.org/abs/2508.07318v1"
+    },
+    {
+      "key": "racap",
+      "status": "verified",
+      "primary_url": "https://arxiv.org/abs/2509.15883v1"
+    },
+    {
+      "key": "biten",
+      "status": "verified",
+      "primary_url": "https://openaccess.thecvf.com/content/WACV2022/papers/Biten_Let_There_Be_a_Clock_on_the_Beach_Reducing_Object_WACV_2022_paper.pdf"
+    },
+    {
+      "key": "dai",
+      "status": "verified",
+      "primary_url": "https://aclanthology.org/2023.eacl-main.156/"
+    },
+    {
+      "key": "tlc",
+      "status": "verified",
+      "primary_url": "https://openaccess.thecvf.com/content/WACV2024/papers/Petryk_Simple_Token-Level_Confidence_Improves_Caption_Correctness_WACV_2024_paper.pdf"
+    },
+    {
+      "key": "mocha",
+      "status": "verified",
+      "primary_url": "https://aclanthology.org/2024.emnlp-main.1263/"
+    },
+    {
+      "key": "yolo",
+      "status": "verified",
+      "primary_url": "https://docs.ultralytics.com/models/yolov8/"
+    },
+    {
+      "key": "mcnemar",
+      "status": "verified",
+      "primary_url": "https://doi.org/10.1007/BF02295996"
+    }
+  ],
+  "existing_entries": "Retained cited metadata from v17 references plus existing LITERATURE_COMPARISON/THINH_REFERENCES/INTRODUCTION_CITATION audit records",
+  "not_claiming_all_prior_sources_fetched_again": true
+}

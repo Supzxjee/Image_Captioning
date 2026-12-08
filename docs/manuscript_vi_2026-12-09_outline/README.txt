@@ -1,0 +1,1 @@
+Bản thảo theo dàn ý ngày 09/12/2026. Biên dịch main.tex bằng XeLaTeX hoặc Tectonic (hai lượt). Giữ nguyên thư mục figures và các tệp table_*.tex. Ô trống là số liệu chưa có hoặc chưa xác minh; xem MISSING_RESULTS.md. Tác giả/đơn vị/email để trống theo yêu cầu trước. Không có kết quả mới được tạo trong lượt biên tập này.

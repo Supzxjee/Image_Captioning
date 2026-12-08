@@ -1,0 +1,22 @@
+\begin{table}[H]\centering\small
+\caption{Kết quả sau hai epoch beam SCST, cùng seed 43.}\label{tab:scst}
+\setlength{\tabcolsep}{4pt}\begin{tabularx}{\linewidth}{>{\raggedright\arraybackslash}Xrrr}
+\toprule
+Thang đo & Baseline & Đề xuất & Đề xuất + rerank \\
+\midrule
+BLEU-1 &  & 81,44 & \textbf{82,06} \\
+BLEU-4 &  & \textbf{40,36} & 40,04 \\
+METEOR &  & 29,12 & \textbf{29,34} \\
+ROUGE-L &  & 59,35 & \textbf{59,48} \\
+CIDEr &  & 132,55 & \textbf{132,85} \\
+SPICE &  & 23,06 & \textbf{23,55} \\
+CHAIRs (\%) &  & 5,42 & \textbf{4,04} \\
+CHAIRi (\%) &  & 3,56 & \textbf{2,69} \\
+\midrule
+$b/c$ so với Baseline &  &  &  \\
+$p$ McNemar chính xác &  &  &  \\
+$b/c$ so với Full top 1 &  &  & $94/25$ \\
+$p$ chính xác so với Full top 1 &  &  & $1{,}34\times10^{-10}$ \\
+\bottomrule\end{tabularx}
+\par\smallskip\begin{minipage}{\linewidth}\footnotesize Ô trống được dành cho Baseline seed 43 và kiểm định tương ứng khi có kết quả. Không thay bằng Baseline seed 42. $b$: câu hết cờ CHAIR; $c$: câu mới có cờ. Kiểm định Full--rerank dùng hai đầu ra của cùng checkpoint; $p$ hai phía, chưa hiệu chỉnh với các cặp còn thiếu.\end{minipage}
+\end{table}

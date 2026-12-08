@@ -1,0 +1,13 @@
+\begin{table}[H]\centering\small
+\caption{Trung bình và độ lệch chuẩn mẫu trên ba seed sau CE.}\label{tab:seeds}
+\setlength{\tabcolsep}{4pt}\begin{tabularx}{\linewidth}{>{\raggedright\arraybackslash}Xrrrr}
+\toprule
+Cấu hình & BLEU-4 & CIDEr & CHAIRs & CHAIRi \\
+\midrule
+Baseline &  &  &  &  \\
+M2 &  &  &  &  \\
+Full & 37,80 $\pm$ 0,07 & 121,76 $\pm$ 0,19 & 4,17 $\pm$ 0,28 & 2,91 $\pm$ 0,19 \\
+Full + rerank & 37,65 $\pm$ 0,20 & 124,88 $\pm$ 0,46 & 3,63 $\pm$ 0,29 & 2,45 $\pm$ 0,19 \\
+\bottomrule\end{tabularx}
+\par\smallskip\begin{minipage}{\linewidth}\footnotesize Seed 42, 43, 44; $\pm$ là độ lệch chuẩn giữa các lần huấn luyện, không phải khoảng tin cậy. Các ô Baseline và M2 dành cho kết quả TEST đủ ba seed. Không thay bằng điểm VALID hoặc trung bình của số seed ít hơn.\end{minipage}
+\end{table}

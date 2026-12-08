@@ -1,0 +1,23 @@
+\begin{table}[H]\centering\small
+\caption{Đối chiếu kết quả công bố trên MS COCO Karpathy TEST.}\label{tab:published}
+\setlength{\tabcolsep}{4pt}\begin{tabularx}{\linewidth}{>{\raggedright\arraybackslash}Xrrrrrrr}
+\toprule
+Phương pháp & Năm & $\theta$ (M) & BLEU-4 & METEOR & CIDEr & SPICE & CHAIRs \\
+\midrule
+\multicolumn{8}{l}{\textit{Sau CE}} \\
+SmallCap~\cite{smallcap} & 2023 & 7,0 & 37,0 & 27,9 & 119,7 & 21,3 &  \\
+ViPCap~\cite{vipcap} & 2025 & 14,0 & 37,7 & 28,6 & 122,9 & 21,9 &  \\
+RORPCap~\cite{rorpcap} & 2025 &  & 36,7 & 28,8 & 120,5 & 22,0 &  \\
+RACap~\cite{racap} & 2025 & 10,8 & 37,9 & 28,8 & 123,0 & 22,1 &  \\
+OSIC~\cite{osic} & 2024 &  & 38,0 & 29,1 & 124,2 &  &  \\
+VRST~\cite{vrst} & 2025 &  & 38,6 & 29,2 & 125,0 & 22,0 &  \\
+Đề xuất (seed 42) & 2026 & 53,18 & 37,74 & 28,83 & 121,64 & 21,85 & 3,96 \\
+\addlinespace
+\multicolumn{8}{l}{\textit{Sau tối ưu CIDEr bằng SCST}} \\
+OSIC~\cite{osic} & 2024 &  & 41,0 & 29,8 & 137,2 &  &  \\
+VRST~\cite{vrst} & 2025 &  & 40,6 & 30,0 & 138,9 & 23,7 &  \\
+Đề xuất (seed 43) & 2026 & 53,18 & 40,36 & 29,12 & 132,55 & 23,06 & 5,42 \\
+Đề xuất + rerank & 2026 & 53,18 & 40,04 & 29,34 & 132,85 & 23,55 & 4,04 \\
+\bottomrule\end{tabularx}
+\par\smallskip\begin{minipage}{\linewidth}\footnotesize $\theta$: triệu tham số có thể học; CHAIRs tính theo \%. Ô trống: chưa có số liệu hoặc chưa xác minh được giá trị tương ứng. RORPCap/RACap là bản arXiv năm 2025. Các hàng công bố không được tái huấn luyện trong nghiên cứu này. Khác backbone, tiền huấn luyện và lịch học; không diễn giải bảng thành đối chứng cùng ngân sách.\end{minipage}
+\end{table}

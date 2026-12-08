@@ -1,0 +1,12 @@
+\begin{table}[H]\centering\small
+\caption{Quy mô và chi phí tính toán đã ghi nhận.}\label{tab:cost}
+\setlength{\tabcolsep}{4pt}\begin{tabularx}{\linewidth}{>{\raggedright\arraybackslash}Xrrrrrr}
+\toprule
+Cấu hình & $\theta$ (M) & GFLOPs & CE (giờ) & SCST (giờ) & Decode (s) & CLIP (s) \\
+\midrule
+Baseline & 29,55 &  & 5,65 &  &  &  \\
+M2 & 49,24 &  &  &  &  &  \\
+Full & 53,18 &  &  & 6,29 & 197,80 & 93,71 \\
+\bottomrule\end{tabularx}
+\par\smallskip\begin{minipage}{\linewidth}\footnotesize Tham số chỉ tính phần có thể học. CE Baseline là worker seed 43, 10 epoch, chưa gồm thiết lập/chấm điểm. SCST Full là tổng hai epoch seed 43; decode là thời gian worker dài nhất trên TEST5000, beam 5; CLIP là worker dài nhất tính điểm ứng viên. Các lượt khác phiên nên không phải benchmark tốc độ cùng điều kiện. FLOPs, độ trễ toàn hệ thống và các chi phí chưa đo để trống.\end{minipage}
+\end{table}

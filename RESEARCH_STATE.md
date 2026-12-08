@@ -1,6 +1,6 @@
 # Trạng thái nghiên cứu — đọc trước khi tiếp tục
 
-Cập nhật: 08/12/2026, giờ Việt Nam. File này là bản tóm tắt để tiếp tục công việc; protocol và artifacts được dẫn bên dưới mới là nguồn chi tiết. Không cần đọc toàn bộ lịch sử chat.
+Cập nhật: 09/12/2026, giờ Việt Nam. File này là bản tóm tắt để tiếp tục công việc; protocol và artifacts được dẫn bên dưới mới là nguồn chi tiết. Không cần đọc toàn bộ lịch sử chat.
 
 ## Mục tiêu và cách làm việc
 
@@ -9,6 +9,8 @@ Cập nhật: 08/12/2026, giờ Việt Nam. File này là bản tóm tắt để
 - Không tự chạy mô hình/Torch/autograd local hoặc notebook Kaggle. Kiểm tra metadata/NumPy/static/mock được phép; ghi rõ giới hạn. Quy trình tại [AGENTS.md](AGENTS.md).
 
 ## Hiện đang ở đâu
+
+- **Bản thảo V18 theo dàn ý 09/12 COMPLETE.** [LaTeX](docs/manuscript_vi_2026-12-09_outline/main.tex), [kiểm tra](docs/manuscript_vi_2026-12-09_outline/CHECKS.json). 13 trang, 7 bảng, 4 hình, 2 thuật toán, 6 công thức, 30 tài liệu; viết lại Tóm tắt/I/II, giữ đủ M1–M3, thêm bảy policy/VALID229/coverage/McNemar/nhóm593–4407. Công trình bảng1 đều nhắc I và phân tích II. Baseline SCST43/3seedBaselineM2/FLOPs và số liệu chưa có để trống; không thay seed42 hoặc VALID. Detector-val593 và TESTreport/VALIDhồicứu nêu đúng giới hạn. 73 metadata/structure/hash/CRC checks PASS; PDF Poppler13trang đã xem đủ, khôngoverflow/undefined/missingglyph. Downloads Bai_bao_chu_thich_anh_v18_theo_dan_y.pdf và Bai_bao_chu_thich_anh_v18_LaTeX.zip; [delivery](docs/manuscript_vi_2026-12-09_outline/DELIVERY.json). Không model/scorer/Kaggle/thínghiệmmới/Sheet; v17 giữ nguyên.
 
 - **User đính chính Baseline CE43 là v3.** Đã giao BASELINE_CE43_V3_BEAM_SCST2_VALID_TEST_2GPU.ipynb ở Downloads, exact ducanh2403/baseline-ce-seed43-fresh-ce10/3. Giữ best8SHA1014204e… và toàn bộ training payload/recipe; source normalized, compile hai reader/Python payload PASS. V2 superseded; không cần probe v1/v2 trước. Actual API/binary verification chờ user chạy; chưa có SCST result. M2 vẫn v231.
 

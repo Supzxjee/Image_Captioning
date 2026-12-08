@@ -1,0 +1,20 @@
+{
+  "version": 18,
+  "date": "2026-12-09",
+  "files": [
+    {
+      "path": "C:\\Users\\leduc\\Downloads\\Bai_bao_chu_thich_anh_v18_theo_dan_y.pdf",
+      "bytes": 1235197,
+      "sha256": "584b17ec826604a4f01159fc06cc810fae2972c97e30b7f2ce830e8e043d4a69"
+    },
+    {
+      "path": "C:\\Users\\leduc\\Downloads\\Bai_bao_chu_thich_anh_v18_LaTeX.zip",
+      "bytes": 1954791,
+      "sha256": "3e563547723401c3e67d829cea07a1a949bf9faa5ffb56215df6ce4128f20635"
+    }
+  ],
+  "pages": 13,
+  "checks_count": 73,
+  "compiled": true,
+  "no_new_experimental_results": true
+}
