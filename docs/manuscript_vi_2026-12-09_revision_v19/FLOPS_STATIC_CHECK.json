@@ -1,0 +1,9 @@
+{
+  "notebook_bytes": 40631,
+  "notebook_sha256": "707a3723281761af9cd6314c0d1e941d9b5405cabbebba81e0fa4c46c41ccb6e",
+  "payloads_compiled": 8,
+  "cells_compiled_both_readers": true,
+  "SDPA_shape_fixtures": 2,
+  "model_executed_locally": false,
+  "actual_GFLOPs_pending": true
+}

@@ -1,0 +1,12 @@
+\begin{table}[H]\centering\small
+\caption{Quy mô và chi phí tính toán đã ghi nhận.}\label{tab:cost}
+\setlength{\tabcolsep}{4pt}\begin{tabularx}{\linewidth}{>{\raggedright\arraybackslash}Xrrrrrr}
+\toprule
+Cấu hình & $\theta$ (M) & GFLOPs & CE (giờ) & SCST (giờ) & Decode* & CLIP* \\
+\midrule
+Baseline & 29,55 & – & 5,65 & – & – & – \\
+M2 & 49,24 & – & – & – & – & – \\
+Full & 53,18 & – & – & 6,29 & 39,56 & 18,74 \\
+\bottomrule\end{tabularx}
+\par\smallskip\begin{minipage}{\linewidth}\footnotesize $\theta$: triệu tham số học. CE Baseline: seed 43, 10 epoch; SCST Full: seed 43, hai epoch; thời gian worker, chưa gồm thiết lập/chấm điểm. *: ms/ảnh khấu hao theo thông lượng hai T4 ($t_{\mathrm{worker,max}}/5.000$), chưa gồm trích đặc trưng và không phải độ trễ một ảnh. GFLOPs chờ chạy phép đo một ảnh/prefix 20 token; ``–'': chưa có số đo.\end{minipage}
+\end{table}

@@ -1,0 +1,23 @@
+\begin{table}[H]\centering\small
+\caption{Ảnh hưởng thành phần và độ bao phủ sau CE, seed 42.}\label{tab:ablation}
+\setlength{\tabcolsep}{4pt}\begin{tabularx}{\linewidth}{>{\raggedright\arraybackslash}Xrrrr}
+\toprule
+Thang đo & Baseline & M2 & M2 + M3, zero-text & M2 + M3 \\
+\midrule
+BLEU-1 & \textbf{77,75} & 77,52 & 77,49 & 77,63 \\
+BLEU-4 & 37,73 & \textbf{38,01} & 37,68 & 37,74 \\
+METEOR & 28,45 & \textbf{28,85} & 28,70 & 28,83 \\
+ROUGE-L & 57,93 & 57,95 & 57,74 & \textbf{57,99} \\
+CIDEr & 119,96 & 121,41 & 121,18 & \textbf{121,64} \\
+SPICE & 21,38 & \textbf{21,91} & 21,69 & 21,85 \\
+CHAIRs (\%) & 5,22 & 4,70 & 4,52 & \textbf{3,96} \\
+CHAIRi (\%) & 3,69 & 3,29 & 3,15 & \textbf{2,80} \\
+\midrule
+Số đối tượng/câu & 1,460 & 1,469 & – & 1,463 \\
+Recall đối tượng (\%) & 42,97 & 43,45 & – & 43,49 \\
+\midrule\multicolumn{5}{l}{\textit{McNemar chính xác so với Full}} \\
+$b/c$ & 162/99 & 132/95 & – & – \\
+$p$ sau Holm3 & 0,00035 & 0,01669 & – & – \\
+\bottomrule\end{tabularx}
+\par\smallskip\begin{minipage}{\linewidth}\footnotesize Zero-text giữ M3, ROI và hình học; đặt embedding prompt bằng 0 trong huấn luyện và suy luận. $b/c$ và $p$ chỉ báo cáo cho các cặp đã kiểm định. Recall dùng tập lớp đối tượng COCO hỗ trợ theo CHAIR; số đối tượng/câu là số lần nhắc lớp, không phải số thực thể vật lý. ``–: chưa có phân tích tương ứng.\end{minipage}
+\end{table}

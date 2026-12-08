@@ -1,0 +1,24 @@
+\begin{table}[H]\centering\small
+\caption{Kết quả theo mức giao với tập huấn luyện detector.}\label{tab:overlap}
+\setlength{\tabcolsep}{4pt}\begin{tabularx}{\linewidth}{>{\raggedright\arraybackslash}Xrrrrrr}
+\toprule
+ & \multicolumn{3}{c}{Không giao train2017 (593 ảnh)} & \multicolumn{3}{c}{Giao train2017 (4.407 ảnh)} \\
+Cấu hình & CIDEr & CHAIRs & CHAIRi & CIDEr & CHAIRs & CHAIRi \\
+\midrule
+Baseline CE42 & 119,31 & 5,40 & 3,84 & 120,05 & 5,20 & 3,66 \\
+M2 CE42 & 121,17 & 4,89 & 3,65 & 121,44 & 4,67 & 3,25 \\
+Full CE42 & 122,19 & 3,88 & 2,70 & 121,56 & 3,97 & 2,82 \\
+Full CE42 + DCO & 125,11 & 4,22 & 2,89 & 125,25 & 3,20 & 2,18 \\
+Full CE43 + D & 122,57 & 4,38 & 2,96 & 121,91 & 4,02 & 2,78 \\
+Full CE43 + DC & 125,94 & 5,23 & 3,37 & 124,26 & 4,49 & 3,01 \\
+Full CE43 + DCO & 125,66 & 4,55 & 2,96 & 124,19 & 3,54 & 2,38 \\
+Full SCST43 + D & 135,89 & 5,23 & 3,45 & 132,10 & 5,45 & 3,57 \\
+Full SCST43 + DC & 135,89 & 4,38 & 2,91 & 132,05 & 5,01 & 3,28 \\
+Full SCST43 + DCO & 136,31 & 3,71 & 2,50 & 132,39 & 4,08 & 2,71 \\
+\midrule\multicolumn{7}{l}{\textit{Chênh lệch CHAIRs và kiểm định trong từng nhóm}} \\
+Full − M2, CE42 & -1,01 & \multicolumn{2}{c}{$p=0,656$} & -0,70 & \multicolumn{2}{c}{$p=0,147$} \\
+DCO − DC, CE43 & -0,67 & \multicolumn{2}{c}{$p=0,656$} & -0,95 & \multicolumn{2}{c}{$p<10^{-9}$} \\
+DCO − DC, SCST43 & -0,67 & \multicolumn{2}{c}{$p=0,656$} & -0,93 & \multicolumn{2}{c}{$p<10^{-9}$} \\
+\bottomrule\end{tabularx}
+\par\smallskip\begin{minipage}{\linewidth}\footnotesize CHAIRs/i theo \%; $p$ sau Holm cho sáu kiểm định phân nhóm. CIDEr được tổng hợp từ điểm từng ảnh với IDF TEST5000 cố định. \end{minipage}
+\end{table}

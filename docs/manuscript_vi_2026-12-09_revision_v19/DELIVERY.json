@@ -1,0 +1,22 @@
+{
+  "version": 19,
+  "pages": 13,
+  "checks_count": 89,
+  "files": [
+    {
+      "path": "C:\\Users\\leduc\\Downloads\\Bai_bao_chu_thich_anh_v19.pdf",
+      "bytes": 1233728,
+      "sha256": "bd46c2e6505238eb6791a77980946bfbb7d21cd1f7867969e1fc89efd3a342d8"
+    },
+    {
+      "path": "C:\\Users\\leduc\\Downloads\\Bai_bao_chu_thich_anh_v19_LaTeX.zip",
+      "bytes": 1953820,
+      "sha256": "2578212c74079fb1f8fa65dce648357df2ad506fc663459d16001c524b9ba101"
+    },
+    {
+      "path": "C:\\Users\\leduc\\Downloads\\CAPTIONER_FLOPS_BASELINE_M2_FULL_CPU.ipynb",
+      "bytes": 40631,
+      "sha256": "707a3723281761af9cd6314c0d1e941d9b5405cabbebba81e0fa4c46c41ccb6e"
+    }
+  ]
+}
