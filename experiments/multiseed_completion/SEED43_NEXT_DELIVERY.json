@@ -13,6 +13,18 @@
     "sha256": "3f190a342045b1a745528cc5ce17e26b5b23baa3fb6def5a1932d30d63da8436",
     "version": "ducanh2403/baseline-ce-seed43-fresh-ce10/1",
     "training_payloads_unchanged": true,
-    "cells_compiled": true
+    "cells_compiled": true,
+    "superseded_by": "BASELINE_CE43_V2_BEAM_SCST2_VALID_TEST_2GPU.ipynb",
+    "status": "superseded_wrong_version_user_corrected"
+  },
+  "BASELINE_CE43_V2_BEAM_SCST2_VALID_TEST_2GPU.ipynb": {
+    "path": "C:\\Users\\leduc\\Downloads\\BASELINE_CE43_V2_BEAM_SCST2_VALID_TEST_2GPU.ipynb",
+    "bytes": 339855,
+    "sha256": "3bd99d308b52256fac875d08d2bf5daebaec6b88afcba8c6b1dc66db956eae6f",
+    "version": "ducanh2403/baseline-ce-seed43-fresh-ce10/2",
+    "training_payloads_unchanged": true,
+    "cells_compiled": true,
+    "version_corrected_by_user": true,
+    "API_verified": false
   }
 }

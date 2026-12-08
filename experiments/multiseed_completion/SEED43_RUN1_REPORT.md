@@ -1,6 +1,6 @@
 # Seed43 — Baseline CE hoàn tất, M2 CE cần resume
 
-Nguồn do người dùng xác nhận: Baseline `ducanh2403/baseline-ce-seed43-fresh-ce10/1`; M2 `ducanh3/notebook7bc83c4c76/231`. Review cache đọc một lần; không model/Torch/scorer/Kaggle local. 492 kiểm tra SHA/mã nguồn/identity/cursor/VALID/CIDEr/NLL/CHAIR PASS. Trọng số không nằm trong reviewZIP; SHA dưới đây là receipt, phải kiểm lại binary trên Kaggle trước SCST/resume.
+Nguồn do người dùng xác nhận: Baseline `ducanh2403/baseline-ce-seed43-fresh-ce10/2`; M2 `ducanh3/notebook7bc83c4c76/231`. Review cache đọc một lần; không model/Torch/scorer/Kaggle local. 492 kiểm tra SHA/mã nguồn/identity/cursor/VALID/CIDEr/NLL/CHAIR PASS. Trọng số không nằm trong reviewZIP; SHA dưới đây là receipt, phải kiểm lại binary trên Kaggle trước SCST/resume.
 
 ## Baseline CE seed43 — COMPLETE
 
@@ -32,6 +32,6 @@ Còn41844updates, gồm6422updates còn lại epoch8 và17711 mỗi epoch9/10, c
 ## Notebook tiếp theo đã điền nguồn
 
 - `M2_CE_SEED43_RESUME_V231_API_2GPU.ipynb`: APIexact231, metadata6fileSHA+seed/method/sourceguard, latest đúngupdate135266. Cùng3DatasetM2, bậtSecretcodex/KAGGLE_API_TOKEN, GPU T4x2,InternetON; không cần gắnOutput.
-- `BASELINE_CE43_V1_BEAM_SCST2_VALID_TEST_2GPU.ipynb`: APIexactCE43v1, chỉbest8đúngSHA; purebeamSCST2epochs/internal4342 nhưFull43, sauđóVALIDhaiendpointvàTESTendpoint2, norrerank. Cùngvisual-cache/mscoco-2014, thêmcsa-scst-full-karpathy-cache-v1. BậtSecretcóquyềnnguồn, T4x2/InternetON.
+- `BASELINE_CE43_V2_BEAM_SCST2_VALID_TEST_2GPU.ipynb`: APIexactCE43v2, chỉbest8đúngSHA; purebeamSCST2epochs/internal4342 nhưFull43, sauđóVALIDhaiendpointvàTESTendpoint2, norrerank. Cùngvisual-cache/mscoco-2014, thêmcsa-scst-full-karpathy-cache-v1. BậtSecretcóquyềnnguồn, T4x2/InternetON.
 
 Cảhaiđãcompile/<1MB vàpayloadtrainingbyte-identicalvớigóichuẩn bị; chưaAPI/CUDA/model/scorerthựctế. Không sửa bản thảo hoặc tự chạy thêm mô hình. Hai tài khoản hiện có theo user: baselineSCST43 vàM2resume43 cóthểchạyđồngthời, seed44sauquota.

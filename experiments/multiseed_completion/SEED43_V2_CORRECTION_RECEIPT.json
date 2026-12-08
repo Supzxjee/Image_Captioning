@@ -1,0 +1,30 @@
+{
+  "source": "ducanh2403/baseline-ce-seed43-fresh-ce10/2",
+  "reason": "User corrected v1 to v2",
+  "sheet_readback": {
+    "created_time": "2026-10-08T16:13:52.992Z",
+    "modified_time": "2026-12-08T15:38:12.640Z",
+    "range": "'Kết quả mới'!A735:E737",
+    "majorDimension": "ROWS",
+    "values": [
+      [
+        "Baseline CE43 COMPLETE — v2",
+        null,
+        "ducanh2403/baseline-ce-seed43-fresh-ce10/2.10epoch177110updates; best8VALID: C118,3983/B4 37,4821/RL57,6038/CHs6,34%/CHi4,4559%/recall42,7172%/NLL2,19643. Worker5h39m, chưasetup/CPU/quota. BestSHA1014204e…; latest5083c5a9…. Không đổi sangend10vìCHAIRthấp hơn; chưaTEST."
+      ],
+      [
+        "M2 CE43 PARTIAL — v231",
+        null,
+        "ducanh3/notebook7bc83c4c76/231. Capstop đãlưulatest4ad67fde…: epoch8/cursor11289/update135266,4328477events.7VALID,besttạm7C120,1696. Còn41844updates+3VALID, train-only2,92h; dựtrù3,5–5h, resume cap8h. Khôngfreshrestart hoặcsoM2CE10khi chưađủlịch."
+      ],
+      [
+        "Nguồn / kiểm tra / lượt tiếp",
+        null,
+        "492cache/source/identity/cursor/85kVALIDcaption+10kCHAIR arithmeticchecksPASS; khônglocalmodel/scorer/binaryload. ĐãgiaoM2resumeV231API vàBaselineCE43V2beamSCST2API, đúngSHA/cellscompile<1MB/trainingpayloadunchanged.2accounts:SCST43 vàM2resume43 song song;seed44sauquota. https://github.com/Supzxjee/Image_Captioning/blob/main/experiments/multiseed_completion/SEED43_RUN1_REPORT.md"
+      ]
+    ]
+  },
+  "formatting_changed": false,
+  "native_visual_rechecked": false,
+  "api_checkpoint_verified": false
+}
