@@ -1,0 +1,18 @@
+{
+  "date": "2026-12-08",
+  "sources": {
+    "experiments/clip_patch_baseline/BANK_PROMPT_TEST_RESULT.md": "1ae98a94c2bdf0e96727b65cd3b8b89449bfe0785e6e657634170ede78949bcc",
+    "experiments/clip_patch_baseline/SEMANTIC_STRENGTH_TEST_RESULT.md": "44981057c21efc4e89324da2cdc56a1d5e2f4d67d23239c8fc475cbaf175d76c",
+    "experiments/clip_patch_baseline/CSA_STRUCTURE_PROTOCOL.md": "0519a80e74f7a3c4ed6a39978fe7cc6b864fec142fcb977520def08791328177",
+    "experiments/clip_patch_baseline/CSA_PER_CAPTION_FULL_XE10_RESULT.json": "b23b76c8d1d0c840222a8e96aed64a545f43a06c2c8779d49f79531aa10e9283",
+    "experiments/clip_patch_baseline/CSA_PER_CAPTION_H5_SEED43_FULL_XE10_RESULT.json": "86e1eb0e34add06383e455b50e1cbe4668386f592ffd390db330377e8673d800",
+    "experiments/clip_patch_baseline/CSA_PER_CAPTION_H5_SEED44_FULL_XE10_RESULT.json": "4f80393f92e53a0d1198e7958e1cd7e7dc3c5850f072795e8d96d8f54067df9e",
+    "experiments/beam_scst_epoch1/PROTOCOL.md": "3c6d19e390294d02370c14b45f5311f96d6b43f38eb0c7ed458120e8b1ae3fa3",
+    "experiments/beam_scst_epoch2/PROTOCOL.md": "5a4a6b177691330c03c7e72b2e2bf29a4dce0ee1d7cd4374a2d761cc829edd8d"
+  },
+  "models_or_scorers_run": false,
+  "CE_seed43_44_best_replayed_from_VALID_history": [
+    8,
+    7
+  ]
+}
