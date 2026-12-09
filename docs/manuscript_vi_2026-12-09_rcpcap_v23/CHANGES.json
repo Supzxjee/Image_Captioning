@@ -1,0 +1,9 @@
+{
+  "version": 23,
+  "source_v22_sha256": "fe3109ef1c3e8551d5909de6f78234238af3eb638f90b3c6aa1d04b68b24ec06",
+  "statistics_source": "experiments/multiseed_completion/SCST43_MCNEMAR_HOLM6_RESULT.json",
+  "statistics_source_sha256": "a10b7493a593efc0d8c0e146f86e2c216c1be18a4d1d2b4d69e37b63b66a6dc1",
+  "only_new_test": "Paired CHAIR McNemar, not new inference or scorer",
+  "B3": "Retained dashes with clarified note",
+  "timing_baseline_ms": 34.45673344799998
+}

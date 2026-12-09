@@ -1,0 +1,1 @@
+V23 RCP-Cap: thêm McNemar cơ sở SCST2 so với RCP-Cap SCST2, Holm chung sáu phép; đưa so sánh vào tóm tắt/kết luận. Bảng7 chỉ giữ cấu hình có số đo thời gian; số tham số cơ sở+M2 ở văn xuôi. Tác giả để trống. Biên dịch main.tex bằng XeLaTeX/Tectonic, giữ .tex/.sty và figures. Không kèm font thương mại; dùng Cambria nếu có, TeX Gyre Termes dự phòng.

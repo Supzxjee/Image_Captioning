@@ -1,0 +1,16 @@
+{
+  "counts": {
+    "images": 5000,
+    "hallucinated_captions": 226,
+    "hallucinated_mentions": 230,
+    "object_mentions": 7294,
+    "recalled_unique": 6824,
+    "reference_unique": 15746
+  },
+  "mentions_per_caption": 1.4588,
+  "Recall_percent": 43.3379906007875,
+  "saved_CHAIR_sha256": "2bdeb2176e5c87b6e9cc01453b72c3c3b212a48a189ec793ad29f756b22c36d0",
+  "saved_captions_sha256": "a5e161313a5738305dae27a63fbba8168ed91f1879fca02a4a65c4d49ea3265d",
+  "consistent_GT_verified": true,
+  "scorer_executed": false
+}

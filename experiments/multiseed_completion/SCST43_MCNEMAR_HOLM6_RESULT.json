@@ -1,0 +1,104 @@
+{
+  "date": "2026-12-09",
+  "status": "COMPLETE",
+  "comparison": "Cơ sở SCST2 → RCP-Cap SCST2; both top1; CE43/SCST4342",
+  "images": 5000,
+  "cells": {
+    "both_flagged": 159,
+    "b": 201,
+    "c": 112,
+    "both_clear": 4528
+  },
+  "p_exact": 5.544874660913174e-07,
+  "p_Holm": 1.663462398273952e-06,
+  "CHAIRs_before_percent": 7.2,
+  "CHAIRs_after_percent": 5.42,
+  "delta_pp": -1.78,
+  "Holm_family": [
+    {
+      "comparison": "Baseline–Full CE",
+      "b": 162,
+      "c": 99,
+      "p_exact": 0.00011578782725008508,
+      "p_Holm": 0.00023157565450017016
+    },
+    {
+      "comparison": "M2–Full CE",
+      "b": 132,
+      "c": 95,
+      "p_exact": 0.016685315944247835,
+      "p_Holm": 0.016685315944247835
+    },
+    {
+      "comparison": "DC–DCO CE",
+      "b": 49,
+      "c": 3,
+      "p_exact": 1.042677055806962e-11,
+      "p_Holm": 5.21338527903481e-11
+    },
+    {
+      "comparison": "DC–DCO SCST",
+      "b": 47,
+      "c": 2,
+      "p_exact": 4.355626970209414e-12,
+      "p_Holm": 2.6133761821256485e-11
+    },
+    {
+      "comparison": "Full–rerank SCST",
+      "b": 94,
+      "c": 25,
+      "p_exact": 1.3416994462479385e-10,
+      "p_Holm": 5.366797784991754e-10
+    },
+    {
+      "comparison": "Baseline–RCP-Cap SCST2",
+      "b": 201,
+      "c": 112,
+      "p_exact": 5.544874660913174e-07,
+      "p_Holm": 1.663462398273952e-06
+    }
+  ],
+  "Holm_scope": "Six manuscript comparisons specified after observing results; editorial amendment, not pre-registration.",
+  "timing": {
+    "worker_max_seconds": 172.2836672399999,
+    "worker_seconds": [
+      172.2836672399999,
+      168.37028444299995
+    ],
+    "amortized_ms_per_image": 34.45673344799998,
+    "scope": "User-run worker wall includes checkpoint/data loading, beam decoding, teacher-forced NLL and synchronization; not isolated decoder latency.",
+    "paired_controlled_speed_benchmark": false
+  },
+  "interpretation": "Do not claim a smaller SCST hallucination increase: Baseline CE43 TEST unavailable, while VALID increases are equal1.42pp.",
+  "checks": [
+    "5000 unique same IDs",
+    "same per-image supported GT classes",
+    "four cells sum",
+    "historical flagged counts",
+    "net flagged reduction",
+    "independent binomial recurrence",
+    "exact fixture (0, 0)",
+    "exact fixture (1, 0)",
+    "exact fixture (5, 0)",
+    "exact fixture (0, 5)",
+    "exact fixture (2, 2)",
+    "prior raw p unchanged Baseline–Full CE",
+    "prior raw p unchanged M2–Full CE",
+    "prior raw p unchanged DC–DCO CE",
+    "prior raw p unchanged DC–DCO SCST",
+    "prior raw p unchanged Full–rerank SCST",
+    "six comparisons significant",
+    "Holm adjusted monotone",
+    "timing workers complete5000",
+    "VALID increases equal1.42pp"
+  ],
+  "checks_count": 20,
+  "sources": {
+    "experiments/multiseed_completion/baseline43_scst_v18_cache/TEST_epoch2/chair_output.json": "5d518b61c53646868aaa4676ccc260c9b8d6eed19aede67eaf369c20c322a202",
+    "experiments/beam_scst_epoch2/run1_review_cache/test/rerank/decoder_rank0_chair_output.json": "4230569013bc879abface5d3435309a77281a5256390070f6cb7378b3068562f",
+    "docs/manuscript_vi_2026-12-09_rcpcap_v22/HOLM_FAMILY_FIVE.json": "5ca174473c3b227ea1afb753349d9d7bbb548eca3ce60925baaff49fdb99e686",
+    "experiments/multiseed_completion/baseline43_scst_v18_cache/TEST_epoch2/worker0.json": "e45dd5df526b5d241aff49b4b4f79466a753b1f95f452b01e69173e33c55b4f5",
+    "experiments/multiseed_completion/baseline43_scst_v18_cache/TEST_epoch2/worker1.json": "14bb3ce353acef549b75175c2443709e7bae4c2f8db06bb25e742a75355c056e"
+  },
+  "model_or_scorer_execution": false
+}

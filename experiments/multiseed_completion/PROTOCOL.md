@@ -26,3 +26,5 @@ Người dùng đính chính nguồn BaselineCE43 là v2 (không phải v1). Gi�
 09/12/2026 — User yêu cầu dùng MCP thay vì mở trình duyệt cho Sheet. Dừng kiểm tra browser; chỉnh và xác minh ô/định dạng bằng connector MCP. Không tuyên bố đã xác nhận hiển thị các ô sau sửa bằng ảnh Google-rendered.
 
 09/12/2026 — Nhận Baseline SCST43 recovery v18, nguồn cùng notebook ducanh2403/baseline-ce-seed43-fresh-ce10; train vẫn v14/CEv3. Audit metadata/source/caption/CHAIR/CIDEr saved arithmetic; so Full43 endpoint2, không rerank baseline, không tự sửa bản thảo hay chạy model/scorer. Sheet chỉ MCP theo user.
+
+09/12/2026 — User yêu cầu McNemar Baseline SCST2→RCP-Cap SCST2 và họ Holm sáu phép trong bài. Tính từ CHAIR saved flags trên cùng5000IDs, không scorer/model; giữ họ năm cũ làm lịch sử. Kiểm thời gian worker cùng quy ướcmax/5000; không xem là decode-only benchmark. Không suy RCP tăng CHAIR ít hơn: TEST CE43 baseline chưa có; VALID cả hai +1.42pp. Bảng3 giữ – và giải thích.
