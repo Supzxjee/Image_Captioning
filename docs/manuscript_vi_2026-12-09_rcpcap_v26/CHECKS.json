@@ -1,0 +1,33 @@
+{
+  "status": "PASS",
+  "checks": [
+    "no preprint names/links",
+    "28 references resolved",
+    "all equations unchanged",
+    "unchanged table_ablation.tex",
+    "unchanged table_cost.tex",
+    "unchanged table_rerank.tex",
+    "unchanged table_scst.tex",
+    "unchanged table_seeds.tex",
+    "unchanged table_weights.tex",
+    "unchanged coco_127556.jpg",
+    "unchanged coco_39430.jpg",
+    "unchanged coco_39516.jpg",
+    "unchanged coco_7288.jpg",
+    "unchanged m1.png",
+    "unchanged m2.png",
+    "unchanged m3.png",
+    "unchanged pipeline.drawio",
+    "unchanged pipeline.pdf",
+    "unchanged pipeline.png",
+    "unchanged pipeline.svg",
+    "no Overfull",
+    "no undefined",
+    "no Missing character",
+    "no Undefined control sequence",
+    "13 rendered pages",
+    "zip CRC"
+  ],
+  "visual_review": "All 13 rendered pages inspected",
+  "model_or_scorer_execution": false
+}

@@ -1,0 +1,20 @@
+{
+  "version": 26,
+  "source_v25_sha256": "edbd582cf13c5f063da391213af24a5bc16e9734b459762282d8d47c670dac8e",
+  "removed": [
+    "rorpcap",
+    "racap"
+  ],
+  "reason": "No official publication verified; excluded at user request",
+  "replaced_urls": {
+    "https://arxiv.org/abs/1706.03762": "https://proceedings.neurips.cc/paper_files/paper/2017/hash/3f5ee243547dee91fbd053c1c4a845aa-Abstract.html",
+    "https://arxiv.org/abs/2103.00020": "https://proceedings.mlr.press/v139/radford21a.html",
+    "https://arxiv.org/abs/2010.11929": "https://openreview.net/forum?id=YicbFdNTTy",
+    "https://arxiv.org/abs/1405.0312": "https://doi.org/10.1007/978-3-319-10602-1_48",
+    "https://arxiv.org/abs/1412.2306": "https://openaccess.thecvf.com/content_cvpr_2015/html/Karpathy_Deep_Visual-Semantic_Alignments_2015_CVPR_paper.html",
+    "https://arxiv.org/abs/1607.08822": "https://doi.org/10.1007/978-3-319-46454-1_24"
+  },
+  "vit_note": "OpenReview human-verification challenge; ICLR 2021 publication cross-checked in indexed record",
+  "references": 28,
+  "experiment_scores_changed": false
+}

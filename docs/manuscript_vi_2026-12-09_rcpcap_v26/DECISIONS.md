@@ -1,0 +1,1 @@
+Theo yêu cầu người dùng: không dùng tài liệu chỉ có bản arXiv. Bỏ RORPCap/RACap do chưa xác minh được công bố chính thức; bỏ cả nội dung và hàng so sánh. Với sáu công trình có công bố hội nghị, thay URL arXiv bằng trang proceedings/DOI. Không bổ sung số liệu hoặc công trình thay thế chưa kiểm tra.
