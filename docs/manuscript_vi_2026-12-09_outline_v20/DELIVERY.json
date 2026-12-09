@@ -1,0 +1,17 @@
+{
+  "version": 20,
+  "pages": 13,
+  "checks_count": 147,
+  "files": [
+    {
+      "path": "C:\\Users\\leduc\\Downloads\\Bai_bao_chu_thich_anh_v20.pdf",
+      "bytes": 1231182,
+      "sha256": "4b8dcb73ebe34eb4c42cc1e48b242b6be8eb77f67bb9a1b8a2d6891ca94e4a96"
+    },
+    {
+      "path": "C:\\Users\\leduc\\Downloads\\Bai_bao_chu_thich_anh_v20_LaTeX.zip",
+      "bytes": 1952816,
+      "sha256": "b6036257e121f2a05e98becfae246c23cb12d5669a550b17d087185444f3a5b2"
+    }
+  ]
+}

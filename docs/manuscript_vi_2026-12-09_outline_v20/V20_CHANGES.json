@@ -1,0 +1,49 @@
+{
+  "version": 20,
+  "source_v19_sha256": "4a0b7ef3fafd16d01f434e2c676583a20a4863c6bce5da2281935bfa98b78add",
+  "changes": [
+    "\\setlength{\\parskip}{3pt}",
+    "\\section{Giới thiệu}\nChú thích ảnh là bài toán sinh mô tả bằng ngôn ng",
+    "Trong nghiên cứu này, đặc trưng patch CLIP được giữ cố định, còn phép ",
+    "Điểm tập trung của bài báo này là cách liên kết nội dung prompt riêng ",
+    "\\paragraph{Phân tích theo giao ảnh detector.}\n\\input{table_overlap.tex",
+    "\\begin{samepage}\n\\paragraph{Thảo luận và giới hạn.}\nCác đối chứng cho ",
+    "YOLOv8m dùng trọng số COCO huấn luyện sẵn, không fine-tune trong dự án",
+    "Các cấu hình CE dùng cùng decoder ba lớp, tám head, chiều 512, FFN 204",
+    "CE chạy 10 epoch trên 566.747 cặp ảnh–chú thích mỗi epoch, dùng Adam, ",
+    "Trong phân tích nhóm 593/4.407, CIDEr giữ IDF TEST5000; CHAIRi được tí",
+    "Sau CE, cấu hình đề xuất đạt 121,64 CIDEr. Khi thêm rerank, trung bình",
+    "Sau hai epoch SCST, Full đạt 132,55 CIDEr và 132,85 sau xếp hạng lại. ",
+    "\\input{valid_panel.tex}",
+    "Bài báo trình bày mô hình chú thích ảnh kết hợp đặc trưng thị giác, cá",
+    "Kết quả thực nghiệm cho thấy mô hình giảm ảo giác đối tượng trong khi ",
+    "\\FloatBarrier\\input{references.tex}"
+  ],
+  "barraco": {
+    "title": "The Unreasonable Effectiveness of CLIP Features for Image Captioning: An Experimental Analysis",
+    "year": 2022,
+    "source": "https://openaccess.thecvf.com/content/CVPR2022W/MULA/papers/Barraco_The_Unreasonable_Effectiveness_of_CLIP_Features_for_Image_Captioning_An_CVPRW_2022_paper.pdf",
+    "pdf_sha256": "7dd198823cbaa45ab3a047c83b6df1e25eeb3221ebda33ad0f74880b3711efa4",
+    "table": 1,
+    "pdf_page": 4,
+    "CE": {
+      "BLEU4": 37.2,
+      "METEOR": 28.4,
+      "ROUGE_L": 57.5,
+      "CIDEr": 119.9,
+      "SPICE": 21.3
+    },
+    "SCST": {
+      "BLEU4": 38.7,
+      "METEOR": 29.2,
+      "ROUGE_L": 58.8,
+      "CIDEr": 132.7,
+      "SPICE": 23.0
+    },
+    "reported_86_2M": "visual backbone, not captioner trainable total",
+    "trainable_parameters": null,
+    "architecture": "encoder3 + decoder3; dim384; six heads; differs from internal parallel decoder512",
+    "verified_primary_pdf_text_and_visual": true
+  },
+  "model_or_scorer_executed": false
+}

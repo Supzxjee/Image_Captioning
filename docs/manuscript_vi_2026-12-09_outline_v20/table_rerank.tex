@@ -1,0 +1,17 @@
+\begin{table}[H]\centering\small
+\caption{Bảy tổ hợp tín hiệu lựa chọn trên cùng các ứng viên.}\label{tab:rerank-components}
+\setlength{\tabcolsep}{4pt}\begin{tabularx}{\linewidth}{>{\raggedright\arraybackslash}Xrrrrrrrr}
+\toprule
+ & \multicolumn{4}{c}{Sau CE, seed 43} & \multicolumn{4}{c}{Sau SCST, seed 43} \\
+Tín hiệu & BLEU-4 & CIDEr & CHAIRs & CHAIRi & BLEU-4 & CIDEr & CHAIRs & CHAIRi \\
+\midrule
+D & 37,79 & 121,98 & 4,06 & 2,80 & 40,36 & 132,55 & 5,42 & 3,56 \\
+C & 35,44 & 120,35 & 5,02 & 3,32 & 38,91 & 130,22 & 5,22 & 3,41 \\
+O & 36,96 & 119,77 & 2,14 & 1,53 & 39,72 & 130,64 & 2,52 & 1,75 \\
+DC & 37,46 & 124,46 & 4,58 & 3,05 & 39,87 & 132,51 & 4,94 & 3,23 \\
+DO & 37,66 & 121,95 & 2,90 & 2,02 & 40,38 & 132,56 & 3,78 & 2,50 \\
+CO & 35,48 & 120,53 & 4,10 & 2,74 & 38,98 & 130,39 & 4,02 & 2,67 \\
+DCO & 37,42 & 124,36 & 3,66 & 2,45 & 40,04 & 132,85 & 4,04 & 2,69 \\
+\bottomrule\end{tabularx}
+\par\smallskip\begin{minipage}{\linewidth}\footnotesize $D$: decoder, $C$: CLIP, $O$: nhất quán đối tượng. Mỗi nhánh dùng hệ số gốc $(0{,}3;0{,}4;0{,}3)$ rồi chuẩn hóa tổng hệ số các tín hiệu được giữ về 1. CHAIRs/i theo \%; các tổ hợp giữ tỷ lệ hệ số gốc.\end{minipage}
+\end{table}
