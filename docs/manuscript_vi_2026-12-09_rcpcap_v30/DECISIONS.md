@@ -1,0 +1,1 @@
+Sửa sai nhận định v29 giống mẫu: đối chiếu trực tiếp PDF Tính trang13 và đo font. MẫuCambria9.96pt, v29chỉ8.67pt. V30refs10pt/11.8pt, thụt treo10mm, đủ khoảng cách; bỏ DOI/URLpaper trong bản hiển thị, dùngp., title+inproceedingsnghiêng, boldvol(num). Giữ nguồnDOI/URL trong metadata, không thay thông tin và số liệu.

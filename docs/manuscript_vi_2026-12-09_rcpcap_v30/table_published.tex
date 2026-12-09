@@ -1,0 +1,14 @@
+\begin{table}[H]\centering\small
+\caption{Đối chiếu kết quả sau CE trên MS COCO Karpathy TEST.}\label{tab:published}
+\setlength{\tabcolsep}{4pt}\begin{tabularx}{\linewidth}{>{\raggedright\arraybackslash}Xrrrrrrr}
+\toprule
+Phương pháp & Năm & $\theta$ (M) & BLEU-4 & METEOR & CIDEr & SPICE & CHAIRs \\
+\midrule
+\shortstack[l]{Transformer + CLIP\\ViT-B/16~\cite{barraco}} & 2022 & – & 37,2 & 28,4 & 119,9 & 21,3 & – \\
+RORPCap~\cite{rorpcap} & 2026 & 116,0 & 36,7 & 28,8 & 120,5 & 22,0 & – \\
+VRST~\cite{vrst} & 2025 & – & 38,6 & 29,2 & 125,0 & 22,0 & – \\
+RCP-Cap* &  & 53,18 & 37,80 & 28,78 & 121,76 & 21,78 & 4,17 \\
+RCP-Cap + XHL* &  & 53,18 & 37,65 & 29,41 & 124,88 & 22,66 & 3,63 \\
+\bottomrule\end{tabularx}
+\par\smallskip\begin{minipage}{\linewidth}\footnotesize $\theta$: triệu tham số học; CHAIRs theo \%; dấu –: không được báo cáo. *: trung bình ba seed; độ lệch chuẩn ở Bảng~\ref{tab:seeds}. Các công trình khác kiến trúc và lịch học; XHL dùng thêm CLIP và YOLO khi suy luận.\end{minipage}
+\end{table}

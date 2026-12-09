@@ -1,0 +1,11 @@
+\begin{table}[H]\centering\small
+\caption{Quy mô và chi phí tính toán đã ghi nhận.}\label{tab:cost}
+\setlength{\tabcolsep}{4pt}\begin{tabularx}{\linewidth}{>{\raggedright\arraybackslash}Xrrrrr}
+\toprule
+Cấu hình & $\theta$ (M) & CE (giờ) & SCST (giờ) & Decode* & CLIP* \\
+\midrule
+Cơ sở & 29,55 & 5,65 & 5,44 & 34,46 & – \\
+RCP-Cap & 53,18 & – & 6,29 & 39,56 & 18,74 \\
+\bottomrule\end{tabularx}
+\par\smallskip\begin{minipage}{\linewidth}\footnotesize $\theta$: triệu tham số học. CE: 10 epoch; SCST: hai epoch; seed 43, thời gian worker chưa gồm thiết lập/chấm điểm. Decode*: thời gian worker sinh caption và tính NLL; CLIP*: thời gian worker tính điểm CLIP. Đơn vị ms/ảnh theo thông lượng hai T4 ($t_{\mathrm{worker,max}}/5.000$); chưa gồm trích đặc trưng, không phải độ trễ một ảnh hoặc phép đo tốc độ trong cùng phiên phần cứng. Dấu –: chưa có phép đo đầy đủ.\end{minipage}
+\end{table}
