@@ -1,0 +1,68 @@
+{
+  "version": 29,
+  "style": "HUFLIT Tinh article page13: numeric body, author(year) bibliography, italic title, bold volume",
+  "reference_pdf": "C:/Users/leduc/Downloads/1.+412.pdf",
+  "reference_page": 13,
+  "source_urls": {
+    "caption_survey": "https://doi.org/10.1186/s40537-026-01377-w",
+    "chair": "https://aclanthology.org/D18-1437/",
+    "transformer": "https://proceedings.neurips.cc/paper_files/paper/2017/hash/3f5ee243547dee91fbd053c1c4a845aa-Abstract.html",
+    "m2transformer": "https://openaccess.thecvf.com/content_CVPR_2020/html/Cornia_Meshed-Memory_Transformer_for_Image_Captioning_CVPR_2020_paper.html",
+    "clip": "https://proceedings.mlr.press/v139/radford21a.html",
+    "barraco": "https://doi.org/10.1109/CVPRW56347.2022.00512",
+    "smallcap": "https://openaccess.thecvf.com/content/CVPR2023/html/Ramos_SmallCap_Lightweight_Image_Captioning_Prompted_With_Retrieval_Augmentation_CVPR_2023_paper.html",
+    "vipcap": "https://doi.org/10.1609/aaai.v39i4.32454",
+    "rorpcap": "https://doi.org/10.1016/j.engappai.2026.114518",
+    "vrst": "https://doi.org/10.1038/s41598-025-28290-1",
+    "odvrcap": "https://doi.org/10.15625/1813-9663/20929",
+    "rgtrancnet": "https://doi.org/10.15625/2525-2518/22381",
+    "biten": "https://openaccess.thecvf.com/content/WACV2022/html/Biten_Let_There_Be_a_Clock_on_the_Beach_Reducing_Object_WACV_2022_paper.html",
+    "dai": "https://aclanthology.org/2023.eacl-main.156/",
+    "tlc": "https://openaccess.thecvf.com/content/WACV2024/html/Petryk_Simple_Token-Level_Confidence_Improves_Caption_Correctness_WACV_2024_paper.html",
+    "mocha": "https://aclanthology.org/2024.emnlp-main.1263/",
+    "vit": "https://openreview.net/forum?id=YicbFdNTTy",
+    "upt": "https://openaccess.thecvf.com/content/CVPR2022/html/Zhang_Efficient_Two-Stage_Detection_of_Human-Object_Interactions_With_a_Novel_Unary-Pairwise_CVPR_2022_paper.html",
+    "clipscore": "https://aclanthology.org/2021.emnlp-main.595/",
+    "scst": "https://openaccess.thecvf.com/content_cvpr_2017/html/Rennie_Self-Critical_Sequence_Training_CVPR_2017_paper.html",
+    "coco": "https://doi.org/10.1007/978-3-319-10602-1_48",
+    "karpathy": "https://openaccess.thecvf.com/content_cvpr_2015/html/Karpathy_Deep_Visual-Semantic_Alignments_2015_CVPR_paper.html",
+    "bleu": "https://aclanthology.org/P02-1040/",
+    "meteor": "https://aclanthology.org/W05-0909/",
+    "rouge": "https://aclanthology.org/W04-1013/",
+    "cider": "https://openaccess.thecvf.com/content_cvpr_2015/html/Vedantam_CIDEr_Consensus-Based_Image_2015_CVPR_paper.html",
+    "spice": "https://doi.org/10.1007/978-3-319-46454-1_24",
+    "mcnemar": "https://doi.org/10.1007/BF02295996"
+  },
+  "missing_pages_added": {
+    "m2transformer": [
+      "2020",
+      "10578--10587"
+    ],
+    "clip": [
+      "2021",
+      "8748--8763"
+    ],
+    "tlc": [
+      "2024",
+      "5742--5752"
+    ],
+    "upt": [
+      "2022",
+      "20104--20112"
+    ],
+    "coco": [
+      "2014",
+      "740--755"
+    ],
+    "karpathy": [
+      "2015",
+      "3128--3137"
+    ],
+    "spice": [
+      "2016",
+      "382--398"
+    ]
+  },
+  "m2_pages_note": "CVF page numbering10578-10587, rather than IEEE edition10575-10584",
+  "experimental_numbers_unchanged": true
+}

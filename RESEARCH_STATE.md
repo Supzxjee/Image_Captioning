@@ -2,7 +2,12 @@
 
 Cập nhật: 09/12/2026, giờ Việt Nam. File này là bản tóm tắt để tiếp tục công việc; protocol và artifacts được dẫn bên dưới mới là nguồn chi tiết. Không cần đọc toàn bộ lịch sử chat.
 
-## Bản thảo hiện tại — v28, 09/12/2026
+## Bản thảo hiện tại — v29, 09/12/2026
+
+- Chuẩn hóa29refs theo bài HUFLIT Tính `1.+412.pdf` trang13: số trong bài; tác giả(năm), tiêu đề nghiêng, venue/tậpđậm(số)/trang. Bổ sung trang7bài bằng CVF/PMLR/Springer; UPT nguồn bài chính thức trong audit. Giữ DOI journal, khôngarXiv; refs thứtự/RORPCap9 giữ. Không áp IEEE thuần do user steering.
+- Nguồn `docs/manuscript_vi_2026-12-09_rcpcap_v29/`; PDF/ZIPv29 Downloads. Body/tables/figures byte-unchangedv28; render13trang,1-6pixelidentical,7-13đãxem,refs/log PASS. Khôngmodel/scorer/Sheet.
+
+### Bản v28 trước đó
 
 - Theo yêu cầu giữ nguyên ba số RORPCap: khôi phục B4 36.7/M28.8/116M ở Bảng1; giữ DOI tạp chí2026/ref9, C120.5/S22.0. Bỏ dấu chờ trong bài; nội bộ vẫn ghi chưa xác minh bảng toàn văn.
 - Nguồn `docs/manuscript_vi_2026-12-09_rcpcap_v28/`; PDF/ZIPv28 Downloads. Render13trang,12trang pixel-identicalv27, trang7 đã xem; khôngmodel/scorer/Sheet.

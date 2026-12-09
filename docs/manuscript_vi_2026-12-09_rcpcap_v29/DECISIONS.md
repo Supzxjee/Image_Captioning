@@ -1,0 +1,1 @@
+Theo steering người dùng: đối chiếu bài HUFLIT của Tính 1.+412.pdf trang13, dùng số trong nội dung và danh mục tác giả(năm), tiêu đề nghiêng, venue thường, tập đậm(số), trang. Giữ metadata chuẩn hóa đã xác minh và29keys; không sao chép lỗi năm/preprint của mẫu. Nguồn UPT CVF ghi trong audit; DOI journal giữ trong bài.
