@@ -1,0 +1,14 @@
+{
+  "version": 24,
+  "source_v23_sha256": "e1edd985e9fbc7687c2abea3c35baff37151eface1d148cd4a247650fc8d9aaa",
+  "added_citation_positions": [
+    "I: OD-VR-Cap",
+    "I: RGTranCNet"
+  ],
+  "expanded_existing_discussion": [
+    "II.1: OD-VR-Cap",
+    "II.1: RGTranCNet"
+  ],
+  "reference_count": 30,
+  "model_or_scorer_execution": false
+}

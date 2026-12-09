@@ -1,0 +1,1 @@
+V24 RCP-Cap: bổ sung vị trí trích dẫn OD-VR-Cap và RGTranCNet của Nguyễn Văn Thịnh và cộng sự ở Giới thiệu; mở rộng thảo luận ở II.1. Giữ30tài liệu, không thêm mục trùng, không thay kết quả/công thức/bảng/hình. Biên dịch main.tex bằng XeLaTeX/Tectonic, giữ .sty/.tex và figures. Tác giả để trống. Font Cambria nếu có, TeX Gyre Termes dự phòng.

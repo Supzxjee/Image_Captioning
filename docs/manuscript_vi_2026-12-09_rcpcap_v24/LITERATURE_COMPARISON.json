@@ -1,0 +1,331 @@
+{
+  "date": "2026-12-09",
+  "version": 24,
+  "sources": [
+    {
+      "key": "smallcap",
+      "method": "SmallCap",
+      "authors": [
+        "Rita Ramos",
+        "Bruno Martins",
+        "Desmond Elliott",
+        "Yova Kementchedjhieva"
+      ],
+      "year": 2023,
+      "venue": "CVPR",
+      "pages": "2840–2849",
+      "url": "https://openaccess.thecvf.com/content/CVPR2023/html/Ramos_SmallCap_Lightweight_Image_Captioning_Prompted_With_Retrieval_Augmentation_CVPR_2023_paper.html",
+      "fulltext": "https://arxiv.org/pdf/2209.15323",
+      "table": 1,
+      "pdf_page": 4,
+      "variant": "Main model, GPT-2 Base, d=16; not OPT-350M 122.7",
+      "backbone": "CLIP ViT-B/32",
+      "decoder": "Frozen GPT-2 Base",
+      "training": "CE, 10 epochs; retrieval k=4 from COCO TRAIN",
+      "rows": [
+        {
+          "stage": "CE",
+          "BLEU1": null,
+          "BLEU4": 37.0,
+          "METEOR": 27.9,
+          "ROUGEL": null,
+          "CIDEr": 119.7,
+          "SPICE": 21.3
+        }
+      ],
+      "download_sha256": "522a5df0a0638ebd945da0f40eda4281a337d33a641a1607e5f553471ddf1b2a",
+      "verification": "Primary full text; own method row only; same Karpathy offline test; numeric table visually checked for PDFs / structured primary XML for VRST",
+      "scale": "Reported metric ×100",
+      "dataset": "MS COCO Karpathy TEST5000",
+      "CHAIR": "Not supplied in extracted comparison rows; no values imputed",
+      "discussed_in": [
+        "I",
+        "II"
+      ],
+      "comparison_section": "4.4.1",
+      "retrieved": "2026-12-01",
+      "trainable_parameters_million": 7,
+      "in_table1": false
+    },
+    {
+      "key": "osic",
+      "method": "OSIC",
+      "authors": [
+        "Bo Wang",
+        "Zhao Zhang",
+        "Mingbo Zhao",
+        "Xiaojie Jin",
+        "Mingliang Xu",
+        "Meng Wang"
+      ],
+      "year": 2024,
+      "venue": "IJCAI",
+      "pages": "1353–1361",
+      "doi": "10.24963/ijcai.2024/150",
+      "url": "https://ijcai.org/proceedings/2024/150",
+      "fulltext": "https://ijcai.org/proceedings/2024/0150.pdf",
+      "table": 1,
+      "pdf_page": 5,
+      "variant": "OSIC (ours), offline Karpathy; not online COCO table",
+      "backbone": "Swin Transformer (SwinT); no size variant assumed",
+      "decoder": "Transformer",
+      "training": "15 epochs XE + 15 epochs CIDEr SC training; beam=2",
+      "rows": [
+        {
+          "stage": "CE",
+          "BLEU1": 78.5,
+          "BLEU4": 38.0,
+          "METEOR": 29.1,
+          "ROUGEL": 58.3,
+          "CIDEr": 124.2,
+          "SPICE": null
+        },
+        {
+          "stage": "CIDEr optimization",
+          "BLEU1": 82.2,
+          "BLEU4": 41.0,
+          "METEOR": 29.8,
+          "ROUGEL": 60.2,
+          "CIDEr": 137.2,
+          "SPICE": null
+        }
+      ],
+      "download_sha256": "fe649e8c003df3bbe7fddf4035f9a20ca1b38b9a0d1cafa3e47b37dcb458fa42",
+      "verification": "Primary full text; own method row only; same Karpathy offline test; numeric table visually checked for PDFs / structured primary XML for VRST",
+      "scale": "Reported metric ×100",
+      "dataset": "MS COCO Karpathy TEST5000",
+      "CHAIR": "Not supplied in extracted comparison rows; no values imputed",
+      "discussed_in": [
+        "I",
+        "II"
+      ],
+      "comparison_section": "4.4.1",
+      "retrieved": "2026-12-01",
+      "in_table1": false
+    },
+    {
+      "key": "vipcap",
+      "method": "ViPCap",
+      "authors": [
+        "Taewhan Kim",
+        "Soeun Lee",
+        "Si-Woo Kim",
+        "Dong-Jin Kim"
+      ],
+      "year": 2025,
+      "venue": "AAAI",
+      "volume": 39,
+      "issue": 4,
+      "pages": "4320–4328",
+      "doi": "10.1609/aaai.v39i4.32454",
+      "url": "https://doi.org/10.1609/aaai.v39i4.32454",
+      "fulltext": "https://arxiv.org/pdf/2412.19289",
+      "table": 1,
+      "pdf_page": 5,
+      "variant": "ViPCap (Ours), 14M trainable; COCO Test columns only",
+      "backbone": "Frozen CLIP ViT-B/32",
+      "decoder": "Frozen GPT-2 Base",
+      "training": "Cross-entropy objective in Training Objective; retrieval k=3; epochs not supplied in cited setup",
+      "rows": [
+        {
+          "stage": "CE",
+          "BLEU1": null,
+          "BLEU4": 37.7,
+          "METEOR": 28.6,
+          "ROUGEL": null,
+          "CIDEr": 122.9,
+          "SPICE": 21.9
+        }
+      ],
+      "download_sha256": "3e61338278cec469f49b87105b03bc74498dd8bbf124a3718d0df1228736702f",
+      "verification": "Primary full text; own method row only; same Karpathy offline test; numeric table visually checked for PDFs / structured primary XML for VRST",
+      "scale": "Reported metric ×100",
+      "dataset": "MS COCO Karpathy TEST5000",
+      "CHAIR": "Not supplied in extracted comparison rows; no values imputed",
+      "discussed_in": [
+        "I",
+        "II"
+      ],
+      "comparison_section": "4.4.1",
+      "retrieved": "2026-12-01",
+      "trainable_parameters_million": 14,
+      "in_table1": false
+    },
+    {
+      "key": "vrst",
+      "method": "VRST",
+      "authors": [
+        "Xianghua Piao",
+        "Dong Jin",
+        "Min Jung Kwon",
+        "Yeong Hyeon Gu"
+      ],
+      "year": 2025,
+      "venue": "Scientific Reports",
+      "volume": 15,
+      "article": 44581,
+      "doi": "10.1038/s41598-025-28290-1",
+      "url": "https://www.nature.com/articles/s41598-025-28290-1",
+      "fulltext": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12738686/fullTextXML",
+      "table": 1,
+      "variant": "VRST (Ours), single model; excludes Table7 ensemble CIDEr141.9",
+      "backbone": "ResNeXt-101 grids + VinVL-X152 regions",
+      "decoder": "3 encoder / 3 decoder layers, d=512, 8 heads",
+      "training": "20 epochs XE + 30 epochs SCST",
+      "rows": [
+        {
+          "stage": "CE",
+          "BLEU1": 78.2,
+          "BLEU4": 38.6,
+          "METEOR": 29.2,
+          "ROUGEL": 58.4,
+          "CIDEr": 125.0,
+          "SPICE": 22.0
+        },
+        {
+          "stage": "CIDEr optimization",
+          "BLEU1": 82.6,
+          "BLEU4": 40.6,
+          "METEOR": 30.0,
+          "ROUGEL": 60.0,
+          "CIDEr": 138.9,
+          "SPICE": 23.7
+        }
+      ],
+      "download_sha256": "f10e6a6dacbab5b33c608e8cb546ce39709a45a643281d5747b2554f285c5961",
+      "verification": "Primary full text; own method row only; same Karpathy offline test; numeric table visually checked for PDFs / structured primary XML for VRST",
+      "scale": "Reported metric ×100",
+      "dataset": "MS COCO Karpathy TEST5000",
+      "CHAIR": "Not supplied in extracted comparison rows; no values imputed",
+      "discussed_in": [
+        "I",
+        "II"
+      ],
+      "comparison_section": "4.4.1",
+      "retrieved": "2026-12-01",
+      "in_table1": true
+    },
+    {
+      "key": "rorpcap",
+      "method": "RORPCap",
+      "authors": [
+        "Jinjing Gu",
+        "Tianbao Qin",
+        "Yuanyuan Pu",
+        "Zhengpeng Zhao"
+      ],
+      "year": 2025,
+      "publication_status": "arXiv v1",
+      "url": "https://arxiv.org/html/2508.07318v1",
+      "table": 1,
+      "training": "CE, 6 epochs; CLIP ViT-B/32 and partly finetuned GPT-2 small, Mamba mapping",
+      "trainable_parameters_million": 116,
+      "CHAIRs": null,
+      "rows": [
+        {
+          "stage": "CE",
+          "BLEU4": 36.7,
+          "METEOR": 28.8,
+          "CIDEr": 120.5,
+          "SPICE": 22.0
+        }
+      ],
+      "verification": "Primary arXiv HTML table1 own row and abs metadata, 2026-12-09",
+      "discussed_in": [
+        "I",
+        "II"
+      ],
+      "parameter_source": "Primary arXiv v1 Table2, trainable-parameter comparison paragraph",
+      "in_table1": true
+    },
+    {
+      "key": "racap",
+      "method": "RACap",
+      "authors": [
+        "Xiaosheng Long",
+        "Hanyu Wang",
+        "Zhentao Song",
+        "Kun Luo",
+        "Hongde Liu"
+      ],
+      "year": 2025,
+      "publication_status": "arXiv v1",
+      "url": "https://arxiv.org/html/2509.15883v1",
+      "table": 1,
+      "training": "Cross-entropy, CLIP/GPT-2 cross-attention; object-aware slots and S-P-O-E retrieval",
+      "trainable_parameters_million": 10.8,
+      "CHAIRs": null,
+      "rows": [
+        {
+          "stage": "CE",
+          "BLEU4": 37.9,
+          "METEOR": 28.8,
+          "CIDEr": 123.0,
+          "SPICE": 22.1
+        }
+      ],
+      "verification": "Primary arXiv HTML table1 own row, abstract parameter count and abs metadata, 2026-12-09",
+      "discussed_in": [
+        "I",
+        "II"
+      ],
+      "in_table1": true
+    },
+    {
+      "key": "barraco",
+      "method": "Transformer + CLIP ViT-B/16",
+      "authors": [
+        "Manuele Barraco",
+        "Marcella Cornia",
+        "Silvia Cascianelli",
+        "Lorenzo Baraldi",
+        "Rita Cucchiara"
+      ],
+      "year": 2022,
+      "venue": "CVPR Workshops",
+      "pages": "4661–4669",
+      "doi": "10.1109/CVPRW56347.2022.00512",
+      "url": "https://openaccess.thecvf.com/content/CVPR2022W/MULA/papers/Barraco_The_Unreasonable_Effectiveness_of_CLIP_Features_for_Image_Captioning_An_CVPRW_2022_paper.pdf",
+      "table": 1,
+      "pdf_page": 4,
+      "download_sha256": "7dd198823cbaa45ab3a047c83b6df1e25eeb3221ebda33ad0f74880b3711efa4",
+      "trainable_parameters_million": null,
+      "reported_backbone_parameters_million": 86.2,
+      "rows": [
+        {
+          "stage": "CE",
+          "BLEU4": 37.2,
+          "METEOR": 28.4,
+          "ROUGE_L": 57.5,
+          "CIDEr": 119.9,
+          "SPICE": 21.3
+        },
+        {
+          "stage": "SCST",
+          "BLEU4": 38.7,
+          "METEOR": 29.2,
+          "ROUGE_L": 58.8,
+          "CIDEr": 132.7,
+          "SPICE": 23.0
+        }
+      ],
+      "architecture": "encoder3 + decoder3; dim384; six heads; differs from internal parallel decoder512",
+      "discussed_in": [
+        "I",
+        "II"
+      ],
+      "verification": "Primary PDF table1 text and rendered page4 checked; not exact architectural reproduction.",
+      "in_table1": true
+    }
+  ],
+  "not_a_controlled_benchmark": true,
+  "not_a_sota_claim": true,
+  "secondary_table_rows_used": false,
+  "missing_values": "Empty table cells; not zeros; not inferred",
+  "own_results": "EVIDENCE_MANIFEST.json",
+  "publication_metadata_note": "AAAI DOI/title/pages/year verified also through Crossref; publisher HTML access blocked, author final arXiv PDF used. Nature web access redirected; publisher-deposited Europe PMC full-text XML used.",
+  "comparison_section": "4.4.1",
+  "comparison_scope": "Table1 CE only; other papers remain in related work.",
+  "citation_edit": "OD-VR-Cap and RGTranCNet discussed in I and II.1; publisher rechecked 2026-12-09",
+  "model_or_scorer_execution": false
+}

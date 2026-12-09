@@ -1,0 +1,77 @@
+{
+  "date": "2026-12-09",
+  "workflow": [
+    "citation-verification"
+  ],
+  "requested_author": "Nguyễn Văn Thịnh, HCMUE",
+  "retrieval": "Academic MCP absent; Crossref publisher-deposited metadata + primary journal HTML/PDF",
+  "verified": 2,
+  "works": [
+    {
+      "key": "odvrcap",
+      "doi": "10.15625/1813-9663/20929",
+      "title": "OD-VR-Cap: Image captioning based on detecting and predicting relationships between objects",
+      "authors": [
+        "Nguyen Van Thinh",
+        "Tran Van Lang",
+        "Van The Thanh"
+      ],
+      "journal": "Journal of Computer Science and Cybernetics",
+      "volume": 40,
+      "issue": 4,
+      "pages": "327–346",
+      "year": 2024,
+      "publisher_url": "https://vjs.ac.vn/jcc/article/view/20929",
+      "pdf_url": "https://vjs.ac.vn/index.php/jcc/article/download/20929/2543255818",
+      "claim_supported": "Predict object relationships; use regional and relational graph features with dual attention and an LSTM decoder.",
+      "notes": "Use author names from primary PDF; Crossref third-author family field contains a redundant Van.",
+      "crossref_sha256": "2f004d5e84e56bb4b3a1e0af0f84b5ec22d6bcad167beddfbc3f766a7a9ab007",
+      "primary_pdf_sha256": "70aece2ba2bcfbfc11a3a455f9ff51d2669f062c5356f37f74025067a070025b",
+      "primary_page_read_and_visually_inspected": 1,
+      "status": "verified",
+      "manuscript_placement": [
+        "I. Giới thiệu",
+        "II.1. Transformer và CLIP"
+      ],
+      "added_to_quantitative_comparison": false,
+      "publisher_rechecked": "2026-12-09"
+    },
+    {
+      "key": "rgtrancnet",
+      "doi": "10.15625/2525-2518/22381",
+      "title": "RGTranCNet: Effective image captioning model using cross-attention and semantic knowledge",
+      "authors": [
+        "Nguyen Van Thinh",
+        "Tran Van Lang",
+        "Van The Thanh"
+      ],
+      "journal": "Vietnam Journal of Science and Technology",
+      "volume": 64,
+      "issue": 1,
+      "pages": "123–138",
+      "year": 2026,
+      "publisher_url": "https://vjs.ac.vn/jst/article/view/22381",
+      "pdf_url": "https://vjs.ac.vn/jst/article/download/22381/pdf",
+      "claim_supported": "Combine regional features, relational graph representations and ConceptNet semantic knowledge using cross-attention in a Transformer decoder.",
+      "notes": "Crossref/online publication date15July2025; final PDF and issue64(1) carry2026. Cite the final issue year2026.",
+      "crossref_sha256": "3cac0724c4883a08b971b5988dc2728a63f27b409d15bf6bebce0cb9a9d7c209",
+      "primary_pdf_sha256": "0bb8a209181ea16793e8229c67f6d6c8ae103f3c152bad72ae471af584f9598f",
+      "primary_page_read_and_visually_inspected": 1,
+      "status": "verified",
+      "manuscript_placement": [
+        "I. Giới thiệu",
+        "II.1. Transformer và CLIP"
+      ],
+      "added_to_quantitative_comparison": false,
+      "publisher_rechecked": "2026-12-09"
+    }
+  ],
+  "claims_scope": "Only source/architecture statements; no performance superiority or numerical comparison imported",
+  "abstract_has_citations": false,
+  "primary_pdfs_in_source_zip": false,
+  "models_or_scorers_executed": false,
+  "edition": 24,
+  "new_unique_bibliography_entries": 0,
+  "academic_MCP_available": false,
+  "verification": "Existing verified primary-PDF records plus publisher HTML abstracts rechecked09Dec2026; no new score claims."
+}

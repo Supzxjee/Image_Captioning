@@ -2,6 +2,11 @@
 
 Cập nhật: 09/12/2026, giờ Việt Nam. File này là bản tóm tắt để tiếp tục công việc; protocol và artifacts được dẫn bên dưới mới là nguồn chi tiết. Không cần đọc toàn bộ lịch sử chat.
 
+## Bản thảo hiện tại — v24, 09/12/2026
+
+- Bổ sung OD-VR-Cap và RGTranCNet của Nguyễn Văn Thịnh và cộng sự vào Giới thiệu; mở rộng thảo luận riêng từng công trình ở II.1. Đã kiểm tra trang nhà xuất bản và DOI; vẫn 30 tài liệu duy nhất.
+- Nguồn: `docs/manuscript_vi_2026-12-09_rcpcap_v24/`. PDF và LaTeX ZIP v24 trong Downloads. 69 kiểm tra PASS; đã xem toàn bộ 13 trang. Bảng, công thức và số liệu giữ nguyên v23; không chạy model/scorer, không phát sinh kết quả cần ghi Sheet.
+
 ## Mục tiêu và cách làm việc
 
 - Theo đề cương người dùng nhắc lại05/11: **bắt buộc prompt đối tượng–quan hệ riêng ảnh → VLM semantic encoding → hợp nhất/căn chỉnh → Transformer sinh nhiều caption → kiểm soát hallucination/rerank**. Tăng CIDEr/giảm hallucination, không yêu cầu novelty; giữ hướng khác Fact-RAG của Tâm cùng lab. Global noun/verb banks không thay thế prompt riêng ảnh. A lịch sử khác kiến trúc chỉ là mốc tham khảo; đối chứng CSA/NoCSA phải ghi đúng cấu hình.
