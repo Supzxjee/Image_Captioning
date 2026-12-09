@@ -24,3 +24,5 @@ Người dùng đính chính nguồn BaselineCE43 là v2 (không phải v1). Gi�
 09/12/2026 — Nhận ZIP resume M2 CE43 và lần thứ ba Baseline SCST43. Kiểm tra bản lưu bằng metadata, nguồn mã, caption và số học các điểm đã chấm; lưu cache text và SHA, không nạp trọng số hay chạy scorer/model. Không sửa bản thảo trước khi xác nhận kết quả và nguồn Save Version mới.
 
 09/12/2026 — User yêu cầu dùng MCP thay vì mở trình duyệt cho Sheet. Dừng kiểm tra browser; chỉnh và xác minh ô/định dạng bằng connector MCP. Không tuyên bố đã xác nhận hiển thị các ô sau sửa bằng ảnh Google-rendered.
+
+09/12/2026 — Nhận Baseline SCST43 recovery v18, nguồn cùng notebook ducanh2403/baseline-ce-seed43-fresh-ce10; train vẫn v14/CEv3. Audit metadata/source/caption/CHAIR/CIDEr saved arithmetic; so Full43 endpoint2, không rerank baseline, không tự sửa bản thảo hay chạy model/scorer. Sheet chỉ MCP theo user.
