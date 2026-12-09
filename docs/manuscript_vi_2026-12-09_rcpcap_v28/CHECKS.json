@@ -1,0 +1,6 @@
+{
+  "status": "PASS",
+  "source_change": "Only table_published.tex changed versus v27",
+  "visual_review": "All 13 pages rendered; 12 pixel-identical to reviewed v27, page7 inspected",
+  "fulltext_verification_claimed": false
+}

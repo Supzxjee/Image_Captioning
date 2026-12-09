@@ -1,0 +1,57 @@
+{
+  "date": "2026-12-09",
+  "rows": [
+    {
+      "comparison": "Baseline–Full CE",
+      "b": 162,
+      "c": 99,
+      "p_exact": 0.00011578782725008508,
+      "p_Holm": 0.00023157565450017016
+    },
+    {
+      "comparison": "M2–Full CE",
+      "b": 132,
+      "c": 95,
+      "p_exact": 0.016685315944247835,
+      "p_Holm": 0.016685315944247835
+    },
+    {
+      "comparison": "DC–DCO CE",
+      "b": 49,
+      "c": 3,
+      "p_exact": 1.042677055806962e-11,
+      "p_Holm": 5.21338527903481e-11
+    },
+    {
+      "comparison": "DC–DCO SCST",
+      "b": 47,
+      "c": 2,
+      "p_exact": 4.355626970209414e-12,
+      "p_Holm": 2.6133761821256485e-11
+    },
+    {
+      "comparison": "Full–rerank SCST",
+      "b": 94,
+      "c": 25,
+      "p_exact": 1.3416994462479385e-10,
+      "p_Holm": 5.366797784991754e-10
+    },
+    {
+      "comparison": "Baseline–RCP-Cap SCST2",
+      "b": 201,
+      "c": 112,
+      "p_exact": 5.544874660913174e-07,
+      "p_Holm": 1.663462398273952e-06
+    }
+  ],
+  "scope": "Six manuscript comparisons specified after observing results; editorial amendment, not pre-registration.",
+  "new_pair": {
+    "both_flagged": 159,
+    "b": 201,
+    "c": 112,
+    "both_clear": 4528
+  },
+  "p_exact_new": 5.544874660913174e-07,
+  "p_Holm_new": 1.663462398273952e-06,
+  "models_or_scorers_run": false
+}
