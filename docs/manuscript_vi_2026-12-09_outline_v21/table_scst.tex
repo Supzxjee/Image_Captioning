@@ -1,0 +1,21 @@
+\begin{table}[H]\centering\small
+\caption{Diễn biến sau CE, SCST và lựa chọn đầu ra, seed 43.}\label{tab:scst}
+\setlength{\tabcolsep}{4pt}\begin{tabularx}{\linewidth}{>{\raggedright\arraybackslash}Xrrrrr}
+\toprule
+Thang đo & \shortstack{Baseline\\SCST 2} & Full CE & \shortstack{Full\\SCST 1} & \shortstack{Full\\SCST 2} & \shortstack{Full SCST 2\\+ rerank} \\
+\midrule
+BLEU-1 & 80,38 & 77,76 & 80,20 & 81,44 & \textbf{82,06} \\
+BLEU-4 & 39,18 & 37,79 & 40,26 & \textbf{40,36} & 40,04 \\
+METEOR & 28,43 & 28,81 & 28,82 & 29,12 & \textbf{29,34} \\
+ROUGE-L & 58,82 & 57,91 & 59,20 & 59,35 & \textbf{59,48} \\
+CIDEr & 128,07 & 121,98 & 129,61 & 132,55 & \textbf{132,85} \\
+SPICE & 22,23 & 21,83 & 22,66 & 23,06 & \textbf{23,55} \\
+CHAIRs (\%) & 7,20 & 4,06 & 5,06 & 5,42 & \textbf{4,04} \\
+CHAIRi (\%) & 4,65 & 2,80 & 3,34 & 3,56 & \textbf{2,69} \\
+Recall (\%) & 46,89 & 43,71 & 46,60 & 47,26 & \textbf{47,33} \\
+\midrule
+$b/c$ so với Full SCST 2 & – & – & – & – & $94/25$ \\
+$p$ sau Holm & – & – & – & – & $4{,}03\times10^{-10}$ \\
+\bottomrule\end{tabularx}
+\par\smallskip\begin{minipage}{\linewidth}\footnotesize SCST 1/2: số epoch học tiếp; các cột trước rerank lấy câu đầu beam. $b$: câu hết cờ, $c$: câu mới có cờ. $p$ thuộc họ năm phép so sánh ở Mục 4.3.\end{minipage}
+\end{table}

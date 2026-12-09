@@ -1,0 +1,1 @@
+V21 theo dàn ý 09/12/2026: so sánh công bố chỉ sau CE; phân tích SCST nội bộ và thêm Baseline SCST cùng seed. Bảy bảng, bốn hình, hai thuật toán gọn. Biên dịch main.tex bằng XeLaTeX/Tectonic, giữ các file .sty/.tex và figures. Cambria nếu máy có sẵn, TeX Gyre Termes là font thay thế; không kèm font thương mại. Tên tác giả để trống.
