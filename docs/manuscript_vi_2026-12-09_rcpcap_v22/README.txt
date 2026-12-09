@@ -1,0 +1,1 @@
+V22: tên phương pháp RCP-Cap (Region-Constrained Prompt Captioner), bước xếp hạng lại XHL. Cấu hình: mô hình cơ sở, cơ sở + M2, RCP-Cap, RCP-Cap với prompt bằng 0. Giữ số liệu và công thức v21; tác giả để trống. Biên dịch main.tex bằng XeLaTeX/Tectonic, giữ các file .sty/.tex và figures. Font Cambria nếu có sẵn, TeX Gyre Termes dự phòng; không kèm font thương mại.

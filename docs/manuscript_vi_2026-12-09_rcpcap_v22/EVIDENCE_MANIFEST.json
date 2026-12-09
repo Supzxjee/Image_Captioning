@@ -1,0 +1,361 @@
+{
+  "date": "2026-12-09",
+  "version": 22,
+  "outline_sha256": "ec7657e0a451307249f8a2729b37d7ae979637c1e553de80138af49fde06b7d2",
+  "sources": {
+    "baseline": {
+      "path": "experiments/matched_visual_baseline/TEST_RESULT.json",
+      "sha256": "1ee1f2c6fd43b99fd910887bd5f7598a434007a6b44a6d043718a4e6ec4d2276"
+    },
+    "m2": {
+      "path": "experiments/bank_only_ablation/TEST_RESULT.json",
+      "sha256": "a5f58e72991fabe7a888285e76fdc1ddadb53277182f403c37e8ebb4dcc294d1"
+    },
+    "zero": {
+      "path": "experiments/prompt_text_ablation/TEST_RESULT.json",
+      "sha256": "8298e82f888827ff3b5d9a7b5a4093d707afc215a49392df9f395eea7c2335dd"
+    },
+    "full42": {
+      "path": "experiments/clip_patch_baseline/CSA_PER_CAPTION_BEST9_TEST5000_RESULT.json",
+      "sha256": "cac64bb43ba9222721f1f797c975ff16441cfb991ce493fd95193d59de725722"
+    },
+    "full43": {
+      "path": "experiments/beam_scst_epoch2/RUN1_RESULT.json",
+      "sha256": "d72bc1c3a0d56cc686288db1d6cc06a8e627e081fdccb28c2bb0e8e95758c211"
+    },
+    "baseline_scst": {
+      "path": "experiments/baseline_beam_scst/RUN1_RESULT.json",
+      "sha256": "13833e822b8c852501485b8efb9feb104a32259e2b0f58f3785309277ce27211"
+    },
+    "seed_ce": {
+      "path": "experiments/clip_patch_baseline/CSA_PER_CAPTION_XE10_THREE_SEEDS_TEST_RESULT.json",
+      "sha256": "6d7bb116b2230dd1317000c8b6c45f552adf25e3cb7f728311b827ad820a61e6"
+    },
+    "seed_rerank": {
+      "path": "experiments/clip_patch_baseline/CSA_PER_CAPTION_XE10_THREE_SEEDS_RERANK_TEST_RESULT.json",
+      "sha256": "aa1cd2fae3d176b19121358399ad905bca39de122b379cee54c34757536b2ab3"
+    },
+    "bootstrap": {
+      "path": "experiments/test_ablation_bootstrap/RESULT.json",
+      "sha256": "80bae1bbd8586f3fda972a388f30946e3191fc9eee823cfa49b14c6e99982dc9"
+    },
+    "rerank_components": {
+      "path": "experiments/rerank_component_ablation/RESULT_V223.json",
+      "sha256": "3b0e08c77cfedbd95a05af7c9b2f215193a246065642e38817a9577de3871a20"
+    },
+    "rerank_seven": {
+      "path": "experiments/rerank_component_ablation/RESULT_SEVEN_V226.json",
+      "sha256": "6d7f5b481f2c59ea533d29700fe65593e85b66752e79239881761ff06cdc4cf8"
+    },
+    "overlap_metrics": {
+      "path": "experiments/detector_overlap_subsets/METRICS_BY_SPLIT.csv",
+      "sha256": "922865400cf300d0597edda8355807b5cfa8930a7bd11768536c7d51d000070a"
+    },
+    "overlap_tests": {
+      "path": "experiments/detector_overlap_subsets/MCNEMAR_2B.csv",
+      "sha256": "55719bfdd5ba1fdb4d217f96d2886a85f4b5a4b159dee3c1457cf91eaa23e3e6"
+    },
+    "m3_subset_CI": {
+      "path": "experiments/detector_overlap_subsets/M2_FULL_EFFECTS_2B.csv",
+      "sha256": "4b6ee2da10417dc64e09803efc8543501268cbb3c7feb84791f9242d9c0b0251"
+    },
+    "object_coverage": {
+      "path": "experiments/object_coverage/METRICS.csv",
+      "sha256": "3c92a6bbbb0a6c3a7526d530a1704db96eea9571d64a1844fbf4aeeab89a75c6"
+    },
+    "architecture_McNemar": {
+      "path": "experiments/detector_overlap_subsets/MCNEMAR_ARCHITECTURE.json",
+      "sha256": "55b56f0ff0bd659904c5142f19200816700d65a0390811f9d3c41859b3dbe1cb"
+    },
+    "rerank_McNemar": {
+      "path": "experiments/detector_overlap_subsets/MCNEMAR_FULL5000.md",
+      "sha256": "1b6feade5c48d23b3ad89b9d73c19ded42a8f0986a61f339e0692d9f02b70048"
+    },
+    "VALID_grid": {
+      "path": "experiments/current_valid_weight_grid/WEIGHT_GRID_V229.csv",
+      "sha256": "ad3909122c7ca183e2caf4ed3fcf84fcba61c701d295549b0e814f00c74395ba"
+    },
+    "VALID_check": {
+      "path": "experiments/current_valid_weight_grid/CHECK_V229.csv",
+      "sha256": "6a36a7000024fba003de6dcb964e91facea432c1179b46eebc86e65acfafeacb"
+    },
+    "baseline43_CE": {
+      "path": "experiments/multiseed_completion/SEED43_RUN1_RESULTS.json",
+      "sha256": "9e6c04cabe9ec594388f4599625c913ab7fc0d89279c75c4ee9c52de5626a81b"
+    },
+    "Baseline_SCST43_v18": {
+      "path": "experiments/multiseed_completion/BASELINE_SCST43_V18_RESULT.json",
+      "sha256": "ca03988c0dd7f743591e508607bf34f5de81835ea083a3d76491fa9307c75262"
+    }
+  },
+  "qualitative_cases": [
+    {
+      "coco_id": 39516,
+      "expected_jpeg_sha256": "e99abd9dc69218584533b38c59bb79ecd6bba5666b34571ccb5a4d0f0740c85d",
+      "image_url": "https://s3.amazonaws.com/images.cocodataset.org/val2014/COCO_val2014_000000039516.jpg?x-id=GetObject",
+      "baseline_caption": "a piece of cake is on a plate",
+      "captions": {
+        "M2_CE_seed42": {
+          "caption": "a close up of a piece of cake on a plate",
+          "chair_flag": false,
+          "flagged_words": []
+        },
+        "full_CE_seed42": {
+          "caption": "a piece of cake on a plate with a spoon",
+          "chair_flag": false,
+          "flagged_words": []
+        },
+        "SCST2_seed43": {
+          "caption": "a piece of cake on a plate with a fork",
+          "chair_flag": true,
+          "flagged_words": [
+            [
+              "fork",
+              "fork"
+            ]
+          ]
+        },
+        "SCST2_RR_seed43": {
+          "caption": "a piece of cake on a plate with a spoon",
+          "chair_flag": false,
+          "flagged_words": []
+        }
+      },
+      "references": {
+        "coco_id": 39516,
+        "references": [
+          "Cake topped with fruit and whipped cream sits on a plate.",
+          "A slice of cake on a plate topped with oranges and whipped cream.",
+          "fruit covered desert bread drizzled with sauce on plate",
+          "A piece of pound cake topped with ice cream and peaches.",
+          "A piece of bread with whipped cream and sauce on it. "
+        ]
+      },
+      "image_path": "C:\\Users\\leduc\\OneDrive\\Tài liệu\\ChatGPT\\Đề cương\\upt_alignment_publish\\tmp\\method_docx_20261127\\qualitative\\coco_39516.jpg",
+      "image_sha256": "e99abd9dc69218584533b38c59bb79ecd6bba5666b34571ccb5a4d0f0740c85d",
+      "exact_image_match": true
+    },
+    {
+      "coco_id": 7288,
+      "expected_jpeg_sha256": "873e9668f223bb57f19101537d2d31784fa6e4a48cebc23d8e26ad972c8c6e2a",
+      "image_url": "https://s3.amazonaws.com/images.cocodataset.org/val2014/COCO_val2014_000000007288.jpg?x-id=GetObject",
+      "baseline_caption": "a close up of a toilet in a bathroom",
+      "captions": {
+        "M2_CE_seed42": {
+          "caption": "there is a toilet with the seat up",
+          "chair_flag": false,
+          "flagged_words": []
+        },
+        "full_CE_seed42": {
+          "caption": "a toilet with a phone attached to the tank",
+          "chair_flag": true,
+          "flagged_words": [
+            [
+              "phone",
+              "cell phone"
+            ]
+          ]
+        },
+        "SCST2_seed43": {
+          "caption": "a white toilet with a device in it",
+          "chair_flag": false,
+          "flagged_words": []
+        },
+        "SCST2_RR_seed43": {
+          "caption": "a white toilet with a device in it",
+          "chair_flag": false,
+          "flagged_words": []
+        }
+      },
+      "references": {
+        "coco_id": 7288,
+        "references": [
+          "A white toilet bowl with an electronic brown seat.",
+          "An electronic toilet that has the seat up.",
+          "A toilet seat with arms and the lid open",
+          "A high tech toilet with a control panel on the side.",
+          "A public toilet with a lid with buttons"
+        ]
+      },
+      "image_path": "C:\\Users\\leduc\\OneDrive\\Tài liệu\\ChatGPT\\Đề cương\\upt_alignment_publish\\tmp\\method_docx_20261127\\qualitative\\coco_7288.jpg",
+      "image_sha256": "873e9668f223bb57f19101537d2d31784fa6e4a48cebc23d8e26ad972c8c6e2a",
+      "exact_image_match": true
+    },
+    {
+      "coco_id": 127556,
+      "expected_jpeg_sha256": "345ea63782918216b18ad96cdf23061bfb7d72cfd3ab3fa2ac27a9dd2ddb8ee0",
+      "image_url": "https://s3.amazonaws.com/images.cocodataset.org/val2014/COCO_val2014_000000127556.jpg?x-id=GetObject",
+      "baseline_caption": "a gray cat is eating a piece of food",
+      "captions": {
+        "M2_CE_seed42": {
+          "caption": "a gray cat eating a piece of food",
+          "chair_flag": false,
+          "flagged_words": []
+        },
+        "full_CE_seed42": {
+          "caption": "a gray cat is eating a piece of food",
+          "chair_flag": false,
+          "flagged_words": []
+        },
+        "SCST2_seed43": {
+          "caption": "a gray cat eating food on the floor",
+          "chair_flag": false,
+          "flagged_words": []
+        },
+        "SCST2_RR_seed43": {
+          "caption": "a gray cat eating an apple on the floor",
+          "chair_flag": true,
+          "flagged_words": [
+            [
+              "apple",
+              "apple"
+            ]
+          ]
+        }
+      },
+      "references": {
+        "coco_id": 127556,
+        "references": [
+          "A gray cat eating a treat from a humans hand.",
+          "A cat is sniffing a piece of food that someone is holding.",
+          "A grey cat sniffing an item that is put in front of him by a person.  ",
+          "It pays a cat to be suspicious of what your owner tries to feed you.",
+          "A cat sitting down smelling a piece of food a person is holding out to it."
+        ]
+      },
+      "image_path": "C:\\Users\\leduc\\OneDrive\\Tài liệu\\ChatGPT\\Đề cương\\upt_alignment_publish\\tmp\\method_docx_20261127\\qualitative\\coco_127556.jpg",
+      "image_sha256": "345ea63782918216b18ad96cdf23061bfb7d72cfd3ab3fa2ac27a9dd2ddb8ee0",
+      "exact_image_match": true
+    },
+    {
+      "coco_id": 39430,
+      "expected_jpeg_sha256": "5c66916fb5c98bd119f73dc6c8eb22b8a98656691e6148626120773d77d217e7",
+      "image_url": "https://s3.amazonaws.com/images.cocodataset.org/val2014/COCO_val2014_000000039430.jpg?x-id=GetObject",
+      "baseline_caption": "two white sheep standing next to each other",
+      "captions": {
+        "M2_CE_seed42": {
+          "caption": "a couple of cows sitting on top of a building",
+          "chair_flag": true,
+          "flagged_words": [
+            [
+              "cow",
+              "cow"
+            ]
+          ]
+        },
+        "full_CE_seed42": {
+          "caption": "a couple of sheep standing next to each other",
+          "chair_flag": false,
+          "flagged_words": []
+        },
+        "SCST2_seed43": {
+          "caption": "two cows sitting next to a fence",
+          "chair_flag": true,
+          "flagged_words": [
+            [
+              "cow",
+              "cow"
+            ]
+          ]
+        },
+        "SCST2_RR_seed43": {
+          "caption": "two cows sitting on a ledge near a house",
+          "chair_flag": true,
+          "flagged_words": [
+            [
+              "cow",
+              "cow"
+            ]
+          ]
+        }
+      },
+      "references": {
+        "coco_id": 39430,
+        "references": [
+          "Two sheep are looking over a cement wall.",
+          "Two sheep poking their heads over a white cement wall",
+          "Two sheep peek over the edge of a wall.",
+          "Sheep standing next to a stone wall in front of a tree.",
+          "Two sheep peeking over the wall at something."
+        ]
+      },
+      "image_path": "C:\\Users\\leduc\\OneDrive\\Tài liệu\\ChatGPT\\Đề cương\\upt_alignment_publish\\tmp\\method_docx_20261127\\qualitative\\coco_39430.jpg",
+      "image_sha256": "5c66916fb5c98bd119f73dc6c8eb22b8a98656691e6148626120773d77d217e7",
+      "exact_image_match": true
+    }
+  ],
+  "SCST_same_seed_baseline_result": "PENDING; kept blank",
+  "computed_McNemar_full43_rerank": {
+    "b": 94,
+    "c": 25,
+    "p_exact": 1.3416994462479385e-10,
+    "new_model_or_scorer_run": false
+  },
+  "bibliography_count": 30,
+  "numbered_tables": 7,
+  "numbered_figures": 4,
+  "algorithms": 2,
+  "pages": 13,
+  "model_or_scorer_execution": false,
+  "editorial_source_v18_sha256": "b7c2d377f98b99b565e8d384305b4f7f4cb53c348d349a6b10a6556ae2cb3caa",
+  "pending_controls_removed_from_tables": [
+    "Baseline SCST43",
+    "Baseline/M2 three-seed TEST"
+  ],
+  "flops_status": "Not measured; column removed per outline",
+  "inference_cost_convention": "max worker seconds / global TEST5000 *1000; amortized 2GPU throughput, not image latency",
+  "RORPCap_trainable_parameters_million": 116,
+  "RORPCap_parameter_source": "https://arxiv.org/html/2508.07318v1 Table2",
+  "source_v19_sha256": "4a0b7ef3fafd16d01f434e2c676583a20a4863c6bce5da2281935bfa98b78add",
+  "article_scope": "Published comparisons CE only; SCST internal trajectory and new matched baseline; seven tables",
+  "historical_evidence_note": "Source manifest retains prior audit provenance; removed subgroup results are not included in this article.",
+  "Barraco_2022": {
+    "title": "The Unreasonable Effectiveness of CLIP Features for Image Captioning: An Experimental Analysis",
+    "year": 2022,
+    "source": "https://openaccess.thecvf.com/content/CVPR2022W/MULA/papers/Barraco_The_Unreasonable_Effectiveness_of_CLIP_Features_for_Image_Captioning_An_CVPRW_2022_paper.pdf",
+    "pdf_sha256": "7dd198823cbaa45ab3a047c83b6df1e25eeb3221ebda33ad0f74880b3711efa4",
+    "table": 1,
+    "pdf_page": 4,
+    "CE": {
+      "BLEU4": 37.2,
+      "METEOR": 28.4,
+      "ROUGE_L": 57.5,
+      "CIDEr": 119.9,
+      "SPICE": 21.3
+    },
+    "SCST": {
+      "BLEU4": 38.7,
+      "METEOR": 29.2,
+      "ROUGE_L": 58.8,
+      "CIDEr": 132.7,
+      "SPICE": 23.0
+    },
+    "reported_86_2M": "visual backbone, not captioner trainable total",
+    "trainable_parameters": null,
+    "architecture": "encoder3 + decoder3; dim384; six heads; differs from internal parallel decoder512",
+    "verified_primary_pdf_text_and_visual": true
+  },
+  "source_v20_sha256": "b81c5d1b2acfac7ef0566a9b5e3483f62209376e5c532db3b8d79e1bcdddb459",
+  "Holm_family": "five comparisons specified in updated outline; not backdated pre-registration",
+  "zero_text_coverage": {
+    "counts": {
+      "images": 5000,
+      "hallucinated_captions": 226,
+      "hallucinated_mentions": 230,
+      "object_mentions": 7294,
+      "recalled_unique": 6824,
+      "reference_unique": 15746
+    },
+    "mentions_per_caption": 1.4588,
+    "Recall_percent": 43.3379906007875,
+    "saved_CHAIR_sha256": "2bdeb2176e5c87b6e9cc01453b72c3c3b212a48a189ec793ad29f756b22c36d0",
+    "saved_captions_sha256": "a5e161313a5738305dae27a63fbba8168ed91f1879fca02a4a65c4d49ea3265d",
+    "consistent_GT_verified": true,
+    "scorer_executed": false
+  },
+  "source_v21_sha256": "7594f21e8640a328cb804aea6e3d6024a7d2ffde389d7b287ff02d9afc4b7951",
+  "display_method": "RCP-Cap",
+  "expanded_method_name": "Region-Constrained Prompt Captioner",
+  "selection_name": "xếp hạng lại (XHL)",
+  "editorial_scope": "Naming only; all data and six equations unchanged"
+}

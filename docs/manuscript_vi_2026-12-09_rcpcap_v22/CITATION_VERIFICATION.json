@@ -1,0 +1,112 @@
+{
+  "date": "2026-12-09",
+  "workflow": "citation-verification",
+  "academic_search_MCP_available": false,
+  "fallback": "Web primary sources and prior verified local publication records",
+  "new_entries": [
+    {
+      "key": "rorpcap",
+      "status": "verified",
+      "primary_url": "https://arxiv.org/abs/2508.07318v1"
+    },
+    {
+      "key": "racap",
+      "status": "verified",
+      "primary_url": "https://arxiv.org/abs/2509.15883v1"
+    },
+    {
+      "key": "biten",
+      "status": "verified",
+      "primary_url": "https://openaccess.thecvf.com/content/WACV2022/papers/Biten_Let_There_Be_a_Clock_on_the_Beach_Reducing_Object_WACV_2022_paper.pdf"
+    },
+    {
+      "key": "dai",
+      "status": "verified",
+      "primary_url": "https://aclanthology.org/2023.eacl-main.156/"
+    },
+    {
+      "key": "tlc",
+      "status": "verified",
+      "primary_url": "https://openaccess.thecvf.com/content/WACV2024/papers/Petryk_Simple_Token-Level_Confidence_Improves_Caption_Correctness_WACV_2024_paper.pdf"
+    },
+    {
+      "key": "mocha",
+      "status": "verified",
+      "primary_url": "https://aclanthology.org/2024.emnlp-main.1263/"
+    },
+    {
+      "key": "yolo",
+      "status": "verified",
+      "primary_url": "https://docs.ultralytics.com/models/yolov8/"
+    },
+    {
+      "key": "mcnemar",
+      "status": "verified",
+      "primary_url": "https://doi.org/10.1007/BF02295996"
+    },
+    {
+      "key": "barraco",
+      "status": "verified",
+      "primary_url": "https://openaccess.thecvf.com/content/CVPR2022W/MULA/papers/Barraco_The_Unreasonable_Effectiveness_of_CLIP_Features_for_Image_Captioning_An_CVPRW_2022_paper.pdf",
+      "sha256": "7dd198823cbaa45ab3a047c83b6df1e25eeb3221ebda33ad0f74880b3711efa4",
+      "table": 1,
+      "pdf_page": 4,
+      "doi": "10.1109/CVPRW56347.2022.00512",
+      "visual_check": true
+    }
+  ],
+  "existing_entries": "Retained cited metadata from v17 references plus existing LITERATURE_COMPARISON/THINH_REFERENCES/INTRODUCTION_CITATION audit records",
+  "not_claiming_all_prior_sources_fetched_again": true,
+  "version": 22,
+  "parameter_audit": {
+    "RORPCap": {
+      "trainable_million": 116,
+      "source": "https://arxiv.org/html/2508.07318v1",
+      "table": 2,
+      "verified": true
+    },
+    "OSIC": {
+      "trainable_million": null,
+      "source": "https://ijcai.org/proceedings/2024/0150.pdf",
+      "status": "No scalar trainable parameter total found in primary paper; dash"
+    },
+    "VRST": {
+      "trainable_million": null,
+      "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12738686/fullTextXML",
+      "status": "No scalar trainable parameter total found in primary full-text XML; dash"
+    }
+  },
+  "retained_bibliography": [
+    "barraco",
+    "biten",
+    "bleu",
+    "caption_survey",
+    "chair",
+    "cider",
+    "clip",
+    "clipscore",
+    "coco",
+    "dai",
+    "karpathy",
+    "m2transformer",
+    "mcnemar",
+    "meteor",
+    "mocha",
+    "odvrcap",
+    "racap",
+    "rgtrancnet",
+    "rorpcap",
+    "rouge",
+    "scst",
+    "smallcap",
+    "spice",
+    "tlc",
+    "transformer",
+    "upt",
+    "vipcap",
+    "vit",
+    "vrst",
+    "yolo"
+  ],
+  "no_new_literature_claimed": true
+}

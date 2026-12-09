@@ -1,0 +1,9 @@
+{
+  "version": 22,
+  "source_v21_sha256": "7594f21e8640a328cb804aea6e3d6024a7d2ffde389d7b287ff02d9afc4b7951",
+  "name": "RCP-Cap",
+  "expanded_name": "Region-Constrained Prompt Captioner",
+  "reranking": "xếp hạng lại (XHL)",
+  "scope": "Naming/captions only; numeric results, math, English predictions and figure assets unchanged.",
+  "model_or_scorer_executed": false
+}
