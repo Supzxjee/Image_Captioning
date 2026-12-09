@@ -1,0 +1,1 @@
+Khôi phục RORPCap bản tạp chí DOI 10.1016/j.engappai.2026.114518; xác minh metadata qua Crossref và CIDEr/SPICE qua abstract nhà xuất bản. Chưa tiếp cận bảng toàn văn: không chuyển BLEU-4/METEOR/116M của preprint thành số đã xác minh. Dùng dấu ... (chờ đối chiếu) trong bản làm việc. RACap vẫn loại.

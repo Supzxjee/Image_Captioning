@@ -2,7 +2,12 @@
 
 Cập nhật: 09/12/2026, giờ Việt Nam. File này là bản tóm tắt để tiếp tục công việc; protocol và artifacts được dẫn bên dưới mới là nguồn chi tiết. Không cần đọc toàn bộ lịch sử chat.
 
-## Bản thảo hiện tại — v26, 09/12/2026
+## Bản thảo hiện tại — v27, 09/12/2026
+
+- Khôi phục RORPCap chính thức EAAI174:114518(2026), DOI10.1016/j.engappai.2026.114518; ref9. Metadata Crossref và abstract ScienceDirect xác nhận CIDEr120.5/SPICE22 sau CE Karpathy. Ba ô BLEU4/METEOR/params chờ bảng toàn văn (publisher403/API429), không lấy preprint gán cho bản tạp chí. RACap vẫn loại;29refs.
+- Nguồn `docs/manuscript_vi_2026-12-09_rcpcap_v27/`; PDF/ZIPv27 Downloads. Đã xem13trang, kiểm tra refs/tables PASS. Chờ PDF bản chính thức để hoàn tất3ô; khôngmodel/scorer/Sheet.
+
+### Bản v26 trước đó
 
 - Theo yêu cầu không dùng arXiv: bỏ RORPCap/RACap khỏi I, II, Bảng 1 và danh mục do chưa xác minh công bố chính thức. Thay sáu URL arXiv của các bài hội nghị bằng proceedings/DOI (Transformer, CLIP, ViT, COCO, Karpathy, SPICE); còn 28 tài liệu. Không thêm kết quả thay thế.
 - Nguồn `docs/manuscript_vi_2026-12-09_rcpcap_v26/`; PDF/LaTeX ZIP v26 trong Downloads. Kiểm tra refs/metadata/bảng/công thức PASS và xem toàn bộ 13 trang. Không chạy model/scorer/Sheet.

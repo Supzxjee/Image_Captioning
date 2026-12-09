@@ -1,0 +1,21 @@
+{
+  "version": 27,
+  "doi": "10.1016/j.engappai.2026.114518",
+  "publisher": "Elsevier",
+  "volume": "174",
+  "article": "114518",
+  "year": 2026,
+  "verified_metrics": {
+    "CIDEr": 120.5,
+    "SPICE": 22.0
+  },
+  "pending_final_fulltext": {
+    "BLEU-4": 36.7,
+    "METEOR": 28.8,
+    "trainable_parameters_M": 116
+  },
+  "pending_numbers_not_inserted": true,
+  "source": "https://www.sciencedirect.com/science/article/pii/S0952197626007992",
+  "limitation": "Publisher full text unavailable: HTTP403; Elsevier API HTTP429. Abstract indexed by web search; metadata Crossref confirmed.",
+  "source_v26_sha256": "be0eb3b89bf381084a603fb029e34414bb0231f10b08a6054bbf06447dad35b1"
+}
