@@ -20,3 +20,7 @@ Người dùng đính chính nguồn BaselineCE43 là v2 (không phải v1). Gi�
 08/12/2026 — Second SCST review: source auth passed, CE bind found no matching downloaded identity; no input_source files in ZIP. Do not infer wrong model or change seed/version silently. Prepare CPU-only inventory of exact Baseline CE43 v2 and v1, metadata only, no weights/model/scorer/GPU. Record names and matching recipe/best receipts; no latest fallback.
 
 08/12/2026 — User corrects Baseline CE43 source to v3. Deliver V3 SCST notebook, no v1/v2 probe required first. Keep reviewed CE best8 SHA and all training/source payloads and recipe; both source readers compile PASS. API/binary verification remains required at runtime. Earlier v2 empty/nonmatching Output failure is not proof of training defect.
+
+09/12/2026 — Nhận ZIP resume M2 CE43 và lần thứ ba Baseline SCST43. Kiểm tra bản lưu bằng metadata, nguồn mã, caption và số học các điểm đã chấm; lưu cache text và SHA, không nạp trọng số hay chạy scorer/model. Không sửa bản thảo trước khi xác nhận kết quả và nguồn Save Version mới.
+
+09/12/2026 — User yêu cầu dùng MCP thay vì mở trình duyệt cho Sheet. Dừng kiểm tra browser; chỉnh và xác minh ô/định dạng bằng connector MCP. Không tuyên bố đã xác nhận hiển thị các ô sau sửa bằng ảnh Google-rendered.

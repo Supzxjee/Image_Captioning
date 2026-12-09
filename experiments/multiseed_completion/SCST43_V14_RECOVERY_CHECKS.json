@@ -1,0 +1,47 @@
+{
+  "status": "STATIC_PASS_NOT_RUN",
+  "notebook": "C:\\Users\\leduc\\Downloads\\BASELINE_SCST43_V14_VALID_TEST_RECOVERY_2GPU.ipynb",
+  "bytes": 359831,
+  "sha256": "cde9c8eed13ec2687ec151c91fa8049c01e3168bd99e78dfe80f5f1fa9fd069d",
+  "runtime_fixtures": [
+    {
+      "training": "2.11.0+cu130",
+      "inference": "2.11.0+cu130",
+      "allowed": true
+    },
+    {
+      "training": "2.11.0+cu128",
+      "inference": "2.11.0+cu128",
+      "allowed": true
+    },
+    {
+      "training": "2.11.0+cu128",
+      "inference": "2.11.0+cu130",
+      "allowed": true
+    },
+    {
+      "training": "2.11.0+cu130",
+      "inference": "2.11.0+cu128",
+      "allowed": false
+    },
+    {
+      "training": "2.11.0+cpu",
+      "inference": "2.11.0+cpu",
+      "allowed": false
+    },
+    {
+      "training": "2.12.0+cu130",
+      "inference": "2.11.0+cu130",
+      "allowed": false
+    }
+  ],
+  "payloads_compiled": 32,
+  "training_source_hashes_preserved": true,
+  "neural_execution": false,
+  "training_commands_absent": true,
+  "source_version": "ducanh2403/baseline-ce-seed43-fresh-ce10/14",
+  "endpoint_sha256": {
+    "1": "dbdf48c2689d709806b38b75eca06767033a6a60acaee84d30dcfb6d4d586d36",
+    "2": "e9d321d6d8d14f30d6cfc86ea55437fd8761e195e9af03d6eb071cc26dae8ff2"
+  }
+}
