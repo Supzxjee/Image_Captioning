@@ -1,0 +1,366 @@
+% !TeX program = xelatex
+% UTF-8. Compile with XeLaTeX, LuaLaTeX or Tectonic.
+\documentclass[10pt,twoside]{article}
+\usepackage{journal-layout}
+\usepackage{graphicx,booktabs,tabularx,array,multirow}
+\usepackage{algorithm,algpseudocode}
+\usepackage{caption,subcaption,placeins,titlesec,microtype,needspace}
+\usepackage[hidelinks,unicode]{hyperref}
+\usepackage{xurl}
+\hypersetup{pdftitle={RCP-Cap: kết hợp đặc trưng thị giác và prompt đối tượng–quan hệ có ràng buộc vùng trong chú thích ảnh},pdfauthor={}}
+\renewcommand{\abstractname}{Tóm tắt}
+\renewcommand{\figurename}{Hình}
+\renewcommand{\tablename}{Bảng}
+\floatname{algorithm}{Thuật toán}
+\algrenewcommand\algorithmicrequire{\textbf{Đầu vào:}}
+\algrenewcommand\algorithmicensure{\textbf{Đầu ra:}}
+\renewcommand{\arraystretch}{1.13}
+\setlength{\emergencystretch}{2 em}
+\setlength{\parskip}{5pt}
+\AtBeginDocument{\setlength{\abovedisplayskip}{7pt plus2pt minus2pt}\setlength{\belowdisplayskip}{7pt plus2pt minus2pt}}
+\widowpenalty=10000\clubpenalty=10000
+\setcounter{topnumber}{2}\setcounter{bottomnumber}{2}\setcounter{totalnumber}{4}
+\renewcommand{\topfraction}{0.92}\renewcommand{\bottomfraction}{0.85}
+\renewcommand{\textfraction}{0.08}\renewcommand{\floatpagefraction}{0.78}
+\raggedbottom
+\newcommand{\Attn}{\operatorname{MHA}}
+\newcommand{\LN}{\operatorname{LN}}
+\newcommand{\sg}{\operatorname{sg}}
+\newcommand{\R}{\mathbb{R}}
+\newcommand{\full}{RCP-Cap}
+\newcommand{\rr}{XHL}
+\usepackage{float}\newcommand{\blank}{\phantom{00,00}}
+
+
+\renewcommand{\thesubsubsection}{\thesubsection.\arabic{subsubsection}}
+\titleformat{\paragraph}[block]{\fontsize{10}{12}\selectfont\bfseries}{}{0pt}{}
+\titlespacing*{\paragraph}{0pt}{6pt}{2pt}
+\begin{document}
+% Author information will be added in the final version.
+\renewcommand{\PaperAuthors}{}
+\renewcommand{\PaperAffiliation}{}
+\renewcommand{\PaperEmail}{}
+\renewcommand{\PaperShortTitle}{RCP-CAP: PROMPT ĐỐI TƯỢNG–QUAN HỆ CÓ RÀNG BUỘC VÙNG}
+\PaperTitleBlock{RCP-Cap: kết hợp đặc trưng thị giác và prompt đối tượng–quan hệ có ràng buộc vùng trong chú thích ảnh}
+\begin{abstract}
+Chú thích ảnh cần mô tả nội dung chính đồng thời hạn chế nhắc đến đối tượng không xuất hiện trong ảnh. Bài báo đề xuất RCP-Cap, phương pháp kết hợp đặc trưng thị giác với ngân hàng ngữ nghĩa và prompt đối tượng–quan hệ có ràng buộc vùng. Véc-tơ prompt, đặc trưng ROI và hình học được hợp nhất thành slot, bổ sung vào hai bộ nhớ đối tượng và quan hệ bằng chú ý chéo có mặt nạ. Transformer Decoder sinh năm ứng viên; đầu ra được lựa chọn bằng điểm decoder, độ phù hợp ảnh–văn bản và tính nhất quán đối tượng. Trong đối chứng cùng seed trên MS COCO Karpathy, mô hình sau CE tăng CIDEr từ 119,96 của mô hình cơ sở lên 121,64 và giảm CHAIRs từ 5,22\% xuống 3,96\% ($p=0{,}0002$ sau hiệu chỉnh Holm). Sau hai epoch SCST cùng seed, RCP-Cap đạt CIDEr 132,55 so với 128,07 của mô hình cơ sở và giảm CHAIRs từ 7,20\% xuống 5,42\%; xếp hạng lại giảm tiếp còn 4,04\%. Trong các thực nghiệm, SCST tăng CIDEr đồng thời làm tăng ảo giác đối tượng; bổ sung M3 giảm CHAIRs từ 4,70\% xuống 3,96\% và duy trì độ bao phủ đối tượng. Kết quả cho thấy lợi ích của việc kết hợp ngữ nghĩa gắn vùng với lựa chọn chú thích bằng nhiều tín hiệu.
+\end{abstract}
+\noindent{\fontsize{9}{10.6}\selectfont\textbf{Từ khóa—}chú thích ảnh; Transformer; prompt đối tượng–quan hệ; căn chỉnh theo vùng; ảo giác đối tượng.\par}
+
+\section{Giới thiệu}
+Chú thích ảnh là bài toán sinh mô tả bằng ngôn ngữ tự nhiên từ nội dung thị giác, phục vụ tiếp cận thông tin, tìm kiếm và quản lý dữ liệu đa phương tiện~\cite{caption_survey}. Một mô tả hữu ích cần đồng thời diễn đạt nội dung chính và phản ánh đúng những gì xuất hiện trong ảnh. Trong thực tế, câu sinh ra có thể đúng về chủ đề nhưng chứa một danh từ không có bằng chứng thị giác. Hiện tượng ảo giác đối tượng này làm giảm độ tin cậy của hệ thống, nhất là khi người dùng dựa vào chú thích để hiểu một ảnh mà họ không trực tiếp quan sát~\cite{chair}.
+
+Transformer~\cite{transformer,m2transformer} cung cấp cơ chế chú ý để kết hợp các vị trí ảnh với phần câu đã sinh. CLIP~\cite{clip} bổ sung biểu diễn ảnh–văn bản từ tiền huấn luyện quy mô lớn. Barraco và cộng sự~\cite{barraco} cho thấy đặc trưng CLIP kết hợp Transformer đã tạo thành một mốc đối chiếu mạnh. Do đó, việc phát triển mô hình không chỉ đặt ở nâng điểm tương đồng với chú thích tham chiếu, mà còn ở cách khai thác thông tin bổ sung để mô tả trung thực hơn khi đặc trưng thị giác và kiến thức ngôn ngữ chưa hoàn toàn thống nhất.
+
+Nghiên cứu đề xuất Region-Constrained Prompt Captioner (RCP-Cap), mô hình kết hợp thông tin thị giác và prompt đối tượng–quan hệ có ràng buộc vùng. Prompt và truy xuất là các hướng phổ biến để đưa ngữ nghĩa vào mô hình. SmallCap~\cite{smallcap} dùng chú thích truy hồi làm prompt cho mô hình ngôn ngữ; ViPCap~\cite{vipcap} chuyển ngữ nghĩa truy hồi thành prompt thị giác. RORPCap~\cite{rorpcap} tổ chức thông tin theo các từ chỉ đối tượng và quan hệ, còn RACap~\cite{racap} khai thác cấu trúc quan hệ trong văn bản truy hồi. Ở hướng cải thiện biểu diễn ảnh, VRST~\cite{vrst} khai thác quan hệ không gian giữa các đối tượng. Những kết quả này cho thấy lợi ích của thông tin bổ sung, đồng thời đặt ra yêu cầu liên kết thông tin đó với các vùng ảnh phù hợp.
+
+OD-VR-Cap~\cite{odvrcap} khai thác phát hiện đối tượng và dự đoán quan hệ để hỗ trợ sinh chú thích, trong khi RGTranCNet~\cite{rgtrancnet} kết hợp đặc trưng thị giác với kiến thức ngữ nghĩa thông qua chú ý chéo. Hai phương pháp cho thấy vai trò của thông tin đối tượng và quan hệ trong việc bổ sung ngữ nghĩa cho mô hình chú thích ảnh.
+
+Đối với ảo giác đối tượng, Rohrbach và cộng sự~\cite{chair} đưa ra CHAIR để đánh giá ở mức câu và mức lần nhắc. Biten và cộng sự~\cite{biten} khảo sát thiên lệch đồng xuất hiện; Dai và cộng sự~\cite{dai} phân tích vai trò của biểu diễn thị giác và căn chỉnh ảnh–văn bản. TLC~\cite{tlc} dùng độ tin cậy mức token để hỗ trợ lựa chọn câu, trong khi MOCHa~\cite{mocha} kết hợp nhiều mục tiêu nhằm cân bằng tính trung thực với lượng nội dung mô tả. Các nghiên cứu này cho thấy điểm chất lượng câu và mức ảo giác cần được xem xét đồng thời.
+
+RCP-Cap kết hợp đặc trưng CLIP với prompt đối tượng–quan hệ có ràng buộc vùng. Một nguồn ngữ nghĩa toàn cục được xây dựng từ chú thích TRAIN; thông tin riêng của từng ảnh được tổ chức thành các slot chứa véc-tơ prompt, đặc trưng ROI và hình học. Chú ý chéo có mặt nạ giới hạn các patch được cập nhật từ từng slot. Hai bộ nhớ đối tượng và quan hệ sau cập nhật được đưa vào Transformer Decoder để sinh các chú thích ứng viên.
+
+Ở đầu ra, hệ thống kết hợp điểm decoder, độ phù hợp ảnh–văn bản và tính nhất quán đối tượng để lựa chọn một trong năm câu. Cơ chế này được phân tích trên cùng các ứng viên để làm rõ ảnh hưởng của từng tín hiệu. Đồng thời, số đối tượng được nhắc và recall được theo dõi cùng CHAIR nhằm phân biệt mức giảm lỗi với việc mô hình chỉ mô tả ít đối tượng hơn. Toàn bộ thực nghiệm nội bộ sử dụng đặc trưng CLIP ViT-B/16, cùng bộ chia dữ liệu và quy tắc đánh giá.
+
+\begin{samepage}
+Ba đóng góp chính của nghiên cứu gồm:
+\begin{itemize}\setlength{\itemsep}{2pt}
+\item Xây dựng RCP-Cap với cơ chế kết hợp prompt đối tượng–quan hệ, đặc trưng ROI và hình học thành slot; dùng mặt nạ vùng để định hướng cập nhật hai bộ nhớ thị giác trước giải mã.
+\item Đề xuất cơ chế xếp hạng lại cho RCP-Cap dựa trên điểm decoder, ảnh–văn bản và nhất quán đối tượng; khảo sát sự đánh đổi giữa chất lượng câu, ảo giác và độ bao phủ trên cùng tập ứng viên.
+\item Đánh giá RCP-Cap trên MS COCO bằng đối chứng cùng cấu trúc decoder, ablation M2/M3 và nội dung prompt, bảy tổ hợp XHL, khảo sát trọng số, nhiều seed của mô hình đầy đủ và kiểm định ghép cặp theo ảnh.
+\end{itemize}
+\end{samepage}
+Phần II trình bày công trình liên quan; Phần III mô tả phương pháp; Phần IV báo cáo thiết lập, kết quả và các thí nghiệm thành phần; Phần V kết luận và nêu hướng phát triển.
+
+\section{Công trình liên quan}
+\subsection{Chú thích ảnh dựa trên Transformer và CLIP}
+Kiến trúc encoder–decoder biểu diễn ảnh thành một tập véc-tơ, sau đó sinh câu theo từng token. Cơ chế chú ý của Transformer~\cite{transformer} cho phép decoder truy cập các vị trí ảnh tùy theo phần câu đã sinh. Meshed-Memory Transformer~\cite{m2transformer} khai thác các kết nối và bộ nhớ trong mô hình chú thích ảnh, cho thấy cấu trúc truyền thông tin có vai trò bên cạnh chất lượng đặc trưng đầu vào. Vision Transformer~\cite{vit} biểu diễn ảnh bằng các patch; CLIP~\cite{clip} đưa ảnh và văn bản vào không gian biểu diễn hỗ trợ so khớp xuyên phương thức. Barraco và cộng sự~\cite{barraco} sử dụng Transformer encoder–decoder chiều 384 để khảo sát đặc trưng CLIP. Cấu hình ViT-B/16 đạt 119,9 CIDEr sau CE, tạo mốc đối chiếu cùng backbone cho nghiên cứu này.
+
+VRST~\cite{vrst} kết hợp đặc trưng lưới và đặc trưng vùng để mô hình hóa quan hệ không gian. OD-VR-Cap~\cite{odvrcap} dự đoán quan hệ giữa các đối tượng để tạo đồ thị biểu diễn ảnh. Mô hình dùng chú ý kép trên vùng đối tượng và đỉnh của đồ thị quan hệ, kết hợp LSTM để sinh chú thích. RGTranCNet~\cite{rgtrancnet} kết hợp đặc trưng vùng, đồ thị quan hệ và kiến thức ConceptNet trong kiến trúc Transformer; chú ý chéo được sử dụng để hợp nhất thông tin thị giác và ngữ nghĩa. Hai công trình khai thác thông tin quan hệ theo các cấu trúc đồ thị và kiến thức bổ sung, còn RCP-Cap tập trung vào prompt đối tượng–quan hệ riêng ảnh và mặt nạ cập nhật gắn với ROI. Trong hệ thống hiện tại, đặc trưng CLIP được giữ cố định, còn phép chiếu, các khối kết hợp và decoder được học trên dữ liệu chú thích. Điểm tập trung là cách đưa ngữ nghĩa riêng ảnh vào các vị trí thị giác liên kết với ROI và đánh giá tác động đối với lỗi đối tượng.
+
+\subsection{Prompt và truy xuất thông tin ngữ nghĩa}
+SmallCap~\cite{smallcap} đưa chú thích truy hồi vào decoder ngôn ngữ tiền huấn luyện; ViPCap~\cite{vipcap} khai thác văn bản truy hồi ở phía biểu diễn thị giác. Hai hướng này bổ sung ngữ nghĩa từ các ảnh liên quan, nhưng thông tin truy hồi có thể chứa chi tiết chỉ đúng với ảnh nguồn.
+
+RORPCap~\cite{rorpcap} rút các từ chỉ đối tượng và quan hệ để xây dựng prompt, kết hợp với đặc trưng thị giác được ánh xạ qua mạng Mamba rồi đưa vào GPT-2. Cách biểu diễn này tổ chức nội dung theo thành phần ngữ nghĩa thay vì chỉ dựa vào một véc-tơ ảnh toàn cục. Tuy nhiên, các từ chỉ đối tượng và quan hệ trong prompt cần được xem xét cùng bằng chứng không gian của ảnh; điểm tương đồng ngữ nghĩa riêng lẻ chưa xác định vị trí mà thông tin đó mô tả.
+
+RACap~\cite{racap} trích các thành phần chủ thể, vị ngữ, đối tượng và môi trường từ văn bản truy hồi, sau đó kết hợp với các slot thị giác để bổ sung biểu diễn quan hệ. So với truy hồi nguyên câu, cấu trúc này làm rõ thành phần tham gia và mối liên hệ trong mô tả. Nguồn ngữ nghĩa vẫn xuất phát từ nội dung truy hồi, nên việc đưa thông tin ấy vào bộ sinh cần cân nhắc mức phù hợp với ảnh đích.
+
+Trong RCP-Cap, nguồn ngữ nghĩa toàn cục được xây dựng từ chú thích TRAIN, còn prompt riêng ảnh được tạo từ dự đoán đối tượng và tương tác. Mỗi slot kết hợp ngôn ngữ với đặc trưng ROI và hình học. Liên kết ROI đồng thời xác định các patch được phép cập nhật trong M3, qua đó gắn nội dung prompt với vị trí ảnh trước khi giải mã. Phạm vi nghiên cứu tập trung vào cách kết hợp và điều hướng thông tin này; độ đo chất lượng câu, ảo giác và độ bao phủ được báo cáo đồng thời.
+
+\subsection{Ảo giác đối tượng và lựa chọn chú thích}
+CHAIR~\cite{chair} đối chiếu đối tượng được nhắc trong câu với chú giải ảnh để đo lỗi ở mức câu và mức lần nhắc. Biten và cộng sự~\cite{biten} dùng tăng cường dữ liệu để giảm ảnh hưởng của thống kê đồng xuất hiện. Dai và cộng sự~\cite{dai} khảo sát đặc trưng thị giác và mục tiêu tiền huấn luyện, nhấn mạnh vai trò căn chỉnh mức token. Các kết quả đó cho thấy khả năng nhận diện đúng đối tượng không thể chỉ được suy ra từ độ trôi chảy hoặc điểm CIDEr.
+
+TLC của Petryk và cộng sự~\cite{tlc} đánh giá tính đúng của chú thích bằng độ tin cậy mức token, có thể dùng để chọn lại ứng viên. MOCHa~\cite{mocha} kết hợp mục tiêu về tính trung thực và mức đầy đủ trong học tăng cường, đồng thời đưa ra OpenCHAIR cho từ vựng mở. Bài báo này dùng lựa chọn sau giải mã với tín hiệu ảnh–văn bản và detector. Độ đo CHAIR được kết hợp với độ bao phủ để khảo sát đồng thời tính trung thực và lượng nội dung được mô tả.
+\section{Phương pháp đề xuất}
+\subsection{Kiến trúc tổng quan}
+Hình~\ref{fig:pipeline} trình bày kiến trúc RCP-Cap. Mô hình sinh chú thích $y=(y_1,\ldots,y_L)$ cho ảnh $I$ theo phân phối tự hồi quy $p_\theta(y\mid I)$. Trong Hình~\ref{fig:pipeline}, M1 tạo các véc-tơ biểu diễn ngữ nghĩa danh từ và động từ; M2 kết hợp các véc-tơ này với đặc trưng CLIP để tạo bộ nhớ đối tượng $V_o$ và bộ nhớ quan hệ $V_r$. M3 đưa prompt riêng ảnh vào hai bộ nhớ thông qua liên kết với vùng quan tâm (ROI). Decoder sinh năm chú thích ứng viên; hệ thống lựa chọn đầu ra dựa trên xác suất sinh, độ phù hợp ảnh–văn bản và tính nhất quán đối tượng.
+
+\begin{figure}[H]
+\centering\includegraphics[width=0.95\linewidth]{figures/pipeline.pdf}
+\caption{Kiến trúc RCP-Cap. M1 xây dựng các tập véc-tơ ngữ nghĩa; M2 kết hợp chúng với đặc trưng ảnh; M3 bổ sung prompt đối tượng–quan hệ gắn vùng. Decoder sinh các ứng viên để lựa chọn chú thích cuối.}
+\label{fig:pipeline}
+\end{figure}
+
+Bộ mã hóa CLIP ViT-B/16~\cite{clip} được giữ cố định trọng số, biểu diễn ảnh $224\times224$ thành 197 token. Sau khi loại token CLS, 196 véc-tơ patch trên lưới $14\times14$ tạo ma trận $X\in\R^{196\times768}$. Phép chiếu tuyến tính có thể học $V=XW_p+b_p$ đưa các véc-tơ về 512 chiều. Thứ tự patch được giữ nguyên qua M2 và M3 để xác định liên kết không gian với ROI.
+
+\subsection{Xây dựng ngân hàng ngữ nghĩa (M1)}
+M1 xây dựng hai ngân hàng ngữ nghĩa, tức hai ma trận lưu các véc-tơ biểu diễn danh từ và động từ. Công cụ spaCy \texttt{en\_core\_web\_sm} gán nhãn từ loại và đưa từ về dạng gốc (lemma) trong chú thích TRAIN. Danh từ và động từ được tách riêng, giữ các lemma xuất hiện ít nhất 5 lần và loại trùng. Mỗi lemma được đưa vào một trong hai mẫu ``a photo of a \{lemma\}'' hoặc ``a photo contains the action of \{lemma\}'', rồi mã hóa bằng CLIP ViT-B/16. Chuẩn hóa $L_2$ từng véc-tơ tạo $B_n\in\R^{5269\times512}$ và $B_v\in\R^{1594\times512}$. Mỗi hàng ứng với một lemma; hai ma trận được giữ cố định khi huấn luyện và không sử dụng chú thích VALID hoặc TEST.
+
+\subsection{Căn chỉnh thị giác–ngữ nghĩa (M2)}
+\label{sec:m2}
+M2 tổng hợp các véc-tơ danh từ và động từ trong $B_n,B_v$ thành hai tập véc-tơ đại diện, sau đó kết hợp chúng với đặc trưng thị giác qua ba khối căn chỉnh. Hai khối đầu tạo bộ nhớ đối tượng $V_o$; khối cuối tạo bộ nhớ quan hệ $V_r$. Mỗi bộ nhớ gồm $N=196$ véc-tơ patch, chiều $d=512$.
+
+\subsubsection*{Tổng hợp các véc-tơ ngữ nghĩa}
+Với ma trận $B\in\R^{M\times d}$, trọng số có thể học kết hợp $M$ véc-tơ đầu vào thành $K=150$ véc-tơ đại diện (prototype):
+\begin{equation}
+A=\operatorname{softmax}_{M}\!\bigl(f_a(BW_a)\bigr)\in\R^{M\times K},\qquad
+P=A^\top(BW_b)\in\R^{K\times d}.
+\label{eq:aggregation}
+\end{equation}
+$W_a\in\R^{d\times K}$ và $W_b\in\R^{d\times d}$ là các phép chiếu không có hệ số tự do (bias). Mạng MLP $f_a$ gồm hai lớp $K\!\rightarrow\!K\!\rightarrow\!K$, có bias và ReLU ở giữa. Softmax chuẩn hóa theo $M$ hàng, bảo đảm $\sum_m A_{mj}=1$. Do đó, mỗi hàng của $P$ là tổng có trọng số của các véc-tơ đã chiếu. Hai bộ tham số độc lập tạo $P_n,P_v\in\R^{150\times512}$ cho danh từ và động từ. Các tham số được học cùng mô hình, dùng chung cho mọi ảnh.
+
+\subsubsection*{Điều chỉnh trọng số của véc-tơ đại diện theo ảnh}
+Với bộ nhớ thị giác $U=(u_i)_{i=1}^{N}$ và các véc-tơ đại diện $P=(p_j)_{j=1}^{K}$, mô hình tính tương đồng cosine giữa từng cặp $p_j,u_i$. Các trọng số theo patch $a_{ji}$, mức tương đồng tổng hợp $r_j$ và véc-tơ sau điều chỉnh $t_j$ được xác định bởi
+\begin{equation}
+\begin{aligned}
+s_{ji}&=\left\langle\frac{p_j}{\max(\lVert p_j\rVert_2,\varepsilon)},\frac{u_i}{\max(\lVert u_i\rVert_2,\varepsilon)}\right\rangle,
+& a_{ji}&=\frac{\exp(s_{ji}/\tau)}{\sum_{l=1}^{N}\exp(s_{jl}/\tau)},\\
+r_j&=\sum_{i=1}^{N}a_{ji}s_{ji},
+& \beta_j&=\frac{\exp(r_j)}{\sum_{l=1}^{K}\exp(r_l)},\qquad t_j=\beta_jp_j.
+\end{aligned}
+\label{eq:cosine}
+\end{equation}
+Hệ số điều chỉnh softmax $\tau=0{,}1$ được giữ cố định; $\varepsilon=10^{-6}$ tránh chia cho 0. Softmax thứ nhất chuẩn hóa trên các patch, softmax thứ hai trên các véc-tơ đại diện. Kết quả $T=(t_j)_{j=1}^{K}\in\R^{150\times512}$ vẫn giữ đủ 150 véc-tơ, với độ lớn được điều chỉnh theo nội dung ảnh. Phép tính sử dụng $U$ trước self-attention và toàn bộ 196 patch hợp lệ.
+
+\subsubsection*{Chú ý nội bộ, chú ý chéo và hợp nhất đặc trưng}
+Chú ý nội bộ (self-attention) sử dụng $U$ làm query, key và value. Đầu ra được cộng với $U$, chuẩn hóa bằng LayerNorm, rồi đi qua mạng truyền thẳng theo từng vị trí (FFN) cùng một kết nối dư và LayerNorm để tạo $H$. Chú ý chéo (cross-attention) tiếp tục dùng $H$ làm query, $T$ làm key/value; cùng chuỗi cộng dư, LayerNorm và FFN tạo trạng thái $C$. Cả hai phép chú ý có tám head, mỗi head 64 chiều; hai FFN độc lập có chiều $512\!\rightarrow\!2048\!\rightarrow\!512$, ReLU và bias. Dropout 0,2 được áp dụng trong attention, giữa hai lớp FFN và trước các phép cộng dư.
+
+Một lớp tuyến tính không bias nhận véc-tơ ghép $[H_i;C_i]$ tại patch $i$, sau đó qua sigmoid để tạo hệ số $g_i\in(0,1)$. Đầu ra tại patch là $g_iH_i+(1-g_i)C_i$; mỗi hệ số được dùng chung cho 512 chiều. Ba khối có cấu trúc giống nhau nhưng tham số độc lập. Khối đối tượng thứ nhất nhận $V,P_n$ và trả về $V_1,T_1$. Khối thứ hai điều chỉnh tiếp $T_1$ theo $V_1$ để tạo $V_o$; khối quan hệ kết hợp $V_o$ với $P_v$ để tạo $V_r$. Các véc-tơ đại diện sau điều chỉnh chỉ được dùng bên trong các khối; $V_o,V_r\in\R^{196\times512}$ được chuyển sang M3. M2 được học thông qua mục tiêu sinh chú thích; $V_r$ là bộ nhớ đặc trưng quan hệ dùng cho decoder.
+
+\subsection{Bộ thích nghi prompt có ràng buộc vùng (M3)}
+\label{sec:adapter}
+M3 kết hợp véc-tơ prompt, đặc trưng vùng và thông tin hình học thành một véc-tơ gọi là slot. Các slot bổ sung thông tin vào $V_o,V_r$ thông qua chú ý chéo có mặt nạ vùng (Hình~\ref{fig:m3}).
+
+\begin{figure}[!htbp]
+\centering\includegraphics[width=0.95\linewidth]{figures/m3.png}
+\caption{Bộ thích nghi prompt có ràng buộc vùng (M3) của RCP-Cap. Đặc trưng vùng của cả hai nhánh được trích từ $V_o$ trước cập nhật. Truy vấn và kết nối dư sử dụng $V_o$ ở nhánh đối tượng, $V_r$ ở nhánh quan hệ.}
+\label{fig:m3}
+\end{figure}
+
+\subsubsection*{Liên kết prompt với vùng ảnh}
+UPT~\cite{upt} dự đoán tương tác người–đối tượng cùng các hộp giới hạn của hai thực thể. Mỗi hộp UPT được ghép với hộp YOLO cùng lớp nếu IoU $\geq0{,}5$. ROI từ YOLO xác định vùng lấy đặc trưng và mặt nạ chú ý; thông tin hình học của hộp UPT được đưa vào slot. Mỗi ảnh có tối đa 8 slot đối tượng liên kết với từng ROI và 3 slot quan hệ liên kết với các cặp ROI chủ thể–đối tượng.
+
+\subsubsection*{Kết hợp đặc trưng ngôn ngữ, vùng ảnh và hình học}
+Bộ mã hóa văn bản CLIP tạo véc-tơ prompt đối tượng $t_o$ và prompt quan hệ $t_r$, cùng có 512 chiều. Đặc trưng vùng được lấy từ $V_o$ trước cập nhật; trọng số $w_i(b)$ tỷ lệ với diện tích giao của ROI $b$ và patch $i$, chuẩn hóa tổng bằng 1 trong hệ tọa độ của đặc trưng lưu sẵn. Hai loại slot được tính bằng
+\begin{equation}
+u(b)=\sum_{i=1}^{196}w_i(b)V_{o,i},\qquad
+z_o=f_o\bigl([t_o;u(b);\gamma_o]\bigr),\quad
+z_r=f_r\bigl([t_r;u(b_s);u(b_o);\gamma_r]\bigr).
+\label{eq:slots}
+\end{equation}
+$\gamma_o\in\R^4$ và $\gamma_r\in\R^8$ chứa thông tin hình học của một hộp và một cặp hộp. Hai MLP $f_o,f_r$ có ReLU, lần lượt ánh xạ 1028 và 1544 chiều về 512 chiều.
+
+\subsubsection*{Cập nhật bộ nhớ bằng chú ý chéo có mặt nạ}
+Mặt nạ $M_{ij}=0$ nếu slot $j$ hợp lệ và patch $i$ có diện tích giao dương với ROI liên kết, bằng $-\infty$ ở các vị trí còn lại. Với slot quan hệ, vùng được phép tương tác là hợp của hai ROI chủ thể–đối tượng. Các slot $Z_o,Z_r$ đóng vai trò key/value trong phép cập nhật
+\begin{equation}
+V'_o=V_o+\Attn(V_o,Z_o,Z_o;M_o),\qquad
+V'_r=V_r+\Attn(V_r,Z_r,Z_r;M_r).
+\label{eq:m3}
+\end{equation}
+Truy vấn và kết nối dư lần lượt sử dụng $V_o,V_r$, còn đặc trưng vùng của cả hai nhánh đều được lấy từ $V_o$ trước cập nhật. Khi một truy vấn không có slot hợp lệ, mô hình mở tạm một vị trí khóa để tránh softmax trên hàng bị che toàn bộ, rồi đặt phần cập nhật tương ứng bằng 0. Phép chiếu đầu ra khởi tạo bằng 0 giúp giữ nguyên bộ nhớ ban đầu. Hai bộ nhớ mới vẫn có kích thước $196\times512$; chất lượng thông tin bổ sung phụ thuộc vào prompt và hộp phát hiện.
+
+\FloatBarrier
+\subsection{Giải mã và xếp hạng lại chú thích}
+Transformer Decoder gồm ba lớp. Mỗi lớp sử dụng chú ý nội bộ có mặt nạ trên phần chú thích đã có (prefix), sau đó thực hiện hai phép chú ý chéo song song đến $V'_o,V'_r$. Hai kết quả được điều tiết bằng các cổng sigmoid độc lập, tính từ đặc trưng chú ý và embedding token trước đó. Tổng của hai nhánh đi qua FFN với kết nối dư và LayerNorm. Embedding được cộng mã hóa vị trí sin–cos; phép chiếu từ 512 chiều sang từ vựng và softmax xác định xác suất token kế tiếp.
+
+Bước lựa chọn đầu ra của RCP-Cap được thực hiện bằng xếp hạng lại (XHL). Ba tín hiệu gồm điểm decoder $D_k$, độ phù hợp ảnh–văn bản $C_k$ và tính nhất quán đối tượng $O_k$ của ứng viên thứ $k$. Beam search ở chế độ đánh giá sinh năm ứng viên, mỗi câu có tối đa 20 token mới kể cả EOS. Điểm decoder $D_k$ là tổng log-probability chưa chuẩn hóa theo độ dài. Điểm ảnh–văn bản theo CLIPScore~\cite{clipscore} là $C_k=2{,}5\max\{\cos(e_I,e_{y_k}),0\}$, với $e_I,e_{y_k}$ là véc-tơ mã hóa ảnh và câu. Hai dãy được chuẩn hóa min–max trong năm ứng viên thành $\widetilde D_k,\widetilde C_k$; nếu các giá trị bằng nhau, điểm chuẩn hóa đều bằng 1.
+
+Gọi $S_k$ là tập lớp đối tượng COCO được xác định trong câu bằng bộ quy tắc từ vựng và đồng nghĩa cố định; $\mathcal D$ là các lớp YOLO phát hiện với độ tin cậy từ 0,5 và $d(c)$ là độ tin cậy của lớp $c$. Điểm nhất quán đối tượng và quy tắc lựa chọn là
+\begin{equation}
+\begin{aligned}
+q_k&=\frac{\sum_{c\in S_k\cap\mathcal D}d(c)-|S_k\mathbin{\backslash}\mathcal D|}{|S_k|},\qquad O_k=\frac{q_k+1}{2},\\
+\hat y&=\underset{k\in\{1,\ldots,5\}}{\arg\max}\left(0{,}3\widetilde D_k+0{,}4\widetilde C_k+0{,}3O_k\right).
+\end{aligned}
+\label{eq:rerank}
+\end{equation}
+Quy ước $q_k=0$ khi câu không chứa lớp đối tượng nào. Trọng số được giữ cố định khi đánh giá, không điều chỉnh theo từng ảnh TEST; trường hợp bằng điểm ưu tiên thứ hạng beam. Chú thích tham chiếu không tham gia lựa chọn. Trong đối chứng $D+C$, trọng số là $3/7,4/7$ để giữ tỷ lệ $D:C=3:4$. Điểm đối tượng bổ sung bằng chứng phát hiện cho quá trình lựa chọn chú thích.
+
+\subsection{Chiến lược huấn luyện}
+Mô hình được huấn luyện bằng cross-entropy (CE), sau đó tối ưu bằng biến thể beam của SCST~\cite{scst}, giữ nguyên kiến trúc M2, M3 và decoder. CLIP và các detector được giữ cố định trọng số. CE sử dụng chú thích tham chiếu dịch phải theo teacher forcing; mất mát là trung bình âm log-probability của các token đích, bỏ qua PAD. Checkpoint được chọn bằng CIDEr trên VALID.
+
+Từ checkpoint CE, mô hình học tiếp bằng beam SCST thuần, không cộng CE hoặc phần thưởng đối tượng vào hàm mất mát. Với mỗi ảnh TRAIN, mô hình ở chế độ huấn luyện sinh $K=5$ beam; $r_k$ là điểm CIDEr-D của câu thứ $k$ so với chú thích tham chiếu TRAIN, còn $\bar r=K^{-1}\sum_k r_k$ là phần thưởng trung bình của năm câu. Hàm mục tiêu là
+\begin{equation}
+\mathcal L_{\mathrm{beam}}=-\frac{1}{K}\sum_{k=1}^{K}\sg(r_k-\bar r)\,
+\underbrace{\frac{1}{20}\sum_{t=1}^{20}m_{kt}\log p_\theta(y_t^{(k)}\mid y_{<t}^{(k)},I)}_{\ell_k}.
+\label{eq:scst}
+\end{equation}
+$m_{kt}$ giữ các token đến EOS đầu tiên và loại các vị trí phía sau; $\sg$ ngắt gradient phần thưởng. Tổng log-probability được chia cho độ dài tối đa $T_{\max}=20$. Phép chọn beam là rời rạc, trong khi log-probability của câu được chọn vẫn giữ gradient; đây là biến thể tối ưu dựa trên beam của SCST. Trạng thái Adam và bộ sinh số ngẫu nhiên được giữ liên tục qua hai epoch; checkpoint cuối epoch 2 được xác định trước khi đánh giá TEST.
+
+\FloatBarrier
+
+
+\noindent\begin{minipage}[t]{0.485\linewidth}
+\hrule\smallskip\captionsetup{font=small}\captionof{algorithm}{Huấn luyện}\label{alg:train}
+\fontsize{8.6}{10.4}\selectfont
+\begin{algorithmic}[1]
+\Require TRAIN, VALID; đặc trưng và prompt đã lưu
+\State Giữ cố định CLIP và detector
+\For{$e=1,\ldots,10$}
+\State Với từng lô TRAIN, tạo bộ nhớ M2–M3; cập nhật mô hình bằng CE
+\State Chấm VALID; lưu checkpoint có CIDEr cao nhất
+\EndFor
+\State Nạp checkpoint CE đã chọn
+\For{$e=1,2$}
+\State Với từng lô TRAIN, sinh 5 beam; tính thưởng CIDEr-D và trung bình thưởng
+\State Cập nhật bằng (\ref{eq:scst}); lưu checkpoint cuối epoch
+\EndFor
+\end{algorithmic}\smallskip\hrule
+\end{minipage}\hfill
+\begin{minipage}[t]{0.485\linewidth}
+\hrule\smallskip\captionsetup{font=small}\captionof{algorithm}{Sinh và lựa chọn chú thích}\label{alg:infer}
+\fontsize{8.6}{10.4}\selectfont
+\begin{algorithmic}[1]
+\Require Ảnh $I$; ngân hàng M1; trọng số mô hình
+\State Mã hóa patch CLIP và chiếu về 512 chiều
+\State Tạo hai bộ nhớ qua M2
+\State Tạo prompt và liên kết ROI từ UPT–YOLO
+\State Kết hợp chữ, ROI và hình học thành slot
+\State Cập nhật bộ nhớ bằng mặt nạ M3
+\State Decoder sinh 5 beam, tối đa 20 token mỗi câu
+\State Tính $D,C,O$; chọn theo (\ref{eq:rerank}), ưu tiên beam trước nếu hòa
+\Ensure Chú thích $\hat y$; không dùng tham chiếu ảnh $I$
+\end{algorithmic}\smallskip\hrule
+\end{minipage}
+
+\FloatBarrier
+
+\section{Thực nghiệm và kết quả}
+\subsection{Dữ liệu và phân chia đánh giá}
+Thực nghiệm sử dụng MS COCO~\cite{coco} theo bộ chia Karpathy~\cite{karpathy}: 113.287 ảnh TRAIN, 5.000 ảnh VALID và 5.000 ảnh TEST. TRAIN bao gồm các ảnh được đánh dấu train và restval trong bộ chia. Từ vựng 10.000 mục và ngân hàng danh từ–động từ chỉ được xây dựng từ chú thích TRAIN. Chú thích tham chiếu VALID được dùng chấm điểm và chọn checkpoint; tham chiếu TEST chỉ dùng đánh giá, không được đưa vào prompt hoặc lựa chọn ứng viên.
+
+Khảo sát trọng số lựa chọn sử dụng hai phần không giao nhau của VALID: TUNE gồm 2.000 ảnh và CHECK gồm 3.000 ảnh. Lượt xác minh hiện tại khảo sát 66 bộ trọng số với bước 0,1 trên simplex ba tín hiệu. Tiêu chí giữ cấu hình xét đồng thời CIDEr, CHAIRs, CHAIRi và recall đối tượng ở cả checkpoint CE lẫn SCST. CHECK được đánh giá sau khi khóa lựa chọn từ TUNE.
+
+YOLOv8m sử dụng trọng số huấn luyện sẵn trên COCO train2017 và được giữ cố định trong toàn bộ thực nghiệm~\cite{yolo}.
+
+\subsection{Cài đặt và quy tắc chọn mô hình}
+Bốn cấu hình được sử dụng để phân tích các thành phần. \emph{Mô hình cơ sở} bỏ M2 và M3, giữ phép chiếu thị giác cùng decoder hai nhánh; cả hai nhánh truy cập bộ nhớ $V$. \emph{Cơ sở + M2} bổ sung ngữ nghĩa danh từ–động từ vào đặc trưng thị giác. \emph{RCP-Cap} bổ sung cả M2 và M3 với prompt đối tượng–quan hệ liên kết ROI. \emph{RCP-Cap với prompt bằng 0} giữ kiến trúc M3, đặc trưng ROI, hình học và mặt nạ, nhưng đặt embedding chữ của prompt bằng 0 trong huấn luyện và suy luận. Các cấu hình dùng decoder ba lớp, tám head, chiều 512, FFN 2048 và dropout 0,2. Mô hình cơ sở đạt 119,96 CIDEr sau CE, gần mức 119,9 được công bố với CLIP ViT-B/16~\cite{barraco}; đây là đối chiếu điểm số, do cấu trúc Transformer của hai triển khai khác nhau.
+
+Các thực nghiệm nội bộ đều dùng CLIP ViT-B/16 cho đặc trưng ảnh và văn bản. CE chạy 10 epoch trên 566.747 cặp ảnh–chú thích mỗi epoch, dùng Adam và kích thước lô toàn cục 32 trên hai GPU Tesla T4, DDP qua Accelerate và FP32. Tốc độ học tăng từ $8\times10^{-6}$ lên $10^{-4}$ trong epoch đầu, sau đó giảm theo cosine về $10^{-5}$. Checkpoint là epoch có CIDEr VALID cao nhất; nếu bằng nhau, giữ epoch sớm hơn. Đặc trưng ảnh được lưu FP16 và chuyển sang FP32 khi đọc. 
+
+SCST được thực hiện trong hai epoch để khảo sát thay đổi chất lượng và ảo giác khi tối ưu CIDEr, giữ nguyên kiến trúc đã học CE. Lượt này dùng Adam với tốc độ học $4\times10^{-6}$ và betas $(0{,}9;0{,}99)$. Mỗi epoch đi qua toàn bộ 113.287 ảnh TRAIN với 3.541 lần cập nhật; hai epoch có 7.082 lần. Năm beam, giới hạn 20 token và baseline phần thưởng trung bình được giữ cố định.
+
+Các đầu ra nội bộ sử dụng cùng 5.000 ảnh TEST và bộ chấm. Checkpoint CE được chọn bằng CIDEr VALID. Các công trình công bố được đối chiếu ở giai đoạn CE; phần SCST tập trung vào diễn biến của các cấu hình trong cùng hệ thống.
+
+\subsection{Độ đo và phân tích thống kê}
+Chất lượng chú thích được đo bằng BLEU~\cite{bleu}, METEOR~\cite{meteor}, ROUGE-L~\cite{rouge}, CIDEr~\cite{cider} và SPICE~\cite{spice}. Các điểm được nhân 100 khi trình bày. CIDEr đánh giá độ tương đồng với nhiều tham chiếu bằng trọng số TF–IDF của các n-gram; SPICE đối chiếu nội dung ngữ nghĩa. Các độ đo này được báo cáo đồng thời với CHAIR và độ bao phủ đối tượng.
+
+CHAIRs là tỷ lệ câu có ít nhất một đối tượng bị gắn cờ; CHAIRi là tỷ lệ lần nhắc đối tượng bị gắn cờ trên tổng số lần nhắc~\cite{chair}. Bộ quy tắc nhận diện và đồng nghĩa COCO được giữ thống nhất giữa các cấu hình. Độ bao phủ được đo thêm bằng số lần nhắc lớp đối tượng trung bình mỗi câu và recall vi mô của các lớp được chú giải hỗ trợ. Recall dùng hợp các lớp từ instance annotation và chú thích tham chiếu; 34 ảnh không có lớp mục tiêu được loại khỏi recall trung bình theo ảnh, nhưng vẫn nằm trong các độ đo toàn tập. Số lần nhắc không đồng nhất với số thực thể vật lý.
+
+Với hai đầu ra trên cùng ảnh, McNemar chính xác~\cite{mcnemar} dùng số ảnh $b$ chuyển từ có cờ sang không cờ và $c$ chuyển ngược lại. Giá trị $p$ hai phía được tính từ phân phối nhị thức với $b+c$ phép thử và xác suất 0,5; Hiệu chỉnh Holm được áp dụng chung cho sáu phép so sánh được báo cáo: mô hình cơ sở–RCP-Cap và cơ sở + M2–RCP-Cap sau CE; $DC$–$DCO$ sau CE và SCST; mô hình cơ sở–RCP-Cap cùng RCP-Cap–(RCP-Cap + XHL) sau hai epoch SCST. Các giá trị $p$ sau hiệu chỉnh thuộc cùng họ này. Khoảng tin cậy chênh lệch dùng 100.000 mẫu bootstrap ghép cặp theo ảnh. Khi bootstrap, CIDEr giữ IDF TEST5000; CHAIRi được tính từ tỷ số tổng số lần nhắc. Bootstrap theo ảnh và McNemar đánh giá chênh lệch giữa các đầu ra ghép cặp; độ lệch chuẩn qua seed đánh giá biến thiên giữa các lần huấn luyện.
+
+\subsection{Kết quả thực nghiệm}
+\subsubsection{Kết quả định lượng}
+\paragraph{Đối chiếu công trình công bố.}
+\input{table_published.tex}
+Bảng~\ref{tab:published} lựa chọn mốc Transformer dùng cùng backbone CLIP ViT-B/16 và các phương pháp gần đây khai thác thông tin đối tượng–quan hệ, chỉ đối chiếu ở giai đoạn CE. Trên ba seed, RCP-Cap đạt $121{,}76\pm0{,}19$ CIDEr; sau XHL đạt $124{,}88\pm0{,}46$. Giá trị sau XHL cao hơn các mức công bố của RORPCap (120,5) và RACap (123,0), gần mức 125,0 của VRST. XHL sử dụng thêm CLIP và YOLO khi lựa chọn đầu ra. Các phương pháp khác kiến trúc và lịch học; phép đối chiếu cung cấp bối cảnh cho kết quả, còn tác động của từng thành phần được khảo sát bằng các đối chứng nội bộ.
+
+
+
+\paragraph{So sánh trong cùng hệ thống.}
+\input{table_scst.tex}
+Bảng~\ref{tab:scst} trình bày chuỗi checkpoint RCP-Cap cùng seed 43. Sau CE, mô hình đạt 121,98 CIDEr và CHAIRs 4,06\%. Sau một và hai epoch SCST, CIDEr tăng lên 129,61 và 132,55, trong khi CHAIRs tăng lên 5,06\% và 5,42\%. Kết quả cho thấy tối ưu theo phần thưởng CIDEr cải thiện độ phù hợp với tham chiếu nhưng không đồng thời kiểm soát lỗi đối tượng trong chuỗi checkpoint này.
+
+XHL checkpoint SCST epoch 2 giảm CHAIRs từ 5,42\% xuống 4,04\% và CHAIRi từ 3,56\% xuống 2,69\%, đồng thời tăng CIDEr từ 132,55 lên 132,85. Có 94 câu hết cờ và 25 câu mới có cờ, giảm ròng 69 câu; $p$ sau Holm bằng $5{,}37\times10^{-10}$. BLEU-4 giảm từ 40,36 xuống 40,04, thể hiện sự đánh đổi khi lựa chọn giữa các ứng viên.
+
+Mô hình cơ sở cùng seed sau hai epoch SCST đạt 128,07 CIDEr và CHAIRs 7,20\%. RCP-Cap trước XHL cao hơn 4,48 CIDEr, giảm 1,78 điểm phần trăm CHAIRs; recall đối tượng nhích từ 46,89\% lên 47,26\%. Phép đối chiếu này sử dụng cùng lịch SCST và cùng cách lấy câu đầu beam. Trong 5.000 ảnh, có 201 câu hết cờ và 112 câu mới có cờ khi chuyển từ mô hình cơ sở sang RCP-Cap; McNemar cho $p=5{,}54\times10^{-7}$ trước hiệu chỉnh và $1{,}66\times10^{-6}$ sau Holm. Mức giảm CHAIRs cho thấy lợi ích quan sát được của cấu hình đầy đủ vẫn hiện diện sau tối ưu CIDEr.
+
+\subsubsection{Kết quả định tính}
+Các ví dụ ở Hình~\ref{fig:qual-ce} và Hình~\ref{fig:qual-rr} được chọn để minh họa cả cải thiện lẫn thất bại. Chú thích tiếng Anh được giữ nguyên từ đầu ra đã lưu. Các ví dụ gồm trường hợp cải thiện và trường hợp mô hình bổ sung đối tượng sai.
+\begin{figure}[H]
+\centering
+\begin{subfigure}[t]{0.48\linewidth}\centering
+\includegraphics[height=40 mm,width=\linewidth,keepaspectratio]{figures/coco_39430.jpg}\par\smallskip
+\raggedright\small
+\textbf{COCO 39430, CE seed 42.}\par
+Cơ sở + M2: \emph{a couple of cows sitting on top of a building}\par
+RCP-Cap: \emph{a couple of sheep standing next to each other}
+\end{subfigure}\hfill
+\begin{subfigure}[t]{0.48\linewidth}\centering
+\includegraphics[height=40 mm,width=\linewidth,keepaspectratio]{figures/coco_7288.jpg}\par\smallskip
+\raggedright\small
+\textbf{COCO 7288, CE seed 42.}\par
+Cơ sở + M2: \emph{there is a toilet with the seat up}\par
+RCP-Cap: \emph{a toilet with a phone attached to the tank}
+\end{subfigure}
+\caption{Hai kết quả trái chiều của RCP-Cap khi bổ sung M3. Các câu được giữ nguyên từ đầu ra đã lưu, kể cả chi tiết chưa đúng.}
+\label{fig:qual-ce}
+\end{figure}
+
+Ở ảnh 39430, RCP-Cap mô tả ``sheep'' thay vì ``cows'' như cấu hình cơ sở + M2, nhưng còn thiếu chi tiết nhìn qua tường; mô hình cơ sở sau CE cũng nhận ra cừu ở mẫu này. Ở ảnh 7288, RCP-Cap nhắc đến ``phone'' trong khi chi tiết cạnh bồn cầu là bảng điều khiển. Việc bổ sung M3 vì vậy vẫn có thể làm phát sinh mô tả sai.
+
+\begin{figure}[H]
+\centering
+\begin{subfigure}[t]{0.48\linewidth}\centering
+\includegraphics[height=40 mm,width=\linewidth,keepaspectratio]{figures/coco_39516.jpg}\par\smallskip
+\raggedright\small
+\textbf{COCO 39516, SCST 2 seed 43.}\par
+RCP-Cap: \emph{a piece of cake on a plate with a fork}\par
+RCP-Cap + XHL: \emph{a piece of cake on a plate with a spoon}
+\end{subfigure}\hfill
+\begin{subfigure}[t]{0.48\linewidth}\centering
+\includegraphics[height=40 mm,width=\linewidth,keepaspectratio]{figures/coco_127556.jpg}\par\smallskip
+\raggedright\small
+\textbf{COCO 127556, SCST 2 seed 43.}\par
+RCP-Cap: \emph{a gray cat eating food on the floor}\par
+RCP-Cap + XHL: \emph{a gray cat eating an apple on the floor}
+\end{subfigure}
+\caption{XHL lựa chọn giữa các ứng viên của cùng checkpoint RCP-Cap. Một trường hợp chọn đúng dụng cụ, một trường hợp thêm đối tượng không được ảnh hỗ trợ.}
+\label{fig:qual-rr}
+\end{figure}
+
+Ở ảnh 39516, hệ thống chọn câu có ``spoon'' thay cho câu có ``fork'', phù hợp với ảnh. Ở ảnh 127556, việc chọn câu có ``apple'' thay cho ``food'' bổ sung một đối tượng không được ảnh hỗ trợ; cả hai câu còn bỏ qua bàn tay giữ thức ăn.
+
+
+
+\subsection{Đánh giá ảnh hưởng của các thành phần}
+\paragraph{M2, M3 và nội dung prompt.}
+\input{table_ablation.tex}
+Sau CE với cùng seed 42, mô hình cơ sở, cơ sở + M2 và RCP-Cap lần lượt đạt 119,96, 121,41 và 121,64 CIDEr. CHAIRs giảm tương ứng từ 5,22\% xuống 4,70\% và 3,96\%. So với mô hình cơ sở, RCP-Cap giảm ròng 63 câu có cờ; so với cấu hình cơ sở + M2, giảm ròng 37 câu. Hai so sánh có $p$ McNemar sau Holm lần lượt bằng 0,000232 và 0,016685. Hai kiểm định xác nhận mức giảm CHAIRs trên toàn tập ở các đầu ra ghép cặp. M3 bổ sung 3.944.448 tham số so với cấu hình cơ sở + M2.
+
+Cấu hình cơ sở + M2 cao hơn RCP-Cap ở BLEU-4, METEOR và SPICE. Cấu hình prompt bằng 0 của RCP-Cap đạt 121,18 CIDEr và CHAIRs 4,52\%; RCP-Cap tăng 0,46 CIDEr và giảm 0,56 điểm phần trăm CHAIRs. Bootstrap so sánh RCP-Cap với nhánh prompt bằng 0 cho khoảng 95\% của CIDEr $[-1{,}005;1{,}938]$ và CHAIRs $[-1{,}120;0]$. Chênh lệch điểm số nghiêng về cấu hình dùng prompt chữ, với các khoảng tin cậy được báo cáo kèm để thể hiện độ chính xác của ước lượng.
+
+Số lần nhắc đối tượng trung bình mỗi câu của mô hình cơ sở, cơ sở + M2, RCP-Cap với prompt bằng 0 và RCP-Cap lần lượt là 1,460, 1,469, 1,459 và 1,463; recall tương ứng là 42,97\%, 43,45\%, 43,34\% và 43,49\%. So với cấu hình cơ sở + M2, RCP-Cap giảm CHAIRs trong khi giữ gần tương đương số lần nhắc và recall. Các kết quả này hỗ trợ việc xem xét mức giảm cờ cùng độ đầy đủ của câu, thay vì chỉ lựa chọn mô tả ít đối tượng hơn.
+
+\paragraph{Các tín hiệu xếp hạng lại.}
+\input{table_rerank.tex}
+Sau CE, $D+C$ có CIDEr cao nhất trong bảy chính sách, nhưng CHAIRs tăng từ 4,06\% của $D$ lên 4,58\%. Thêm $O$ thành $D+C+O$ giảm CHAIRs xuống 3,66\% và giảm nhẹ CIDEr từ 124,46 xuống 124,36. Sau SCST, $D+C+O$ có CIDEr cao nhất, trong khi $D+O$ có BLEU-4 cao hơn và CHAIRs thấp hơn. Tổ hợp ba tín hiệu ưu tiên cân bằng CIDEr với tính nhất quán, còn $D+O$ nghiêng về giảm lỗi đối tượng.
+
+Trên cùng 25.000 ứng viên SCST, chuyển từ $D+C$ sang $D+C+O$ đổi chú thích ở 172 ảnh; 47 câu hết cờ và hai câu mới có cờ. CHAIRs giảm từ 4,94\% xuống 4,04\%, đồng thời CIDEr tăng 0,35. Với CE, số chuyển trạng thái tương ứng là $49/3$. Giá trị $p$ sau Holm của hai phép so sánh CE và SCST lần lượt bằng $5{,}21\times10^{-11}$ và $2{,}61\times10^{-11}$. Các kiểm định này đánh giá thay đổi cờ CHAIR trên từng ảnh.
+
+Chỉ dùng $O$ đạt CHAIRs thấp nhất, 2,14\% ở CE và 2,52\% ở SCST. Tuy nhiên, số đối tượng/câu giảm từ 1,470 xuống 1,427 ở CE và từ 1,591 xuống 1,509 ở SCST; recall giảm 0,959 và 1,842 điểm phần trăm. CHAIRi cũng giảm nên tác động không chỉ do số lần nhắc ít hơn, nhưng việc mô tả thận trọng hơn vẫn là một phần đánh đổi. Với SCST $DCO$, recall 47,33\% gần mức 47,26\% của $D$, trong khi CHAIRs giảm 1,38 điểm phần trăm.
+
+\input{table_weights.tex}
+Khảo sát 66 bộ trọng số trên TUNE2000 giữ lại $(0{,}3;0{,}4;0{,}3)$ là bộ duy nhất thỏa đồng thời các ràng buộc so với chính bộ gốc ở cả hai checkpoint. Nếu chỉ tối đa CIDEr trung bình và bỏ ràng buộc, bộ $(0{,}4;0{,}4;0{,}2)$ cao hơn trên TUNE nhưng làm CHAIRs/i tăng và recall giảm, nên không được giữ. CHECK3000 cho thấy $D+O$ giảm CHAIR nhưng thấp hơn bộ gốc 2,419 CIDEr ở CE và 0,884 ở SCST; recall cũng thấp hơn. Khảo sát giữ lại bộ trọng số gốc theo tiêu chí cân bằng chất lượng, lỗi đối tượng và độ bao phủ.
+
+\paragraph{Độ ổn định qua seed.}
+\input{table_seeds.tex}
+Trên ba seed 42, 43 và 44, RCP-Cap sau CE đạt CIDEr $121{,}76\pm0{,}19$ và CHAIRs $4{,}17\pm0{,}28\%$; sau XHL đạt $124{,}88\pm0{,}46$ và $3{,}63\pm0{,}29\%$. Mỗi checkpoint được chọn riêng bằng CIDEr VALID. Cả ba seed cải thiện CIDEr và CHAIR sau lựa chọn, trong khi BLEU-4 trung bình giảm nhẹ.
+
+\subsection{Chi phí tính toán}
+\input{table_cost.tex}
+So với mô hình cơ sở, M2 thêm 19.685.864 tham số học, đưa cấu hình cơ sở + M2 lên 49.239.288 tham số; M3 bổ sung thêm 3.944.448 tham số. Các bộ mã hóa CLIP, detector và ngân hàng cố định không tính trong số tham số học, nhưng vẫn tiêu tốn lưu trữ và chi phí trích đặc trưng ban đầu. M3 không làm thay đổi số patch hoặc chiều hai bộ nhớ đưa vào decoder. Vì vậy, phần tăng chi phí online chủ yếu đến từ xử lý slot và chú ý bổ sung, trong khi chi phí detector phụ thuộc việc dùng đặc trưng lưu sẵn hay suy luận từ ảnh mới.
+
+Các thời gian ở Bảng~\ref{tab:cost} được ghi từ các phiên thực thi với đặc trưng lưu sẵn. Mô hình cơ sở mất 5,65 giờ worker cho CE và 5,44 giờ cho hai epoch SCST; RCP-Cap mất 6,29 giờ cho hai epoch SCST. Đây là các lượt chạy khác nhau, chưa phải phép đo tăng tốc trên cùng phiên phần cứng. Thời gian worker trên TEST của mô hình cơ sở và RCP-Cap lần lượt là 172,28 và 197,80 giây cho 5.000 ảnh, tương ứng 34,46 và 39,56 ms/ảnh. Thời gian này bao gồm tải dữ liệu/trọng số, sinh caption, tính NLL và đồng bộ, không phải độ trễ giải mã riêng lẻ. Chấm CLIP cho năm ứng viên của RCP-Cap tương ứng 18,74 ms/ảnh; các giá trị chưa bao gồm trích đặc trưng từ ảnh mới.
+
+\section{Kết luận}
+Bài báo đề xuất RCP-Cap, mô hình chú thích ảnh kết hợp đặc trưng CLIP ViT-B/16, ngữ nghĩa danh từ–động từ và prompt đối tượng–quan hệ gắn vùng. Các slot kết hợp thông tin chữ, ROI và hình học được đưa vào hai bộ nhớ thị giác bằng chú ý chéo có mặt nạ. Trên cùng seed 42 sau CE, RCP-Cap đạt 121,64 CIDEr và CHAIRs 3,96\%, so với 119,96 và 5,22\% của mô hình cơ sở. Bổ sung M3 vào M2 giảm CHAIRs từ 4,70\% xuống 3,96\%, trong khi recall đối tượng được duy trì.
+
+Sau hai epoch SCST cùng seed, RCP-Cap đạt 132,55 CIDEr so với 128,07 của mô hình cơ sở và giảm CHAIRs từ 7,20\% xuống 5,42\% ($p=1{,}66\times10^{-6}$ sau Holm). XHL nâng kết quả lên 132,85 CIDEr và giảm CHAIRs tiếp còn 4,04\%. Chuỗi checkpoint RCP-Cap cho thấy SCST cải thiện CIDEr nhưng làm tăng CHAIRs so với CE, trong khi lựa chọn đa tín hiệu hỗ trợ giảm lỗi ở đầu ra. Các kết quả định lượng và độ bao phủ cho thấy cần xem xét đồng thời chất lượng, ảo giác và lượng nội dung được mô tả.
+
+\paragraph{Giới hạn.}
+YOLOv8m đã được huấn luyện trên một phần ảnh có trong TEST, nên chất lượng phát hiện có thể thuận lợi hơn so với dữ liệu hoàn toàn mới. Các ablation kiến trúc hiện có một seed và chưa tách riêng mặt nạ khỏi chữ và hình học; các so sánh sau SCST hiện có một seed và các nhánh khác nhau về số tham số. TEST đã được quan sát qua các báo cáo tuần; khảo sát trọng số trên VALID là xác minh hồi cứu của cấu hình đang dùng. CHAIR chủ yếu đánh giá 80 lớp đối tượng COCO, còn các ví dụ định tính được chọn có chủ đích. Thực nghiệm SCST mới chạy hai epoch, vì vậy kết quả phản ánh giai đoạn tối ưu đã thực hiện.
+
+Hướng phát triển tiếp theo là hoàn thiện thực nghiệm nhiều seed cho các nhánh, kiểm tra riêng liên kết prompt–vùng và mở rộng tiêu chí sang thuộc tính, hành động và quan hệ. Đồng thời, đánh giá trên dữ liệu ngoài COCO và đo chi phí đầu cuối sẽ làm rõ phạm vi áp dụng của cơ chế đề xuất.
+
+\FloatBarrier\input{references.tex}
+\end{document}

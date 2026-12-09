@@ -2,7 +2,11 @@
 
 Cập nhật: 09/12/2026, giờ Việt Nam. File này là bản tóm tắt để tiếp tục công việc; protocol và artifacts được dẫn bên dưới mới là nguồn chi tiết. Không cần đọc toàn bộ lịch sử chat.
 
-## Bản thảo hiện tại — v24, 09/12/2026
+## Bản thảo hiện tại — v25, 09/12/2026
+
+- Sửa văn phong I/II.1: gọi OD-VR-Cap và RGTranCNet bằng tên phương pháp, bỏ cách nêu đích danh tác giả/cụm nghiên cứu trong nước. Danh mục tác giả và trích dẫn giữ nguyên. Nguồn `docs/manuscript_vi_2026-12-09_rcpcap_v25/`; PDF/LaTeX ZIP v25 trong Downloads. Đã kiểm tra metadata, bảng và toàn bộ 13 trang; không chạy model/scorer.
+
+### Bản v24 trước đó
 
 - Bổ sung OD-VR-Cap và RGTranCNet của Nguyễn Văn Thịnh và cộng sự vào Giới thiệu; mở rộng thảo luận riêng từng công trình ở II.1. Đã kiểm tra trang nhà xuất bản và DOI; vẫn 30 tài liệu duy nhất.
 - Nguồn: `docs/manuscript_vi_2026-12-09_rcpcap_v24/`. PDF và LaTeX ZIP v24 trong Downloads. 69 kiểm tra PASS; đã xem toàn bộ 13 trang. Bảng, công thức và số liệu giữ nguyên v23; không chạy model/scorer, không phát sinh kết quả cần ghi Sheet.
