@@ -27,7 +27,7 @@
     "no Overfull",
     "no undefined",
     "no Missing character",
-    "UPT official paper"
+    "UPT official CVF URL verified in format audit"
   ],
   "visual_review": "All 13 pages rendered; pages1-6 pixel-identical to v28, changed pages7-13 inspected",
   "model_or_scorer_execution": false
