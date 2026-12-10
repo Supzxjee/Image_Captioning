@@ -1,8 +1,12 @@
 # Trạng thái nghiên cứu — đọc trước khi tiếp tục
 
-Cập nhật: 09/12/2026, giờ Việt Nam. File này là bản tóm tắt để tiếp tục công việc; protocol và artifacts được dẫn bên dưới mới là nguồn chi tiết. Không cần đọc toàn bộ lịch sử chat.
+Cập nhật: 10/12/2026, giờ Việt Nam. File này là bản tóm tắt để tiếp tục công việc; protocol và artifacts được dẫn bên dưới mới là nguồn chi tiết. Không cần đọc toàn bộ lịch sử chat.
 
-## Bản thảo hiện tại — v30, 09/12/2026
+## Bản thảo hiện tại — v31, 10/12/2026
+
+- Theo lựa chọn người dùng: thay toàn bộ chú ý chéo bằng cross-attention; M3 cross-attention có mặt nạ; bỏ cụm song ngữ lặp. Table/refs/figures unchanged. Nguồn `docs/manuscript_vi_2026-12-10_rcpcap_v31/`; PDF/ZIPv31 Downloads. Render13trangđãxem, exacttextreplacement/logPASS. Khôngmodel/scorer/Sheet.
+
+### Bản v30 trước đó
 
 - User phản hồi v29 chưa giống mẫu; sửa dựa trực tiếp TínhHUFLITp13: refs10pt (mẫu9.96pt,v29chỉ8.67pt), thụttreo10mm, p., title+inproceedingsnghiêng, volumeđậm; bỏ DOI/URLpaper khỏihiểnthị, giữsource trongaudit.29keys/thứtự/body/table/sốliệu giữ nguyên.
 - Nguồn `docs/manuscript_vi_2026-12-09_rcpcap_v30/`; PDF/ZIPv30 Downloads. Render13trang,1-6unchanged,7-13đãxem; log/refsPASS. Khôngmodel/scorer/Sheet.

@@ -1,0 +1,1 @@
+Theo người dùng: dùng cross-attention thay chú ý chéo; M3 dùng cross-attention có mặt nạ. Chỉ đổi thuật ngữ, bỏ cách giải thích song ngữ lặp. Hình đã dùng tiếngAnh giữ nguyên. Không sửa số liệu/công thức/tríchdẫn.

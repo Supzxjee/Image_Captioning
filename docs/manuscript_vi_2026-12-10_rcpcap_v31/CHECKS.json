@@ -1,0 +1,7 @@
+{
+  "status": "PASS",
+  "scope": "Exact terminology-only replacement; tables/references/figures byte-unchanged",
+  "pages": 13,
+  "visual_review": "All13pages inspected",
+  "model_or_scorer_execution": false
+}
