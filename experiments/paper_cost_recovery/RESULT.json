@@ -1,0 +1,49 @@
+{
+  "status": "HISTORICAL_LOG_AUDIT_COMPLETE_NOT_NEW_GPU_MEASUREMENT",
+  "source_versions": [
+    "ducanh3/notebook7bc83c4c76/178",
+    "ducanh3/notebook7bc83c4c76/179"
+  ],
+  "sources": [
+    {
+      "path": "C:\\Users\\leduc\\Downloads\\csa_per_caption_h5_seed43_run1_review.zip",
+      "sha256": "c9d303ec04acc79b4f1d699544c5cb197b8e3970120af6ff61fe83305b216aa9"
+    },
+    {
+      "path": "C:\\Users\\leduc\\Downloads\\18-11\\csa_per_caption_h5_seed43_resume178_review.zip",
+      "sha256": "66ff07f41195c5318ab5d0c616a239369eac2a152ac441838ceed5459315fae3"
+    }
+  ],
+  "first_segment": {
+    "last_logged_update": 141377,
+    "checkpoint_update": 141421,
+    "unlogged_updates": 44,
+    "minimum_worker_seconds": 39073.470806496,
+    "exact_end_not_saved": true
+  },
+  "resumed_segment": {
+    "worker_seconds": 10307.045571708,
+    "start_update": 141421,
+    "end_update": 177110,
+    "new_log_records": 360
+  },
+  "total_worker_seconds_lower_bound": 49380.516378204,
+  "total_worker_hours_lower_bound": 13.716810105056668,
+  "table_value": ">= 13.7 hours (lower bound)",
+  "scope": "Sum of worker wall times; includes in-worker validation/checkpointing; excludes notebook setup and final post-worker metrics. Not GPU-hours or pure optimization time.",
+  "baseline_clip": {
+    "status": "NOT_APPLICABLE",
+    "reason": "Reported baseline uses decoder top1, without CLIP reranking; not a missing measurement."
+  },
+  "local_model_run": false,
+  "new_gpu_run": false,
+  "checks": [
+    "Archive SHA verified",
+    "Training logs match checkpoint receipts",
+    "Resume checkpoint linked",
+    "Copied log prefix counted once",
+    "Monotonic clocks within each invocation",
+    "177110 updates and ten epochs complete",
+    "No imputation of first-segment tail"
+  ]
+}

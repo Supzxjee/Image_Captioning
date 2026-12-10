@@ -2,6 +2,11 @@
 
 Cập nhật: 10/12/2026, giờ Việt Nam. File này là bản tóm tắt để tiếp tục công việc; protocol và artifacts được dẫn bên dưới mới là nguồn chi tiết. Không cần đọc toàn bộ lịch sử chat.
 
+## Kiểm tra hai ô chi phí — 10/12/2026
+
+- User yêu cầu đo hai ô trống. Đã audit ZIP Full43 v178/v179 SHA+receipt+resume log prefix: v178 lastlog39073.470806496s/update141377, checkpoint141421 (thiếu44update cuối); v179 worker10307.045571708s/complete177110. Tổng **cận dưới49380.516378204s =13.716810105h**, báo `≥13,7giờ`, khôngghi13.72nhưđođủ. CLIPbaseline **khôngápdụng** vì khôngrerank; chúthíchdấu–chưađođủ là sai choôđó. KhôngcầnGPUđểaudit; khôngchạytrain/scorer. Chưa sửa manuscript.
+- Nguồn `experiments/paper_cost_recovery/REPORT.md`, `RESULT.json`, stdlib`recover.py`7checksPASS. Downloads `Kiem_tra_thoi_gian_huan_luyen_RCP_Cap.md`, `RCP_Cap_cost_log_audit.json`. Không tái train chỉ để lấp số lịch sử thiếu; nếu cần exact mới phải benchmark riêng.
+
 ## Bản thảo hiện tại — user edited v2, 10/12/2026
 
 - Người dùng gửi `Bai_bao_chu_thich_anh_da_sua_v1.zip`, yêu cầu chỉ cập nhật citations sau bỏ đoạncó[23]. Chỉ xóa bibitemyolo khôngcòntríchdẫn; mọi memberkhác byte-identicalZIPuser, không áp lại wording/table/style từv31. Còn28refs;BLEU23/METEOR24/ROUGE25/CIDEr26/SPICE27/McNemar28;auxverified,logPASS,render12trangđãxem.
