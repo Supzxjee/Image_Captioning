@@ -1,0 +1,10 @@
+{
+  "source": "C:\\Users\\leduc\\Downloads\\Bai_bao_chu_thich_anh_da_sua_v1.zip",
+  "source_sha256": "805ebff913273d0cb60e6ec53b94af19ff0e1fc46b98988bb342e818042f379d",
+  "output": "C:\\Users\\leduc\\Downloads\\Bai_bao_chu_thich_anh_da_sua_v2.zip",
+  "changed_members": [
+    "references.tex"
+  ],
+  "edit": "Removed unused bibitem yolo only",
+  "all_other_members_byte_identical": true
+}

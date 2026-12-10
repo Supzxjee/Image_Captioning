@@ -1,0 +1,19 @@
+{
+  "status": "PASS",
+  "reference_count": 28,
+  "deleted_key": "yolo",
+  "renumbering": {
+    "bleu": 23,
+    "meteor": 24,
+    "rouge": 25,
+    "cider": 26,
+    "spice": 27,
+    "mcnemar": 28
+  },
+  "only_changed_source_member": "references.tex",
+  "all_other_members_byte_identical": true,
+  "aux_numbers_verified": true,
+  "no_undefined_citation": true,
+  "visual_review": "All12pages rendered and inspected",
+  "no_model_execution": true
+}

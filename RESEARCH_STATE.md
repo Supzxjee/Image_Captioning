@@ -2,7 +2,12 @@
 
 Cập nhật: 10/12/2026, giờ Việt Nam. File này là bản tóm tắt để tiếp tục công việc; protocol và artifacts được dẫn bên dưới mới là nguồn chi tiết. Không cần đọc toàn bộ lịch sử chat.
 
-## Bản thảo hiện tại — v31, 10/12/2026
+## Bản thảo hiện tại — user edited v2, 10/12/2026
+
+- Người dùng gửi `Bai_bao_chu_thich_anh_da_sua_v1.zip`, yêu cầu chỉ cập nhật citations sau bỏ đoạncó[23]. Chỉ xóa bibitemyolo khôngcòntríchdẫn; mọi memberkhác byte-identicalZIPuser, không áp lại wording/table/style từv31. Còn28refs;BLEU23/METEOR24/ROUGE25/CIDEr26/SPICE27/McNemar28;auxverified,logPASS,render12trangđãxem.
+- Nguồn `docs/manuscript_vi_2026-12-10_user_edited_citations_v32/`; Downloads `Bai_bao_chu_thich_anh_da_sua_v2.zip` và `.pdf`. SOURCE_AUDIT/CHECKS xác nhận scope. Khôngmodel/scorer/Sheet.
+
+### Bản v31 trước đó
 
 - Theo lựa chọn người dùng: thay toàn bộ chú ý chéo bằng cross-attention; M3 cross-attention có mặt nạ; bỏ cụm song ngữ lặp. Table/refs/figures unchanged. Nguồn `docs/manuscript_vi_2026-12-10_rcpcap_v31/`; PDF/ZIPv31 Downloads. Render13trangđãxem, exacttextreplacement/logPASS. Khôngmodel/scorer/Sheet.
 
