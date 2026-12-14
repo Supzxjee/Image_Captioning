@@ -1,6 +1,10 @@
 # Trạng thái nghiên cứu — đọc trước khi tiếp tục
 
-Cập nhật: 10/12/2026, giờ Việt Nam. File này là bản tóm tắt để tiếp tục công việc; protocol và artifacts được dẫn bên dưới mới là nguồn chi tiết. Không cần đọc toàn bộ lịch sử chat.
+Cập nhật: 14/12/2026, giờ Việt Nam. File này là bản tóm tắt để tiếp tục công việc; protocol và artifacts được dẫn bên dưới mới là nguồn chi tiết. Không cần đọc toàn bộ lịch sử chat.
+
+## Công việc hiện tại — M2-only SCST, 14/12/2026
+
+- User chốt bỏ M3, không phát triển cơ chế thay thế. Chuẩn bị notebookM2-only CE43v232best8 → SCST2cùngbaseline43; khôngtrainCEtừđầu. Recipe/source/protocol tại `experiments/m2_only_beam_scst/PROTOCOL.md`. READY_USER_RUN: localDownloads `M2_ONLY_V232_SEED43_BEAM_SCST2_VALID_TEST_2GPU.ipynb` (329047bytes,<1MB) vàguide.md. 6nhómstatic/std-mocktestsPASS:cell/payloadcompile/2reader,CE232SHA/methodseedbankguard,resumecounters,beam/reward/update/optimizersoactualbaselinev14byte/AST. VALID1/2+TESTepoch2fixed,noRerank; inputs3DSnhưbaseline; fullcache khôngcopyTRAIN,bankvectors từck. Cap10hnhưbaseline,periodicAdam/RNG/cursorcheckpoint. CEruntimeguardcu128/cu130trướctrain. ChưaCUDA/model/scorer/APIbinary; usertựchạy. SheetMCP `Kết quả mới!A747:E749` ghiREADY,6values+formatmetadata readbackPASS; khôngbrowser/khôngclaimvisualfit.
 
 ## Kiểm tra hai ô chi phí — 10/12/2026
 

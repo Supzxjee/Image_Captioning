@@ -1,0 +1,18 @@
+{
+  "status": "READY_USER_RUN",
+  "notebook": "C:\\Users\\leduc\\Downloads\\M2_ONLY_V232_SEED43_BEAM_SCST2_VALID_TEST_2GPU.ipynb",
+  "bytes": 329047,
+  "sha256": "19e35b1de5cb809fb7576f3420a2aab4d4bfb63f011e3b3cf678382473833499",
+  "guide": "C:\\Users\\leduc\\Downloads\\M2_ONLY_V232_SEED43_BEAM_SCST2_VALID_TEST_2GPU.md",
+  "source": "ducanh3/notebook7bc83c4c76/232",
+  "model_executed": false,
+  "tests": {
+    "status": "PASS",
+    "test_cases": 6,
+    "failures": 0,
+    "errors": 0,
+    "notebook_sha256": "19e35b1de5cb809fb7576f3420a2aab4d4bfb63f011e3b3cf678382473833499",
+    "scope": "Static + stdlib mocked metadata; no Torch/CUDA/model/scorer/Kaggle run",
+    "model_execution": false
+  }
+}
