@@ -10,3 +10,7 @@ Người dùng chốt bỏ M3, không cần cơ chế prompt gắn vùng nữa; 
 - Dùng cachefullKarpathyV1/visual-cache/mscoco-2014; tải CEquaAPIexactversion, bậtSecretcodex hoặcKAGGLE_API_TOKEN. Khôngtải latest. Timer10h nhưbaseline,checkpoint địnhkỳ100updatesvà gầncap; resume nguyênAdam/RNG/cursor quaRESUME_ROOT nếu cần. Đây làstopcap,khôngETAhoặcbilling.
 - Runtimepolicy giữcácCUDAwheelTorch2.11.0+cu128/cu130đãquan sát, chấp nhậntraining/inferencecùngcu130đểkhônglặplỗiguardbaseline. KhôngtựcàiTorch.
 - Static/stdlibchecks:payloadSHA/compile/notebooksource<1MB/serialization/bindingwrongmodelwrongseed/SHA/model166statekeys/nobankshape/recipeAST. KhôngTorch/localforward/autograd/CUDA/scorer.
+
+## Amendment 14/12/2026 — user approved fixed TEST rerank
+
+Thêm rerank TEST epoch2 trong cùng notebook, tái sử dụng đúng5beam đã lưu; không đổi training source/identity, không thêm decode, không tuning. Giữ VALID1/2 top1 như trước. D/C/O=.3/.4/.3, CLIP B16 revision và SHA assets, detector cache cùng quy tắc đã dùng trong bài. Gắn thêm objectdetectionecache; JPEG dùng mscoco-2014 đã có. Không cần prompt-test-cache vì M3 đã bỏ. Tách TEST top1 và TEST/rerank; lưu score/selected ranks/candidate receipt trước CPU metrics. Rerank thất bại vẫn giữ đủ training/top1 output. Chưa chạy GPU/API/model/scorer.

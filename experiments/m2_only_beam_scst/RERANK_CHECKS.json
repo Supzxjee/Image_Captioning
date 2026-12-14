@@ -1,0 +1,9 @@
+{
+  "static_tests": 10,
+  "passed": true,
+  "training_payloads_byte_identical": true,
+  "notebook_bytes": 363850,
+  "model_run": false,
+  "scorer_run": false,
+  "CUDA_tested": false
+}

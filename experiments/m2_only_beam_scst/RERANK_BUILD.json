@@ -1,0 +1,17 @@
+{
+  "notebook": "M2_ONLY_V232_SEED43_BEAM_SCST2_VALID_TEST_RERANK_2GPU.ipynb",
+  "bytes": 363850,
+  "sha256": "2626276c56d73133b51ef10d55260b604b0d07137054185dd84ad57bfe536a22",
+  "parent_sha256": "19e35b1de5cb809fb7576f3420a2aab4d4bfb63f011e3b3cf678382473833499",
+  "rerank_payload_sha256": {
+    "captioning/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "csa_per_caption_rerank_data.py": "2cafc7667703eb74028af280c95fc372bfef66ee6955c44d3951f377e7f08e19",
+    "run_csa_per_caption_rerank.py": "065025ace0b5d111ff50581190430003df3728800dda855c6c77a14632a68cc2",
+    "captioning/object_consistency.py": "5fbd75b0ff4a35f0475d460a294894009d6007f468e248a0e4b528aaa8fabf73",
+    "captioning/multiscore_reranking.py": "d1baa60e244c86b32e721486d7923ead1391c3a2fb744651c257995f2d0bb443",
+    "RERANK_TEST_INPUTS.json": "b918dd56d6f5252922619613782bdabf5c8221ae284702bafcc00130d5907387"
+  },
+  "training_changed": false,
+  "model_run": false,
+  "scorer_run": false
+}

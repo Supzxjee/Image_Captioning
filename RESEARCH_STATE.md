@@ -4,6 +4,8 @@ Cập nhật: 14/12/2026, giờ Việt Nam. File này là bản tóm tắt để
 
 ## Công việc hiện tại — M2-only SCST, 14/12/2026
 
+- Amendment userchốtthêmrerank: Downloads `M2_ONLY_V232_SEED43_BEAM_SCST2_VALID_TEST_RERANK_2GPU.ipynb` (363850bytes,SHA2626276c…); source `build_rerank.py`, guide `RERANK_GUIDE.md`. Tái dùng5beamTESTepoch2, cốđịnhD/C/O=.3/.4/.3, VALID1/2top1. Trainingpayload/hashbyte-identicalbảnkhôngrerank, resumecompatibilitygiữ; khôngM3. Thêmobjectdetectionecache, JPEGtừmscocođãcó (4DS); guarddetector/JPEGtrướctrain. TESTtop1/result táchrerank, endpoint/beamreceipt/scoreauditđầyđủ. 6testgốc+4teststatic/mockrerankPASS; chưaAPI/GPU/model/scorer. SheetMCP A747:E749 cậpnhậtREADYrerank,6values/formatreadbackPASS; khôngbrowser/khôngclaimrenderfit.
+
 - User chốt bỏ M3, không phát triển cơ chế thay thế. Chuẩn bị notebookM2-only CE43v232best8 → SCST2cùngbaseline43; khôngtrainCEtừđầu. Recipe/source/protocol tại `experiments/m2_only_beam_scst/PROTOCOL.md`. READY_USER_RUN: localDownloads `M2_ONLY_V232_SEED43_BEAM_SCST2_VALID_TEST_2GPU.ipynb` (329047bytes,<1MB) vàguide.md. 6nhómstatic/std-mocktestsPASS:cell/payloadcompile/2reader,CE232SHA/methodseedbankguard,resumecounters,beam/reward/update/optimizersoactualbaselinev14byte/AST. VALID1/2+TESTepoch2fixed,noRerank; inputs3DSnhưbaseline; fullcache khôngcopyTRAIN,bankvectors từck. Cap10hnhưbaseline,periodicAdam/RNG/cursorcheckpoint. CEruntimeguardcu128/cu130trướctrain. ChưaCUDA/model/scorer/APIbinary; usertựchạy. SheetMCP `Kết quả mới!A747:E749` ghiREADY,6values+formatmetadata readbackPASS; khôngbrowser/khôngclaimvisualfit.
 
 ## Kiểm tra hai ô chi phí — 10/12/2026
