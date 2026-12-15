@@ -2,7 +2,7 @@
 
 Cập nhật: 15/12/2026, giờ Việt Nam. File này là bản tóm tắt để tiếp tục công việc; protocol và artifacts được dẫn bên dưới mới là nguồn chi tiết. Không cần đọc toàn bộ lịch sử chat.
 
-Đã chuẩn bị Downloads M2_SCST43_SEVEN_CPU.ipynb (197204 bytes), cần Kaggle CPU/Internet và mscoco-2014. Source experiments/m2_only_beam_scst/build_seven.py, 35000 lựa chọn đối chiếu PASS, chưa chạy scorer. Định tính bốn ảnh đã xem và xác minh SHA, PDF 2 trang đã render kiểm tra, source docs/m2_update_2026-12-15. Downloads Cap_nhat_M2_dinh_tinh.pdf và ZIP LaTeX. Chưa ghép toàn bản thảo cũ, chờ bảng bảy tổ hợp mới. Không train thêm.
+Đã nhận ZIP bảy tổ hợp CPU và audit 35000caption/7CHAIRaggregate/snapshotSHA/controlD-DCO PASS. Kết quả experiments/m2_only_beam_scst/SEVEN_RESULT.json. DCO CIDEr133,60/CHAIRs4,92%, DC133,49/5,84%, O131,76/3,32% nhưng recall45,54% soDCO47,21%. DC→DCO47repair/1new, exactMcNemarp3,48e-13chưa hiệu chỉnh, phân tích bổ sung. Sheet A750:E750 đã ghi/readbackMCP, chỉformatmetadata. PDF update2trangđãrenderkiểmtra và Downloads Cap_nhat_M2_dinh_tinh_v2.pdf/LaTeX.zip, đủbảngbảy tổ hợp +4ảnh. Bảnthảo đầyđủ chưa sửa. Chờ sourceversion CPU/SCST.
 
 ## M2-only SCST hoàn tất ngày 15/12/2026
 

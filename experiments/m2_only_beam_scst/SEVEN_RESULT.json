@@ -1,0 +1,77 @@
+{
+  "zip_sha256": "a5308fe2f5fd75538b3e2bf611053c6479d185dc7c097a82312de8a1ab6f2f4e",
+  "checkpoint": "4d216b68a6705a851e01e9978409df679113072654935babf43262183df94f0e",
+  "metrics": {
+    "D": {
+      "CIDEr": 1.3303832003285414,
+      "BLEU_4": 0.4050720754537626,
+      "CHAIRs": 0.0628,
+      "CHAIRi": 0.04078058543907931,
+      "object_mentions": 1.5988,
+      "Recall": 0.47199288708243364,
+      "flags": 314
+    },
+    "C": {
+      "CIDEr": 1.3131751954504924,
+      "BLEU_4": 0.3906459422344922,
+      "CHAIRs": 0.0634,
+      "CHAIRi": 0.04222029057494102,
+      "object_mentions": 1.6106,
+      "Recall": 0.4725644608154452,
+      "flags": 317
+    },
+    "O": {
+      "CIDEr": 1.3176373050259873,
+      "BLEU_4": 0.39875733879052877,
+      "CHAIRs": 0.0332,
+      "CHAIRi": 0.02297794117647059,
+      "object_mentions": 1.5232,
+      "Recall": 0.45541724882509843,
+      "flags": 166
+    },
+    "DC": {
+      "CIDEr": 1.3349497928196676,
+      "BLEU_4": 0.4010172614435685,
+      "CHAIRs": 0.0584,
+      "CHAIRi": 0.03761559610097476,
+      "object_mentions": 1.6004,
+      "Recall": 0.4726914772005589,
+      "flags": 292
+    },
+    "DO": {
+      "CIDEr": 1.3318244535030455,
+      "BLEU_4": 0.40438821705382033,
+      "CHAIRs": 0.0484,
+      "CHAIRi": 0.03165358318561661,
+      "object_mentions": 1.5796,
+      "Recall": 0.46996062492061474,
+      "flags": 242
+    },
+    "CO": {
+      "CIDEr": 1.3139768710131359,
+      "BLEU_4": 0.3912501535759359,
+      "CHAIRs": 0.0512,
+      "CHAIRi": 0.034858934169278995,
+      "object_mentions": 1.595,
+      "Recall": 0.47110377238663786,
+      "flags": 256
+    },
+    "DCO": {
+      "CIDEr": 1.3359691934153608,
+      "BLEU_4": 0.40163907279411537,
+      "CHAIRs": 0.0492,
+      "CHAIRi": 0.031937633597384635,
+      "object_mentions": 1.5906,
+      "Recall": 0.4721199034675473,
+      "flags": 246
+    }
+  },
+  "DC_to_DCO": {
+    "repairs": 47,
+    "new_flags": 1,
+    "p_exact_two_sided": 3.481659405224491e-13,
+    "correction": "unadjusted exploratory test"
+  },
+  "checks": "35000 captions, 7 CHAIR aggregates, snapshot SHA, D/DCO match",
+  "source_version": null
+}

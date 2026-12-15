@@ -1,7 +1,7 @@
 \documentclass[10pt]{article}
 \usepackage[a4paper,margin=19mm]{geometry}
 \usepackage{fontspec,graphicx,booktabs,tabularx,float}
-\setmainfont{Times New Roman}
+\setmainfont{Times New Roman}\renewcommand{\tablename}{Bảng}
 \setlength{\parindent}{0pt}
 \setlength{\parskip}{5pt}
 \begin{document}
@@ -21,7 +21,26 @@ McNemar chính xác hai phía cho so sánh cơ sở với M2 và M2 với M2 sau
 
 So với cấu hình có M3 sau xếp hạng lại, M2 có CIDEr cao hơn 0,74 điểm nhưng CHAIRs tăng từ 4,04\% lên 4,92\%. Kết quả thể hiện đánh đổi giữa chất lượng chú thích tổng thể và lỗi đối tượng. Các kết luận sau SCST hiện dựa trên một seed.
 
-\textbf{Ảnh hưởng thành phần của bộ xếp hạng lại.} Đã chuẩn bị notebook CPU cho D, C, O, D+C, D+O, C+O và D+C+O. Các tỷ lệ được giữ theo 3/4/3 rồi chuẩn hóa trên những thành phần còn lại. Năm tổ hợp còn thiếu đang chờ chấm bằng cùng bộ đo. Các điểm của mô hình có M3 không được dùng thay cho M2.
+
+
+Ảnh hưởng thành phần được đánh giá trên cùng 25.000 ứng viên. D biểu diễn điểm decoder, C là độ phù hợp ảnh--văn bản và O là tính nhất quán đối tượng. Bảng dưới dùng trọng số theo tỷ lệ 3/4/3 rồi chuẩn hóa trên các thành phần còn lại.
+\begin{table}[H]\centering
+\caption{Ảnh hưởng các tín hiệu xếp hạng lại trên M2 sau SCST.}
+\small\begin{tabular}{lrrrrrr}\toprule
+Tín hiệu & CIDEr & BLEU-4 & CHAIRs & CHAIRi & Recall & Đối tượng/câu\\\midrule
+D & 133,04 & 40,51 & 6,28 & 4,08 & 47,20 & 1,599\\
+C & 131,32 & 39,06 & 6,34 & 4,22 & 47,26 & 1,611\\
+O & 131,76 & 39,88 & 3,32 & 2,30 & 45,54 & 1,523\\
+D+C & 133,49 & 40,10 & 5,84 & 3,76 & 47,27 & 1,600\\
+D+O & 133,18 & 40,44 & 4,84 & 3,17 & 47,00 & 1,580\\
+C+O & 131,40 & 39,13 & 5,12 & 3,49 & 47,11 & 1,595\\
+D+C+O & 133,60 & 40,16 & 4,92 & 3,19 & 47,21 & 1,591\\
+\bottomrule\end{tabular}\par\smallskip
+CHAIRs, CHAIRi và Recall được trình bày theo phần trăm.
+\end{table}
+D+C+O đạt CIDEr cao nhất trong bảy cấu hình đã khảo sát. So với D+C, thêm O giảm số câu bị gắn cờ từ 292 xuống 246, gồm 47 câu hết cờ và một câu mới bị gắn cờ. Kiểm định McNemar chính xác hai phía cho so sánh bổ sung này có $p=3,48\times10^{-13}$ chưa hiệu chỉnh đa kiểm định. CIDEr tăng 0,10 điểm, còn recall giảm từ 47,27\% xuống 47,21\%.
+
+Chỉ dùng O cho CHAIRs thấp nhất, 3,32\%, đồng thời giảm recall xuống 45,54\% và số đối tượng trung bình xuống 1,523 mỗi câu. D+O đạt CHAIRs 4,84\%, thấp hơn 4,92\% của D+C+O, nhưng CIDEr thấp hơn 0,41 điểm. Do đó, các tín hiệu thể hiện đánh đổi giữa mức bao phủ, chất lượng chú thích và lỗi đối tượng. Không suy ra một tổ hợp tốt nhất theo mọi tiêu chí. Công thức D+C+O được giữ cố định sau đánh giá.
 \newpage
 \begin{center}\large\bfseries Phân tích định tính\end{center}
 Các ảnh được chọn có chủ đích để minh họa cải thiện, lỗi còn lại và giới hạn của thước đo. Chúng không dùng để ước lượng tần suất lỗi. Ảnh và câu dưới đây đều thuộc lượt TEST đã báo cáo.

@@ -9,7 +9,7 @@ notes={1353:'Mô hình cơ sở nhắc đến hành lý, trong khi M2 mô tả n
 tex=r'''\documentclass[10pt]{article}
 \usepackage[a4paper,margin=19mm]{geometry}
 \usepackage{fontspec,graphicx,booktabs,tabularx,float}
-\setmainfont{Times New Roman}
+\setmainfont{Times New Roman}\renewcommand{\tablename}{Bảng}
 \setlength{\parindent}{0pt}
 \setlength{\parskip}{5pt}
 \begin{document}
@@ -29,7 +29,9 @@ McNemar chính xác hai phía cho so sánh cơ sở với M2 và M2 với M2 sau
 
 So với cấu hình có M3 sau xếp hạng lại, M2 có CIDEr cao hơn 0,74 điểm nhưng CHAIRs tăng từ 4,04\% lên 4,92\%. Kết quả thể hiện đánh đổi giữa chất lượng chú thích tổng thể và lỗi đối tượng. Các kết luận sau SCST hiện dựa trên một seed.
 
-\textbf{Ảnh hưởng thành phần của bộ xếp hạng lại.} Đã chuẩn bị notebook CPU cho D, C, O, D+C, D+O, C+O và D+C+O. Các tỷ lệ được giữ theo 3/4/3 rồi chuẩn hóa trên những thành phần còn lại. Năm tổ hợp còn thiếu đang chờ chấm bằng cùng bộ đo. Các điểm của mô hình có M3 không được dùng thay cho M2.
+
+
+Ảnh hưởng thành phần được đánh giá trên cùng 25.000 ứng viên. D biểu diễn điểm decoder, C là độ phù hợp ảnh--văn bản và O là tính nhất quán đối tượng. Bảng dưới dùng trọng số theo tỷ lệ 3/4/3 rồi chuẩn hóa trên các thành phần còn lại.
 \newpage
 \begin{center}\large\bfseries Phân tích định tính\end{center}
 Các ảnh được chọn có chủ đích để minh họa cải thiện, lỗi còn lại và giới hạn của thước đo. Chúng không dùng để ước lượng tần suất lỗi. Ảnh và câu dưới đây đều thuộc lượt TEST đã báo cáo.
@@ -41,6 +43,23 @@ for idx,i in enumerate(notes):
  tex+=r'\textbf{COCO '+str(i)+r'}\par'+'\n'
  for label,d in zip(['Cơ sở','M2','M2 + xếp hạng lại'],data):tex+=r'\textbf{'+label+r'} '+d[i]['caption']+r'\par'+'\n'
  tex+=r'\smallskip '+notes[i]+r'\end{minipage}\par\vspace{7mm}'+'\n'
+ab=json.loads((P/'SEVEN_RESULT.json').read_bytes())
+table=r'''\begin{table}[H]\centering
+\caption{Ảnh hưởng các tín hiệu xếp hạng lại trên M2 sau SCST.}
+\small\begin{tabular}{lrrrrrr}\toprule
+Tín hiệu & CIDEr & BLEU-4 & CHAIRs & CHAIRi & Recall & Đối tượng/câu\\\midrule
+'''
+for key,m in ab['metrics'].items():
+ label={'DC':'D+C','DO':'D+O','CO':'C+O','DCO':'D+C+O'}.get(key,key)
+ table+=label+' & '+' & '.join(f'{100*m[k]:.2f}'.replace('.',',') for k in ['CIDEr','BLEU_4','CHAIRs','CHAIRi','Recall'])+' & '+f"{m['object_mentions']:.3f}".replace('.',',')+r'\\'+'\n'
+table+=r'''\bottomrule\end{tabular}\par\smallskip
+CHAIRs, CHAIRi và Recall được trình bày theo phần trăm.
+\end{table}
+D+C+O đạt CIDEr cao nhất trong bảy cấu hình đã khảo sát. So với D+C, thêm O giảm số câu bị gắn cờ từ 292 xuống 246, gồm 47 câu hết cờ và một câu mới bị gắn cờ. Kiểm định McNemar chính xác hai phía cho so sánh bổ sung này có $p=3,48\times10^{-13}$ chưa hiệu chỉnh đa kiểm định. CIDEr tăng 0,10 điểm, còn recall giảm từ 47,27\% xuống 47,21\%.
+
+Chỉ dùng O cho CHAIRs thấp nhất, 3,32\%, đồng thời giảm recall xuống 45,54\% và số đối tượng trung bình xuống 1,523 mỗi câu. D+O đạt CHAIRs 4,84\%, thấp hơn 4,92\% của D+C+O, nhưng CIDEr thấp hơn 0,41 điểm. Do đó, các tín hiệu thể hiện đánh đổi giữa mức bao phủ, chất lượng chú thích và lỗi đối tượng. Không suy ra một tổ hợp tốt nhất theo mọi tiêu chí. Công thức D+C+O được giữ cố định sau đánh giá.
+'''
+tex=tex.replace(r'\newpage',table+r'\newpage',1)
 tex+=r'\end{document}'
 (O/'main.tex').write_text(tex,encoding='utf8')
 (O/'QUALITATIVE.json').write_text(json.dumps([dict(image_id=i,captions=[d[i]['caption'] for d in data],CHAIR_flags=[d[i]['mscoco_hallucinated_words'] for d in data],visual_note=notes[i]) for i in notes],ensure_ascii=False,indent=2),encoding='utf8')
