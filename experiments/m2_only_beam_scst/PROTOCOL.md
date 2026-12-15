@@ -14,3 +14,7 @@ Người dùng chốt bỏ M3, không cần cơ chế prompt gắn vùng nữa; 
 ## Amendment 14/12/2026 — user approved fixed TEST rerank
 
 Thêm rerank TEST epoch2 trong cùng notebook, tái sử dụng đúng5beam đã lưu; không đổi training source/identity, không thêm decode, không tuning. Giữ VALID1/2 top1 như trước. D/C/O=.3/.4/.3, CLIP B16 revision và SHA assets, detector cache cùng quy tắc đã dùng trong bài. Gắn thêm objectdetectionecache; JPEG dùng mscoco-2014 đã có. Không cần prompt-test-cache vì M3 đã bỏ. Tách TEST top1 và TEST/rerank; lưu score/selected ranks/candidate receipt trước CPU metrics. Rerank thất bại vẫn giữ đủ training/top1 output. Chưa chạy GPU/API/model/scorer.
+
+## 15/12/2026 — Phân tích sau SCST
+
+Dùng lại 5 ứng viên mỗi ảnh của M2 seed 43. So sánh D, C, O, DC, DO, CO, DCO theo complete_selection.py với tỷ lệ 3/4/3 chuẩn hóa trên các thành phần còn lại. Kiểm tra chọn câu bằng metadata, đối chiếu D và DCO với kết quả gốc. Người dùng chạy bộ chấm CPU cho BLEU-4, CIDEr, CHAIRs/i. Giữ DCO cố định. Chọn có chủ đích ví dụ cơ sở → M2, M2 → DCO và thất bại, đối chiếu ảnh và cờ CHAIR. Bản thảo riêng bỏ M3, tách CE42 và SCST43.

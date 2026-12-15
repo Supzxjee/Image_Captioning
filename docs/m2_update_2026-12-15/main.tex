@@ -1,0 +1,60 @@
+\documentclass[10pt]{article}
+\usepackage[a4paper,margin=19mm]{geometry}
+\usepackage{fontspec,graphicx,booktabs,tabularx,float}
+\setmainfont{Times New Roman}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{5pt}
+\begin{document}
+\begin{center}\Large\bfseries Cập nhật kết quả M1 + M2 và xếp hạng lại\end{center}
+Tập TEST gồm 5.000 ảnh. Các cấu hình dưới đây dùng cùng seed 43 và hai epoch beam SCST. Nguồn CE của M2 là notebook ducanh3/notebook7bc83c4c76, phiên bản 232. M2 giữ ngân hàng ngữ nghĩa M1, ba khối căn chỉnh M2 và decoder. M3 đã được loại bỏ. Nguồn Save Version của lượt SCST mới đang chờ xác nhận.
+\begin{table}[H]\centering
+\caption{Kết quả sau hai epoch SCST, seed 43.}
+\begin{tabular}{lrrrr}\toprule
+Cấu hình & CIDEr & BLEU-4 & CHAIRs (\%) & CHAIRi (\%)\\\midrule
+Cơ sở & 128,07 & 39,18 & 7,20 & 4,65\\
+M2 & 133,04 & 40,51 & 6,28 & 4,08\\
+M2 + xếp hạng lại & 133,60 & 40,16 & 4,92 & 3,19\\
+\bottomrule\end{tabular}\end{table}
+M2 tăng 4,97 CIDEr và giảm 0,92 điểm phần trăm CHAIRs so với mô hình cơ sở. Xếp hạng lại tiếp tục tăng 0,56 CIDEr và giảm 1,36 điểm phần trăm CHAIRs. Recall đối tượng của M2 trước và sau xếp hạng lại lần lượt là 47,20\% và 47,21\%. Có 96 câu hết cờ CHAIR và 28 câu mới bị gắn cờ.
+
+McNemar chính xác hai phía cho so sánh cơ sở với M2 và M2 với M2 sau xếp hạng lại có giá trị p sau Holm lần lượt là 0,0121 và $2,62\times10^{-9}$. Hiệu chỉnh này thuộc họ bốn so sánh bổ sung trong báo cáo RUN1\_RESULT.json, không gộp với các họ kiểm định lịch sử. Chênh lệch CIDEr chưa có khoảng tin cậy trong phân tích này.
+
+So với cấu hình có M3 sau xếp hạng lại, M2 có CIDEr cao hơn 0,74 điểm nhưng CHAIRs tăng từ 4,04\% lên 4,92\%. Kết quả thể hiện đánh đổi giữa chất lượng chú thích tổng thể và lỗi đối tượng. Các kết luận sau SCST hiện dựa trên một seed.
+
+\textbf{Ảnh hưởng thành phần của bộ xếp hạng lại.} Đã chuẩn bị notebook CPU cho D, C, O, D+C, D+O, C+O và D+C+O. Các tỷ lệ được giữ theo 3/4/3 rồi chuẩn hóa trên những thành phần còn lại. Năm tổ hợp còn thiếu đang chờ chấm bằng cùng bộ đo. Các điểm của mô hình có M3 không được dùng thay cho M2.
+\newpage
+\begin{center}\large\bfseries Phân tích định tính\end{center}
+Các ảnh được chọn có chủ đích để minh họa cải thiện, lỗi còn lại và giới hạn của thước đo. Chúng không dùng để ước lượng tần suất lỗi. Ảnh và câu dưới đây đều thuộc lượt TEST đã báo cáo.
+
+
+\begin{minipage}{0.28\linewidth}\centering\includegraphics[width=\linewidth,height=47mm,keepaspectratio]{figures/1353.jpg}\end{minipage}\hfill\begin{minipage}{0.69\linewidth}
+\textbf{COCO 1353}\par
+\textbf{Cơ sở} a group of children riding on top of luggage\par
+\textbf{M2} a group of children riding in a red train\par
+\textbf{M2 + xếp hạng lại} a group of children riding in a red train\par
+\smallskip Mô hình cơ sở nhắc đến hành lý, trong khi M2 mô tả nhóm trẻ em trên đoàn tàu đồ chơi. Cả hai mô hình vẫn dùng từ riding.\end{minipage}\par\vspace{7mm}
+
+
+\begin{minipage}{0.28\linewidth}\centering\includegraphics[width=\linewidth,height=47mm,keepaspectratio]{figures/523816.jpg}\end{minipage}\hfill\begin{minipage}{0.69\linewidth}
+\textbf{COCO 523816}\par
+\textbf{Cơ sở} a person riding a snowboard down a snow covered slope\par
+\textbf{M2} a woman riding skis down a snow covered slope\par
+\textbf{M2 + xếp hạng lại} a woman riding a snowboard down a snow covered slope\par
+\smallskip Xếp hạng lại chọn snowboard thay cho skis. Tấm ván đơn hiện rõ trong ảnh, phù hợp với câu được chọn.\end{minipage}\par\vspace{7mm}
+
+
+\begin{minipage}{0.28\linewidth}\centering\includegraphics[width=\linewidth,height=47mm,keepaspectratio]{figures/7288.jpg}\end{minipage}\hfill\begin{minipage}{0.69\linewidth}
+\textbf{COCO 7288}\par
+\textbf{Cơ sở} a toilet with the lid up in a bathroom\par
+\textbf{M2} a toilet with a phone on top of it\par
+\textbf{M2 + xếp hạng lại} a toilet with a phone on the seat\par
+\smallskip Cả năm ứng viên của M2 đều chứa phone. Vật thể bên trái là bảng điều khiển bồn cầu. Xếp hạng lại không khắc phục được lỗi khi tập ứng viên thiếu câu đúng.\end{minipage}\par\vspace{7mm}
+
+
+\begin{minipage}{0.28\linewidth}\centering\includegraphics[width=\linewidth,height=47mm,keepaspectratio]{figures/224974.jpg}\end{minipage}\hfill\begin{minipage}{0.69\linewidth}
+\textbf{COCO 224974}\par
+\textbf{Cơ sở} a cat sitting in a blue chair\par
+\textbf{M2} a cat is sitting in a blue chair\par
+\textbf{M2 + xếp hạng lại} an orange and white cat sitting on a blue chair\par
+\smallskip Từ orange mô tả màu lông mèo nhưng bị CHAIR ánh xạ sang lớp quả cam. Đây là cờ sai do đa nghĩa, cần phân biệt với lỗi quan sát trên ảnh.\end{minipage}\par\vspace{7mm}
+\end{document}

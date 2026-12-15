@@ -1,0 +1,83 @@
+[
+  {
+    "image_id": 1353,
+    "captions": [
+      "a group of children riding on top of luggage",
+      "a group of children riding in a red train",
+      "a group of children riding in a red train"
+    ],
+    "CHAIR_flags": [
+      [
+        [
+          "luggage",
+          "suitcase"
+        ]
+      ],
+      [],
+      []
+    ],
+    "visual_note": "Mô hình cơ sở nhắc đến hành lý, trong khi M2 mô tả nhóm trẻ em trên đoàn tàu đồ chơi. Cả hai mô hình vẫn dùng từ riding."
+  },
+  {
+    "image_id": 523816,
+    "captions": [
+      "a person riding a snowboard down a snow covered slope",
+      "a woman riding skis down a snow covered slope",
+      "a woman riding a snowboard down a snow covered slope"
+    ],
+    "CHAIR_flags": [
+      [],
+      [
+        [
+          "ski",
+          "skis"
+        ]
+      ],
+      []
+    ],
+    "visual_note": "Xếp hạng lại chọn snowboard thay cho skis. Tấm ván đơn hiện rõ trong ảnh, phù hợp với câu được chọn."
+  },
+  {
+    "image_id": 7288,
+    "captions": [
+      "a toilet with the lid up in a bathroom",
+      "a toilet with a phone on top of it",
+      "a toilet with a phone on the seat"
+    ],
+    "CHAIR_flags": [
+      [],
+      [
+        [
+          "phone",
+          "cell phone"
+        ]
+      ],
+      [
+        [
+          "phone",
+          "cell phone"
+        ]
+      ]
+    ],
+    "visual_note": "Cả năm ứng viên của M2 đều chứa phone. Vật thể bên trái là bảng điều khiển bồn cầu. Xếp hạng lại không khắc phục được lỗi khi tập ứng viên thiếu câu đúng."
+  },
+  {
+    "image_id": 224974,
+    "captions": [
+      "a cat sitting in a blue chair",
+      "a cat is sitting in a blue chair",
+      "an orange and white cat sitting on a blue chair"
+    ],
+    "CHAIR_flags": [
+      [],
+      [],
+      [
+        [
+          "orange",
+          "orange"
+        ]
+      ]
+    ],
+    "visual_note": "Từ orange mô tả màu lông mèo nhưng bị CHAIR ánh xạ sang lớp quả cam. Đây là cờ sai do đa nghĩa, cần phân biệt với lỗi quan sát trên ảnh."
+  }
+]

@@ -2,6 +2,8 @@
 
 Cập nhật: 15/12/2026, giờ Việt Nam. File này là bản tóm tắt để tiếp tục công việc; protocol và artifacts được dẫn bên dưới mới là nguồn chi tiết. Không cần đọc toàn bộ lịch sử chat.
 
+Đã chuẩn bị Downloads M2_SCST43_SEVEN_CPU.ipynb (197204 bytes), cần Kaggle CPU/Internet và mscoco-2014. Source experiments/m2_only_beam_scst/build_seven.py, 35000 lựa chọn đối chiếu PASS, chưa chạy scorer. Định tính bốn ảnh đã xem và xác minh SHA, PDF 2 trang đã render kiểm tra, source docs/m2_update_2026-12-15. Downloads Cap_nhat_M2_dinh_tinh.pdf và ZIP LaTeX. Chưa ghép toàn bản thảo cũ, chờ bảng bảy tổ hợp mới. Không train thêm.
+
 ## M2-only SCST hoàn tất ngày 15/12/2026
 
 - [Kết quả](experiments/m2_only_beam_scst/RUN1_RESULT.json) từ ZIP người dùng. Notebook 05817f4, nguồn CE v232 best 8, chờ xác nhận Save Version SCST. Giữ toàn bộ Output, nhất là epoch2/pilot_checkpoint.bin SHA 4d216b68… và checkpoint.bin. Cache text local .git/m2review1512.
