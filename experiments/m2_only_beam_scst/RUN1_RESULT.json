@@ -1,0 +1,204 @@
+{
+  "zip_sha256": "69457bf8859618e37f3b7c434692e56df6467791e52dc80b358f2eecd21445cf",
+  "CE_source": "ducanh3/notebook7bc83c4c76/232",
+  "SCST_version": null,
+  "epoch2_sha256": "4d216b68a6705a851e01e9978409df679113072654935babf43262183df94f0e",
+  "training": {
+    "complete": true,
+    "epochs": 2,
+    "updates": 7082,
+    "epoch_images": 113287,
+    "cumulative_image_events": 226574,
+    "source_sha256": "efe20c3b1f76deff965c3f6c7724a5dcacbb2c46f62174dbf99c910f29957bf5",
+    "test_used": false,
+    "reranking": false,
+    "seconds": 22147.266470987,
+    "peak_allocated_bytes": 5341394944
+  },
+  "VALID": {
+    "1": {
+      "epoch": 1,
+      "metrics": {
+        "BLEU_1": 0.8073608409825687,
+        "BLEU_4": 0.4026112021926769,
+        "CIDEr": 1.293348888157587,
+        "ROUGE_L": 0.5956670730475294,
+        "CHAIRs": 0.0678,
+        "CHAIRi": 0.04429410262956344,
+        "Recall": 0.45655449522852837,
+        "NLL": 2.8515210974278835
+      },
+      "selection": "fixed endpoints; no TEST selection"
+    },
+    "2": {
+      "epoch": 2,
+      "metrics": {
+        "BLEU_1": 0.8169167446507482,
+        "BLEU_4": 0.40240134679371015,
+        "CIDEr": 1.3132267325288045,
+        "ROUGE_L": 0.5939477946635524,
+        "CHAIRs": 0.068,
+        "CHAIRi": 0.0442232581579942,
+        "Recall": 0.4622049221496735,
+        "NLL": 3.6254785227227297
+      },
+      "selection": "fixed endpoints; no TEST selection"
+    }
+  },
+  "TEST": {
+    "baseline": {
+      "BLEU_1": 0.803823948584738,
+      "BLEU_4": 0.3917970298217992,
+      "CIDEr": 1.2806534947827106,
+      "ROUGE_L": 0.5881616576171947,
+      "METEOR": 0.28428315759334943,
+      "SPICE": 0.22226716431002655,
+      "CHAIRs": 0.072,
+      "CHAIRi": 0.04645323289391086,
+      "Recall": 0.4688809856471485,
+      "NLL": 3.8711886318064166
+    },
+    "M2": {
+      "CIDEr": 1.3303832003285414,
+      "BLEU_1": 0.8192308728214653,
+      "BLEU_4": 0.4050720754537626,
+      "METEOR": 0.29366576264178146,
+      "SPICE": 0.2317799491438085,
+      "ROUGE_L": 0.5959777823857226,
+      "CHAIRs": 0.0628,
+      "CHAIRi": 0.04078058543907931,
+      "Recall": 0.47199288708243364,
+      "counts": {
+        "images": 5000,
+        "hallucinated_captions": 314,
+        "hallucinated_mentions": 326,
+        "object_mentions": 7994,
+        "recalled_unique": 7432,
+        "reference_unique": 15746
+      },
+      "mean_words": 8.8874,
+      "short_le2": 0,
+      "NLL": 3.653894227411138
+    },
+    "M2_XHL": {
+      "CIDEr": 1.3359691934153608,
+      "BLEU_1": 0.8244839931527773,
+      "BLEU_4": 0.40163907279411537,
+      "METEOR": 0.2951966994140782,
+      "SPICE": 0.23560720038359267,
+      "ROUGE_L": 0.594872178652205,
+      "CHAIRs": 0.0492,
+      "CHAIRi": 0.031937633597384635,
+      "Recall": 0.4721199034675473,
+      "counts": {
+        "images": 5000,
+        "hallucinated_captions": 246,
+        "hallucinated_mentions": 254,
+        "object_mentions": 7953,
+        "recalled_unique": 7434,
+        "reference_unique": 15746
+      },
+      "mean_words": 9.0574,
+      "short_le2": 0,
+      "NLL": 3.653894227411138
+    },
+    "M3": {
+      "CIDEr": 1.3254743936271938,
+      "BLEU_1": 0.8143647388155731,
+      "BLEU_4": 0.40355882805544446,
+      "METEOR": 0.2911828770503263,
+      "SPICE": 0.2306152413572574,
+      "ROUGE_L": 0.5934912803472053,
+      "CHAIRs": 0.0542,
+      "CHAIRi": 0.03557958259994971,
+      "Recall": 0.472627969008002,
+      "counts": {
+        "images": 5000,
+        "hallucinated_captions": 271,
+        "hallucinated_mentions": 283,
+        "object_mentions": 7954,
+        "recalled_unique": 7442,
+        "reference_unique": 15746
+      },
+      "mean_words": 8.7812,
+      "short_le2": 0,
+      "NLL": 4.00504463626961
+    },
+    "M3_XHL": {
+      "CIDEr": 1.3285300941987233,
+      "BLEU_1": 0.820557428863593,
+      "BLEU_4": 0.40041319144443605,
+      "METEOR": 0.2934388755659074,
+      "SPICE": 0.23553906132892202,
+      "ROUGE_L": 0.5948445920939202,
+      "CHAIRs": 0.0404,
+      "CHAIRi": 0.026880363452801617,
+      "Recall": 0.47332655912612726,
+      "counts": {
+        "images": 5000,
+        "hallucinated_captions": 202,
+        "hallucinated_mentions": 213,
+        "object_mentions": 7924,
+        "recalled_unique": 7453,
+        "reference_unique": 15746
+      },
+      "mean_words": 8.988,
+      "short_le2": 0,
+      "NLL": 4.00504463626961
+    }
+  },
+  "changes": {
+    "changed_captions": 2868,
+    "rank_histogram": {
+      "0": 2132,
+      "1": 1303,
+      "2": 849,
+      "3": 536,
+      "4": 180
+    },
+    "CHAIR_repairs": 96,
+    "CHAIR_new_flags": 28
+  },
+  "selector": {
+    "decoder_weight": 0.3,
+    "clip_weight": 0.4,
+    "object_weight": 0.3,
+    "min_detection_confidence": 0.5,
+    "hallucination_penalty": 1.0,
+    "tie_break": "earlier beam"
+  },
+  "exploratory_exact_McNemar_CHAIRs": [
+    {
+      "before": "baseline",
+      "after": "M2",
+      "repairs": 173,
+      "new": 127,
+      "p": 0.009261206676410602,
+      "holm4": 0.01205907932607967
+    },
+    {
+      "before": "M2",
+      "after": "M2_XHL",
+      "repairs": 96,
+      "new": 28,
+      "p": 6.539079219904666e-10,
+      "holm4": 2.6156316879618665e-09
+    },
+    {
+      "before": "M3",
+      "after": "M2",
+      "repairs": 96,
+      "new": 139,
+      "p": 0.006029539663039835,
+      "holm4": 0.01205907932607967
+    },
+    {
+      "before": "M3_XHL",
+      "after": "M2_XHL",
+      "repairs": 85,
+      "new": 129,
+      "p": 0.0031953521612699716,
+      "holm4": 0.009586056483809915
+    }
+  ]
+}
