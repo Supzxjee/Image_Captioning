@@ -8,6 +8,12 @@
   "citations": 27,
   "no_M3_in_pdf": true,
   "overfull_boxes": 0,
-  "main_tex_sha256": "2549c8c43f4b1be60d91d293a62e7b515bd5b75382dbf3df643dc6ce909810db",
-  "main_pdf_sha256": "1ca6fb7853e0ba9ddf29b3b1767da09563bda57a3b2d28b07f3e4b4a74297333"
+  "main_tex_sha256": "999bb1b578ce9f41ecee1d9c4492e7a9955acfdba0764740fb3e37fd82bf7578",
+  "main_pdf_sha256": "710adf2364a7dd902d130cb4365890098ad20dee76b78fa8534a19b795692d3e",
+  "authors_added": [
+    "Lê Đức Anh",
+    "Nguyễn Văn Thịnh"
+  ],
+  "corresponding_mark": "Nguyễn Văn Thịnh (*) following supplied example",
+  "first_page_visual_verified": true
 }

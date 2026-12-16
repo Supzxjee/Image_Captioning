@@ -1,3 +1,5 @@
+Tác giả đã thêm theo mẫu 16/12/2026 tại BaiBao/main.tex và main.pdf: Lê Đức Anh, Nguyễn Văn Thịnh*, Khoa CNTT HCMUE, hai email đã được người dùng cung cấp. PDF9trang, trang đầu đã xem.
+
 ## Bản thảo bỏ M3 — 16/12/2026
 
 Người dùng yêu cầu sửa trực tiếp tại C:/KhoaLuanTotNghiep/BaiBao. main.tex và main.pdf đã đổi sang M1 + M2 + decoder + xếp hạng lại, sơ đồ TikZ mới. Đổi tiêu đề để bỏ claim ràng buộc vùng và tên RCP-Cap. M2 chi tiết giữ nguyên, hai bộ nhớ vào decoder trực tiếp. Cập nhật bảng CE42, SCST43, 7 tổ hợp, chi phí và bốn ảnh định tính. Bỏ các bảng nhiều seed, VALID grid và phân nhóm của cấu hình M3 khỏi bản hiện tại, lưu bản gốc tại Luu_tru/truoc_bo_M3_20261216. Bibliography còn27 mục đã đối chiếu citations. PDF9trang đã xem, khôngM3/RCP-Cap, khôngoverfull/undefinedcommand. Chưa có Save Version của lượt SCST mới/CPU mới. Snapshot mã bài tại docs/manuscript_vi_2026-12-16_m2_only; nơi làm việc chính vẫn C:/KhoaLuanTotNghiep/BaiBao.
