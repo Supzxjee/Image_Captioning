@@ -1,3 +1,5 @@
+Người dùng chuyển sang sửa Word trước, sau đó yêu cầu chuyển lại LaTeX. Đã tạo BaiBao/Bai_bao_M1_M2_ban_chinh_sua.docx từ bài hiện tại, 5 bảng/5 ảnh/93 math/27refs. Công thức chỉnh sửa được, sơ đồ là ảnh. Đã xuất Word PDF để kiểm tra, bố cục khác LaTeX. File Word gốc snapshot trong docs/manuscript_vi_2026-12-16_m2_only để so diff khi user gửi lại. LaTeX giữ nguyên.
+
 Tóm tắt đã cập nhật theo yêu cầu 16/12/2026 để nêu rõ nhánh patch CLIP, ngân hàng danh từ–động từ TRAIN và cách kết hợp qua M2. PDF vẫn9trang, trang đầu đã xem.
 
 Tác giả đã thêm theo mẫu 16/12/2026 tại BaiBao/main.tex và main.pdf: Lê Đức Anh, Nguyễn Văn Thịnh*, Khoa CNTT HCMUE, hai email đã được người dùng cung cấp. PDF9trang, trang đầu đã xem.
