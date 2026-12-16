@@ -1,3 +1,5 @@
+Tóm tắt đã cập nhật theo yêu cầu 16/12/2026 để nêu rõ nhánh patch CLIP, ngân hàng danh từ–động từ TRAIN và cách kết hợp qua M2. PDF vẫn9trang, trang đầu đã xem.
+
 Tác giả đã thêm theo mẫu 16/12/2026 tại BaiBao/main.tex và main.pdf: Lê Đức Anh, Nguyễn Văn Thịnh*, Khoa CNTT HCMUE, hai email đã được người dùng cung cấp. PDF9trang, trang đầu đã xem.
 
 ## Bản thảo bỏ M3 — 16/12/2026

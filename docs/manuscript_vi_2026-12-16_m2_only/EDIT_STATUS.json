@@ -8,12 +8,13 @@
   "citations": 27,
   "no_M3_in_pdf": true,
   "overfull_boxes": 0,
-  "main_tex_sha256": "999bb1b578ce9f41ecee1d9c4492e7a9955acfdba0764740fb3e37fd82bf7578",
-  "main_pdf_sha256": "710adf2364a7dd902d130cb4365890098ad20dee76b78fa8534a19b795692d3e",
+  "main_tex_sha256": "4eed563562d3499a35a1cab977f0afa5c730e2feeae9923388680f09bb803c01",
+  "main_pdf_sha256": "4de5304121bc9b91a95a0cc1cd4afa95d2569f3813521c36609a3baa80748d57",
   "authors_added": [
     "Lê Đức Anh",
     "Nguyễn Văn Thịnh"
   ],
   "corresponding_mark": "Nguyễn Văn Thịnh (*) following supplied example",
-  "first_page_visual_verified": true
+  "first_page_visual_verified": true,
+  "abstract_updated": "Explicit visual patch and noun/verb bank streams"
 }
