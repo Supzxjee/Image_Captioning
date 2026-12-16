@@ -1,3 +1,7 @@
+## Th? m?c b?i b?o t? 16/12/2026
+
+Ng??i d?ng ch?n C:/KhoaLuanTotNghiep/BaiBao l?m n?i l?u v? ch?nh s?a. ?? sao ch?p b?n th?o ??y ?? user-edited v32 v?o main.tex, c?c b?ng, references v? h?nh. Cap_nhat_M2 gi? ph?n k?t qu? m?i, Ket_qua gi? JSON. Tectonic trong tools v? LaTeX Workshop ???c c?u h?nh t?i .vscode/settings.json. 32 file ??i chi?u SHA, b?n g?c gi? nguy?n. ?? bi?n d?ch th?nh c?ng main.pdf t?i th? m?c m?i. main.tex c?n M3, ch?a vi?t l?i theo h??ng b? M3. C? c?nh b?o UTF8 c?a package algorithm.sty, ch?a ki?m tra render trong thao t?c chuy?n th? m?c.
+
 # Trạng thái nghiên cứu — đọc trước khi tiếp tục
 
 Cập nhật: 15/12/2026, giờ Việt Nam. File này là bản tóm tắt để tiếp tục công việc; protocol và artifacts được dẫn bên dưới mới là nguồn chi tiết. Không cần đọc toàn bộ lịch sử chat.
