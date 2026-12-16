@@ -1,0 +1,10 @@
+\begin{table}[H]\centering\small
+\caption{Đối chiếu kết quả sau CE trên MS COCO Karpathy TEST.}\label{tab:published}
+\setlength{\tabcolsep}{4pt}\begin{tabular}{lrrrr}\toprule
+Phương pháp & BLEU-4 & METEOR & CIDEr & SPICE\\\midrule
+Transformer + CLIP~\cite{barraco} & 37,2 & 28,4 & 119,9 & 21,3\\
+RORPCap~\cite{rorpcap} & 36,7 & 28,8 & 120,5 & 22,0\\
+VRST~\cite{vrst} & 38,6 & 29,2 & 125,0 & 22,0\\
+M1 + M2 (seed 42) & 38,01 & 28,85 & 121,41 & 21,91\\\bottomrule\end{tabular}
+\par\smallskip\begin{minipage}{\linewidth}\footnotesize Các công trình sử dụng encoder, decoder, dữ liệu tiền huấn luyện và lịch học khác nhau. Bảng cung cấp bối cảnh kết quả công bố. Đối chứng cùng thiết lập được trình bày riêng trong bài.\end{minipage}
+\end{table}

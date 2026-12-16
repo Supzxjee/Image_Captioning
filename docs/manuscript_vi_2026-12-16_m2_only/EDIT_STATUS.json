@@ -1,0 +1,13 @@
+{
+  "status": "compiled_and_checked",
+  "architecture": "M1+M2+decoder+rerank",
+  "title_changed_to_remove_region_claim": true,
+  "historical_M3_analysis_not_transferred": true,
+  "references_kept": 27,
+  "pages": 9,
+  "citations": 27,
+  "no_M3_in_pdf": true,
+  "overfull_boxes": 0,
+  "main_tex_sha256": "2549c8c43f4b1be60d91d293a62e7b515bd5b75382dbf3df643dc6ce909810db",
+  "main_pdf_sha256": "1ca6fb7853e0ba9ddf29b3b1767da09563bda57a3b2d28b07f3e4b4a74297333"
+}

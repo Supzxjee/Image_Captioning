@@ -1,6 +1,6 @@
-## Th? m?c b?i b?o t? 16/12/2026
+## Bản thảo bỏ M3 — 16/12/2026
 
-Ng??i d?ng ch?n C:/KhoaLuanTotNghiep/BaiBao l?m n?i l?u v? ch?nh s?a. ?? sao ch?p b?n th?o ??y ?? user-edited v32 v?o main.tex, c?c b?ng, references v? h?nh. Cap_nhat_M2 gi? ph?n k?t qu? m?i, Ket_qua gi? JSON. Tectonic trong tools v? LaTeX Workshop ???c c?u h?nh t?i .vscode/settings.json. 32 file ??i chi?u SHA, b?n g?c gi? nguy?n. ?? bi?n d?ch th?nh c?ng main.pdf t?i th? m?c m?i. main.tex c?n M3, ch?a vi?t l?i theo h??ng b? M3. C? c?nh b?o UTF8 c?a package algorithm.sty, ch?a ki?m tra render trong thao t?c chuy?n th? m?c.
+Người dùng yêu cầu sửa trực tiếp tại C:/KhoaLuanTotNghiep/BaiBao. main.tex và main.pdf đã đổi sang M1 + M2 + decoder + xếp hạng lại, sơ đồ TikZ mới. Đổi tiêu đề để bỏ claim ràng buộc vùng và tên RCP-Cap. M2 chi tiết giữ nguyên, hai bộ nhớ vào decoder trực tiếp. Cập nhật bảng CE42, SCST43, 7 tổ hợp, chi phí và bốn ảnh định tính. Bỏ các bảng nhiều seed, VALID grid và phân nhóm của cấu hình M3 khỏi bản hiện tại, lưu bản gốc tại Luu_tru/truoc_bo_M3_20261216. Bibliography còn27 mục đã đối chiếu citations. PDF9trang đã xem, khôngM3/RCP-Cap, khôngoverfull/undefinedcommand. Chưa có Save Version của lượt SCST mới/CPU mới. Snapshot mã bài tại docs/manuscript_vi_2026-12-16_m2_only; nơi làm việc chính vẫn C:/KhoaLuanTotNghiep/BaiBao.
 
 # Trạng thái nghiên cứu — đọc trước khi tiếp tục
 

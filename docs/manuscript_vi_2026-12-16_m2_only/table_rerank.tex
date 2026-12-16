@@ -1,0 +1,13 @@
+\begin{table}[H]\centering\small
+\caption{Bảy tổ hợp tín hiệu trên M2 sau SCST, seed 43.}\label{tab:rerank}
+\setlength{\tabcolsep}{4pt}\begin{tabular}{lrrrrrr}\toprule
+Tín hiệu & CIDEr & BLEU-4 & CHAIRs & CHAIRi & Recall & ĐT/câu\\\midrule
+D & 133,04 & 40,51 & 6,28 & 4,08 & 47,20 & 1,599\\
+C & 131,32 & 39,06 & 6,34 & 4,22 & 47,26 & 1,611\\
+O & 131,76 & 39,88 & 3,32 & 2,30 & 45,54 & 1,523\\
+D+C & 133,49 & 40,10 & 5,84 & 3,76 & 47,27 & 1,600\\
+D+O & 133,18 & 40,44 & 4,84 & 3,17 & 47,00 & 1,580\\
+C+O & 131,40 & 39,13 & 5,12 & 3,49 & 47,11 & 1,595\\
+D+C+O & 133,60 & 40,16 & 4,92 & 3,19 & 47,21 & 1,591\\\bottomrule\end{tabular}
+\par\smallskip\begin{minipage}{\linewidth}\footnotesize CHAIRs, CHAIRi và recall tính theo phần trăm. ĐT/câu là số lần nhắc lớp đối tượng trung bình. Tỷ lệ nhánh đôi được chuẩn hóa từ 3/4/3.\end{minipage}
+\end{table}

@@ -1,0 +1,62 @@
+\NeedsTeXFormat{LaTeX2e}
+\ProvidesPackage{journal-layout}[2026/12/01 Layout based on supplied Vietnamese article]
+\RequirePackage[paperwidth=205mm,paperheight=285mm,left=18mm,right=18mm,top=22.5mm,bottom=17.5mm,headheight=12pt,headsep=8pt]{geometry}
+\RequirePackage{fontspec}
+% Microsoft fonts are NOT bundled. Use installed fonts, or a portable fallback.
+\IfFileExists{fonts/cambria.ttc}{
+  \setmainfont{cambria.ttc}[Path=fonts/,FontIndex=0,BoldFont=cambriab.ttf,ItalicFont=cambriai.ttf,BoldItalicFont=cambriaz.ttf]
+  \newcommand{\JournalFontChoice}{Cambria (project fonts)}
+}{\IfFontExistsTF{Cambria}{
+  \setmainfont{Cambria}
+  \newcommand{\JournalFontChoice}{Cambria}
+}{
+  \IfFileExists{C:/Windows/Fonts/cambria.ttc}{
+    \setmainfont{cambria.ttc}[Path=C:/Windows/Fonts/,FontIndex=0,BoldFont=cambriab.ttf,ItalicFont=cambriai.ttf,BoldItalicFont=cambriaz.ttf]
+    \newcommand{\JournalFontChoice}{Cambria}
+  }{
+    \setmainfont{texgyretermes-regular.otf}[BoldFont=texgyretermes-bold.otf,ItalicFont=texgyretermes-italic.otf,BoldItalicFont=texgyretermes-bolditalic.otf]
+    \newcommand{\JournalFontChoice}{TeX Gyre Termes (fallback)}
+  }
+}}
+\RequirePackage{amsmath,amssymb,mathtools,unicode-math}
+\IfFontExistsTF{Cambria Math}{\setmathfont{Cambria Math}}{\setmathfont{texgyretermes-math.otf}}
+\RequirePackage{titlesec,caption,fancyhdr,etoolbox}
+\renewcommand{\thesection}{\Roman{section}}
+\renewcommand{\thesubsection}{\arabic{section}.\arabic{subsection}}
+\renewcommand{\thesubsubsection}{\arabic{subsubsection}}
+\titleformat{\section}{\centering\fontsize{12}{14}\selectfont\bfseries}{\thesection.}{0.4em}{\MakeUppercase}
+\titleformat{\subsection}{\fontsize{10}{11.8}\selectfont\bfseries\itshape}{\thesubsection.}{0.4em}{}
+\titleformat{\subsubsection}{\fontsize{10}{11.8}\selectfont\bfseries}{\thesubsubsection.}{0.4em}{}
+\titlespacing*{\section}{0pt}{9pt}{6pt}
+\titlespacing*{\subsection}{0pt}{7pt}{2pt}
+\titlespacing*{\subsubsection}{0pt}{6pt}{2pt}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{5pt}
+\linespread{0.9833}
+\captionsetup{font={small},labelfont=normalfont,textfont=it,labelsep=period,justification=centering,singlelinecheck=false,skip=5pt}
+\captionsetup[table]{position=above}
+\setlength{\textfloatsep}{10pt plus 2pt minus 2pt}
+\setlength{\intextsep}{9pt plus 2pt minus 2pt}
+\newcommand{\PaperAuthors}{}
+\newcommand{\PaperAffiliation}{}
+\newcommand{\PaperEmail}{}
+\newcommand{\PaperShortTitle}{CHÚ THÍCH ẢNH VỚI PROMPT ĐỐI TƯỢNG–QUAN HỆ GẮN VÙNG}
+\newcommand{\PaperFirstHeader}{}
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[LE,RO]{\fontsize{8}{9}\selectfont\thepage}
+\fancyhead[RE,LO]{\fontsize{8}{9}\selectfont\PaperShortTitle}
+\renewcommand{\headrulewidth}{0.4pt}
+\fancypagestyle{firstpage}{\fancyhf{}\fancyhead[C]{\fontsize{8}{9}\selectfont\PaperFirstHeader}\renewcommand{\headrulewidth}{0.4pt}}
+\renewenvironment{abstract}{\begingroup\fontsize{9}{10.6}\selectfont\setlength{\parskip}{3pt}\noindent\textbf{TÓM TẮT— }}{\par\endgroup\vspace{1pt}}
+\newcommand{\PaperTitleBlock}[1]{%
+  \thispagestyle{firstpage}%
+  \begin{center}
+  {\fontsize{14}{16}\selectfont\bfseries\MakeUppercase{#1}\par}
+  \ifdefempty{\PaperAuthors}{\vspace{2pt}}{%
+    \vspace{4pt}{\fontsize{10}{12}\selectfont\bfseries\PaperAuthors\par}
+    \vspace{4pt}{\fontsize{10}{12}\selectfont\PaperAffiliation\par}
+    \vspace{2pt}{\fontsize{10}{12}\selectfont\itshape\PaperEmail\par}}
+  \end{center}\vspace{3pt}}
+\AtBeginDocument{\typeout{JOURNAL BODY FONT: \JournalFontChoice}\urlstyle{same}}
+\endinput
