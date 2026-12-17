@@ -1,3 +1,5 @@
+17/12/2026 user yêu cầu tóm tắt chỉ báo kết quả CE. Đã sửa đúng một đoạn trong Word user đã chỉnh: CIDEr121,41/CHAIRs4,70%, cơ sở119,96/5,22%. File gốc đang mở bị khóa ghi, nên lưu BaiBao/Bai_bao_M1_M2_tom_tat_CE.docx, không ghi đè. Các ZIP member khác byte-identical, PDF xuất bằng Word và đã xem trang1. Chưa cập nhật LaTeX theo workflow Word trước.
+
 Người dùng chuyển sang sửa Word trước, sau đó yêu cầu chuyển lại LaTeX. Đã tạo BaiBao/Bai_bao_M1_M2_ban_chinh_sua.docx từ bài hiện tại, 5 bảng/5 ảnh/93 math/27refs. Công thức chỉnh sửa được, sơ đồ là ảnh. Đã xuất Word PDF để kiểm tra, bố cục khác LaTeX. File Word gốc snapshot trong docs/manuscript_vi_2026-12-16_m2_only để so diff khi user gửi lại. LaTeX giữ nguyên.
 
 Tóm tắt đã cập nhật theo yêu cầu 16/12/2026 để nêu rõ nhánh patch CLIP, ngân hàng danh từ–động từ TRAIN và cách kết hợp qua M2. PDF vẫn9trang, trang đầu đã xem.
