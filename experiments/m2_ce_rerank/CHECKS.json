@@ -1,0 +1,8 @@
+{
+  "candidates_verified": 25000,
+  "foreign_endpoints_rejected": 2,
+  "source_hashes": true,
+  "syntax_two_readers": true,
+  "model_run": false,
+  "scorer_run": false
+}
