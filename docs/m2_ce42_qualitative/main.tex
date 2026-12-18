@@ -1,0 +1,33 @@
+\documentclass[10pt]{article}
+\usepackage[a4paper,margin=19mm]{geometry}
+\usepackage{fontspec,graphicx}
+\setmainfont{Times New Roman}
+\setlength{\parindent}{0pt}\setlength{\parskip}{5pt}
+\begin{document}
+\begin{center}\large\bfseries Ví dụ định tính sau CE, seed 42\end{center}
+Các câu được lấy từ mô hình cơ sở CE seed 42 và M2 CE phiên bản 245, best epoch 9. Bước xếp hạng lại tái sử dụng năm ứng viên của lượt TEST phiên bản 248. Ảnh được chọn có chủ đích để minh họa cải thiện và lỗi còn lại, không dùng để ước lượng tần suất lỗi.
+
+
+\begin{minipage}{0.28\linewidth}\centering\includegraphics[width=\linewidth,height=49mm,keepaspectratio]{figures/523816.jpg}\end{minipage}\hfill\begin{minipage}{0.69\linewidth}
+\textbf{COCO 523816}\par
+\textbf{Cơ sở} a man riding a snowboard down a snow covered slope\par
+\textbf{M2} a woman riding skis down a snow covered slope\par
+\textbf{M2 + xếp hạng lại} a woman riding a snowboard down a snow covered slope\par
+\smallskip Ảnh cho thấy một tấm ván trượt đơn. Xếp hạng lại chọn snowboard thay cho skis, phù hợp hơn với vật thể trong ảnh.\end{minipage}\par\vspace{8mm}
+
+
+\begin{minipage}{0.28\linewidth}\centering\includegraphics[width=\linewidth,height=49mm,keepaspectratio]{figures/39516.jpg}\end{minipage}\hfill\begin{minipage}{0.69\linewidth}
+\textbf{COCO 39516}\par
+\textbf{Cơ sở} a piece of cake is on a plate\par
+\textbf{M2} a close up of a piece of cake on a plate\par
+\textbf{M2 + xếp hạng lại} a piece of cake on a plate with a spoon\par
+\smallskip Câu được chọn sau xếp hạng lại bổ sung spoon. Chiếc thìa xuất hiện ở góc dưới bên phải, trong khi câu trước xếp hạng lại chỉ nhắc bánh và đĩa.\end{minipage}\par\vspace{8mm}
+
+
+\begin{minipage}{0.28\linewidth}\centering\includegraphics[width=\linewidth,height=49mm,keepaspectratio]{figures/1353.jpg}\end{minipage}\hfill\begin{minipage}{0.69\linewidth}
+\textbf{COCO 1353}\par
+\textbf{Cơ sở} a group of children sitting on top of a red object\par
+\textbf{M2} a group of children riding on top of a red bench\par
+\textbf{M2 + xếp hạng lại} a group of children riding on top of a red chair\par
+\smallskip Ảnh cho thấy trẻ em trên một đoàn tàu đồ chơi. M2 nhắc bench và câu sau xếp hạng lại nhắc chair, vì vậy việc lựa chọn ứng viên chưa khắc phục đúng loại vật thể.\end{minipage}\par\vspace{8mm}
+\end{document}

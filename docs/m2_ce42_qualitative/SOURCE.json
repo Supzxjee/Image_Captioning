@@ -1,0 +1,38 @@
+[
+  {
+    "image_id": 523816,
+    "seed": 42,
+    "checkpoint": "3fe31a921742e841c0d3863aac9ab9f00b0cd6b46289f3cf36029ac1fa168226",
+    "captions": [
+      "a man riding a snowboard down a snow covered slope",
+      "a woman riding skis down a snow covered slope",
+      "a woman riding a snowboard down a snow covered slope"
+    ],
+    "image_sha256": "91a4efa84f5b1ae71a404a27690dd4362400ce254a650b90b76d3e0125c66548",
+    "visual_note": "Ảnh cho thấy một tấm ván trượt đơn. Xếp hạng lại chọn snowboard thay cho skis, phù hợp hơn với vật thể trong ảnh."
+  },
+  {
+    "image_id": 39516,
+    "seed": 42,
+    "checkpoint": "3fe31a921742e841c0d3863aac9ab9f00b0cd6b46289f3cf36029ac1fa168226",
+    "captions": [
+      "a piece of cake is on a plate",
+      "a close up of a piece of cake on a plate",
+      "a piece of cake on a plate with a spoon"
+    ],
+    "image_sha256": "e99abd9dc69218584533b38c59bb79ecd6bba5666b34571ccb5a4d0f0740c85d",
+    "visual_note": "Câu được chọn sau xếp hạng lại bổ sung spoon. Chiếc thìa xuất hiện ở góc dưới bên phải, trong khi câu trước xếp hạng lại chỉ nhắc bánh và đĩa."
+  },
+  {
+    "image_id": 1353,
+    "seed": 42,
+    "checkpoint": "3fe31a921742e841c0d3863aac9ab9f00b0cd6b46289f3cf36029ac1fa168226",
+    "captions": [
+      "a group of children sitting on top of a red object",
+      "a group of children riding on top of a red bench",
+      "a group of children riding on top of a red chair"
+    ],
+    "image_sha256": "1cccef217a1e5eec2acc74d7c08a105da3ef6fdb8514e221cdea9b0b373b60ea",
+    "visual_note": "Ảnh cho thấy trẻ em trên một đoàn tàu đồ chơi. M2 nhắc bench và câu sau xếp hạng lại nhắc chair, vì vậy việc lựa chọn ứng viên chưa khắc phục đúng loại vật thể."
+  }
+]
