@@ -1,0 +1,16 @@
+{
+  "input_sha256": "ea991141f18519c633eddbdcde7ec8c8830c35e09c00c5d7a47abac9f7d69765",
+  "CE_source": "ducanh2403/2-vi-cai-kia-qua-nhieu/245",
+  "seven_policies": "SCST seed43 explicitly separated",
+  "remaining_notes": [
+    "...",
+    "một câu nhận xét FLOPs và thời gian suy luận của mô hình đề xuất so với Baseline sau khi đo",
+    "đoạn phân tích Bảng 4: so sánh từng cấu hình, nêu mức chênh lệch và giải thích. Nếu không kịp chạy, bỏ mục b) và đánh số lại các bảng sau",
+    "đoạn phân tích Bảng 6. Lưu ý: chọn $K$ theo tập kiểm định",
+    "đoạn phân tích Bảng 7 (tính trước khi xếp hạng lại). Chỉ cần chạy suy luận trên checkpoint hiện có, không huấn luyện lại",
+    "chọn ba ảnh có câu của Baseline, + M1 + M2 và + xếp hạng lại (seed 42), gồm ít nhất một trường hợp sửa đúng đối tượng hoặc hành động và một trường hợp còn sai; mỗi ảnh viết một đoạn phân tích. Không dùng ảnh COCO 39430 vì ở ảnh này Baseline + M2 nhận nhầm “cows”",
+    "câu tổng kết phần đánh giá định tính",
+    "ảnh và tiểu sử tác giả theo mẫu tạp chí"
+  ],
+  "no_new_experiments": true
+}
