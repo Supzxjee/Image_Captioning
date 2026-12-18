@@ -16,6 +16,8 @@ rows=read(q/'candidate_scores.json')
 assert len(rows)==len({r['coco_id'] for r in rows})==5000
 env=read(q.parent/'environment.json')['evaluator_files']
 meta=dict(checkpoint=t['checkpoint_sha256'],historical={'D':t['metrics']['decoder_rank0'],'DCO':t['metrics']['clip_object_fixed']},evaluator_files={k:v for k,v in env.items() if k.startswith(('bleu/','cider/','tokenizer/'))})
+for h in meta['historical'].values():
+ h['object_mentions']=h['counts']['object_mentions']/h['counts']['images']
 out=[]
 for r in rows:
  cs=r['candidates']
@@ -55,7 +57,7 @@ for i,s in enumerate([intro,setup,helper,body]):
 for k,v in src.items():compile(v,k,'exec')
 raw=json.dumps(nb,ensure_ascii=False).encode()
 assert len(raw)<1000000
-file=p/'M2_CE42_SEVEN_CPU.ipynb'
+file=p/'M2_CE42_SEVEN_CPU_V2.ipynb'
 file.write_bytes(raw)
 (Path.home()/'Downloads'/file.name).write_bytes(raw)
 print(len(raw),sha(raw))

@@ -3,5 +3,8 @@
   "passed": true,
   "models_run": false,
   "scorers_run": false,
-  "notebook_sha256": "ea91f1e0c75f257b746c9d99b1b72dd61b73efe08ddf17f05229a65cf2bb4007"
+  "notebook_sha256": "7481b4a0f7fa2abae31ab259e203cf5fc9917582dcfeae1f6750ecabb7f75b8c",
+  "historical_comparison_D_DCO_pass": true,
+  "corrupted_control_rejected": true,
+  "regression": "actual AST comparison expression, no scorer imports"
 }
