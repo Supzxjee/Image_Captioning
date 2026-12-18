@@ -1,0 +1,3 @@
+# Quét beam trên M2 CE seed42
+
+Dùng CE ducanh2403/2-vi-cai-kia-qua-nhieu/245 best9, SHA3fe31a921742e841c0d3863aac9ab9f00b0cd6b46289f3cf36029ac1fa168226. Sinh lại với beam5/3/7/10, max20/rawlogprob/FP32 cùng scorer. Beam5 là đối chiếu121.4052185CIDEr và4.70%CHAIRs. Không chọn width tốt nhất trên TEST để thay cấu hình bài. Quét là phân tích độ nhạy của cấu hình đã dùng. Không rerank trong lượt này. API đúngversion hoặc mountedexactbest. TESTpatch stage một lần và dùng chung giữa các width. Ghi worker wall và beam-search-only CUDA-synchronized seconds riêng, không gọi đó là độ trễ đầu cuối. Mỗi width lưu captions/receipts trước CPUmetrics, reviewzip gồm tất cả nhánh đã có nếu lỗi. Người dùng chạy GPU, local chỉstatic/mock. Cap4h toànlượt, khôngETA.

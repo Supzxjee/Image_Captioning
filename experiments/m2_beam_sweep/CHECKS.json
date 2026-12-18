@@ -1,0 +1,9 @@
+{
+  "contracts_4_widths": true,
+  "wrong_width_rejected": true,
+  "model_and_beam_code_unchanged": true,
+  "one_stage_prepare": true,
+  "syntax_and_payload_SHA": true,
+  "model_run": false,
+  "scorer_run": false
+}
