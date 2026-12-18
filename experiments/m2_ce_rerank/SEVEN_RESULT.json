@@ -1,0 +1,77 @@
+{
+  "zip_sha256": "4eaa1af851c5c11b93772b02da7eb0d6664f70bb6a778f285eb27c60a4197410",
+  "checkpoint": "3fe31a921742e841c0d3863aac9ab9f00b0cd6b46289f3cf36029ac1fa168226",
+  "metrics": {
+    "D": {
+      "CIDEr": 1.214052185122306,
+      "BLEU_4": 0.3800796653028449,
+      "CHAIRs": 0.047,
+      "CHAIRi": 0.032947583390061264,
+      "object_mentions": 1.469,
+      "Recall": 0.43452305347389814,
+      "flags": 235
+    },
+    "C": {
+      "CIDEr": 1.1951980370017206,
+      "BLEU_4": 0.351804931788258,
+      "CHAIRs": 0.0524,
+      "CHAIRi": 0.03525354451398646,
+      "object_mentions": 1.5658,
+      "Recall": 0.4547186587069732,
+      "flags": 262
+    },
+    "O": {
+      "CIDEr": 1.1980754689869386,
+      "BLEU_4": 0.37409808379540505,
+      "CHAIRs": 0.0254,
+      "CHAIRi": 0.018639588259841425,
+      "object_mentions": 1.4378,
+      "Recall": 0.4288708243363394,
+      "flags": 127
+    },
+    "DC": {
+      "CIDEr": 1.2322958108273492,
+      "BLEU_4": 0.37247211014856496,
+      "CHAIRs": 0.047,
+      "CHAIRi": 0.03189813599369913,
+      "object_mentions": 1.5236,
+      "Recall": 0.4485583640289597,
+      "flags": 235
+    },
+    "DO": {
+      "CIDEr": 1.2174698253382947,
+      "BLEU_4": 0.3804958339167961,
+      "CHAIRs": 0.0332,
+      "CHAIRi": 0.023617747440273038,
+      "object_mentions": 1.465,
+      "Recall": 0.43725390575384226,
+      "flags": 166
+    },
+    "CO": {
+      "CIDEr": 1.1988168482601722,
+      "BLEU_4": 0.3529880140883751,
+      "CHAIRs": 0.0426,
+      "CHAIRi": 0.028935185185185185,
+      "object_mentions": 1.5552,
+      "Recall": 0.4545281341293027,
+      "flags": 213
+    },
+    "DCO": {
+      "CIDEr": 1.2341224408459466,
+      "BLEU_4": 0.3727702467220154,
+      "CHAIRs": 0.0376,
+      "CHAIRi": 0.025929355734885567,
+      "object_mentions": 1.5118,
+      "Recall": 0.4481138066810619,
+      "flags": 188
+    }
+  },
+  "DC_to_DCO": {
+    "repairs": 47,
+    "new_flags": 0,
+    "p_exact_two_sided": 1.4210854715202004e-14,
+    "correction": "unadjusted exploratory test"
+  },
+  "checks": "35000 captions, 7 CHAIR aggregates, snapshot SHA, D/DCO match",
+  "source_version": null
+}
