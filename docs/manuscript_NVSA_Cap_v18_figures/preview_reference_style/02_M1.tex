@@ -1,0 +1,45 @@
+\documentclass[tikz,border=9pt]{standalone}
+\usepackage{fontspec}\setmainfont{Times New Roman}
+\usepackage{graphicx,amsmath,amssymb}\hyphenpenalty=10000\exhyphenpenalty=10000
+\usetikzlibrary{arrows.meta,fit,backgrounds,shapes.geometric}
+\definecolor{blue}{HTML}{D6E5F7}
+\definecolor{blueline}{HTML}{789AC2}
+\definecolor{orange}{HTML}{FFE7CC}
+\definecolor{orangeline}{HTML}{C69A41}
+\definecolor{green}{HTML}{DDECD4}
+\definecolor{greenline}{HTML}{87AC6F}
+\begin{document}
+\begin{tikzpicture}[>=Stealth,
+ b/.style={draw=black!65,line width=.8pt,rounded corners=4pt,minimum height=13mm,text width=29mm,align=center,inner sep=5pt,font=\large},
+ frozen/.style={b,fill=blue,draw=blueline},
+ learn/.style={b,fill=orange,draw=orangeline},
+ data/.style={b,rounded corners=0pt,fill=black!3},
+ bank/.style={cylinder,shape border rotate=90,aspect=.23,draw=greenline,fill=green,minimum height=17mm,minimum width=29mm,align=center,font=\large},
+ a/.style={->,line width=.9pt,shorten >=1pt},
+ frame/.style={draw=black!65,dashed,line width=.8pt,inner sep=5mm,rounded corners=0pt},
+ tag/.style={font=\small,text=black!65,align=center}]
+
+\node[data,text width=40mm,minimum height=23mm] (cap) at (0,0) {TRAIN captions\\\rule{35mm}{.3pt}\\\textit{A person riding a bicycle.}};
+\node[b,text width=35mm] (pos) at (5,0) {POS Tagging +\\Lemmatization\\{\small spaCy}};
+\node[b,text width=31mm] (filter) at (9.3,0) {Filter + Deduplicate\\{\small Frequency $\geq5$}};
+\draw[a](cap)--(pos);\draw[a](pos)--(filter);
+\node[data,text width=34mm] (n) at (13.8,2) {Noun lemmas\\\textit{person, bicycle, \ldots}};
+\node[data,text width=34mm] (v) at (13.8,-2) {Verb lemmas\\\textit{ride, stand, \ldots}};
+\draw[a](filter.east)--++(.45,0)|-(n.west);
+\draw[a](filter.east)--++(.45,0)|-(v.west);
+\node[data,text width=48mm,minimum height=20mm] (np) at (19.2,2) {Object prompts\\\rule{42mm}{.3pt}\\\textit{a photo of a bicycle}};
+\node[data,text width=48mm,minimum height=20mm] (vp) at (19.2,-2) {Verb prompts\\\rule{42mm}{.3pt}\\\textit{a photo contains the action of ride}};
+\draw[a](n)--(np);\draw[a](v)--(vp);
+\node[frozen,text width=32mm,minimum height=22mm] (enc) at (25,0) {CLIP Text\\Encoder\\{\small Frozen}};
+\draw[a](np.east)--++(.6,0)|-([yshift=3mm]enc.west);
+\draw[a](vp.east)--++(.6,0)|-([yshift=-3mm]enc.west);
+\node[bank] (bn) at (32,2) {Noun bank\\$B_n$};
+\node[bank] (bv) at (32,-2) {Verb bank\\$B_v$};
+\draw[a]([yshift=3mm]enc.east)--++(.6,0)|-node[pos=.83,above,font=\small]{$L_2$ normalization}(bn.west);
+\draw[a]([yshift=-3mm]enc.east)--++(.6,0)|-node[pos=.83,above,font=\small]{$L_2$ normalization}(bv.west);
+\begin{scope}[on background layer]
+\node[frame,fit=(cap)(pos)(filter)(n)(v)(np)(vp)(enc)(bn)(bv),label={[font=\Large]above:Semantic Bank Construction -- Offline}] {};
+\end{scope}
+
+\end{tikzpicture}
+\end{document}

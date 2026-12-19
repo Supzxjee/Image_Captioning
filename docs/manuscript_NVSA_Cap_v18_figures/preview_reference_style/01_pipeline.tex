@@ -1,0 +1,50 @@
+\documentclass[tikz,border=9pt]{standalone}
+\usepackage{fontspec}\setmainfont{Times New Roman}
+\usepackage{graphicx,amsmath,amssymb}\hyphenpenalty=10000\exhyphenpenalty=10000
+\usetikzlibrary{arrows.meta,fit,backgrounds,shapes.geometric}
+\definecolor{blue}{HTML}{D6E5F7}
+\definecolor{blueline}{HTML}{789AC2}
+\definecolor{orange}{HTML}{FFE7CC}
+\definecolor{orangeline}{HTML}{C69A41}
+\definecolor{green}{HTML}{DDECD4}
+\definecolor{greenline}{HTML}{87AC6F}
+\begin{document}
+\begin{tikzpicture}[>=Stealth,
+ b/.style={draw=black!65,line width=.8pt,rounded corners=4pt,minimum height=13mm,text width=29mm,align=center,inner sep=5pt,font=\large},
+ frozen/.style={b,fill=blue,draw=blueline},
+ learn/.style={b,fill=orange,draw=orangeline},
+ data/.style={b,rounded corners=0pt,fill=black!3},
+ bank/.style={cylinder,shape border rotate=90,aspect=.23,draw=greenline,fill=green,minimum height=17mm,minimum width=29mm,align=center,font=\large},
+ a/.style={->,line width=.9pt,shorten >=1pt},
+ frame/.style={draw=black!65,dashed,line width=.8pt,inner sep=5mm,rounded corners=0pt},
+ tag/.style={font=\small,text=black!65,align=center}]
+
+\node[data,text width=28mm] (im) at (0,0) {\includegraphics[width=27mm]{input.jpg}\\Input image $I$};
+\node[frozen] (enc) at (4,0) {CLIP Vision\\Encoder};
+\node[learn,text width=37mm] (fuse) at (9,0) {Visual--Semantic\\Alignment};
+\node[learn] (dec) at (14,0) {Transformer\\Decoder\\{\small Beam search, $K=5$}};
+\node[b,fill=white] (rr) at (18,0) {Caption\\Reranking};
+\node[data,text width=27mm] (out) at (22,0) {Final\\caption};
+\foreach \s/\t in {im/enc,enc/fuse,fuse/dec,dec/rr,rr/out}\draw[a](\s)--(\t);
+
+
+
+\node[data] (train) at (0,3.7) {TRAIN captions};
+\node[frozen,text width=35mm] (build) at (4.2,3.7) {Semantic Bank\\Construction};
+\node[bank] (bn) at (8.5,3.7) {Noun bank};
+\node[bank] (bv) at (12.4,3.7) {Verb bank};
+\draw[a](train)--(build);
+\draw[a](build.east)--(bn.west);
+\draw[a](build.north)--++(0,.9)-|(bv.north);
+\draw[a](bn.south)--++(0,-.55)-|(fuse.north west);
+\draw[a](bv.south)--++(0,-.9)-|(fuse.north east);
+\begin{scope}[on background layer]
+\node[frame,fit=(train)(build)(bn)(bv),label={[font=\large]above:Offline preparation}] {};
+\end{scope}
+\node[data,text width=42mm] (evid) at (18,-2.4) {Image--text match\\Object consistency};
+\draw[a](evid)--(rr);
+\node[tag] at (4,-1.4) {Frozen encoder};
+\node[tag] at (11.5,-1.4) {Trainable captioning model};
+
+\end{tikzpicture}
+\end{document}
