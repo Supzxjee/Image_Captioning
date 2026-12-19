@@ -1,0 +1,28 @@
+\documentclass[tikz,border=6pt]{standalone}
+\usepackage{fontspec}\setmainfont{Times New Roman}
+\usepackage{graphicx,amsmath}
+\usetikzlibrary{arrows.meta,positioning,fit,backgrounds}
+\definecolor{ink}{HTML}{334155}
+\definecolor{vision}{HTML}{E8F0FC}
+\definecolor{sem}{HTML}{F3EDF9}
+\definecolor{choose}{HTML}{E8F2E4}
+\begin{document}
+\begin{tikzpicture}[>=Stealth,
+ box/.style={draw=ink!70,line width=.65pt,rounded corners=3pt,minimum height=15mm,text width=27mm,align=center,font=\normalsize,inner sep=3pt},
+ arrow/.style={->,draw=ink!90,line width=.8pt,shorten >=1pt},
+ input/.style={box,fill=white}]
+\node[input,text width=19mm] (image) at (0,0) {\includegraphics[width=18mm,height=12mm,keepaspectratio]{pipeline_input.jpg}\\Ảnh $I$};
+\node[box,fill=vision] (visual) at (3.8,0) {\textbf{CLIP Vision}\\\textbf{Encoder}};
+\node[box,fill=sem] (m2) at (7.6,0) {\textbf{Hợp nhất thị giác}\\\textbf{và ngữ nghĩa}};
+\node[box,fill=vision] (decoder) at (11.4,0) {\textbf{Transformer}\\\textbf{Decoder}};
+
+\node[box,fill=choose] (rank) at (15.2,0) {\textbf{Xếp hạng lại}};
+\node[input,text width=23mm] (caption) at (19,0) {Chú thích\\cuối cùng};
+\foreach \a/\b in {image/visual,visual/m2,m2/decoder,decoder/rank,rank/caption}\draw[arrow](\a)--(\b);
+\node[input] (train) at (3.8,2.6) {Chú thích\\TRAIN};
+\node[box,fill=sem,minimum height=15mm] (m1) at (7.6,2.6) {\textbf{Xây dựng}\\\textbf{ngân hàng ngữ nghĩa}};
+\draw[arrow](train)--(m1);\draw[arrow](m1)--(m2);
+\node[box,fill=white,minimum height=12mm,text width=27mm] (evidence) at (15.2,-2.2) {Ảnh $I$\\Nhãn đối tượng};
+\draw[arrow](evidence)--(rank);
+\end{tikzpicture}
+\end{document}

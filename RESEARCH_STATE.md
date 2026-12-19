@@ -1,3 +1,5 @@
+User yêu cầu bỏ nhãn M1/M2 khỏi hình tổng thể. Preview hiện tại BaiBao/Hinh_minh_hoa/Pipeline_tong_quat.png/pdf/tex chỉ còn tên chức năng: Xây dựng ngân hàng ngữ nghĩa và Hợp nhất thị giác và ngữ nghĩa. Đãrender/xem, chưathayhìnhbài.
+
 User chỉ ra M1/M2 trần khóhiểu. Preview Pipeline_tong_quat_M1_M2_co_ten thêm tên chức năng M1 xây dựng ngân hàng ngữ nghĩa, M2 hợp nhất thị giác và ngữ nghĩa. Vẫn giữ tổngquát, khôngkíchthướctensor. Đãrender/xem, chưa thayhìnhbài.
 
 Theo user rút sơ đồ tổng thể chỉ còn phần chung, M1/M2 chỉ ghi tên, tách chi tiết sang hìnhriêng. Preview Pipeline_tong_quat_M1_M2 PNG/PDF/TikZ ở BaiBao/Hinh_minh_hoa, đãrender/xem. FlowCLIP→M2→Decoder→rerank→caption; M1 từTRAINđưaM2, ảnh/nhãnđốitượngvàorerank. Chưađèhìnhmainbài.
