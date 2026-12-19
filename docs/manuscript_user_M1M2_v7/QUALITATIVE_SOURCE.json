@@ -1,0 +1,42 @@
+{
+  "stages": [
+    "experiments\\matched_visual_baseline\\test_review_cache\\chair_output.json",
+    ".git\\m2ce245\\TEST\\rerank\\decoder_rank0_chair_output.json",
+    ".git\\m2ce245\\TEST\\rerank\\clip_object_fixed_chair_output.json"
+  ],
+  "checkpoint": "ducanh2403/2-vi-cai-kia-qua-nhieu/245",
+  "seed": 42,
+  "training": "CE",
+  "records": [
+    {
+      "image_id": 19443,
+      "image_sha256": "a7570075ef57b0d4fcd17be59af9084a82cc190792a3d399e95d2bbd9266daa9",
+      "captions": [
+        "a bike with a basket on the back of it",
+        "a motorcycle parked next to a body of water",
+        "a motorcycle is parked next to a lake"
+      ],
+      "visual_note": "Mô hình cơ sở nhầm xe máy thành xe đạp. M2 và xếp hạng lại gọi đúng motorcycle; mô tả vị trí vẫn mang tính khái quát."
+    },
+    {
+      "image_id": 45208,
+      "image_sha256": "b66574683c29823055dc928e78474565f07716be1094685017d97f897c22b254",
+      "captions": [
+        "a black cat laying down in a bathtub",
+        "a black cat laying in a white sink",
+        "a black cat laying in a white bath tub"
+      ],
+      "visual_note": "M2 nhầm bồn tắm thành bồn rửa. Xếp hạng lại chọn bath tub, phù hợp với ảnh và khôi phục loại vật thể mà mô hình cơ sở đã nhận đúng."
+    },
+    {
+      "image_id": 1353,
+      "image_sha256": "1cccef217a1e5eec2acc74d7c08a105da3ef6fdb8514e221cdea9b0b373b60ea",
+      "captions": [
+        "a group of children sitting on top of a red object",
+        "a group of children riding on top of a red bench",
+        "a group of children riding on top of a red chair"
+      ],
+      "visual_note": "Ảnh là trẻ em trên đoàn tàu đồ chơi. M2 nhắc bench và xếp hạng lại nhắc chair; lỗi nhận dạng vật thể vẫn còn."
+    }
+  ]
+}

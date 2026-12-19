@@ -1,0 +1,11 @@
+{
+  "pages": 12,
+  "qualitative_page": 10,
+  "image_sha_verified": 3,
+  "captions_exact_source": true,
+  "outside_qualitative_unchanged": true,
+  "overfull_boxes": 0,
+  "undefined_controls": 0,
+  "visual_review": "page10 rendered and inspected",
+  "model_executed": false
+}
