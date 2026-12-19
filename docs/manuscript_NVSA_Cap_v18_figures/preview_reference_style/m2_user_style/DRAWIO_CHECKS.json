@@ -1,0 +1,13 @@
+{
+  "pages": [
+    {
+      "page": "03 - M2",
+      "vertices": 33,
+      "connectors": 28
+    }
+  ],
+  "native_editable": true,
+  "embedded_images": 1,
+  "xml_and_endpoints": "PASS",
+  "render_preview": "Pillow from shared layout; draw.io renderer not installed"
+}

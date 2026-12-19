@@ -1,3 +1,5 @@
+M2 draw.io riêng theo style mới của user đã tạo Paper/M2_Visual_Semantic_Fusion.drawio (bản Downloads cùng tên). Native 33vertex/28edge, HTML subscripts; XML/endpoints PASS, preview layout đã xem; chưa render trong draw.io (không cài app). Snapshot preview_reference_style/m2_user_style. Không đổi bài chính.
+
 User yêu cầu không tách noun/verb thành hai kho: preview_reference_style và BaiBao/Bo_ba_phong_cach_mau đã gộp Semantic bank (Bn,Bv) trong cả ba hình; M1 một luồng, M2 giữ hai nhánh aggregation đúng phép tính. Đã render/xem, cập nhật PDF/ZIP nguồn; chưa thay hình bài.
 
 Ba hình preview theo mẫu người dùng: docs/manuscript_NVSA_Cap_v18_figures/preview_reference_style và BaiBao/Hinh_minh_hoa/Bo_ba_phong_cach_mau. Tổng thể không ghi M1/M2, kho noun/verb riêng và khung offline; M1 có ví dụ caption/prompt; M2 ba khối alignment, T1 truyền sang object2, Vo/Vr riêng. PDF/PNG/TikZ đã biên dịch và xem, sửa nhãn chồng đường. Chưa thay hình bài chính. Không chạy mô hình.
