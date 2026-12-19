@@ -1,3 +1,5 @@
+User yêu cầu không tách noun/verb thành hai kho: preview_reference_style và BaiBao/Bo_ba_phong_cach_mau đã gộp Semantic bank (Bn,Bv) trong cả ba hình; M1 một luồng, M2 giữ hai nhánh aggregation đúng phép tính. Đã render/xem, cập nhật PDF/ZIP nguồn; chưa thay hình bài.
+
 Ba hình preview theo mẫu người dùng: docs/manuscript_NVSA_Cap_v18_figures/preview_reference_style và BaiBao/Hinh_minh_hoa/Bo_ba_phong_cach_mau. Tổng thể không ghi M1/M2, kho noun/verb riêng và khung offline; M1 có ví dụ caption/prompt; M2 ba khối alignment, T1 truyền sang object2, Vo/Vr riêng. PDF/PNG/TikZ đã biên dịch và xem, sửa nhãn chồng đường. Chưa thay hình bài chính. Không chạy mô hình.
 
 User yêu cầu bỏ nhãn M1/M2 khỏi hình tổng thể. Preview hiện tại BaiBao/Hinh_minh_hoa/Pipeline_tong_quat.png/pdf/tex chỉ còn tên chức năng: Xây dựng ngân hàng ngữ nghĩa và Hợp nhất thị giác và ngữ nghĩa. Đãrender/xem, chưathayhìnhbài.

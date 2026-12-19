@@ -23,22 +23,16 @@
 \node[b,text width=35mm] (pos) at (5,0) {POS Tagging +\\Lemmatization\\{\small spaCy}};
 \node[b,text width=31mm] (filter) at (9.3,0) {Filter + Deduplicate\\{\small Frequency $\geq5$}};
 \draw[a](cap)--(pos);\draw[a](pos)--(filter);
-\node[data,text width=34mm] (n) at (13.8,2) {Noun lemmas\\\textit{person, bicycle, \ldots}};
-\node[data,text width=34mm] (v) at (13.8,-2) {Verb lemmas\\\textit{ride, stand, \ldots}};
-\draw[a](filter.east)--++(.45,0)|-(n.west);
-\draw[a](filter.east)--++(.45,0)|-(v.west);
-\node[data,text width=48mm,minimum height=20mm] (np) at (19.2,2) {Object prompts\\\rule{42mm}{.3pt}\\\textit{a photo of a bicycle}};
-\node[data,text width=48mm,minimum height=20mm] (vp) at (19.2,-2) {Verb prompts\\\rule{42mm}{.3pt}\\\textit{a photo contains the action of ride}};
-\draw[a](n)--(np);\draw[a](v)--(vp);
+\node[data,text width=34mm] (lem) at (13.8,0) {Noun / Verb lemmas\\\textit{person, bicycle; ride, \ldots}};
+\draw[a](filter)--(lem);
+\node[data,text width=48mm,minimum height=27mm] (prompt) at (19.2,0) {Semantic prompts\\\rule{42mm}{.3pt}\\\textit{a photo of a bicycle}\\\textit{a photo contains the action of ride}};
+\draw[a](lem)--(prompt);
 \node[frozen,text width=32mm,minimum height=22mm] (enc) at (25,0) {CLIP Text\\Encoder\\{\small Frozen}};
-\draw[a](np.east)--++(.6,0)|-([yshift=3mm]enc.west);
-\draw[a](vp.east)--++(.6,0)|-([yshift=-3mm]enc.west);
-\node[bank] (bn) at (32,2) {Noun bank\\$B_n$};
-\node[bank] (bv) at (32,-2) {Verb bank\\$B_v$};
-\draw[a]([yshift=3mm]enc.east)--++(.6,0)|-node[pos=.83,above,font=\small]{$L_2$ normalization}(bn.west);
-\draw[a]([yshift=-3mm]enc.east)--++(.6,0)|-node[pos=.83,above,font=\small]{$L_2$ normalization}(bv.west);
+\draw[a](prompt)--(enc);
+\node[bank,minimum width=36mm] (bank) at (31,0) {Semantic bank\\$B_n, B_v$};
+\draw[a](enc)--node[above,font=\small]{$L_2$ normalization}(bank);
 \begin{scope}[on background layer]
-\node[frame,fit=(cap)(pos)(filter)(n)(v)(np)(vp)(enc)(bn)(bv),label={[font=\Large]above:Semantic Bank Construction -- Offline}] {};
+\node[frame,fit=(cap)(pos)(filter)(lem)(prompt)(enc)(bank),label={[font=\Large]above:Semantic Bank Construction -- Offline}] {};
 \end{scope}
 
 \end{tikzpicture}

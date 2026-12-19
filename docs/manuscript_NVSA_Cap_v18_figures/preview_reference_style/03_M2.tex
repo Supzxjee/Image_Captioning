@@ -19,14 +19,13 @@
  frame/.style={draw=black!65,dashed,line width=.8pt,inner sep=5mm,rounded corners=0pt},
  tag/.style={font=\small,text=black!65,align=center}]
 
-\node[bank] (bn) at (2,4) {Noun bank $B_n$};
+\node[bank,minimum width=43mm] (bank) at (14,6.6) {Semantic bank\\$B_n, B_v$};
 \node[learn] (na) at (6,4) {Learned\\Aggregation};
 \node[data,text width=24mm] (pn) at (10,4) {Noun\\prototypes $P_n$};
-\draw[a](bn)--(na);\draw[a](na)--(pn);
-\node[bank] (bv) at (18,4) {Verb bank $B_v$};
+\draw[a](bank.west)-|node[pos=.3,above,font=\small]{$B_n$}(na.north);\draw[a](na)--(pn);
 \node[learn] (va) at (22,4) {Learned\\Aggregation};
 \node[data,text width=24mm] (pv) at (26,4) {Verb\\prototypes $P_v$};
-\draw[a](bv)--(va);\draw[a](va)--(pv);
+\draw[a](bank.east)-|node[pos=.3,above,font=\small]{$B_v$}(va.north);\draw[a](va)--(pv);
 \node[data,text width=22mm] (vin) at (-2,0) {Visual\\features $V$};
 \foreach \x/\title/\u/\t in {3/Object Alignment 1/V/T_1,12/Object Alignment 2/V_1/T_2,21/Relation Alignment/V_o/T_r}{
  \node[learn,text width=29mm,minimum height=20mm] (sa\x) at (\x,0) {Self-attention\\{\small Add \& Norm + FFN}};

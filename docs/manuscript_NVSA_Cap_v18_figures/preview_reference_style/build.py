@@ -39,15 +39,12 @@ main=r'''
 
 \node[data] (train) at (0,3.7) {TRAIN captions};
 \node[frozen,text width=35mm] (build) at (4.2,3.7) {Semantic Bank\\Construction};
-\node[bank] (bn) at (8.5,3.7) {Noun bank};
-\node[bank] (bv) at (12.4,3.7) {Verb bank};
+\node[bank,minimum width=36mm] (bank) at (9,3.7) {Semantic bank\\$B_n, B_v$};
 \draw[a](train)--(build);
-\draw[a](build.east)--(bn.west);
-\draw[a](build.north)--++(0,.9)-|(bv.north);
-\draw[a](bn.south)--++(0,-.55)-|(fuse.north west);
-\draw[a](bv.south)--++(0,-.9)-|(fuse.north east);
+\draw[a](build)--(bank);
+\draw[a](bank)--(fuse);
 \begin{scope}[on background layer]
-\node[frame,fit=(train)(build)(bn)(bv),label={[font=\large]above:Offline preparation}] {};
+\node[frame,fit=(train)(build)(bank),label={[font=\large]above:Offline preparation}] {};
 \end{scope}
 \node[data,text width=42mm] (evid) at (18,-2.4) {Image--text match\\Object consistency};
 \draw[a](evid)--(rr);
@@ -60,34 +57,27 @@ m1=r'''
 \node[b,text width=35mm] (pos) at (5,0) {POS Tagging +\\Lemmatization\\{\small spaCy}};
 \node[b,text width=31mm] (filter) at (9.3,0) {Filter + Deduplicate\\{\small Frequency $\geq5$}};
 \draw[a](cap)--(pos);\draw[a](pos)--(filter);
-\node[data,text width=34mm] (n) at (13.8,2) {Noun lemmas\\\textit{person, bicycle, \ldots}};
-\node[data,text width=34mm] (v) at (13.8,-2) {Verb lemmas\\\textit{ride, stand, \ldots}};
-\draw[a](filter.east)--++(.45,0)|-(n.west);
-\draw[a](filter.east)--++(.45,0)|-(v.west);
-\node[data,text width=48mm,minimum height=20mm] (np) at (19.2,2) {Object prompts\\\rule{42mm}{.3pt}\\\textit{a photo of a bicycle}};
-\node[data,text width=48mm,minimum height=20mm] (vp) at (19.2,-2) {Verb prompts\\\rule{42mm}{.3pt}\\\textit{a photo contains the action of ride}};
-\draw[a](n)--(np);\draw[a](v)--(vp);
+\node[data,text width=34mm] (lem) at (13.8,0) {Noun / Verb lemmas\\\textit{person, bicycle; ride, \ldots}};
+\draw[a](filter)--(lem);
+\node[data,text width=48mm,minimum height=27mm] (prompt) at (19.2,0) {Semantic prompts\\\rule{42mm}{.3pt}\\\textit{a photo of a bicycle}\\\textit{a photo contains the action of ride}};
+\draw[a](lem)--(prompt);
 \node[frozen,text width=32mm,minimum height=22mm] (enc) at (25,0) {CLIP Text\\Encoder\\{\small Frozen}};
-\draw[a](np.east)--++(.6,0)|-([yshift=3mm]enc.west);
-\draw[a](vp.east)--++(.6,0)|-([yshift=-3mm]enc.west);
-\node[bank] (bn) at (32,2) {Noun bank\\$B_n$};
-\node[bank] (bv) at (32,-2) {Verb bank\\$B_v$};
-\draw[a]([yshift=3mm]enc.east)--++(.6,0)|-node[pos=.83,above,font=\small]{$L_2$ normalization}(bn.west);
-\draw[a]([yshift=-3mm]enc.east)--++(.6,0)|-node[pos=.83,above,font=\small]{$L_2$ normalization}(bv.west);
+\draw[a](prompt)--(enc);
+\node[bank,minimum width=36mm] (bank) at (31,0) {Semantic bank\\$B_n, B_v$};
+\draw[a](enc)--node[above,font=\small]{$L_2$ normalization}(bank);
 \begin{scope}[on background layer]
-\node[frame,fit=(cap)(pos)(filter)(n)(v)(np)(vp)(enc)(bn)(bv),label={[font=\Large]above:Semantic Bank Construction -- Offline}] {};
+\node[frame,fit=(cap)(pos)(filter)(lem)(prompt)(enc)(bank),label={[font=\Large]above:Semantic Bank Construction -- Offline}] {};
 \end{scope}
 '''
 
 m2=r'''
-\node[bank] (bn) at (2,4) {Noun bank $B_n$};
+\node[bank,minimum width=43mm] (bank) at (14,6.6) {Semantic bank\\$B_n, B_v$};
 \node[learn] (na) at (6,4) {Learned\\Aggregation};
 \node[data,text width=24mm] (pn) at (10,4) {Noun\\prototypes $P_n$};
-\draw[a](bn)--(na);\draw[a](na)--(pn);
-\node[bank] (bv) at (18,4) {Verb bank $B_v$};
+\draw[a](bank.west)-|node[pos=.3,above,font=\small]{$B_n$}(na.north);\draw[a](na)--(pn);
 \node[learn] (va) at (22,4) {Learned\\Aggregation};
 \node[data,text width=24mm] (pv) at (26,4) {Verb\\prototypes $P_v$};
-\draw[a](bv)--(va);\draw[a](va)--(pv);
+\draw[a](bank.east)-|node[pos=.3,above,font=\small]{$B_v$}(va.north);\draw[a](va)--(pv);
 \node[data,text width=22mm] (vin) at (-2,0) {Visual\\features $V$};
 \foreach \x/\title/\u/\t in {3/Object Alignment 1/V/T_1,12/Object Alignment 2/V_1/T_2,21/Relation Alignment/V_o/T_r}{
  \node[learn,text width=29mm,minimum height=20mm] (sa\x) at (\x,0) {Self-attention\\{\small Add \& Norm + FFN}};

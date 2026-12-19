@@ -31,15 +31,12 @@
 
 \node[data] (train) at (0,3.7) {TRAIN captions};
 \node[frozen,text width=35mm] (build) at (4.2,3.7) {Semantic Bank\\Construction};
-\node[bank] (bn) at (8.5,3.7) {Noun bank};
-\node[bank] (bv) at (12.4,3.7) {Verb bank};
+\node[bank,minimum width=36mm] (bank) at (9,3.7) {Semantic bank\\$B_n, B_v$};
 \draw[a](train)--(build);
-\draw[a](build.east)--(bn.west);
-\draw[a](build.north)--++(0,.9)-|(bv.north);
-\draw[a](bn.south)--++(0,-.55)-|(fuse.north west);
-\draw[a](bv.south)--++(0,-.9)-|(fuse.north east);
+\draw[a](build)--(bank);
+\draw[a](bank)--(fuse);
 \begin{scope}[on background layer]
-\node[frame,fit=(train)(build)(bn)(bv),label={[font=\large]above:Offline preparation}] {};
+\node[frame,fit=(train)(build)(bank),label={[font=\large]above:Offline preparation}] {};
 \end{scope}
 \node[data,text width=42mm] (evid) at (18,-2.4) {Image--text match\\Object consistency};
 \draw[a](evid)--(rr);
