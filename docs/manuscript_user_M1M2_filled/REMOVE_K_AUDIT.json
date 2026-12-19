@@ -1,0 +1,10 @@
+{
+  "parent": "Bai_bao_chu_thich_anh_M1M2_rerank_CE_v3.tex",
+  "parent_sha256": "dbdf71f79e438fd02f413e04873fcc3817bd39683601789aaa6c3d791e1e52b9",
+  "removed_section_sha256": "1fe8cb43433cd3c5057ef4703764adbf8ae34ac102fa95a192b140c491300cf4",
+  "tables_before": 7,
+  "tables_after": 6,
+  "beam_table_number": 6,
+  "beam_subsection": "d",
+  "other_results_unchanged": true
+}
