@@ -1,0 +1,11 @@
+{
+  "tables": 5,
+  "removed_noun_verb_ablation": true,
+  "renumbered": true,
+  "qualitative_seed": 42,
+  "figures_rendered_and_reviewed": true,
+  "PDF_pages": 12,
+  "model_run": false,
+  "FLOPs_measured": false,
+  "remaining_author_biography": true
+}

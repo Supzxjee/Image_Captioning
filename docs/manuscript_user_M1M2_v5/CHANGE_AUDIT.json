@@ -1,0 +1,11 @@
+{
+  "removed_noun_verb_ablation": true,
+  "tables": 5,
+  "pipeline_source": "C:/KhoaLuanTotNghiep/BaiBao/main.tex",
+  "qualitative_source": "docs/m2_ce42_qualitative",
+  "CLIP_vision_params": 86192640,
+  "CLIP_text_params": 63428096,
+  "M2_worker_ms_per_image": 47.3776664386,
+  "CLIP_worker_ms_per_image": 18.0021058864,
+  "FLOPs_profiled": false
+}

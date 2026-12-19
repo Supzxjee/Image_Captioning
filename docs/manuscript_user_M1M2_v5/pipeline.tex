@@ -1,0 +1,16 @@
+\documentclass[tikz,border=4pt]{standalone}
+\usepackage{fontspec}\setmainfont{Times New Roman}
+\usetikzlibrary{arrows.meta,positioning}
+\begin{document}
+\begin{tikzpicture}[>=Stealth,node distance=4mm,b/.style={draw,rounded corners,align=center,font=\footnotesize,minimum height=12mm,text width=23mm,fill=blue!5}]
+\node[b] (im) {Ảnh\\CLIP ViT-B/16};
+\node[b,right=of im] (proj) {Chiếu đặc trưng\\$768\rightarrow512$};
+\node[b,right=of proj] (m2) {M2\\Kết hợp ngữ nghĩa};
+\node[b,right=of m2] (dec) {Transformer\\Decoder};
+\node[b,right=of dec] (rr) {5 ứng viên\\Xếp hạng lại};
+\node[b,above=7mm of m2] (m1) {M1\\Ngân hàng ngữ nghĩa};
+\node[b,left=of m1] (train) {Chú thích\\TRAIN};
+\node[b,below=7mm of rr] (sig) {Ảnh--văn bản\\Lớp YOLO};
+\node[b,below=7mm of dec] (cap) {Chú thích\\cuối cùng};
+\foreach \a/\b in {im/proj,proj/m2,m2/dec,dec/rr,train/m1,m1/m2,sig/rr,rr/cap} \draw[->] (\a)--(\b);
+\end{tikzpicture}\end{document}
