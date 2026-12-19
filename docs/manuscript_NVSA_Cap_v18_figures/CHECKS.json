@@ -1,0 +1,11 @@
+{
+  "pages": 12,
+  "visual_review_page": 10,
+  "overfull": 0,
+  "image_sha_matches": 3,
+  "exact_caption_checks": true,
+  "ground_truth_membership": true,
+  "outside_qualitative_unchanged": true,
+  "models_executed": false,
+  "source_zip_sha256": "5d745541ac42aaff19740ad712bff1d3e01292b30d1c93585337f0ca8ca0704a"
+}

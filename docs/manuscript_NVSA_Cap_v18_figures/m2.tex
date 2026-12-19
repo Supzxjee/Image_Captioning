@@ -1,0 +1,43 @@
+\documentclass[tikz,border=6pt]{standalone}
+\usepackage{fontspec}\setmainfont{Times New Roman}
+\usepackage{amsmath,amssymb}
+\usetikzlibrary{arrows.meta,positioning,fit,backgrounds,shapes.geometric}
+\definecolor{ink}{HTML}{334155}
+\definecolor{vis}{HTML}{E8F0FB}
+\definecolor{noun}{HTML}{FCEBD9}
+\definecolor{verb}{HTML}{E3F2F0}
+\definecolor{sem}{HTML}{F1ECF8}
+\begin{document}
+\begin{tikzpicture}[>=Stealth,draw=ink,text=black,
+ b/.style={draw=ink!75,rounded corners=3pt,align=center,minimum height=11mm,text width=29mm,font=\small,fill=white},
+ a/.style={->,draw=ink!85,line width=.65pt,shorten >=1pt},
+ group/.style={draw=ink!40,dashed,rounded corners=5pt,inner sep=4mm},
+ lab/.style={font=\small\bfseries}]
+
+
+\foreach \x/\fill/\name/\input in {0/noun/Đối tượng 1/V,9/noun/Đối tượng 2/V_1,18/verb/Quan hệ/V_o}{
+ \node[lab] at (\x,.4) {\name};
+ \node[b,fill=vis,text width=28mm] (u\x) at (\x,-1.3) {Bộ nhớ thị giác\\$\input:196\times512$};
+ \node[b,fill=\fill,text width=28mm,minimum height=16mm] (sa\x) at (\x,-4) {\textbf{Self-attention}\\Add \& Norm\\FFN + Add \& Norm\\$H$};
+ \node[b,fill=\fill,text width=28mm,minimum height=16mm] (ca\x) at (\x,-7) {\textbf{Cross-attention}\\Q: $H$; K,V: $T$\\Add \& Norm\\FFN + Add \& Norm};
+ \node[b,fill=\fill,text width=28mm] (g\x) at (\x,-9.4) {Gated fusion\\$gH+(1-g)E$};
+ \draw[a](u\x)--(sa\x);\draw[a](sa\x)--(ca\x);
+ \draw[a](ca\x)--node[right,font=\small]{$E$}(g\x);
+ \draw[a](sa\x.west)--++(-.6,0)|-(g\x.west);
+ \node[b,fill=\fill,text width=27mm,minimum height=14mm] (rw\x) at (\x+3.7,-4) {Cosine reweighting\\$T:150\times512$};
+ \draw[a] (u\x.east)--++(.4,0)|-(rw\x.west);
+ \draw[a] (rw\x.south)|-(ca\x.east);
+}
+\node[b,fill=noun,text width=27mm] (pn) at (3.7,-1.3) {Noun bank\\Tổng hợp\\$P_n:150\times512$};
+\node[b,fill=noun,text width=27mm] (t1) at (12.7,-1.3) {$T_1$ từ khối trước\\$150\times512$};
+\node[b,fill=verb,text width=27mm] (pv) at (21.7,-1.3) {Verb bank\\Tổng hợp\\$P_v:150\times512$};
+\foreach \n/\x in {pn/0,t1/9,pv/18}\draw[a](\n.south)--(rw\x.north);
+\node[b] (v1) at (0,-11.3) {$V_1$\\$196\times512$};
+\node[b] (vo) at (9,-11.3) {$V_o$\\$196\times512$};
+\node[b] (vr) at (18,-11.3) {$V_r$\\$196\times512$};
+\draw[a](g0)--(v1);\draw[a](g9)--(vo);\draw[a](g18)--(vr);
+\draw[a](v1.east)--++(4.2,0)|-(u9.west);
+\draw[a](vo.east)--++(4.2,0)|-(u18.west);
+\draw[a,dashed](rw0.east)--++(1.1,0)--++(0,5.4)-|(t1.north);
+\node[font=\small,align=center] at (10.5,-12.8) {$V_o$ và $V_r$ chuyển riêng đến hai nhánh cross-attention của decoder.\\Các khối hợp nhất có tham số độc lập; liên kết dư trong mỗi bước attention và FFN được giữ nguyên.};
+\end{tikzpicture}\end{document}

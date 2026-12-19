@@ -1,0 +1,100 @@
+{
+  "review_zip_SHA256": "2cca915dcc52b02486d818ea59d24698df4ea0b5fd2448268ae2799ac7586e69",
+  "recipe_audit": {
+    "status": "PASS",
+    "recipe_source_hashes": true,
+    "calibrations": true,
+    "counted_Global_sums": true,
+    "timing_samples_checked": 480,
+    "YOLO_subset_images": 100,
+    "YOLO_repeats": 3,
+    "captioner_GFLOPs_increase_percent": 8.292663114857746,
+    "host_model_execution": false
+  },
+  "yolo_weights": {
+    "path": "/kaggle/working/m2_component_cost_run1/assets/yolov8m.pt",
+    "sha256": "5d4a90cdc7a21786cc59cd19778e9eafff836df9e2da32524737c7ee6efe4fe5",
+    "parameters": 25902640,
+    "original_detection_cache_SHA_verified": false,
+    "note": "Original cache .pt SHA unavailable. This is a benchmark of the same stated YOLOv8m COCO variant, not byte-equivalence proof."
+  },
+  "components": {
+    "baseline_captioner": {
+      "parameters": 29553424,
+      "parameters_M": 29.553424,
+      "learned_in_caption_training": 29553424,
+      "flops": 169865859072,
+      "GFLOPs": 169.865859072,
+      "inputs": "1x196x768 + 5 paths x prefix lengths1..20",
+      "scope": "One memory encode +20full-prefix decoder forwards, noKVcache, noEOSearlystop, noNLL, no beam selection ops. Synthetic prefix values enforce maximum neural workload.",
+      "weight_source": "architecture-only random weights; FLOPs shape-independent"
+    },
+    "m2_captioner": {
+      "parameters": 49239288,
+      "parameters_M": 49.239288,
+      "learned_in_caption_training": 49239288,
+      "flops": 183952262512,
+      "GFLOPs": 183.952262512,
+      "inputs": "1x196x768 + 5 paths x prefix lengths1..20",
+      "scope": "One memory encode +20full-prefix decoder forwards, noKVcache, noEOSearlystop, noNLL, no beam selection ops. Synthetic prefix values enforce maximum neural workload.",
+      "weight_source": "3fe31a921742e841c0d3863aac9ab9f00b0cd6b46289f3cf36029ac1fa168226"
+    },
+    "clip_vision": {
+      "parameters": 86192640,
+      "parameters_M": 86.19264,
+      "learned_in_caption_training": 0,
+      "flops": 35126906880,
+      "GFLOPs": 35.12690688,
+      "inputs": "1x3x224x224",
+      "scope": "Image encoder + visual projection. Resident preprocessed tensor, no image preprocessing."
+    },
+    "clip_text_M1": {
+      "parameters": 63428096,
+      "parameters_M": 63.428096,
+      "learned_in_caption_training": 0,
+      "flops": 5959540736,
+      "GFLOPs": 5.959540736,
+      "inputs": "1x77",
+      "scope": "Text encoder + projection for one prompt at max77tokens. One-time bank construction is not per-image inference."
+    },
+    "clip_rerank": {
+      "parameters": 149620737,
+      "parameters_M": 149.620737,
+      "learned_in_caption_training": 0,
+      "flops": 64924610560,
+      "GFLOPs": 64.92461056,
+      "inputs": "1image224x224 +5captions77tokens",
+      "scope": "Same CLIP weights reused; not additive unique parameters. Resident tensors, no image/text preprocessing."
+    },
+    "yolov8m_forward": {
+      "parameters": 25902640,
+      "parameters_M": 25.90264,
+      "learned_in_caption_training": 0,
+      "flops": 78936729600,
+      "GFLOPs": 78.9367296,
+      "inputs": "1x3x640x640",
+      "scope": "Fused raw network forward at640square, excludes resize/H2D/NMS/diskdecode. Parameter count is unfused checkpoint; fused count separately recorded.",
+      "fused_parameters": 25886080
+    },
+    "yolov8m_predict": {
+      "parameters": 25902640,
+      "GFLOPs": 78.9367296,
+      "predict_options": {
+        "imgsz": 640,
+        "conf": 0.5,
+        "iou": 0.7,
+        "max_det": 300,
+        "rect": false,
+        "half": false,
+        "device": 0,
+        "verbose": false,
+        "save": false,
+        "stream": false
+      },
+      "images": 100,
+      "repeats": 3,
+      "scope": "Single-T4 batch1 predict with CPU image already decoded; includes letterbox/tensor conversion/H2D/forward/NMS/API overhead. Reported neural FLOPs from raw640forward, not NMS.",
+      "weights_sha256": "5d4a90cdc7a21786cc59cd19778e9eafff836df9e2da32524737c7ee6efe4fe5"
+    }
+  }
+}

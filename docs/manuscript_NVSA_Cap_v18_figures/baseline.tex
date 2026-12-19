@@ -1,0 +1,30 @@
+\documentclass[tikz,border=6pt]{standalone}
+\usepackage{fontspec}\setmainfont{Times New Roman}
+\usepackage{amsmath,amssymb}
+\usetikzlibrary{arrows.meta,positioning,fit,backgrounds,shapes.geometric}
+\definecolor{ink}{HTML}{334155}
+\definecolor{vis}{HTML}{E8F0FB}
+\definecolor{noun}{HTML}{FCEBD9}
+\definecolor{verb}{HTML}{E3F2F0}
+\definecolor{sem}{HTML}{F1ECF8}
+\begin{document}
+\begin{tikzpicture}[>=Stealth,draw=ink,text=black,
+ b/.style={draw=ink!75,rounded corners=3pt,align=center,minimum height=11mm,text width=29mm,font=\small,fill=white},
+ a/.style={->,draw=ink!85,line width=.65pt,shorten >=1pt},
+ group/.style={draw=ink!40,dashed,rounded corners=5pt,inner sep=4mm},
+ lab/.style={font=\small\bfseries}]
+
+\node[b] (im) at (0,0) {Ảnh đầu vào\\$I$};
+\node[b,fill=vis] (clip) at (3.8,0) {\textbf{CLIP Vision}\\ViT-B/16\\{\footnotesize Cố định trọng số}};
+\node[b] (patch) at (7.6,0) {Patch tokens\\$196\times768$\\{\footnotesize Loại CLS}};
+\node[b,fill=vis] (proj) at (11.4,0) {Chiếu tuyến tính\\$768\rightarrow512$};
+\node[b] (mem) at (15.2,0) {Bộ nhớ thị giác\\$V:196\times512$};
+\node[b,fill=vis] (dec) at (15.2,-2.2) {\textbf{Transformer}\\\textbf{Decoder}\\3 lớp};
+\node[b] (prefix) at (7.6,-2.2) {Caption prefix\\{\footnotesize Các token trước đó}};
+\node[b,fill=vis] (emb) at (11.4,-2.2) {Word Embedding\\+ Positional Encoding};
+\node[b,fill=vis] (head) at (15.2,-4.4) {Vocabulary Projection\\+ Softmax};
+\node[b,fill=vis] (beam) at (11.4,-4.4) {Beam Search\\$K=5$};
+\node[b] (out) at (7.6,-4.4) {Chú thích đầu ra};
+\foreach \x/\y in {im/clip,clip/patch,patch/proj,proj/mem,mem/dec,prefix/emb,emb/dec,dec/head,head/beam,beam/out}\draw[a] (\x)--(\y);
+\node[font=\small,align=left,anchor=north west,text width=62mm] at (-1.4,-1.7) {Hai nhánh cross-attention trong decoder cùng truy cập bộ nhớ thị giác $V$.};
+\end{tikzpicture}\end{document}

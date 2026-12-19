@@ -1,0 +1,97 @@
+{
+  "seed": 42,
+  "training": "CE",
+  "records": [
+    {
+      "image_id": 19443,
+      "image_sha256": "a7570075ef57b0d4fcd17be59af9084a82cc190792a3d399e95d2bbd9266daa9",
+      "reference": "The motorcycle was used for decoration by the water.",
+      "all_references": [
+        "a motorcycle is hanging in the air with plants on it",
+        "The motorcycle was used for decoration by the water.",
+        "A motorcycle that has been turned into a statue",
+        "A gateway with a motorcycle used as its arch.",
+        "A motorcycle sitting on top of a fence as decor"
+      ],
+      "captions": [
+        "a bike with a basket on the back of it",
+        "a motorcycle parked next to a body of water",
+        "a motorcycle is parked next to a lake"
+      ],
+      "hallucinations": [
+        [
+          [
+            "bike",
+            "bicycle"
+          ]
+        ],
+        [],
+        []
+      ]
+    },
+    {
+      "image_id": 127451,
+      "image_sha256": "0bb3d63d25da91a5023b14bb775dedc9f3da5da9284097211a838b655e04d29d",
+      "reference": "Two men riding snowboards in a snow storm down a slope.",
+      "all_references": [
+        "Two men riding snowboards in a snow storm down a slope.",
+        "Two people are snowboarding down a hill fast",
+        "Two men use their snowboards to go down a snowy incline.",
+        "two snow boarders skiing down a mountain ",
+        "Two men snow boarding and laughing together on the mountain "
+      ],
+      "captions": [
+        "a couple of men riding skis down a snow covered slope",
+        "a couple of men riding skis down a snow covered slope",
+        "two men riding snowboards on a snowy surface"
+      ],
+      "hallucinations": [
+        [
+          [
+            "ski",
+            "skis"
+          ]
+        ],
+        [
+          [
+            "ski",
+            "skis"
+          ]
+        ],
+        []
+      ]
+    },
+    {
+      "image_id": 1353,
+      "image_sha256": "1cccef217a1e5eec2acc74d7c08a105da3ef6fdb8514e221cdea9b0b373b60ea",
+      "reference": "Several children are riding on a toy train ride.",
+      "all_references": [
+        "some children are riding on a mini orange train",
+        "Several children are riding on a toy train ride.",
+        "The children are riding on an indoor train. ",
+        "Several children on a small  indoor kiddie train.",
+        "A group of children ride on an indoor train."
+      ],
+      "captions": [
+        "a group of children sitting on top of a red object",
+        "a group of children riding on top of a red bench",
+        "a group of children riding on top of a red chair"
+      ],
+      "hallucinations": [
+        [],
+        [
+          [
+            "bench",
+            "bench"
+          ]
+        ],
+        [
+          [
+            "chair",
+            "chair"
+          ]
+        ]
+      ]
+    }
+  ]
+}

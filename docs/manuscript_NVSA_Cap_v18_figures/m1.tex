@@ -1,0 +1,36 @@
+\documentclass[tikz,border=6pt]{standalone}
+\usepackage{fontspec}\setmainfont{Times New Roman}
+\usepackage{amsmath,amssymb}
+\usetikzlibrary{arrows.meta,positioning,fit,backgrounds,shapes.geometric}
+\definecolor{ink}{HTML}{334155}
+\definecolor{vis}{HTML}{E8F0FB}
+\definecolor{noun}{HTML}{FCEBD9}
+\definecolor{verb}{HTML}{E3F2F0}
+\definecolor{sem}{HTML}{F1ECF8}
+\begin{document}
+\begin{tikzpicture}[>=Stealth,draw=ink,text=black,
+ b/.style={draw=ink!75,rounded corners=3pt,align=center,minimum height=11mm,text width=29mm,font=\small,fill=white},
+ a/.style={->,draw=ink!85,line width=.65pt,shorten >=1pt},
+ group/.style={draw=ink!40,dashed,rounded corners=5pt,inner sep=4mm},
+ lab/.style={font=\small\bfseries}]
+
+\node[b] (cap) at (0,0) {Chú thích TRAIN};
+\node[b,fill=sem] (pos) at (4.4,0) {POS + Lemmatization\\{\footnotesize spaCy en\_core\_web\_sm}};
+\node[b,fill=sem] (filter) at (8.8,0) {Lọc và loại trùng\\Tần suất $\geq5$};
+\draw[a] (cap)--(pos);\draw[a] (pos)--(filter);
+\node[b,fill=noun] (n) at (4.4,-2) {\textbf{Danh từ}\\{\footnotesize person, bicycle, \ldots}};
+\node[b,fill=verb] (v) at (13.2,-2) {\textbf{Động từ}\\{\footnotesize ride, stand, \ldots}};
+\draw[a] (filter.south)--++(0,-.45)-|(n.north);
+\draw[a] (filter.south)--++(0,-.45)-|(v.north);
+\node[b,fill=noun,text width=45mm] (np) at (4.4,-4) {\textbf{Object prompt}\\{\footnotesize a photo of a \{lemma\}}\\{\footnotesize Ví dụ: a photo of a bicycle}};
+\node[b,fill=verb,text width=53mm] (vp) at (13.2,-4) {\textbf{Verb prompt}\\{\footnotesize a photo contains the action of \{lemma\}}\\{\footnotesize Ví dụ: a photo contains the action of ride}};
+\draw[a](n)--(np);\draw[a](v)--(vp);
+\node[b,fill=vis,text width=132mm] (enc) at (8.8,-6) {\textbf{CLIP Text Encoder -- ViT-B/16}\\Cố định trọng số};
+\draw[a] (np.south)--(np.south|-enc.north);\draw[a] (vp.south)--(vp.south|-enc.north);
+\node[b,fill=noun] (nl) at (4.4,-7.7) {Chuẩn hóa $L_2$};
+\node[b,fill=verb] (vl) at (13.2,-7.7) {Chuẩn hóa $L_2$};
+\draw[a](nl.north|-enc.south)--(nl.north);\draw[a](vl.north|-enc.south)--(vl.north);
+\node[b,fill=noun,minimum height=14mm] (bn) at (4.4,-9.5) {\textbf{Noun bank}\\$B_n\in\mathbb{R}^{5269\times512}$};
+\node[b,fill=verb,minimum height=14mm] (bv) at (13.2,-9.5) {\textbf{Verb bank}\\$B_v\in\mathbb{R}^{1594\times512}$};
+\draw[a](nl)--(bn);\draw[a](vl)--(bv);
+\end{tikzpicture}\end{document}

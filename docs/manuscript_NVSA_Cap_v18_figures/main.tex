@@ -1,0 +1,510 @@
+% =====================================================================
+%  Bài báo: Kết hợp đặc trưng thị giác và ngữ nghĩa danh từ–động từ
+%  cho chú thích ảnh (phiên bản bỏ M3)
+%  Biên dịch bằng XeLaTeX:  xelatex Bai_bao_chu_thich_anh_M1M2.tex (2 lần)
+%  Định dạng mô phỏng bài trên HUFLIT Journal of Science.
+%  Các chỗ \cantb{...} (chữ đỏ) là số liệu/hình CHƯA CÓ, cần chạy hoặc đo rồi điền.
+% =====================================================================
+\documentclass[10pt,twoside]{article}
+
+\usepackage{fontspec}
+\IfFontExistsTF{TeX Gyre Termes}{\setmainfont{TeX Gyre Termes}}{\setmainfont{Times New Roman}} % thay bằng Cambria nếu máy có: \setmainfont{Cambria}
+\usepackage{amsmath,amssymb}
+\usepackage[paperwidth=205mm,paperheight=285mm,top=20mm,bottom=20mm,left=17mm,right=17mm,headsep=6mm]{geometry}
+\usepackage{graphicx}
+\usepackage{float}
+\usepackage{array,multirow,tabularx,booktabs}
+\usepackage{xcolor}
+\usepackage{fancyhdr}
+\usepackage{titlesec}
+\usepackage{caption}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+
+\raggedbottom
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{4pt}
+\linespread{1.0}
+
+% ---------- Ký hiệu chỗ cần bổ sung ----------
+\newcommand{\cantb}[1]{\textcolor{red}{[CẦN BỔ SUNG: #1]}}
+\newcommand{\chay}{\textcolor{red}{[cần chạy]}}
+
+% ---------- Tiêu đề chạy ----------
+\newcommand{\runtitle}{NVSA-CAP: KẾT HỢP ĐẶC TRƯNG THỊ GIÁC CLIP, NGỮ NGHĨA DANH TỪ–ĐỘNG TỪ VÀ XẾP HẠNG LẠI TRONG CHÚ THÍCH ẢNH}
+\newcommand{\runauthors}{Lê Đức Anh, Nguyễn Văn Thịnh}
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[LE]{\footnotesize \thepage\quad \runtitle}
+\fancyhead[RO]{\footnotesize \runauthors\quad \thepage}
+\renewcommand{\headrulewidth}{0pt}
+\fancypagestyle{firstpage}{%
+  \fancyhf{}%
+  \fancyhead[C]{\footnotesize HUFLIT Journal of Science}%
+  \renewcommand{\headrulewidth}{0.4pt}}
+
+% ---------- Định dạng mục ----------
+% I. GIỚI THIỆU  (giữa, đậm, chữ in)
+\renewcommand{\thesection}{\Roman{section}}
+\titleformat{\section}[block]{\centering\bfseries\large}{\thesection.}{0.4em}{}
+\titlespacing*{\section}{0pt}{8pt}{4pt}
+% A. KIẾN TRÚC TỔNG QUAN  (trái, đậm nghiêng)
+\renewcommand{\thesubsection}{\Alph{subsection}}
+\titleformat{\subsection}[block]{\bfseries\itshape}{\thesubsection.}{0.4em}{}
+\titlespacing*{\subsection}{0pt}{6pt}{2pt}
+% 1. XÂY DỰNG ...  (trái, đậm)
+\renewcommand{\thesubsubsection}{\arabic{subsubsection}}
+\titleformat{\subsubsection}[block]{\bfseries}{\thesubsubsection.}{0.4em}{}
+\titlespacing*{\subsubsection}{0pt}{4pt}{2pt}
+% a) ...
+\newcommand{\muca}[1]{\par\smallskip\textbf{\textit{#1}}\par}
+
+% ---------- Chú thích bảng, hình ----------
+\captionsetup{font=small,labelsep=period,textfont=it,skip=4pt}
+\captionsetup[table]{position=top}
+\renewcommand{\tablename}{Bảng}
+\renewcommand{\figurename}{Hình}
+\renewcommand{\arraystretch}{1.2}
+
+\setlist[itemize]{leftmargin=1.5em,itemsep=1pt,topsep=2pt,label=\textbullet}
+
+% Hình: dùng file nếu có, nếu chưa có thì in khung giữ chỗ
+\newcommand{\hinh}[3]{%
+  \IfFileExists{#1}{\includegraphics[width=#2]{#1}}%
+  {\fbox{\parbox[c][4cm][c]{#2}{\centering\textcolor{red}{[Chèn hình: \detokenize{#1}]}\par\vspace{2pt}\small #3}}}}
+
+\begin{document}
+\thispagestyle{firstpage}
+
+% =====================================================================
+%  TIÊU ĐỀ – TÁC GIẢ – TÓM TẮT
+% =====================================================================
+\begin{center}
+{\Large\bfseries NVSA-CAP: KẾT HỢP ĐẶC TRƯNG THỊ GIÁC CLIP, NGỮ NGHĨA\\ DANH TỪ–ĐỘNG TỪ VÀ XẾP HẠNG LẠI TRONG CHÚ THÍCH ẢNH}\\[6pt]
+{\bfseries Lê Đức Anh, Nguyễn Văn Thịnh\textsuperscript{*}}\\[2pt]
+Khoa Công nghệ Thông tin, Trường Đại học Sư phạm Thành phố Hồ Chí Minh\\
+{\itshape 4901104002@student.hcmue.edu.vn, thinhnv@hcmue.edu.vn}
+\end{center}
+{\renewcommand{\thefootnote}{}\footnotetext{* Corresponding Author}}
+
+{\small
+\textbf{TÓM TẮT—} Chú thích ảnh tự động đòi hỏi mô hình không chỉ sinh câu mô tả tự nhiên mà còn phải nhắc đúng các đối tượng có trong ảnh; tuy nhiên, các mô hình hiện nay vẫn thường mô tả cả những đối tượng không xuất hiện. Bài báo này giới thiệu NVSA-Cap, một phương pháp chú thích ảnh dựa trên sự kết hợp giữa đặc trưng thị giác CLIP và ngữ nghĩa danh từ–động từ được xây dựng từ tập chú thích huấn luyện. Ở nhánh thị giác, bộ mã hóa ảnh CLIP được dùng để thu được đặc trưng patch nằm gần không gian ngôn ngữ. Ở nhánh ngữ nghĩa, các danh từ và động từ gốc được mã hóa bằng bộ mã hóa văn bản CLIP thành hai ngân hàng ngữ nghĩa, sau đó được tổng hợp thành các véc-tơ đại diện và được gán trọng số theo nội dung từng ảnh. Hai nhánh được hợp nhất thông qua cross-attention có cổng để tạo bộ nhớ đối tượng và bộ nhớ quan hệ cho bộ giải mã Transformer; các câu ứng viên sinh ra tiếp tục được xếp hạng lại dựa trên điểm của bộ giải mã, CLIP và bộ phát hiện YOLO để chọn ra câu đầu ra. Trên tập MS COCO, phương pháp đạt 77.93 BLEU-1, 37.28 BLEU-4, 29.34 METEOR, 58.20 ROUGE-L và 123.41 CIDEr. Kết quả cho thấy ngữ nghĩa danh từ–động từ được căn chỉnh với đặc trưng thị giác giúp mô hình sinh ra các chú thích chính xác hơn và ít nhắc sai đối tượng hơn.
+
+\textbf{Từ khóa—} Chú thích ảnh, CLIP, ngân hàng ngữ nghĩa danh từ–động từ, chú ý chéo, xếp hạng lại chú thích, Transformer.
+}
+
+% =====================================================================
+\section{GIỚI THIỆU}
+% =====================================================================
+Chú thích ảnh là bài toán sinh câu mô tả bằng ngôn ngữ tự nhiên cho nội dung của một ảnh, thuộc vùng giao thoa giữa hai lĩnh vực thị giác máy tính và xử lý ngôn ngữ [1]. Bài toán có ý nghĩa trong nhiều ứng dụng như hỗ trợ người khiếm thị [3], truy xuất ảnh theo nội dung và quản lý dữ liệu đa phương tiện [1]. Ở những ứng dụng đó, câu mô tả không chỉ cần trôi chảy mà còn phải nhắc đúng các đối tượng và hành động có trong ảnh. Khi một câu phù hợp với bối cảnh nhưng lại nhắc đến đối tượng không tồn tại, hiện tượng này được gọi là ảo giác đối tượng [4]. Chẳng hạn, với ảnh một người đứng trên bãi biển, mô hình có thể sinh câu “a man holding a surfboard on the beach” dù trong ảnh không có ván lướt sóng, chỉ vì hai khái niệm này thường đi cùng nhau trong dữ liệu huấn luyện.
+
+Kiến trúc encoder–decoder hiện là nền tảng của phần lớn các mô hình chú thích ảnh. Ở kiến trúc này, bộ mã hóa chuyển ảnh thành một tập véc-tơ đặc trưng, còn bộ giải mã dựa vào các véc-tơ đó để sinh câu lần lượt từng từ. Sự ra đời của Transformer [2] và các biến thể như Meshed-Memory Transformer [5] cho phép bộ giải mã khai thác cơ chế self-attention và cross-attention để tự xác định vùng ảnh cần quan sát khi sinh mỗi từ; ví dụ, khi sinh từ “dog”, mô hình tập trung vào vùng ảnh chứa con chó. Ở phía mã hóa, Vision Transformer (ViT) [6] chia ảnh thành các ô nhỏ gọi là patch, còn CLIP [7] được huấn luyện trên khoảng 400 triệu cặp ảnh–câu mô tả để ảnh và câu mô tả đúng của nó có biểu diễn gần nhau. Barraco và cộng sự [8] cho thấy chỉ cần dùng đặc trưng lưới CLIP, một Transformer decoder tiêu chuẩn đã đạt kết quả cao trên MS COCO.
+
+Tuy nhiên, đa số mô hình hiện tại vẫn sinh câu chủ yếu dựa trên đặc trưng thị giác, trong khi thống kê đồng xuất hiện trong dữ liệu huấn luyện có thể khiến mô hình dự đoán một đối tượng quen thuộc với bối cảnh ngay cả khi bằng chứng thị giác không đủ [4, 9]. Một số nghiên cứu đã bổ sung nguồn ngữ nghĩa cho bộ giải mã. Các phương pháp dựa trên truy hồi như SmallCap [10], ViPCap [11] và RORPCap [12] tìm các ảnh tương tự trong cơ sở dữ liệu rồi mượn chú thích của chúng làm gợi ý, song chú thích của ảnh khác có thể chứa chi tiết không có trong ảnh đang xét. Các phương pháp như OD-VR-Cap [13] và RGTranCNet [14] sử dụng bộ phát hiện đối tượng, đồ thị quan hệ và tri thức ConceptNet, nhưng đòi hỏi quy trình tiền xử lý riêng và sai sót của bộ phát hiện được truyền trực tiếp vào đầu vào của bộ giải mã. Bên cạnh đó, beam search thường chỉ giữ lại câu có xác suất cao nhất, trong khi các câu ứng viên còn lại có thể mô tả ảnh chính xác hơn [15].
+
+Từ những khoảng trống nêu trên, bài báo đề xuất phương pháp NVSA-Cap (Noun–Verb Semantic Alignment for Captioning), kết hợp đặc trưng thị giác CLIP với ngữ nghĩa danh từ–động từ cho bài toán chú thích ảnh. Cụ thể, ở nhánh thị giác, đặc trưng patch được trích xuất bằng bộ mã hóa ảnh CLIP. Ở nhánh ngữ nghĩa, các danh từ và động từ gốc trong tập chú thích huấn luyện, chẳng hạn “dog”, “horse”, “pizza” hay “ride”, “eat”, “hold”, được mã hóa bằng bộ mã hóa văn bản CLIP để tạo hai ngân hàng ngữ nghĩa có thể so sánh trực tiếp với đặc trưng ảnh. Các ngân hàng này được tổng hợp và gán trọng số theo nội dung từng ảnh; ví dụ, với ảnh một người đang cưỡi ngựa, các khái niệm “man”, “horse” và “ride” sẽ được nhấn mạnh. Hai nguồn biểu diễn sau đó được hợp nhất thông qua cross-attention có cổng, rồi được bộ giải mã Transformer sử dụng để sinh các câu ứng viên. Cuối cùng, mỗi câu ứng viên được chấm điểm lại theo mức độ tự tin của bộ giải mã, mức độ khớp với ảnh theo CLIP và việc các đối tượng được nhắc có thực sự được bộ phát hiện YOLO tìm thấy hay không. Theo cách này, bộ phát hiện chỉ đóng vai trò kiểm chứng câu và không tham gia vào biểu diễn đầu vào của bộ giải mã.
+
+Các đóng góp chính của bài báo gồm:
+\begin{itemize}
+  \item Xây dựng ngân hàng ngữ nghĩa danh từ–động từ từ tập chú thích huấn luyện trong không gian CLIP, làm nguồn ngữ nghĩa cố định, không phụ thuộc vào bộ phát hiện hay dữ liệu truy hồi.
+  \item Đề xuất cơ chế hợp nhất thị giác–ngữ nghĩa gồm tổng hợp véc-tơ đại diện, gán trọng số theo nội dung ảnh và cross-attention có cổng, tạo bộ nhớ đối tượng và bộ nhớ quan hệ cho bộ giải mã Transformer.
+  \item Đề xuất cơ chế xếp hạng lại câu ứng viên kết hợp điểm của bộ giải mã, mức tương thích ảnh–văn bản theo CLIP và mức nhất quán đối tượng với bộ phát hiện.
+  \item Đánh giá trên bộ dữ liệu MS COCO theo cả độ đo chất lượng câu lẫn độ đo ảo giác đối tượng cho thấy phương pháp đạt kết quả tốt, chứng tỏ hướng kết hợp đặc trưng thị giác CLIP với ngữ nghĩa danh từ–động từ là khả thi.
+\end{itemize}
+
+Bố cục của bài báo như sau: Mục II tổng quan các công trình liên quan; Mục III mô tả phương pháp đề xuất; Mục IV trình bày thực nghiệm cùng kết quả và bàn luận; Mục V nêu kết luận và hướng phát triển.
+
+% =====================================================================
+\section{CÔNG TRÌNH LIÊN QUAN}
+% =====================================================================
+Hầu hết các mô hình chú thích ảnh hiện nay dùng khung encoder–decoder: ảnh được chuyển thành tập véc-tơ đặc trưng, sau đó bộ giải mã sinh lần lượt từng từ [1]. Dựa trên thành phần được cải tiến, các công trình liên quan được xem xét theo ba hướng: (i) nâng cao chất lượng biểu diễn thị giác, (ii) bổ sung ngữ nghĩa trung gian cho bộ giải mã thông qua đối tượng, quan hệ hoặc chú thích truy hồi, và (iii) đánh giá và giảm thiểu ảo giác đối tượng trong câu mô tả.
+
+Hướng thứ nhất chú trọng cải thiện biểu diễn thị giác. Show, Attend and Tell [16] đặt nền móng cho việc kết hợp attention với khung CNN–LSTM. Khi Transformer [2] được đưa vào chú thích ảnh, Meshed-Memory Transformer [5] bổ sung bộ nhớ và kết nối đa tầng giữa encoder và decoder, còn các backbone như ViT [6] và các mô hình như Swin-Trans-Cap [3] nắm bắt ngữ cảnh toàn cục của ảnh hiệu quả hơn CNN. Barraco và cộng sự [8] khảo sát các backbone CLIP và ghi nhận mức 119.9 CIDEr cho Transformer decoder dùng đặc trưng lưới CLIP ViT-B/16 với huấn luyện cross-entropy. VRST [17] kết hợp đặc trưng lưới và đặc trưng vùng để mô hình hóa vị trí tương đối giữa các vật thể. Tuy nhiên, trong các phương pháp thuộc nhóm này, CLIP chủ yếu được dùng như một bộ trích xuất đặc trưng ảnh, còn nhánh văn bản của CLIP ít được khai thác để định hướng biểu diễn thị giác trước khi giải mã.
+
+Hướng thứ hai bổ sung thông tin ngữ nghĩa trung gian cho bộ giải mã. OD-VR-Cap [13] dự đoán quan hệ giữa các đối tượng được phát hiện để dựng đồ thị ảnh, còn RGTranCNet [14] tích hợp đặc trưng vùng, đồ thị quan hệ và tri thức ConceptNet vào mô hình Transformer. Theo hướng truy hồi, SmallCap [10] đưa các chú thích truy hồi vào một mô hình ngôn ngữ tiền huấn luyện, ViPCap [11] chuyển văn bản truy hồi thành prompt thị giác, còn RORPCap [12] trích các từ chỉ đối tượng và quan hệ từ chú thích truy hồi để làm prompt cho GPT-2. Tuy nhiên, nguồn ngữ nghĩa trong các công trình này đến từ bên ngoài ảnh đang xét, thông qua bộ phát hiện, đồ thị quan hệ hoặc chú thích của ảnh khác, nên có thể chứa thông tin không đúng với ảnh và được đưa thẳng vào đầu vào của bộ giải mã.
+
+Hướng thứ ba xem ảo giác đối tượng là một khía cạnh riêng của chất lượng chú thích. Rohrbach và cộng sự [4] đề xuất độ đo CHAIR, đối chiếu các đối tượng được nhắc trong câu với danh sách đối tượng có trong ảnh do con người gán nhãn để đếm số lần mô hình nhắc sai. Biten và cộng sự [9] dùng tăng cường dữ liệu để giảm ảnh hưởng của thống kê đồng xuất hiện, còn Dai và cộng sự [18] phân tích vai trò của biểu diễn thị giác đối với ảo giác. TLC [15] dùng độ tin cậy mức token để chọn lại câu, MOCHa [19] đưa mục tiêu về tính trung thực vào học tăng cường, và CLIPScore [20] đo mức tương thích giữa ảnh và câu trong không gian CLIP mà không cần câu tham chiếu. Tuy nhiên, phần lớn các phương pháp chú thích ảnh vẫn chỉ báo cáo các độ đo chất lượng câu mà chưa đánh giá đồng thời mức ảo giác đối tượng.
+
+Tổng hợp lại, dù khung encoder–decoder đã được cải thiện ở cả phía biểu diễn ảnh lẫn phía bổ sung ngữ nghĩa, vẫn còn ba hạn chế. Thứ nhất, nhánh văn bản của không gian CLIP ít được sử dụng để định hướng biểu diễn thị giác trước khi giải mã. Thứ hai, nguồn ngữ nghĩa bổ sung thường được đưa trực tiếp vào đầu vào của bộ giải mã dưới dạng đối tượng phát hiện, đồ thị quan hệ hoặc chú thích truy hồi, khiến sai sót của nguồn này lan sang câu sinh ra. Thứ ba, đa số phương pháp chỉ giữ câu có xác suất cao nhất của beam search và chưa đánh giá ảo giác đối tượng song song với chất lượng câu. Những khoảng trống này tạo cơ sở cho phương pháp kết hợp đặc trưng thị giác CLIP với ngữ nghĩa danh từ–động từ và xếp hạng lại câu ứng viên được trình bày ở mục tiếp theo.
+
+% =====================================================================
+\section{PHƯƠNG PHÁP CHÚ THÍCH ẢNH ĐỀ XUẤT}
+% =====================================================================
+Phương pháp đề xuất được trình bày lần lượt gồm kiến trúc tổng quan, biểu diễn thị giác, xây dựng ngữ nghĩa danh từ–động từ, hợp nhất thị giác–ngữ nghĩa và sinh chú thích. Giá trị cụ thể của các tham số được trình bày tại Mục IV.A.
+
+\subsection{KIẾN TRÚC TỔNG QUAN}
+Kiến trúc của mô hình được minh họa trong Hình 1 và gồm ba phần. Phần đầu tiên mã hóa ảnh đầu vào bằng bộ mã hóa ảnh CLIP. Phần thứ hai là xây dựng ngữ nghĩa danh từ–động từ, trong đó ngân hàng ngữ nghĩa M1 được tạo một lần từ tập chú thích huấn luyện, sau đó được tổng hợp và gán trọng số theo nội dung từng ảnh. Phần thứ ba là hợp nhất thị giác–ngữ nghĩa và sinh chú thích, trong đó cơ chế hợp nhất M2 tạo bộ nhớ đối tượng và bộ nhớ quan hệ cho bộ giải mã Transformer, và câu cuối cùng được chọn từ các câu ứng viên bằng bước xếp hạng lại.
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.98\linewidth]{pipeline.pdf}
+\caption{Kiến trúc của NVSA-Cap: mã hóa ảnh bằng CLIP, xây dựng ngữ nghĩa danh từ–động từ (M1), hợp nhất (M2), sinh và xếp hạng lại chú thích.}
+\end{figure}
+
+Cho ảnh đầu vào $I$, mô hình sinh ra câu chú thích $Y = (y_1, y_2, \ldots, y_{N_T})$, trong đó $N_T$ là độ dài của chuỗi đầu ra. Gọi $V_o$ và $V_r$ lần lượt là bộ nhớ đối tượng và bộ nhớ quan hệ thu được sau khi hợp nhất biểu diễn thị giác với biểu diễn ngữ nghĩa của ảnh $I$. Xác suất của toàn bộ câu được phân rã theo từng bước sinh từ:
+\begin{equation}
+P(Y \mid I) = \prod_{t=1}^{N_T} P(y_t \mid y_{<t}, V_o, V_r),
+\end{equation}
+trong đó $y_{<t}$ là chuỗi các từ đã sinh trước thời điểm $t$. Biểu thức trên cho thấy từ tại mỗi bước được sinh dựa đồng thời trên ngữ cảnh ngôn ngữ và hai bộ nhớ thị giác đã được bổ sung ngữ nghĩa.
+
+Khác với các cách tiếp cận chỉ dựa trên đặc trưng thị giác, mô hình sử dụng thêm một nguồn thông tin bổ trợ. Phần biểu diễn thị giác cho biết trong ảnh có gì về mặt trực quan, còn phần biểu diễn ngữ nghĩa cung cấp tập khái niệm có thể được dùng để diễn đạt nội dung đó. Vì hai nguồn cùng nằm trong không gian biểu diễn của CLIP, mức tương ứng giữa một khái niệm và một vùng ảnh có thể được đo trực tiếp mà không cần đưa kết quả phát hiện đối tượng vào bộ giải mã.
+
+\subsection{BIỂU DIỄN ĐẶC TRƯNG THỊ GIÁC}
+Chất lượng đặc trưng ảnh quyết định phần lớn chất lượng câu mô tả. Các nghiên cứu gần đây thường dùng đặc trưng vùng từ bộ phát hiện đối tượng [13, 14, 17], nhưng loại đặc trưng này cần bước tiền xử lý riêng và phụ thuộc vào chất lượng phát hiện. Trong khi đó, đặc trưng lưới của CLIP đã cho thấy hiệu quả cao cho chú thích ảnh [8]. Hơn nữa, do bộ mã hóa ảnh CLIP được huấn luyện để căn chỉnh với văn bản, đặc trưng của nó có thể được so sánh trực tiếp với biểu diễn văn bản của ngân hàng ngữ nghĩa ở Mục III.C. Vì vậy, phương pháp đề xuất sử dụng bộ mã hóa ảnh CLIP [7] và giữ cố định trọng số.
+
+Bộ mã hóa ảnh chia ảnh thành lưới các ô vuông nhỏ và biểu diễn mỗi ô bằng một véc-tơ. Sau khi loại bỏ token [CLS] dùng để tóm tắt toàn ảnh, $N$ véc-tơ patch tạo thành ma trận $X \in \mathbb{R}^{N \times d_v}$. Các véc-tơ này được chiếu vào không gian nhúng chung có chiều $d$ thông qua một lớp tuyến tính:
+\begin{equation}
+V = X W_p + b_p \in \mathbb{R}^{N \times d}.
+\end{equation}
+Thứ tự không gian của các patch được giữ nguyên trong các bước tiếp theo. Đặc trưng CLIP được trích xuất một lần và lưu sẵn theo ảnh, nên không cần tính lại trong quá trình huấn luyện.
+
+Mô hình cơ sở được minh họa trong Hình~\ref{fig:baseline}. Hai nhánh cross-attention của decoder cùng sử dụng bộ nhớ thị giác $V$.
+
+\begin{figure}[H]\centering
+\includegraphics[width=0.98\linewidth]{baseline.pdf}
+\caption{Mô hình cơ sở sử dụng CLIP ViT-B/16 và Transformer Decoder ba lớp. Bộ mã hóa ảnh được giữ cố định; các lớp chiếu và decoder được huấn luyện.}\label{fig:baseline}
+\end{figure}
+
+\subsection{XÂY DỰNG NGỮ NGHĨA DANH TỪ–ĐỘNG TỪ}
+Phần này trình bày quy trình xây dựng nhánh ngữ nghĩa, bao gồm trích xuất danh từ và động từ, mã hóa ngân hàng ngữ nghĩa, tổng hợp véc-tơ đại diện và gán trọng số theo nội dung ảnh. Danh từ và động từ được lựa chọn vì đây là hai từ loại mang phần lớn nội dung của một câu chú thích: danh từ chủ yếu chỉ đối tượng, còn động từ chỉ hành động và tương tác giữa các đối tượng. Chẳng hạn, trong câu “a man riding a horse on the beach”, các từ “man”, “horse”, “beach” và “ride” đã đủ để hình dung nội dung ảnh. Khác với các phương pháp dựa trên truy hồi [10, 11, 12] hay bộ phát hiện [13, 14], nguồn ngữ nghĩa ở đây được lấy từ chính tập chú thích huấn luyện, nên có thể hình dung như một cuốn từ điển khái niệm cố định mà mô hình được phép tra cứu khi mô tả ảnh.
+
+\subsubsection{TRÍCH XUẤT DANH TỪ VÀ ĐỘNG TỪ}
+Các câu chú thích trong tập huấn luyện được gán nhãn từ loại và chuyển về dạng từ gốc bằng thư viện spaCy [21]; ví dụ, “riding” và “rides” đều được đưa về “ride”, còn “dogs” được đưa về “dog”. Danh từ và động từ được tách thành hai tập riêng; những từ gốc có tần suất nhỏ hơn ngưỡng $f_{\min}$ bị loại bỏ nhằm giảm từ hiếm và lỗi gán nhãn, sau đó các từ trùng lặp được hợp nhất. Quá trình này chỉ sử dụng tập huấn luyện nhằm tránh rò rỉ thông tin từ tập kiểm định và tập kiểm tra.
+
+\subsubsection{MÃ HÓA NGÂN HÀNG NGỮ NGHĨA}
+Do bộ mã hóa văn bản CLIP được huấn luyện trên các câu mô tả ảnh thay vì từ đơn lẻ, mỗi từ gốc được đặt vào một mẫu câu trước khi mã hóa: “a photo of a \{lemma\}” đối với danh từ và “a photo contains the action of \{lemma\}” đối với động từ. Các câu này được mã hóa bằng bộ mã hóa văn bản CLIP và được chuẩn hóa $L_2$, thu được hai ngân hàng ngữ nghĩa:
+\begin{equation}
+B_n \in \mathbb{R}^{M_n \times d_c}, \qquad B_v \in \mathbb{R}^{M_v \times d_c},
+\end{equation}
+trong đó $M_n$, $M_v$ là số danh từ và động từ, $d_c$ là số chiều của không gian chung CLIP. Hai ngân hàng được tính một lần và giữ cố định trong cả huấn luyện lẫn suy luận.
+
+Quy trình xây dựng hai ngân hàng ngữ nghĩa M1 được minh họa trong Hình~\ref{fig:m1}.
+
+\begin{figure}[H]\centering
+\includegraphics[width=0.98\linewidth]{m1.pdf}
+\caption{Xây dựng ngân hàng ngữ nghĩa M1 từ chú thích TRAIN. Hai nhánh danh từ và động từ dùng chung bộ mã hóa văn bản CLIP cố định, chuẩn hóa từng véc-tơ và lưu thành hai ma trận riêng.}\label{fig:m1}
+\end{figure}
+
+\subsubsection{TỔNG HỢP VÉC-TƠ ĐẠI DIỆN}
+Ngân hàng ngữ nghĩa chứa hàng nghìn khái niệm, nên việc đưa trực tiếp toàn bộ vào cơ chế chú ý là tốn kém và dễ gây nhiễu. Vì vậy, các khái niệm được tóm tắt thành một số ít khái niệm đại diện, tương tự việc gom các từ trong từ điển thành các nhóm chủ đề như động vật, đồ ăn hay phương tiện. Cụ thể, ngân hàng $B \in \mathbb{R}^{M \times d_c}$ được tổng hợp thành $K$ véc-tơ đại diện với $K \ll M$:
+\begin{equation}
+A = \mathrm{softmax}_M\big(f_a(B W_a)\big) \in \mathbb{R}^{M \times K}, \qquad P = A^{\top}(B W_b) \in \mathbb{R}^{K \times d},
+\end{equation}
+trong đó $W_a \in \mathbb{R}^{d_c \times K}$ và $W_b \in \mathbb{R}^{d_c \times d}$ là các ma trận chiếu, $f_a$ là mạng MLP hai lớp với hàm kích hoạt ReLU. Phép softmax được tính theo chiều $M$, nên mỗi véc-tơ đại diện là tổ hợp có trọng số của các khái niệm trong ngân hàng. Hai bộ tham số độc lập được dùng cho danh từ và động từ, thu được $P_n, P_v \in \mathbb{R}^{K \times d}$.
+
+\subsubsection{GÁN TRỌNG SỐ THEO NỘI DUNG ẢNH}
+Các véc-tơ đại diện được dùng chung cho mọi ảnh, trong khi mỗi ảnh chỉ chứa một phần nhỏ các khái niệm. Do đó, bước này xác định với mỗi nhóm khái niệm, trong ảnh có vùng nào khớp với nhóm đó hay không và khớp đến mức nào. Gọi $U = (u_i)_{i=1}^{N}$ là biểu diễn thị giác đưa vào mỗi khối hợp nhất ở Mục III.D.1 (với khối thứ nhất, $U = V$) và $P = (p_j)_{j=1}^{K}$ là tập véc-tơ đại diện tương ứng ($P_n$ hoặc $P_v$); gọi $s_{ji}$ là độ tương đồng cosine giữa $p_j$ và $u_i$; các đại lượng sau được tính:
+\begin{equation}
+a_{ji} = \frac{\exp(s_{ji}/\tau)}{\sum_{l=1}^{N}\exp(s_{jl}/\tau)},\quad
+r_j = \sum_{i=1}^{N} a_{ji}\, s_{ji},\quad
+\beta_j = \frac{\exp(r_j)}{\sum_{l=1}^{K}\exp(r_l)},\quad
+t_j = \beta_j\, p_j,
+\end{equation}
+trong đó $\tau$ là hệ số nhiệt độ; $\tau$ càng nhỏ thì trọng số càng tập trung vào một vài patch khớp nhất. Phép softmax thứ nhất chọn các patch liên quan đến mỗi véc-tơ đại diện, $r_j$ đo mức liên quan tổng thể của véc-tơ đó với ảnh, còn phép softmax thứ hai phân bổ trọng số giữa các véc-tơ đại diện. Kết quả $T = (t_j) \in \mathbb{R}^{K \times d}$ là đầu ra của nhánh ngữ nghĩa: các khái niệm phù hợp với ảnh đóng góp nhiều hơn, trong khi ảnh hưởng của các khái niệm kém liên quan được giảm một cách tự nhiên.
+
+\subsection{HỢP NHẤT THỊ GIÁC–NGỮ NGHĨA VÀ SINH CHÚ THÍCH}
+Phần này mô tả cách biểu diễn thị giác $U$ và biểu diễn ngữ nghĩa $T$ được hợp nhất, cách bộ giải mã Transformer dùng kết quả hợp nhất để sinh câu ứng viên, và cách chọn câu đầu ra.
+
+\subsubsection{HỢP NHẤT BIỂU DIỄN BẰNG CROSS-ATTENTION}
+Trong một số nghiên cứu trước, thông tin ngữ nghĩa bổ sung được ghép trực tiếp với đặc trưng thị giác [13, 14], khiến mọi vị trí ảnh nhận cùng một lượng thông tin ngữ nghĩa bất kể mức liên quan. Để khắc phục điều này, phương pháp đề xuất sử dụng cross-attention kết hợp cổng, để mỗi vị trí ảnh tự lấy thông tin ngữ nghĩa phù hợp. Trước hết, biểu diễn thị giác $U$ được đưa qua self-attention kèm kết nối dư, LayerNorm và mạng truyền thẳng FFN để thu được $H$. Khi đó, với $H$ đóng vai trò Query và $T$ đóng vai trò Key/Value, đầu ra được xác định như sau:
+\begin{equation}
+E = \mathrm{FFN}\big(\mathrm{MultiHeadCrossAttention}(H, T, T)\big).
+\end{equation}
+Tiếp theo, một cổng sigmoid tính từ véc-tơ ghép $[H_i; E_i]$ cho hệ số $g_i \in (0,1)$ tại patch $i$, và hai nguồn được kết hợp như sau:
+\begin{equation}
+\mathrm{out}_i = g_i H_i + (1 - g_i)\, E_i .
+\end{equation}
+Cổng này quyết định mỗi vị trí ảnh giữ bao nhiêu thông tin thị giác gốc và lấy bao nhiêu thông tin ngữ nghĩa; ví dụ, patch chứa con ngựa có thể nhận nhiều thông tin từ khái niệm “horse”, trong khi patch nền trời gần như giữ nguyên. Ba khối có cấu trúc giống nhau nhưng tham số độc lập được sử dụng tuần tự: khối thứ nhất nhận $V$ và $P_n$, khối thứ hai tiếp tục tinh chỉnh để tạo bộ nhớ đối tượng $V_o$, khối thứ ba kết hợp $V_o$ với $P_v$ để tạo bộ nhớ quan hệ $V_r$, với $V_o, V_r \in \mathbb{R}^{N \times d}$. Hai bộ nhớ này được dùng làm bộ nhớ ngữ cảnh cho bộ giải mã.
+
+Hình~\ref{fig:m2} trình bày ba khối hợp nhất cùng luồng thông tin thị giác và ngữ nghĩa. Các bước FFN, kết nối dư và chuẩn hóa được thể hiện gộp trong từng khối attention để hình dễ đọc.
+
+\begin{figure}[H]\centering
+\includegraphics[width=0.98\linewidth]{m2.pdf}
+\caption{Hợp nhất thị giác–ngữ nghĩa M2. Hai khối đầu xử lý ngữ nghĩa danh từ; khối thứ ba bổ sung ngữ nghĩa động từ. Đường nét đứt chuyển các véc-tơ danh từ đã điều chỉnh từ khối thứ nhất sang khối thứ hai. Hai bộ nhớ đầu ra $V_o$ và $V_r$ có kích thước $196\times512$.}\label{fig:m2}
+\end{figure}
+
+\subsubsection{SINH CHÚ THÍCH BẰNG BỘ GIẢI MÃ TRANSFORMER}
+Bộ giải mã Transformer sinh câu theo cơ chế tự hồi quy dựa trên hai bộ nhớ $V_o$ và $V_r$. Bộ giải mã gồm $L$ lớp; trong mỗi lớp, self-attention có mặt nạ được áp dụng trên các token đã sinh, sau đó hai phép cross-attention song song được thực hiện đến $V_o$ và $V_r$. Hai kết quả được điều tiết bằng các cổng sigmoid độc lập trước khi đi qua FFN. Xác suất của từ tại bước $t$ được tính như sau:
+\begin{equation}
+P(y_t \mid y_{<t}, I) = P(y_t \mid y_{<t}, V_o, V_r).
+\end{equation}
+Việc sinh từ dừng lại khi gặp token kết thúc câu. Mô hình được huấn luyện bằng hàm mất mát cross-entropy:
+\begin{equation}
+\mathcal{L} = -\sum_{t=1}^{N_T} \log P(y_t^{*} \mid y_{<t}^{*}, V_o, V_r),
+\end{equation}
+trong đó $y_t^{*}$ là từ mục tiêu tại thời điểm $t$. Trong giai đoạn suy luận, beam search với beam width $n_b$ được sử dụng: tại mỗi bước, $n_b$ câu dở dang có xác suất cao nhất được giữ lại để mở rộng tiếp, và kết thúc quá trình thu được $n_b$ câu ứng viên.
+
+Câu có xác suất cao nhất theo bộ giải mã chưa chắc là câu trung thực nhất, vì xác suất này chịu ảnh hưởng của thống kê ngôn ngữ [4, 9]. Vì vậy, mỗi câu ứng viên $y_k$ ($k = 1, \ldots, n_b$) được chấm điểm lại theo ba tiêu chí: bộ giải mã tự tin vào câu đến mức nào ($D$), câu có khớp với ảnh về tổng thể hay không ($C$), và các đối tượng được nhắc trong câu có thực sự xuất hiện trong ảnh hay không ($O$). Điểm $D_k$ là tổng log-xác suất của câu. Điểm $C_k$ được tính theo CLIPScore [20]:
+\begin{equation}
+C_k = 2.5\,\max\{\cos(e_I, e_{y_k}),\, 0\},
+\end{equation}
+trong đó $e_I$ và $e_{y_k}$ là véc-tơ biểu diễn của ảnh và câu theo CLIP. Hai điểm này được chuẩn hóa min–max trong các câu ứng viên của cùng một ảnh, thu được $\bar{D}_k$ và $\bar{C}_k$. Để tính điểm $O_k$, gọi $S_k$ là tập lớp đối tượng COCO được nhắc trong câu $y_k$, $\mathcal{D}$ là tập lớp được bộ phát hiện YOLO [22] tìm thấy với độ tin cậy không nhỏ hơn ngưỡng $\delta$, và $d(c)$ là độ tin cậy của lớp $c$. Điểm nhất quán đối tượng và quy tắc chọn câu cuối cùng được xác định như sau:
+\begin{equation}
+q_k = \frac{\sum_{c \in S_k \cap \mathcal{D}} d(c) - |S_k \setminus \mathcal{D}|}{|S_k|}, \qquad O_k = \frac{q_k + 1}{2},
+\end{equation}
+\begin{equation}
+\hat{y} = \arg\max_{k} \big(w_D \bar{D}_k + w_C \bar{C}_k + w_O O_k\big),
+\end{equation}
+với quy ước $q_k = 0$ khi câu không nhắc lớp đối tượng nào. Ví dụ, nếu câu nhắc “dog” và “frisbee” nhưng bộ phát hiện chỉ tìm thấy con chó với độ tin cậy 0.9 thì $q_k = (0.9 - 1)/2 = -0.05$ và $O_k = 0.475$; câu chỉ nhắc “dog” có $O_k = 0.95$ nên được ưu tiên hơn. Các trọng số $w_D, w_C, w_O$ có tổng bằng 1 và được giữ cố định khi đánh giá; câu tham chiếu không được sử dụng trong bước này. Khác với các phương pháp đưa kết quả phát hiện vào biểu diễn đầu vào [13, 14], bộ phát hiện ở đây chỉ dùng để kiểm chứng câu ứng viên, nên sai sót của bộ phát hiện không làm thay đổi biểu diễn của bộ giải mã.
+
+Tóm lại, nhờ cross-attention có cổng, bộ giải mã nhận được hai bộ nhớ vừa giữ thông tin trực quan của ảnh, vừa mang các khái niệm đối tượng và hành động phù hợp; bước xếp hạng lại tiếp tục dùng bằng chứng thị giác độc lập từ CLIP và bộ phát hiện để chọn ra câu chú thích bám sát nội dung ảnh hơn.
+
+% =====================================================================
+\section{THỰC NGHIỆM}
+% =====================================================================
+Các thực nghiệm dưới đây kiểm chứng phương pháp đề xuất trên bộ dữ liệu MS COCO, gồm thiết lập, độ đo, chi phí tính toán và kết quả.
+
+\subsection{DỮ LIỆU VÀ THIẾT LẬP THỰC NGHIỆM}
+Dữ liệu, cấu hình mô hình và quy trình huấn luyện được mô tả chi tiết để kết quả có thể được tái lập và so sánh với các nghiên cứu khác.
+
+\subsubsection{DỮ LIỆU THỰC NGHIỆM}
+Thực nghiệm sử dụng bộ dữ liệu MS COCO [23], trong đó mỗi ảnh có 5 câu chú thích tham chiếu do con người viết. Cách phân chia Karpathy [24] được áp dụng để so sánh với các công trình khác, gồm 113.287 ảnh huấn luyện, cùng tập kiểm định và tập kiểm tra có 5.000 ảnh mỗi tập. Từ vựng gồm 10.000 từ và ngân hàng ngữ nghĩa M1 chỉ được xây dựng từ chú thích của tập huấn luyện. Tập kiểm tra không được dùng để lựa chọn bất kỳ tham số nào.
+
+\subsubsection{THIẾT LẬP MÔ HÌNH VÀ HUẤN LUYỆN}
+Trong cấu hình thực nghiệm, bộ mã hóa CLIP ViT-B/16 nhận ảnh kích thước $224 \times 224$ và tạo ra $N = 196$ véc-tơ patch có chiều $d_v = 768$, sau đó được chiếu về không gian nhúng chung $d = 512$, bằng chiều không gian chung của CLIP ($d_c = 512$). Với ngưỡng tần suất $f_{\min} = 5$ và mô hình en\_core\_web\_sm của spaCy, ngân hàng ngữ nghĩa gồm $M_n = 5.269$ danh từ và $M_v = 1.594$ động từ. Số véc-tơ đại diện được đặt là $K = 150$, hệ số nhiệt độ $\tau = 0.1$. Các khối hợp nhất và bộ giải mã Transformer sử dụng 8 attention heads, chiều của tầng feed-forward là 2048, dropout = 0.2; bộ giải mã gồm $L = 3$ lớp.
+
+Mô hình cơ sở (Baseline) giữ nguyên phép chiếu thị giác và bộ giải mã nhưng bỏ M1 và M2. Baseline đạt 119.96 CIDEr, tương đương mức 119.9 được Barraco và cộng sự [8] công bố với cùng backbone CLIP ViT-B/16. Mô hình được tối ưu bằng thuật toán Adam [25]; learning rate tăng từ $8 \times 10^{-6}$ lên $10^{-4}$ trong epoch đầu, sau đó giảm theo cosine về $10^{-5}$. Hàm mất mát là cross-entropy, huấn luyện trong 10 epoch với kích thước batch là 32 và hạt giống ngẫu nhiên 42; trọng số tại epoch có CIDEr cao nhất trên tập kiểm định được dùng để đánh giá. Khi suy luận, beam search được dùng với beam width = 5 và độ dài câu tối đa 20 token.
+
+Ở bước xếp hạng lại, bộ phát hiện YOLOv8m [22] huấn luyện sẵn trên COCO được sử dụng với ngưỡng độ tin cậy $\delta = 0.5$. Bộ trọng số $(w_D, w_C, w_O) = (0.3, 0.4, 0.3)$ được xác định từ các thực nghiệm trước đó trên tập kiểm định và được giữ nguyên, không tinh chỉnh lại cho mô hình trong bài. Cần lưu ý rằng YOLOv8m được huấn luyện trên tập train2017 của COCO, trong đó có 4.407 trên 5.000 ảnh thuộc tập kiểm tra Karpathy; do đó, kết quả sau xếp hạng lại có thể cao hơn so với khi dùng một bộ phát hiện chưa từng thấy các ảnh này, còn kết quả trước xếp hạng lại không bị ảnh hưởng. Các thực nghiệm được chạy trên Kaggle với hai GPU NVIDIA Tesla T4, sử dụng PyTorch, thư viện Accelerate cho huấn luyện phân tán và pycocoevalcap để tính các độ đo đánh giá.
+
+\subsection{ĐỘ ĐO ĐÁNH GIÁ}
+Sáu độ đo được sử dụng để đánh giá chất lượng câu: BLEU-1 (B@1), BLEU-4 (B@4) [26], METEOR (M) [27], ROUGE-L (R) [28], CIDEr (C) [29] và SPICE (S) [30]. B@1 và B@4 đếm số từ đơn và cụm bốn từ trùng với câu tham chiếu; M cho phép so khớp cả biến thể của từ và từ đồng nghĩa; R dựa trên chuỗi con chung dài nhất; C đánh trọng số các cụm từ theo TF-IDF nên ưu tiên những cụm từ mang thông tin đặc trưng của ảnh, và thường được xem là độ đo quan trọng nhất; S so khớp nội dung câu dưới dạng đồ thị gồm đối tượng, thuộc tính và quan hệ. Với các độ đo này, giá trị càng cao càng tốt.
+
+Để đánh giá ảo giác đối tượng, độ đo CHAIR [4] được sử dụng: CHAIRs là tỷ lệ câu có ít nhất một đối tượng không có trong ảnh, CHAIRi là tỷ lệ lần nhắc đối tượng sai trên tổng số lần nhắc đối tượng, xét trên 80 lớp đối tượng của COCO. Với CHAIR, giá trị càng thấp càng tốt; ví dụ, CHAIRs bằng 5\% nghĩa là cứ 100 câu thì có khoảng 5 câu nhắc sai đối tượng. Bên cạnh đó, số lần nhắc đối tượng trung bình mỗi câu và recall của các lớp đối tượng có trong ảnh được dùng để kiểm tra rằng việc giảm lỗi không đến từ việc mô hình nhắc ít đối tượng hơn. Khác biệt về số câu nhắc sai giữa hai cấu hình được kiểm định bằng phép kiểm định McNemar [31], chỉ xét các ảnh mà một cấu hình nhắc sai còn cấu hình kia không.
+
+\subsection{PHÂN TÍCH CHI PHÍ TÍNH TOÁN}
+Bên cạnh chất lượng chú thích, chi phí tính toán là yếu tố cần xem xét khi triển khai mô hình trong thực tế. Bảng 1 liệt kê số tham số, FLOPs và thời gian suy luận của từng thành phần.
+
+\begin{table}[H]
+\centering
+\caption{Chi phí tính toán của các thành phần trong mô hình}
+\small
+\begin{tabular}{|c|l|c|c|c|}
+\hline
+\textbf{Nhóm thành phần} & \textbf{Thành phần} & \textbf{Parameters (M)} & \textbf{FLOPs (G)} & \textbf{Thời gian suy luận} \\
+\hline
+Nhánh thị giác & CLIP ViT-B/16 (ảnh) & 86.19 & 35.13 & 14.96 ms/img \\
+\hline
+Nhánh ngữ nghĩa & CLIP ViT-B/16 (văn bản) & 63.43 & 5.96 & 8.38 ms/sentence \\
+\hline
+\multirow{2}{*}{\shortstack{Mô hình chú thích\\ảnh}} & Baseline & 29.55 & 169.87 & 152.85 ms/img \\
+\cline{2-5}
+ & Baseline + M1 + M2 & 49.24 & 183.95 & 155.65 ms/img \\
+\hline
+\multirow{2}{*}{Xếp hạng lại} & YOLOv8m & 25.90 & 78.94 & 24.88 ms/img \\
+\cline{2-5}
+ & CLIP (ảnh + 5 câu) & – & 64.92 & 27.11 ms/img \\
+\hline
+\end{tabular}
+\end{table}
+
+{\small \textbf{Ghi chú} Thời gian suy luận là giá trị trung bình trên một GPU Tesla T4, mỗi lần xử lý một ảnh. Nhánh ngữ nghĩa chỉ chạy một lần khi xây dựng ngân hàng nên được tính theo ms/sentence. Thời gian của mô hình chú thích ảnh gồm một lần tạo bộ nhớ và 20 bước giải mã cho năm câu ứng viên. CLIP ở bước xếp hạng lại dùng chung trọng số với nhánh thị giác và nhánh ngữ nghĩa nên không tính lại số tham số.}
+
+Bảng 1 cho thấy Baseline + M1 + M2 có 49.24 triệu tham số học được, tăng 19.69 triệu so với Baseline, trong khi FLOPs chỉ tăng 8.29\% (từ 169.87 lên 183.95 G) và thời gian suy luận tăng từ 152.85 lên 155.65 ms/img. Thời gian huấn luyện 10 epoch trên hai GPU T4 là 5.65 giờ đối với Baseline và 13.25 giờ đối với Baseline + M1 + M2. Bước xếp hạng lại cộng thêm khoảng 25 ms/img cho YOLOv8m và 27 ms/img cho CLIP.
+
+Cần nhấn mạnh rằng CLIP và YOLOv8m được dùng với trọng số có sẵn, không huấn luyện lại; chỉ mô hình chú thích ảnh được huấn luyện. Bộ phát hiện chỉ được dùng ở bước xếp hạng lại, nên khi tài nguyên hạn chế, bước này có thể được bỏ qua và mô hình vẫn đạt 121.41 C. Do phần lớn các công trình được so sánh chưa công bố đầy đủ số lượng tham số và thời gian suy luận, bài báo tập trung báo cáo các chỉ số của phương pháp đề xuất để người đọc thấy rõ chi phí phải trả cho mức cải thiện đạt được.
+
+\subsection{KẾT QUẢ VÀ BÀN LUẬN}
+Kết quả được phân tích theo hai góc độ định lượng và định tính, gồm so sánh với các công trình gần đây, đánh giá ảnh hưởng của từng thành phần và tham số, và minh họa trên các ảnh cụ thể.
+
+\subsubsection{SO SÁNH VỚI CÁC CÔNG BỐ GẦN ĐÂY}
+Bảng 2 so sánh mô hình đề xuất với một số phương pháp tiêu biểu trên tập kiểm tra Karpathy của MS COCO; tất cả các phương pháp đều được huấn luyện bằng cross-entropy và kết quả của các phương pháp khác được trích từ bài báo gốc. NVSA-Cap, gồm ngân hàng ngữ nghĩa, cơ chế hợp nhất và bước xếp hạng lại, đạt 77.93 B@1, 37.28 B@4, 29.34 M, 58.20 R và 123.41 C.
+
+\begin{table}[H]
+\centering
+\caption{So sánh với các phương pháp khác trên tập kiểm tra Karpathy của MS COCO}
+\small
+\begin{tabular}{|l|c|c|c|c|c|}
+\hline
+\textbf{Phương pháp} & \textbf{B@1} & \textbf{B@4} & \textbf{M} & \textbf{R} & \textbf{C} \\
+\hline
+Show, attend and tell (Soft-ATT 2015) [16] & 70.7 & 24.3 & 23.9 & – & – \\
+OD-VR-Cap (2024) [13] & 72.6 & 28.3 & 24.8 & 53.4 & 85.1 \\
+Swin-Trans-Cap (2025) [3] & 67.3 & 27.9 & 25.2 & – & 70.3 \\
+Transformer + CLIP ViT-B/16 (2022) [8] & – & 37.2 & 28.4 & 57.5 & 119.9 \\
+RORPCap (2026) [12] & 77.5 & 36.7 & 28.8 & 57.5 & 120.5 \\
+VRST (2025) [17] & \textbf{78.2} & \textbf{38.6} & \underline{29.2} & \textbf{58.4} & \textbf{125.0} \\
+\hline
+Đề xuất (NVSA-Cap)$^{\dagger}$ & \underline{77.93} & \underline{37.28} & \textbf{29.34} & \underline{58.20} & \underline{123.41} \\
+\hline
+\end{tabular}
+\end{table}
+{\small Giá trị cao nhất được in đậm, cao thứ hai được gạch chân. $^{\dagger}$Có sử dụng bước xếp hạng lại với CLIP và YOLO khi suy luận; khi không xếp hạng lại, mô hình đạt 77.52 B@1, 38.01 B@4, 28.85 M, 57.95 R và 121.41 C (Bảng 3).}
+
+Mức chênh lệch với các mô hình CNN–LSTM thế hệ trước là rõ rệt: so với Soft-ATT (2015), mô hình đề xuất tăng 7.23 điểm B@1 và 12.98 điểm B@4. So với OD-VR-Cap (2024), mức tăng lần lượt là 5.33 điểm B@1, 8.98 điểm B@4, 4.54 điểm M, 4.80 điểm R và 38.31 điểm C. So với Swin-Trans-Cap (2025), một phương pháp cũng dựa trên kiến trúc Transformer, mô hình tăng 10.63 điểm B@1, 9.38 điểm B@4, 4.14 điểm M và 53.11 điểm C.
+
+Khi so sánh với các phương pháp cùng dùng đặc trưng CLIP, mô hình đề xuất cao hơn Transformer + CLIP ViT-B/16 [8] 3.51 điểm C, 0.94 điểm M và 0.70 điểm R, trong khi B@4 gần như tương đương. So với RORPCap (2026), một phương pháp cũng bổ sung ngữ nghĩa đối tượng–quan hệ nhưng lấy từ chú thích truy hồi, mô hình đề xuất cao hơn trên cả năm độ đo, trong đó C tăng 2.91 điểm. VRST (2025) đạt kết quả cao hơn ở B@1, B@4, R và C, với chênh lệch 1.59 điểm C, trong khi M của mô hình đề xuất cao hơn 0.14 điểm; VRST kết hợp đặc trưng lưới với đặc trưng vùng, còn bộ giải mã của mô hình đề xuất chỉ dùng đặc trưng patch CLIP cố định. Cần lưu ý rằng bước xếp hạng lại sử dụng thêm CLIP và YOLO khi suy luận; khi bỏ bước này, mô hình vẫn đạt 121.41 C (Bảng 3), cao hơn cả Transformer + CLIP ViT-B/16 và RORPCap.
+
+Nhìn chung, kết quả ở Bảng 2 cho thấy mô hình đề xuất đạt hiệu quả cạnh tranh trên tập MS COCO. Mức cải thiện so với mốc dùng cùng backbone CLIP cho thấy ngữ nghĩa danh từ–động từ và bước xếp hạng lại mang lại lợi ích thực chất cho chất lượng chú thích.
+
+\subsubsection{ĐÁNH GIÁ ẢNH HƯỞNG CỦA CÁC THÀNH PHẦN VÀ THAM SỐ TRONG MÔ HÌNH}
+Các thực nghiệm sau lần lượt thêm từng thành phần và thay đổi tham số để xác định vai trò của chúng.
+
+\muca{a) Ảnh hưởng của ngân hàng ngữ nghĩa và cơ chế hợp nhất}
+Bảng 3 so sánh Baseline, Baseline + M1 + M2 và Baseline + M1 + M2 + xếp hạng lại trên các độ đo chất lượng câu, độ đo ảo giác và độ bao phủ đối tượng.
+
+\begin{table}[H]
+\centering
+\caption{Đánh giá ảnh hưởng của ngân hàng ngữ nghĩa, cơ chế hợp nhất và xếp hạng lại}
+\small
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{|l|c|c|c|c|c|c|c|c|c|c|}
+\hline
+\textbf{Phương pháp} & \textbf{B@1} & \textbf{B@4} & \textbf{M} & \textbf{R} & \textbf{C} & \textbf{S} & \textbf{CHAIRs} & \textbf{CHAIRi} & \textbf{ĐT/câu} & \textbf{Recall} \\
+\hline
+Baseline & 77.75 & 37.73 & 28.45 & 57.93 & 119.96 & 21.38 & 5.22 & 3.69 & 1.460 & 42.97 \\
+Baseline + M1 + M2 & 77.52 & 38.01 & 28.85 & 57.95 & 121.41 & 21.91 & 4.70 & 3.29 & 1.469 & 43.45 \\
+\shortstack[l]{Baseline + M1 + M2\\+ xếp hạng lại\\(NVSA-Cap)} & 77.93 & 37.28 & 29.34 & 58.20 & 123.41 & 22.70 & 3.76 & 2.59 & 1.512 & 44.81 \\
+\hline
+\end{tabular}
+\end{table}
+{\small CHAIRs, CHAIRi và Recall tính theo \%; ĐT/câu là số lần nhắc đối tượng trung bình mỗi câu.}
+
+Khi bổ sung ngân hàng ngữ nghĩa và cơ chế hợp nhất, mô hình tăng 1.45 điểm C, 0.28 điểm B@4, 0.40 điểm M và 0.53 điểm S, trong khi B@1 giảm nhẹ 0.23 điểm. Mức tăng tập trung ở C và S, cho thấy ngữ nghĩa danh từ–động từ giúp câu đúng hơn về nội dung thay vì chỉ tăng mức trùng khớp từ ở bề mặt. CHAIRs giảm từ 5.22\% xuống 4.70\% và CHAIRi giảm từ 3.69\% xuống 3.29\%, trong khi số đối tượng mỗi câu và recall không giảm; tuy nhiên, kiểm định McNemar cho $p = 0.1266$ (147 câu hết lỗi, 121 câu mới lỗi), nên mức giảm CHAIRs này chưa có ý nghĩa thống kê. Khi bổ sung bước xếp hạng lại, C tăng từ 121.41 lên 123.41, CHAIRs giảm từ 4.70\% xuống 3.76\% và CHAIRi giảm từ 3.29\% xuống 2.59\%, đồng thời số đối tượng mỗi câu tăng lên 1.512 và recall tăng lên 44.81\%. Mức giảm CHAIRs này có ý nghĩa thống kê với $p = 1.15 \times 10^{-5}$ (80 câu hết lỗi, 33 câu mới lỗi). B@4 giảm từ 38.01 xuống 37.28, cho thấy các độ đo phản ánh những khía cạnh khác nhau của chất lượng câu.
+
+\muca{b) Ảnh hưởng của các tín hiệu xếp hạng lại}
+Bảng 4 đánh giá vai trò của từng tín hiệu trong bước xếp hạng lại bằng cách so sánh bảy tổ hợp tín hiệu trên cùng tập câu ứng viên của Baseline + M1 + M2.
+
+\begin{table}[H]
+\centering
+\caption{Đánh giá ảnh hưởng của các tín hiệu xếp hạng lại}
+\small
+\begin{tabular}{|l|c|c|c|c|c|c|}
+\hline
+\textbf{Tín hiệu} & \textbf{B@4} & \textbf{CIDEr} & \textbf{CHAIRs} & \textbf{CHAIRi} & \textbf{ĐT/câu} & \textbf{Recall} \\
+\hline
+$D$ & 38.01 & 121.41 & 4.70 & 3.29 & 1.469 & 43.45 \\
+$C$ & 35.18 & 119.52 & 5.24 & 3.53 & 1.566 & 45.47 \\
+$O$ & 37.41 & 119.81 & 2.54 & 1.86 & 1.438 & 42.89 \\
+$D + C$ & 37.25 & 123.23 & 4.70 & 3.19 & 1.524 & 44.86 \\
+$D + O$ & 38.05 & 121.75 & 3.32 & 2.36 & 1.465 & 43.73 \\
+$C + O$ & 35.30 & 119.88 & 4.26 & 2.89 & 1.555 & 45.45 \\
+$D + C + O$ & 37.28 & 123.41 & 3.76 & 2.59 & 1.512 & 44.81 \\
+\hline
+\end{tabular}
+\end{table}
+{\small $D$: điểm bộ giải mã; $C$: mức tương thích ảnh–văn bản theo CLIP; $O$: mức nhất quán đối tượng. Các tổ hợp hai tín hiệu giữ nguyên tỷ lệ trọng số đã chọn.}
+
+Kết quả trong Bảng 4 cho thấy tổ hợp $D + C + O$ đạt CIDEr cao nhất (123.41), còn $O$ dùng riêng đạt CHAIRs thấp nhất (2.54\%) nhưng làm giảm số đối tượng mỗi câu xuống 1.438 và recall xuống 42.89\%, tức mô hình tránh lỗi bằng cách nhắc ít đối tượng hơn. Khi thêm $O$ vào $D + C$, CHAIRs giảm từ 4.70\% xuống 3.76\% với 47 câu hết lỗi và không có câu mới lỗi ($p = 1.42 \times 10^{-14}$), trong khi recall gần như không đổi. Tổ hợp $D + O$ có CHAIRs thấp hơn (3.32\%) nhưng CIDEr thấp hơn 1.66 điểm. Nhìn chung, $D + C + O$, cấu hình đã được cố định trước khi đánh giá trên tập kiểm tra, cũng là cấu hình cân bằng tốt nhất giữa chất lượng câu, mức bao phủ và lỗi đối tượng.
+
+\muca{c) Đánh giá độ nhạy của beam width trong Beam Search}
+Để xem xét ảnh hưởng của beam search, beam width được thay đổi với các giá trị 3, 5, 7 và 10 (trước khi xếp hạng lại). Kết quả được trình bày trong Bảng 5.
+
+\begin{table}[H]
+\centering
+\caption{Kết quả theo beam width, trước khi xếp hạng lại}
+\small
+\begin{tabular}{|c|c|c|c|c|c|c|}
+\hline
+\textbf{Beam width} & \textbf{B@1} & \textbf{B@4} & \textbf{M} & \textbf{R} & \textbf{C} & \textbf{CHAIRs} \\
+\hline
+3  & 78.07 & 37.96 & 28.94 & 58.18 & 121.88 & 5.18 \\
+5  & 77.52 & 38.01 & 28.85 & 57.95 & 121.41 & 4.70 \\
+7  & 77.32 & 37.87 & 28.78 & 57.80 & 121.09 & 4.34 \\
+10 & 76.98 & 37.50 & 28.69 & 57.57 & 120.50 & 4.18 \\
+\hline
+\end{tabular}
+\end{table}
+
+Theo Bảng 5, kết quả thay đổi không nhiều trong khoảng khảo sát. Khi beam width = 3, C đạt 121.88, nhỉnh hơn beam width = 5, nhưng CHAIRs tăng từ 4.70\% lên 5.18\%. Khi tăng beam width lên 7 và 10, C giảm còn 121.09 và 120.50, trong khi CHAIRs giảm xuống 4.34\% và 4.18\%; thời gian beam search cũng tăng từ 30.82 ms/img với beam width = 5 lên 71.15 ms/img với beam width = 10 (đo theo thông lượng khi xử lý theo lô trên hai GPU T4, nên không so sánh trực tiếp với thời gian xử lý từng ảnh ở Bảng 1). Beam width = 5 được cố định từ trước và không được chọn lại theo tập kiểm tra; kết quả ở Bảng 5 cho thấy đây là mức cân bằng hợp lý giữa chất lượng câu, lỗi đối tượng và chi phí, đồng thời cung cấp năm câu ứng viên cho bước xếp hạng lại.
+
+\subsubsection{ĐÁNH GIÁ ĐỊNH TÍNH}
+Hình~\ref{fig:qualitative} minh họa ba ảnh trong tập kiểm tra MS COCO cùng câu do Baseline, Baseline + M1 + M2 và Baseline + M1 + M2 + xếp hạng lại sinh ra, kèm câu ground truth. Các ảnh được chọn để minh họa hai dạng cải thiện và một trường hợp còn sai.
+
+\begin{figure}[H]\centering
+\begin{minipage}{0.30\linewidth}\centering\includegraphics[width=\linewidth,height=40mm,keepaspectratio]{figures/19443.jpg}\end{minipage}\hfill\begin{minipage}{0.67\linewidth}
+\textbf{Ground truth:} The motorcycle was used for decoration by the water.\par
+\textbf{Baseline:} a \textbf{bike} with a basket on the back of it\par
+\textbf{Baseline + M1 + M2:} a \textbf{motorcycle} parked next to a body of water\par
+\textbf{+ xếp hạng lại:} a \textbf{motorcycle} is parked next to a lake\end{minipage}\par\vspace{4mm}
+
+\begin{minipage}{0.30\linewidth}\centering\includegraphics[width=\linewidth,height=40mm,keepaspectratio]{figures/127451.jpg}\end{minipage}\hfill\begin{minipage}{0.67\linewidth}
+\textbf{Ground truth:} Two men riding snowboards in a snow storm down a slope.\par
+\textbf{Baseline:} a couple of men riding \textbf{skis} down a snow covered slope\par
+\textbf{Baseline + M1 + M2:} a couple of men riding \textbf{skis} down a snow covered slope\par
+\textbf{+ xếp hạng lại:} two men riding \textbf{snowboards} on a snowy surface\end{minipage}\par\vspace{4mm}
+
+\begin{minipage}{0.30\linewidth}\centering\includegraphics[width=\linewidth,height=40mm,keepaspectratio]{figures/1353.jpg}\end{minipage}\hfill\begin{minipage}{0.67\linewidth}
+\textbf{Ground truth:} Several children are riding on a toy train ride.\par
+\textbf{Baseline:} a group of children sitting on top of a \textbf{red object}\par
+\textbf{Baseline + M1 + M2:} a group of children riding on top of a \textbf{red bench}\par
+\textbf{+ xếp hạng lại:} a group of children riding on top of a \textbf{red chair}\end{minipage}
+\label{fig:qualitative}\caption{Ví dụ chú thích trên ba ảnh của tập kiểm tra MS COCO do Baseline, Baseline + M1 + M2 và Baseline + M1 + M2 + xếp hạng lại. Từ in đậm đánh dấu khác biệt về đối tượng được nhắc.}
+\label{fig:qualitative}
+\end{figure}
+
+Ở ảnh thứ nhất, Baseline sinh câu “a bike with a basket on the back of it”, nhầm chiếc xe máy thành xe đạp. Khi bổ sung ngân hàng ngữ nghĩa và cơ chế hợp nhất, mô hình gọi đúng đối tượng là “motorcycle” và mô tả được bối cảnh mặt nước, phù hợp với câu ground truth. Ví dụ này cho thấy ngữ nghĩa danh từ–động từ giúp mô hình nhận diện chính xác hơn đối tượng trung tâm của ảnh.
+
+Ở ảnh thứ hai, cả Baseline lẫn Baseline + M1 + M2 đều sinh câu “a couple of men riding skis down a snow covered slope”, trong khi hai người trong ảnh đang dùng ván trượt tuyết. Trong các câu ứng viên của Baseline + M1 + M2, bước xếp hạng lại chọn câu “two men riding snowboards on a snowy surface”, gọi đúng loại dụng cụ như câu ground truth. Ví dụ này minh họa khả năng sửa lỗi ở bước lựa chọn câu, phù hợp với mức giảm CHAIRs từ 4.70\% xuống 3.76\% ở Bảng 3.
+
+Ở ảnh thứ ba, trẻ em đang ngồi trên một đoàn tàu đồ chơi, nhưng Baseline chỉ mô tả chung là “red object”, Baseline + M1 + M2 nhắc “red bench” và câu sau xếp hạng lại nhắc “red chair”. Cả ba cấu hình đều chưa nhận ra đoàn tàu đồ chơi; bước xếp hạng lại cũng không sửa được vì không có câu ứng viên nào nhắc đúng đối tượng này. Đây là trường hợp cho thấy phương pháp vẫn có thể nhầm đối tượng khi vật thể ít gặp trong dữ liệu.
+
+Tổng hợp ba ví dụ minh họa cho thấy ngân hàng ngữ nghĩa và cơ chế hợp nhất giúp mô hình sinh câu đúng đối tượng hơn, còn bước xếp hạng lại giúp chọn được câu ứng viên phù hợp hơn với ảnh. Nhận xét này phù hợp với kết quả định lượng ở Bảng 3; tuy nhiên, các ví dụ chỉ mang tính minh họa và không dùng để ước lượng tần suất cải thiện trên toàn tập.
+
+% =====================================================================
+\section{KẾT LUẬN}
+% =====================================================================
+Bài báo đã trình bày NVSA-Cap, một phương pháp chú thích ảnh kết hợp đặc trưng thị giác CLIP với ngữ nghĩa danh từ–động từ. Nhánh thị giác dùng bộ mã hóa ảnh CLIP để trích đặc trưng patch. Ở nhánh ngữ nghĩa, các danh từ và động từ gốc trong tập chú thích huấn luyện được mã hóa thành hai ngân hàng ngữ nghĩa, sau đó được tổng hợp thành véc-tơ đại diện và gán trọng số theo nội dung từng ảnh. Hai nguồn biểu diễn được hợp nhất thông qua cross-attention có cổng trước khi đưa vào bộ giải mã Transformer, và câu chú thích cuối cùng được chọn bằng bước xếp hạng lại dựa trên điểm bộ giải mã, CLIP và bộ phát hiện YOLO. Kết quả thực nghiệm trên tập MS COCO cho thấy Baseline + M1 + M2 đạt 121.41 C, cao hơn Baseline và mốc Transformer dùng cùng backbone CLIP ViT-B/16; khi có bước xếp hạng lại, mô hình đạt 123.41 C và giảm CHAIRs từ 5.22\% xuống 3.76\% so với Baseline. Các thí nghiệm loại bỏ thành phần và ví dụ định tính cũng cho thấy từng thành phần đều có đóng góp.
+
+Một hạn chế của nghiên cứu là các so sánh hiện dựa trên một lần huấn luyện, mức giảm CHAIRs của riêng Baseline + M1 + M2 chưa có ý nghĩa thống kê, và bộ phát hiện dùng ở bước xếp hạng lại đã được huấn luyện trên phần lớn ảnh của tập kiểm tra. Ngoài ra, cơ chế hợp nhất mới được học gián tiếp qua mục tiêu sinh chú thích, còn tín hiệu nhất quán đối tượng và độ đo CHAIR chỉ bao quát 80 lớp đối tượng của COCO. Trong các nghiên cứu tiếp theo, cần thực hiện nhiều lần huấn luyện với các hạt giống ngẫu nhiên khác nhau, bổ sung giám sát trực tiếp cho việc căn chỉnh giữa vùng ảnh và khái niệm, sử dụng bộ phát hiện không trùng dữ liệu với tập kiểm tra, và đánh giá trên nhiều bộ dữ liệu hơn như Flickr30K và NoCaps.
+
+% =====================================================================
+\section*{\centering VI. TÀI LIỆU THAM KHẢO}
+% =====================================================================
+{\small
+\begin{enumerate}[label={[\arabic*]},leftmargin=2.2em,itemsep=0pt]
+\item Al-Malla, M.A., O. Hamdoun and N. Ghneim (2026), A comprehensive survey on deep learning approaches for image captioning: a systematic review. Journal of Big Data. 13: p. 48.
+\item Vaswani, A., et al. (2017), Attention Is All You Need. in Advances in Neural Information Processing Systems, 30.
+\item Van Thinh, N., et al. (2025), Chú thích ảnh cho người khiếm thị sử dụng Transformer. Tạp chí Khoa học HUFLIT. 9(3): p. 14.
+\item Rohrbach, A., et al. (2018), Object Hallucination in Image Captioning. in Proceedings of the Conference on Empirical Methods in Natural Language Processing (EMNLP). p. 4035–4045.
+\item Cornia, M., et al. (2020), Meshed-Memory Transformer for Image Captioning. in Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR). p. 10578–10587.
+\item Dosovitskiy, A., et al. (2021), An Image is Worth 16x16 Words: Transformers for Image Recognition at Scale. in International Conference on Learning Representations (ICLR).
+\item Radford, A., et al. (2021), Learning Transferable Visual Models From Natural Language Supervision. in Proceedings of the International Conference on Machine Learning (ICML). PMLR, 139, p. 8748–8763.
+\item Barraco, M., et al. (2022), The Unreasonable Effectiveness of CLIP Features for Image Captioning: An Experimental Analysis. in Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition Workshops. p. 4661–4669.
+\item Biten, A.F., L. Gomez and D. Karatzas (2022), Let There Be a Clock on the Beach: Reducing Object Hallucination in Image Captioning. in Proceedings of the IEEE/CVF Winter Conference on Applications of Computer Vision (WACV). p. 1381–1390.
+\item Ramos, R., et al. (2023), SmallCap: Lightweight Image Captioning Prompted With Retrieval Augmentation. in Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR). p. 2840–2849.
+\item Kim, T., et al. (2025), ViPCap: Retrieval Text-Based Visual Prompts for Lightweight Image Captioning. in Proceedings of the AAAI Conference on Artificial Intelligence. 39(4): p. 4320–4328.
+\item Gu, J., et al. (2026), Retrieval-based objects and relations prompt for image captioning. Engineering Applications of Artificial Intelligence. 174: p. 114518.
+\item Van Thinh, N., T. Van Lang and V.T. Thanh (2024), OD-VR-CAP: Image captioning based on detecting and predicting relationships between objects. Journal of Computer Science and Cybernetics. 40(4): p. 327–346.
+\item Van Thinh, N., T. Van Lang and V.T. Thanh (2026), RGTranCNet: Effective image captioning model using cross-attention and semantic knowledge. Vietnam Journal of Science and Technology. 64(1): p. 123–138.
+\item Petryk, S., et al. (2024), Simple Token-Level Confidence Improves Caption Correctness. in Proceedings of the IEEE/CVF Winter Conference on Applications of Computer Vision (WACV). p. 5742–5752.
+\item Xu, K., et al. (2015), Show, attend and tell: Neural image caption generation with visual attention. in Proceedings of the International Conference on Machine Learning (ICML). PMLR, 37, p. 2048–2057.
+\item Piao, X., et al. (2025), Visual spatial relationship sensitive transformer for image captioning. Scientific Reports. 15: p. 44581.
+\item Dai, W., et al. (2023), Plausible May Not Be Faithful: Probing Object Hallucination in Vision-Language Pre-training. in Proceedings of the Conference of the European Chapter of the Association for Computational Linguistics (EACL). p. 2136–2148.
+\item Ben-Kish, A., et al. (2024), Mitigating Open-Vocabulary Caption Hallucinations. in Proceedings of the Conference on Empirical Methods in Natural Language Processing (EMNLP). p. 22680–22698.
+\item Hessel, J., et al. (2021), CLIPScore: A Reference-free Evaluation Metric for Image Captioning. in Proceedings of the Conference on Empirical Methods in Natural Language Processing (EMNLP). p. 7514–7528.
+\item Honnibal, M., et al. (2020), spaCy: Industrial-strength Natural Language Processing in Python. Zenodo. DOI: 10.5281/zenodo.1212303.
+\item Jocher, G., A. Chaurasia and J. Qiu (2023), \textit{Ultralytics YOLOv8}. Phần mềm. \url{https://docs.ultralytics.com/models/yolov8/}.
+\item Lin, T.-Y., et al. (2014), Microsoft COCO: Common Objects in Context. in European Conference on Computer Vision (ECCV). Springer. p. 740–755.
+\item Karpathy, A. and L. Fei-Fei (2015), Deep Visual-Semantic Alignments for Generating Image Descriptions. in Proceedings of the IEEE Conference on Computer Vision and Pattern Recognition (CVPR). p. 3128–3137.
+\item Kingma, D.P. and J. Ba (2015), Adam: A Method for Stochastic Optimization. in International Conference on Learning Representations (ICLR).
+\item Papineni, K., et al. (2002), Bleu: a Method for Automatic Evaluation of Machine Translation. in Proceedings of the Annual Meeting of the Association for Computational Linguistics (ACL). p. 311–318.
+\item Banerjee, S. and A. Lavie (2005), METEOR: An Automatic Metric for MT Evaluation with Improved Correlation with Human Judgments. in Proceedings of the ACL Workshop on Intrinsic and Extrinsic Evaluation Measures for Machine Translation and/or Summarization. p. 65–72.
+\item Lin, C.-Y. (2004), ROUGE: A Package for Automatic Evaluation of Summaries. in Text Summarization Branches Out. p. 74–81.
+\item Vedantam, R., C.L. Zitnick and D. Parikh (2015), CIDEr: Consensus-Based Image Description Evaluation. in Proceedings of the IEEE Conference on Computer Vision and Pattern Recognition (CVPR). p. 4566–4575.
+\item Anderson, P., et al. (2016), SPICE: Semantic Propositional Image Caption Evaluation. in European Conference on Computer Vision (ECCV). p. 382–398.
+\item McNemar, Q. (1947), Note on the sampling error of the difference between correlated proportions or percentages. Psychometrika. 12: p. 153–157.
+\end{enumerate}
+}
+
+\vspace{8pt}
+\begin{center}
+{\large\bfseries NVSA-CAP: COMBINING CLIP VISUAL FEATURES, NOUN–VERB SEMANTICS\\ AND RERANKING FOR IMAGE CAPTIONING}\\[4pt]
+{\bfseries Le Duc Anh, Nguyen Van Thinh\textsuperscript{*}}
+\end{center}
+
+{\small
+\textbf{ABSTRACT—} Automatic image captioning requires a model not only to generate natural descriptions but also to mention the objects that actually appear in the image; however, current models still often describe objects that are not present. This paper proposes NVSA-Cap, an image captioning approach that combines CLIP visual features with noun–verb semantics built from the training captions. In the visual branch, the input image is encoded by the CLIP image encoder to obtain patch features close to the language space. In the semantic branch, noun and verb lemmas are encoded by the CLIP text encoder into two semantic banks, which are then aggregated into prototype vectors and weighted according to the content of each image. The two branches are fused through gated cross-attention to produce an object memory and a relation memory for a Transformer decoder; the generated candidate captions are then reranked using the decoder score, CLIP and a YOLO detector to select the final caption. Experiments on the MS COCO dataset achieve 77.93 BLEU-1, 37.28 BLEU-4, 29.34 METEOR, 58.20 ROUGE-L and 123.41 CIDEr. The results show that noun–verb semantics aligned with visual features enable the model to generate more accurate captions with fewer object errors.
+
+\textbf{Keywords—} Image captioning, CLIP, noun–verb semantic bank, cross-attention, caption reranking, Transformer.
+}
+
+\vspace{8pt}
+\noindent\begin{minipage}[t]{0.48\linewidth}\small
+\fbox{\parbox[c][28mm][c]{22mm}{\centering\textcolor{red}{[Ảnh]}}}\hspace{2mm}\parbox[t]{0.62\linewidth}{\textbf{Lê Đức Anh} là sinh viên ngành Công nghệ thông tin, Trường Đại học Sư phạm Thành phố Hồ Chí Minh; lĩnh vực quan tâm: \cantb{lĩnh vực quan tâm}.}
+\end{minipage}\hfill
+\begin{minipage}[t]{0.48\linewidth}\small
+\fbox{\parbox[c][28mm][c]{22mm}{\centering\textcolor{red}{[Ảnh]}}}\hspace{2mm}\parbox[t]{0.62\linewidth}{\textbf{Nguyễn Văn Thịnh} nhận bằng thạc sĩ ngành Hệ thống thông tin tại Trường Đại học Khoa học tự nhiên, Đại học Quốc gia TP. Hồ Chí Minh năm 2012. Hiện nay, ông là nghiên cứu sinh ngành Khoa học máy tính tại Học viện Khoa học và Công nghệ, Viện Hàn lâm Khoa học và Công nghệ Việt Nam, đồng thời là giảng viên tại Khoa Công nghệ thông tin, Trường Đại học Sư phạm TP. HCM. Nghiên cứu của ông tập trung vào trí tuệ nhân tạo và ứng dụng, đặc biệt là học sâu đa phương thức và các mô hình ngôn ngữ đa phương thức.}
+\end{minipage}
+
+\end{document}
