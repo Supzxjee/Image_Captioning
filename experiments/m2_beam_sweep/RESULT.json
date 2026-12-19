@@ -1,0 +1,128 @@
+{
+  "status": "AUDITED_COMPLETE",
+  "checkpoint_sha256": "3fe31a921742e841c0d3863aac9ab9f00b0cd6b46289f3cf36029ac1fa168226",
+  "CE_source": {
+    "version": "ducanh2403/2-vi-cai-kia-qua-nhieu/245",
+    "sha256": "3fe31a921742e841c0d3863aac9ab9f00b0cd6b46289f3cf36029ac1fa168226",
+    "path": "/tmp/clip-patch199-test-a9dn_yz3/download_best/m2_only_bank_alignment_seed42_resume243/best.bin",
+    "origin": "exact Save Version API download"
+  },
+  "zip_sha256": "c6f4365dd629eea9feaa05fb15bb8275da55cc166c28e6544648e47010416e90",
+  "results": {
+    "5": {
+      "metrics": {
+        "BLEU_1": 0.7752003902547935,
+        "BLEU_4": 0.3800796653028449,
+        "CIDEr": 1.214052185122306,
+        "ROUGE_L": 0.5794581042416492,
+        "METEOR": 0.28845022806390896,
+        "SPICE": 0.21910517083669911,
+        "CHAIRs": 0.047,
+        "CHAIRi": 0.032947583390061264,
+        "Recall": 0.43452305347389814,
+        "NLL": 2.190686675734093
+      },
+      "timing": {
+        "worker_max_seconds": 236.888332193,
+        "beam_search_max_seconds": 154.07934033200036,
+        "beam_search_ms_per_image": 30.815868066400068,
+        "note": "Aggregate two-GPU throughput; beam search time excludes encoding, loading, NLL and metrics. Single run, no dedicated timing repetitions."
+      },
+      "chair_counts": {
+        "images": 5000,
+        "hallucinated_captions": 235,
+        "hallucinated_mentions": 242,
+        "object_mentions": 7345,
+        "recalled_unique": 6842,
+        "reference_unique": 15746
+      }
+    },
+    "3": {
+      "metrics": {
+        "BLEU_1": 0.7806582242210811,
+        "BLEU_4": 0.3795715992014618,
+        "CIDEr": 1.2187602240715985,
+        "ROUGE_L": 0.5818002208405031,
+        "METEOR": 0.28936174484549515,
+        "SPICE": 0.22103127514498955,
+        "CHAIRs": 0.0518,
+        "CHAIRi": 0.03610444977351452,
+        "Recall": 0.4384605614124222,
+        "NLL": 2.190686675734093
+      },
+      "timing": {
+        "worker_max_seconds": 187.34148483299987,
+        "beam_search_max_seconds": 106.47596149299943,
+        "beam_search_ms_per_image": 21.295192298599886,
+        "note": "Aggregate two-GPU throughput; beam search time excludes encoding, loading, NLL and metrics. Single run, no dedicated timing repetitions."
+      },
+      "chair_counts": {
+        "images": 5000,
+        "hallucinated_captions": 259,
+        "hallucinated_mentions": 271,
+        "object_mentions": 7506,
+        "recalled_unique": 6904,
+        "reference_unique": 15746
+      }
+    },
+    "7": {
+      "metrics": {
+        "BLEU_1": 0.7731662784618332,
+        "BLEU_4": 0.3787003240444018,
+        "CIDEr": 1.2108958668833512,
+        "ROUGE_L": 0.5780437113501659,
+        "METEOR": 0.28775218509518097,
+        "SPICE": 0.21811593013611888,
+        "CHAIRs": 0.0434,
+        "CHAIRi": 0.030947775628626693,
+        "Recall": 0.4309030864981583,
+        "NLL": 2.190686675734093
+      },
+      "timing": {
+        "worker_max_seconds": 281.1958341190002,
+        "beam_search_max_seconds": 198.43448462399783,
+        "beam_search_ms_per_image": 39.68689692479956,
+        "note": "Aggregate two-GPU throughput; beam search time excludes encoding, loading, NLL and metrics. Single run, no dedicated timing repetitions."
+      },
+      "chair_counts": {
+        "images": 5000,
+        "hallucinated_captions": 217,
+        "hallucinated_mentions": 224,
+        "object_mentions": 7238,
+        "recalled_unique": 6785,
+        "reference_unique": 15746
+      }
+    },
+    "10": {
+      "metrics": {
+        "BLEU_1": 0.7698242507548873,
+        "BLEU_4": 0.37499244311725943,
+        "CIDEr": 1.2050216609104203,
+        "ROUGE_L": 0.5756670686236727,
+        "METEOR": 0.286883881314463,
+        "SPICE": 0.21582322621527963,
+        "CHAIRs": 0.0418,
+        "CHAIRi": 0.029767700653776603,
+        "Recall": 0.4284262669884415,
+        "NLL": 2.190686675734093
+      },
+      "timing": {
+        "worker_max_seconds": 437.7232386800001,
+        "beam_search_max_seconds": 355.75657442200327,
+        "beam_search_ms_per_image": 71.15131488440066,
+        "note": "Aggregate two-GPU throughput; beam search time excludes encoding, loading, NLL and metrics. Single run, no dedicated timing repetitions."
+      },
+      "chair_counts": {
+        "images": 5000,
+        "hallucinated_captions": 209,
+        "hallucinated_mentions": 214,
+        "object_mentions": 7189,
+        "recalled_unique": 6746,
+        "reference_unique": 15746
+      }
+    }
+  },
+  "checks": "4 widths, 20000 unique-per-arm images, beam width and SHA, CHAIR counts, beam5 historical controls, timing arithmetic",
+  "evaluation_source_version": null,
+  "interpretation": "Sensitivity analysis on exposed TEST, keep beam5 fixed. No rerank tested at other widths; single timing pass; beam-search-only throughput."
+}
