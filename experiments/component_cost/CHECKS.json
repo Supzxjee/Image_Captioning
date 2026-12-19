@@ -1,0 +1,14 @@
+{
+  "passed": true,
+  "notebook_sha256": "f3b201f79d6cd0f10c5dbdf87bae4d767c691769da5e85ea350a0d5e32652c4a",
+  "payload_checks": true,
+  "shape_only_maximum_driver_calls": 20,
+  "encode_calls": 1,
+  "configuration_negative_tests": 5,
+  "latency_summary_edge_tests": true,
+  "deterministic_subset": true,
+  "architecture_bytes_preserved": true,
+  "Torch_imported": false,
+  "model_run": false,
+  "profiler_run": false
+}
