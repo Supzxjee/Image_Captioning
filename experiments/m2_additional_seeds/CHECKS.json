@@ -1,0 +1,13 @@
+{
+  "passed": true,
+  "notebooks": 4,
+  "syntax_two_join_modes": true,
+  "payload_hashes": true,
+  "recipe_unchanged_except_seed_guard": true,
+  "fresh_resume_source_parity": true,
+  "resume_correct_seed_source_cursor": true,
+  "wrong_seed_method_source_corruption_rejected": true,
+  "Torch_imported": false,
+  "model_executed": false,
+  "Kaggle_executed": false
+}
