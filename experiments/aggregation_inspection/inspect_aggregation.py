@@ -27,7 +27,22 @@ def main(config):
             if tuple(a.shape)!=(size,150) or tuple(p.shape)!=(150,512):raise ValueError('Wrong shapes')
             for t in [bank,p,a,z]:
                 if not torch.isfinite(t).all():raise ValueError('Nonfinite aggregation')
-            if not torch.allclose(a.sum(0),torch.ones(150),atol=2e-6,rtol=0):raise ValueError('Bad softmax axis')
+            # The original module softmax is FP32; inspect its error rather than
+            # interpreting an over-strict reduction tolerance as an axis error.
+            scores=module.mlp(module.wa(bank)).float()
+            reference=scores.double().softmax(dim=0)
+            diag=dict(kind=kind,shape=list(a.shape),
+                max_sum_error_fp32=float((a.sum(0)-1).abs().max()),
+                max_sum_error_fp64_reduction=float((a.double().sum(0)-1).abs().max()),
+                reference_sum_error=float((reference.sum(0)-1).abs().max()),
+                max_absolute_difference=float((a.double()-reference).abs().max()),
+                relative_tolerance=1e-4,absolute_tolerance=1e-8,sum_tolerance=1e-4)
+            (out/(kind+'_normalization_diagnostic.json')).write_text(json.dumps(diag,indent=2))
+            print('Normalization diagnostic',json.dumps(diag),flush=True)
+            if not torch.allclose(a.double(),reference,atol=1e-8,rtol=1e-4):
+                raise ValueError('Native FP32 weights disagree with FP64 softmax on lemma axis; see diagnostic')
+            if diag['max_sum_error_fp64_reduction']>1e-4 or diag['reference_sum_error']>1e-12:
+                raise ValueError('Normalization error exceeds explicit bound; see diagnostic')
             if not torch.allclose(p,a.T@z,atol=1e-6,rtol=1e-6):raise ValueError('Aggregation identity failed')
             if (p.norm(dim=-1)<1e-12).any() or (z.norm(dim=-1)<1e-12).any():raise ValueError('Zero vectors cannot be interpreted with cosine')
             cosine=F.normalize(p,dim=-1)@F.normalize(z,dim=-1).T

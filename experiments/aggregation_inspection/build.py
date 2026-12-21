@@ -11,7 +11,7 @@ assert hashlib.sha256(labels.read_bytes()).hexdigest()=='cec76a0229f30361235a4b6
 payload['bank_words_corrected.json']=labels.read_text(encoding='utf-8')
 setup=setup.split('SOURCE_PAYLOADS = ',1)[0]
 setup=setup.replace("for p in (COCO_JSON,):\n    if not p.exists():raise FileNotFoundError('Attach/correct original inputs: '+str(p))\n",'')
-setup=setup.replace('m2_component_cost_run1','m2_ce42_aggregation_inspection_run1')
+setup=setup.replace('m2_component_cost_run1','m2_ce42_aggregation_inspection_v2_run1')
 setup=setup.replace('Need6GiB free for TEST patches/checkpoint/CPU scorer assets','Need6GiB free for checkpoint and inspection')
 setup=setup.replace('YOLO_PATH = "" # Optional original yolov8m.pt, otherwise downloads official same variant.','')
 setup+='SOURCE_PAYLOADS = '+repr(payload)+'\nSOURCE_SHA256 = '+repr({k:hashlib.sha256(v.encode()).hexdigest() for k,v in payload.items()})+'\n'
@@ -34,7 +34,9 @@ Chọn **Accelerator: None (CPU)**, Internet ON. Không cần gắn Dataset ản
 
 Không train, không sinh caption, không tải CLIP. Đọc bank/aggregation từ checkpoint. Xuất toàn bộ150 prototype mỗi nhánh: top10 lemma theo trọng số và theo cosine cùng không gian đã qua Wb, entropy/top10 mass/độ trùng giữa prototype. Lemma giữ đúng thứ tự bank nguồn. Không tự đặt tên chủ đề hay kết luận cải thiện caption.
 
-Sau chạy: mở `report.html` để xem; gửi `m2_ce42_aggregation_inspection_run1_review.zip`. ZIP gồm JSON/CSV/HTML/log/source. Giữ toàn bộ Output, nhất là các tensor `.pt` (không đưa vào review ZIP cho nhẹ). Giới hạn2h là cap, không phải ước tính thời gian. Host chỉ kiểm tra static/metadata/mock; chưa chạy Torch/checkpoint thật.
+V2 ghi sai số chuẩn hóa FP32 và đối chiếu từng trọng số với softmax FP64 trên cùng logits; không đổi đầu ra aggregation gốc. Nếu phiên cũ còn mở, có thể điền file best.bin đã tải vào CHECKPOINT_ROOT để không tải lại. Output V2 riêng, giữ nguyên Output lỗi V1.
+
+Sau chạy: mở `report.html` để xem; gửi `m2_ce42_aggregation_inspection_v2_run1_review.zip`. ZIP gồm JSON/CSV/HTML/log/source. Giữ toàn bộ Output, nhất là các tensor `.pt` (không đưa vào review ZIP cho nhẹ). Giới hạn2h là cap, không phải ước tính thời gian. Host chỉ kiểm tra static/metadata/mock; chưa chạy Torch/checkpoint thật.
 '''
 for i,s in [(0,intro),(1,setup),(3,body)]:nb['cells'][i]['source']=s.splitlines(True)
 for c in nb['cells']:
@@ -47,7 +49,7 @@ assert 'cuda_runtime_guard.py' not in body
 assert 'profile_cost.py' not in body
 assert "for p in (COCO_JSON,)" not in setup
 raw=json.dumps(nb,ensure_ascii=False,indent=1).encode();assert len(raw)<1000000
-name='M2_CE42_LEARNED_AGGREGATION_INSPECT_CPU.ipynb'
+name='M2_CE42_LEARNED_AGGREGATION_INSPECT_CPU_V2.ipynb'
 (P/name).write_bytes(raw);shutil.copy2(P/name,Path.home()/'Downloads'/name)
 (P/'BUILD.json').write_text(json.dumps(dict(bytes=len(raw),sha256=hashlib.sha256(raw).hexdigest(),parent_sha256=hashlib.sha256(parent.read_bytes()).hexdigest(),syntax_pass=True,CPU_only=True,model_executed=False,payload_sha256={k:hashlib.sha256(v.encode()).hexdigest() for k,v in payload.items()}),indent=2))
 print(name,len(raw))

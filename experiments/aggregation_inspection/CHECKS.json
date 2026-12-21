@@ -11,6 +11,9 @@
   "reconstruction_mock": true,
   "entropy_mock": true,
   "cosine_mock": true,
+  "large_bank_roundoff_mock": true,
+  "wrong_axis_rejected": true,
+  "corrupted_weight_rejected": true,
   "Torch_imported": false,
   "model_executed": false,
   "checkpoint_downloaded": false
