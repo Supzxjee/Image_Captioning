@@ -1,0 +1,98 @@
+{
+  "metadata_sha256": "2fd999220673258012acfb411a4e7e66af7d488050b2519b0badcc49b7600b8d",
+  "train_images": 113287,
+  "train_captions": 566747,
+  "unique_train_words": 26933,
+  "vocabulary_size": 10000,
+  "last_word": "11:20",
+  "last_frequency": 4,
+  "first_excluded_word": "1800s",
+  "first_excluded_frequency": 4,
+  "last20": [
+    {
+      "word": "wilson",
+      "count": 5
+    },
+    {
+      "word": "windsocks",
+      "count": 5
+    },
+    {
+      "word": "winking",
+      "count": 5
+    },
+    {
+      "word": "winks",
+      "count": 5
+    },
+    {
+      "word": "woma",
+      "count": 5
+    },
+    {
+      "word": "wonders",
+      "count": 5
+    },
+    {
+      "word": "woodsy",
+      "count": 5
+    },
+    {
+      "word": "workout",
+      "count": 5
+    },
+    {
+      "word": "worshiping",
+      "count": 5
+    },
+    {
+      "word": "wrenches",
+      "count": 5
+    },
+    {
+      "word": "wrestlers",
+      "count": 5
+    },
+    {
+      "word": "writting",
+      "count": 5
+    },
+    {
+      "word": "wwii",
+      "count": 5
+    },
+    {
+      "word": "yorkie",
+      "count": 5
+    },
+    {
+      "word": "zippers",
+      "count": 5
+    },
+    {
+      "word": "zips",
+      "count": 5
+    },
+    {
+      "word": "zookeeper",
+      "count": 5
+    },
+    {
+      "word": "$1",
+      "count": 4
+    },
+    {
+      "word": "10:20",
+      "count": 4
+    },
+    {
+      "word": "11:20",
+      "count": 4
+    }
+  ],
+  "minimum_selected_frequency": 4,
+  "selected_frequency1": 0,
+  "selected_frequency_lt5": 3,
+  "total_frequency1": 10887,
+  "vocabulary_matches_baseline_and_m2": true
+}
