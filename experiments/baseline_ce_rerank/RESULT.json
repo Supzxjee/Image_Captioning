@@ -1,0 +1,108 @@
+{
+  "status": "BASELINE_CE188_SEED42_TEST_RERANK_COMPLETE",
+  "images": 5000,
+  "test_used": true,
+  "training": false,
+  "checkpoint_sha256": "1eade1fca3b872091b2f2a345a04d8141a887d3fcd1e5772e4952a495c5f4e6b",
+  "metrics": {
+    "decoder_rank0": {
+      "CIDEr": 1.1996134429062517,
+      "BLEU_1": 0.777461948459234,
+      "BLEU_4": 0.37728154437394634,
+      "METEOR": 0.2844550219143266,
+      "SPICE": 0.21379177915560177,
+      "ROUGE_L": 0.5792506163827112,
+      "CHAIRs": 0.0522,
+      "CHAIRi": 0.036854363611453625,
+      "Recall": 0.4296964308395783,
+      "counts": {
+        "images": 5000,
+        "hallucinated_captions": 261,
+        "hallucinated_mentions": 269,
+        "object_mentions": 7299,
+        "recalled_unique": 6766,
+        "reference_unique": 15746
+      },
+      "mean_words": 9.1536,
+      "short_le2": 0,
+      "NLL": 2.2147221084744535
+    },
+    "clip_object_fixed": {
+      "CIDEr": 1.2297958817692303,
+      "BLEU_1": 0.7817205654125083,
+      "BLEU_4": 0.374754765932149,
+      "METEOR": 0.28996240184658917,
+      "SPICE": 0.22251280471049395,
+      "ROUGE_L": 0.5812782225595011,
+      "CHAIRs": 0.0446,
+      "CHAIRi": 0.03041572586000797,
+      "Recall": 0.44379524958719674,
+      "counts": {
+        "images": 5000,
+        "hallucinated_captions": 223,
+        "hallucinated_mentions": 229,
+        "object_mentions": 7529,
+        "recalled_unique": 6988,
+        "reference_unique": 15746
+      },
+      "mean_words": 9.5364,
+      "short_le2": 0,
+      "NLL": 2.2147221084744535
+    }
+  },
+  "changes": {
+    "changed_captions": 2865,
+    "rank_histogram": {
+      "0": 2135,
+      "1": 1248,
+      "2": 854,
+      "3": 523,
+      "4": 240
+    },
+    "CHAIR_repairs": 81,
+    "CHAIR_new_flags": 43
+  },
+  "selector": {
+    "decoder_weight": 0.3,
+    "clip_weight": 0.4,
+    "object_weight": 0.3,
+    "min_detection_confidence": 0.5,
+    "hallucination_penalty": 1.0,
+    "tie_break": "earlier beam"
+  },
+  "tuned_on_test": false,
+  "oracle_used_for_selection": false,
+  "prior_project_test_exposure": true,
+  "selection": "both prelocked policies reported; no TEST-based fallback",
+  "NLL_note": "same frozen captioner; reranking changes output only, no target-conditioned pass",
+  "seed": 42,
+  "CE_epoch": 9,
+  "CE_source": "ducanh3/notebook7bc83c4c76/188",
+  "original_TEST_source": "ducanh3/notebook7bc83c4c76/189",
+  "original_candidate_archive_sha256": "c4f711f4a914ada104facc31148188fcbc2851c98f9b4cca4638fb23d5b9ec99",
+  "new_caption_decoding": false,
+  "zip_sha256": "3ae3cdf8e198ea465e62b69b89108f0cf9cec719e5e6655397c5420f88ffc550",
+  "audit": {
+    "source_hashes": true,
+    "historical_control": true,
+    "candidates": 25000,
+    "captions": 10000,
+    "CHAIR_Recall_recomputed": true,
+    "selector_parity": true
+  },
+  "McNemar_exact": {
+    "baseline_to_rerank": {
+      "repairs": 81,
+      "new_flags": 43,
+      "p_two_sided": 0.0008202604148752646,
+      "adjusted": false
+    },
+    "baseline_rerank_to_m2_rerank": {
+      "repairs": 126,
+      "new_flags": 91,
+      "p_two_sided": 0.02078116734017733,
+      "adjusted": false
+    }
+  },
+  "evaluation_version": "ducanh2403/2-vi-cai-kia-qua-nhieu/281"
+}
