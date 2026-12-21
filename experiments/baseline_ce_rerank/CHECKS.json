@@ -1,0 +1,10 @@
+{
+  "candidates_verified": 25000,
+  "foreign_endpoints_rejected": 2,
+  "source_hashes": true,
+  "syntax_two_readers": true,
+  "model_run": false,
+  "scorer_run": false,
+  "pinned_remote_archive_sha": true,
+  "selection_pipeline_identical_to_M2_except_checkpoint": true
+}

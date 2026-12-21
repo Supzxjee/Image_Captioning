@@ -1,0 +1,22 @@
+{
+  "bytes": 78009,
+  "sha256": "4f61988680ea84670b063ae08c920e382cb0e93ddb68fab4529a75682096731d",
+  "asset_commit": "0afcccebb613eb97cd61c32cea75771ecd7a84b2",
+  "asset_url": "https://raw.githubusercontent.com/Supzxjee/Image_Captioning/0afcccebb613eb97cd61c32cea75771ecd7a84b2/experiments/baseline_ce_rerank/baseline188_beams.xz",
+  "source_sha256": {
+    "captioning/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "csa_per_caption_rerank_data.py": "66ef05d0dd6c5b397d970a1ca0ac9439c3504482a54e52817b54113c5c9d4cc6",
+    "run_csa_per_caption_rerank.py": "065025ace0b5d111ff50581190430003df3728800dda855c6c77a14632a68cc2",
+    "captioning/object_consistency.py": "5fbd75b0ff4a35f0475d460a294894009d6007f468e248a0e4b528aaa8fabf73",
+    "captioning/multiscore_reranking.py": "d1baa60e244c86b32e721486d7923ead1391c3a2fb744651c257995f2d0bb443",
+    "RERANK_TEST_INPUTS.json": "b918dd56d6f5252922619613782bdabf5c8221ae284702bafcc00130d5907387",
+    "real_bank_data.py": "2c791f8dd856198ec1954a2edd1f9e46520d422f20eff07220e462fc2c9bd9a0",
+    "saved_quality_data.py": "f8a092506e3adf96292203190ea2f83de397d3028a3ddc6293d58fd360199a1e",
+    "patch_beam.py": "53fcb5b22bb9f05d795fbd4f539cfd4ff0af39c1dea679f7df1a933edf2754be",
+    "score_prompt_test_extra.py": "94ff2cecb06c7d600accc871bfaa0aefb4f10b7dbdb1d5d99d1da7d104f60003",
+    "cuda_runtime_guard.py": "640b5debc81607e3504930e4042571636cc3fbd525a6d0e5eb45abdd141fb773",
+    "test199_data.py": "aabbfa6af7886274e22ea3e35eecf92e1cb2faed7150d018dd883b2ecfc2db05",
+    "REPLAY_RECEIPTS.json": "6c7f9e7f5caded7cfe94254f0911cd417150966489aab5e3affe374d8aaaa1b0"
+  },
+  "model_executed": false
+}
