@@ -1,0 +1,17 @@
+{
+  "passed": true,
+  "syntax_two_join_modes": true,
+  "payload_hashes": true,
+  "checkpoint_source_locked": true,
+  "lemma_counts": [
+    5269,
+    1594
+  ],
+  "softmax_axis_mock": true,
+  "reconstruction_mock": true,
+  "entropy_mock": true,
+  "cosine_mock": true,
+  "Torch_imported": false,
+  "model_executed": false,
+  "checkpoint_downloaded": false
+}

@@ -1,3 +1,5 @@
+READY kiểm tra learned aggregation: Downloads M2_CE42_LEARNED_AGGREGATION_INSPECT_CPU.ipynb (785477bytes), source experiments/aggregation_inspection. KaggleCPU/Internet/Secret exactducanh2403/2-vi-cai-kia-qua-nhieu/245best9; khôngDSảnh/cache/GPU/train. Xuất300prototype top10A/cosine(P,WbB),entropy/effectivelemmas/top10mass/pairredundancy/HTMLCSVJSON,tensorPTgiữOutput. KhóaSHAlemma+checkpoint/shape/formula. Static2join/hash+NumPymocksoftmax/reconstruction/entropy/cosinePASS; chưaTorch/model/downloadcheckpoint. Khônggánchủđềtựđộng,khôngclaimcausal. ChờuserreviewZIP.
+
 M2 draw.io riêng theo style mới của user đã tạo Paper/M2_Visual_Semantic_Fusion.drawio (bản Downloads cùng tên). Native 33vertex/28edge, HTML subscripts; XML/endpoints PASS, preview layout đã xem; chưa render trong draw.io (không cài app). Snapshot preview_reference_style/m2_user_style. Không đổi bài chính.
 
 User yêu cầu không tách noun/verb thành hai kho: preview_reference_style và BaiBao/Bo_ba_phong_cach_mau đã gộp Semantic bank (Bn,Bv) trong cả ba hình; M1 một luồng, M2 giữ hai nhánh aggregation đúng phép tính. Đã render/xem, cập nhật PDF/ZIP nguồn; chưa thay hình bài.
