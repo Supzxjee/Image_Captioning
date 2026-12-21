@@ -10,14 +10,14 @@ def literals(s):
    except (ValueError,TypeError):pass
  return out
 read=lambda p:json.loads(p.read_text(encoding='utf-8'))
-manifest=read(P/'BUILD.json');assert len(manifest)==4
+manifest=read(P/'BUILD.json');assert len(manifest)==2
 payloads={}
 for name,receipt in manifest.items():
  raw=(P/name).read_bytes();assert len(raw)<1000000 and hashlib.sha256(raw).hexdigest()==receipt['sha256']
  nb=json.loads(raw);v=literals(''.join(nb['cells'][1]['source']));p=v['SOURCE_PAYLOADS'];seed=receipt['seed'];mode=receipt['mode']
  assert v['SEED']==seed and v['SOURCE_VERSION']==''
- assert v['RUN_TAG']==('run1' if mode=='RUN1' else 'resume1')
- assert v['WALL_HOURS']==(10.5 if mode=='RUN1' else 8)
+ assert mode=='FULL10' and v['RUN_TAG']=='full10'
+ assert v['WALL_HOURS']==20
  for c in nb['cells']:
   if c['cell_type']=='code':
    assert not c['outputs'] and c['execution_count'] is None
@@ -33,8 +33,7 @@ for name,receipt in manifest.items():
   execution=''.join(nb['cells'][3]['source']);assert "SOURCE_SHA256,False" in execution and "cfg['resume_root']=binding['root']" in execution
  else:assert 'Use the matching RESUME notebook' in ''.join(nb['cells'][3]['source'])
 for seed in [44,45]:
- assert payloads[(seed,'RUN1')]==payloads[(seed,'RESUME')]
- p=payloads[(seed,'RUN1')];ns={};exec(compile(p['ce_binding.py'],'ce_binding.py','exec'),ns)
+ p=payloads[(seed,'FULL10')];ns={};exec(compile(p['ce_binding.py'],'ce_binding.py','exec'),ns)
  with tempfile.TemporaryDirectory() as tmp:
   root=Path(tmp);weights=root/'checkpoint.bin';weights.write_bytes(b'fixture, not model')
   hashes={n:hashlib.sha256(s.encode()).hexdigest() for n,s in p.items()};receipt=dict(sha256=hashes,commit='fixture')
@@ -54,7 +53,7 @@ for seed in [44,45]:
  cfg=dict(method='bank_only_parallel3_xe10_v1',semantic=False,bank_alignment=True,seed=seed)
  assert eval(condition,{},dict(cfg=cfg)) is False
  assert eval(condition,{},dict(cfg={**cfg,'seed':999})) is True
-checks=dict(passed=True,notebooks=4,syntax_two_join_modes=True,payload_hashes=True,recipe_unchanged_except_seed_guard=True,
- fresh_resume_source_parity=True,resume_correct_seed_source_cursor=True,wrong_seed_method_source_corruption_rejected=True,
+checks=dict(passed=True,notebooks=2,wall_hours=20,syntax_two_join_modes=True,payload_hashes=True,recipe_unchanged_except_seed_guard=True,
+ source_cursor_integrity=True,wrong_seed_method_source_corruption_rejected=True,
  Torch_imported=False,model_executed=False,Kaggle_executed=False)
 (P/'CHECKS.json').write_text(json.dumps(checks,indent=2));print(checks)
