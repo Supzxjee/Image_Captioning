@@ -1,0 +1,97 @@
+{
+  "status": "AGGREGATION_INSPECTION_COMPLETE",
+  "checkpoint_sha256": "3fe31a921742e841c0d3863aac9ab9f00b0cd6b46289f3cf36029ac1fa168226",
+  "source": "ducanh2403/2-vi-cai-kia-qua-nhieu/245",
+  "device": "cpu",
+  "training": false,
+  "summary": {
+    "noun": {
+      "bank_size": 5269,
+      "prototypes": 150,
+      "dimensions": 512,
+      "mean_normalized_entropy": 0.9999828934669495,
+      "mean_effective_lemmas": 5268.23291015625,
+      "mean_top10_mass": 0.002008960349485278,
+      "distinct_top10_lemmas": 976,
+      "mean_pairwise_cosine": 0.9998774852101968,
+      "most_similar_pair": {
+        "first": 20,
+        "second": 76,
+        "cosine": 0.9999754428863525,
+        "top10_jaccard": 0.0
+      }
+    },
+    "verb": {
+      "bank_size": 1594,
+      "prototypes": 150,
+      "dimensions": 512,
+      "mean_normalized_entropy": 0.9999890327453613,
+      "mean_effective_lemmas": 1593.8704833984375,
+      "mean_top10_mass": 0.0065247961319983006,
+      "distinct_top10_lemmas": 605,
+      "mean_pairwise_cosine": 0.9999134577894104,
+      "most_similar_pair": {
+        "first": 4,
+        "second": 94,
+        "cosine": 0.999977707862854,
+        "top10_jaccard": 0.05263157894736842
+      }
+    }
+  },
+  "caveat": "Descriptive full-bank analysis, not evidence of named topics or causal caption improvements.",
+  "review_zip_sha256": "f2bf0482ec52f130fbca1739b90b8bc214a54fa8a288ee77fa09b8caa35e0301",
+  "audit": {
+    "source_hashes": true,
+    "rows": 300,
+    "pairs": 22350,
+    "summary_recomputed": true,
+    "Torch_imported": false
+  },
+  "derived": {
+    "noun": {
+      "uniform_top10_mass": 0.0018978933383943823,
+      "top10_mass_vs_uniform": 1.058521208143793,
+      "minimum_pairwise_cosine": 0.9995121359825134,
+      "maximum_pairwise_cosine": 0.9999754428863525,
+      "minimum_entropy": 0.9999736547470093,
+      "distinct_cosine_top1": 1,
+      "normalization": {
+        "kind": "noun",
+        "shape": [
+          5269,
+          150
+        ],
+        "max_sum_error_fp32": 3.5762786865234375e-06,
+        "max_sum_error_fp64_reduction": 3.562774509191513e-06,
+        "reference_sum_error": 5.440092820663267e-15,
+        "max_absolute_difference": 7.247316005513146e-10,
+        "relative_tolerance": 0.0001,
+        "absolute_tolerance": 1e-08,
+        "sum_tolerance": 0.0001
+      }
+    },
+    "verb": {
+      "uniform_top10_mass": 0.006273525721455458,
+      "top10_mass_vs_uniform": 1.040052503440529,
+      "minimum_pairwise_cosine": 0.9997454881668091,
+      "maximum_pairwise_cosine": 0.999977707862854,
+      "minimum_entropy": 0.9999815821647644,
+      "distinct_cosine_top1": 1,
+      "normalization": {
+        "kind": "verb",
+        "shape": [
+          1594,
+          150
+        ],
+        "max_sum_error_fp32": 1.6689300537109375e-06,
+        "max_sum_error_fp64_reduction": 1.5879631973803043e-06,
+        "reference_sum_error": 3.1086244689504383e-15,
+        "max_absolute_difference": 1.0788500432639195e-09,
+        "relative_tolerance": 0.0001,
+        "absolute_tolerance": 1e-08,
+        "sum_tolerance": 0.0001
+      }
+    }
+  },
+  "interpretation": "Nearly uniform aggregation and near-collinear prototypes within each branch. No evidence here of 150 distinct semantic topics. Does not establish model uselessness or exact equality of prototypes."
+}
