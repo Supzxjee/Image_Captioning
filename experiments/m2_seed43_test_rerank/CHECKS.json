@@ -1,0 +1,12 @@
+{
+  "passed": true,
+  "syntax_two_readers": true,
+  "source_hashes": true,
+  "seed43_best8_cursor_fixture": true,
+  "foreign_lock_seed_epoch_source_beam_rejected": true,
+  "wrong_checkpoint_seed_cursor_rejected": true,
+  "training_model_bytes_match": true,
+  "rerank_policy_matches_seed42": true,
+  "Torch_imported": false,
+  "models_executed": false
+}
