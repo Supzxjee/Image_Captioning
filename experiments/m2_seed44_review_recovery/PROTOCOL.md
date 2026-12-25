@@ -1,0 +1,2 @@
+# CPU review recovery v247
+User xác nhậnseed44outputởducanh3/notebook7bc83c4c76/247. KhôngcóreviewZIP. MãFULL10đónggóiởfinally,hardstopcóthểbỏqua. LocalKaggleAPIexactv247version_label bịHTTPError, chưabiếtOutputthựctế. NotebookCPUdùngSecretuserđểtảichỉjson/jsonl/log/txt/py/md vàlogkernel. Khôngweight/train/model; ghiinventory/identity/progress/receiptsrồizip. Cómetadata mớikếtluậnhoànthànhCEhaypartial. KhôngclaimOutputkhôiphụcnếuphiênkhônglưu.

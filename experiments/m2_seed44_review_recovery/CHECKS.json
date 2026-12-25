@@ -1,0 +1,10 @@
+{
+  "bytes": 5387,
+  "sha256": "b14abdfdcc17047e053acbd653d08f6a143580a462ef1c7a1676d83f4bcc6c28",
+  "syntax_two_readers": true,
+  "metadata_filter": true,
+  "exact_source": "ducanh3/notebook7bc83c4c76/247",
+  "weights_downloaded": false,
+  "models_executed": false,
+  "local_access_failed": "HTTPError"
+}
