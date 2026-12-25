@@ -7,6 +7,9 @@
   "wrong_checkpoint_seed_cursor_rejected": true,
   "training_model_bytes_match": true,
   "rerank_policy_matches_seed42": true,
+  "duplicate_identical_checkpoint_copies": true,
+  "foreign_checkpoint_bytes_rejected": true,
+  "direct_file_checkpoint": true,
   "Torch_imported": false,
   "models_executed": false
 }
