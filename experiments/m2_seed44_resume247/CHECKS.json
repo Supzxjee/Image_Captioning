@@ -1,0 +1,13 @@
+{
+  "passed": true,
+  "syntax_two_readers": true,
+  "training_payload_hashes_identical": true,
+  "real_log_prefix_receipt_match": true,
+  "trailing_records_preserved": 3,
+  "corrupt_prefix_rejected": true,
+  "overlay_original_unchanged_mock": true,
+  "exact_source_seed_cap": true,
+  "Torch_imported": false,
+  "model_executed": false,
+  "weights_downloaded": false
+}
