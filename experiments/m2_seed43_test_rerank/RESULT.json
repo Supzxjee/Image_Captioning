@@ -1,0 +1,99 @@
+{
+  "status": "M2_CE43_V232_TEST5000_RERANK_COMPLETE",
+  "images": 5000,
+  "test_used": true,
+  "training": false,
+  "checkpoint_sha256": "efe20c3b1f76deff965c3f6c7724a5dcacbb2c46f62174dbf99c910f29957bf5",
+  "metrics": {
+    "decoder_rank0": {
+      "CIDEr": 1.2161562330820919,
+      "BLEU_1": 0.7783445763070741,
+      "BLEU_4": 0.3797052868597287,
+      "METEOR": 0.2879515880119662,
+      "SPICE": 0.21803303011877329,
+      "ROUGE_L": 0.5808083801099563,
+      "CHAIRs": 0.0486,
+      "CHAIRi": 0.034069485591166175,
+      "Recall": 0.4387145941826496,
+      "counts": {
+        "images": 5000,
+        "hallucinated_captions": 243,
+        "hallucinated_mentions": 253,
+        "object_mentions": 7426,
+        "recalled_unique": 6908,
+        "reference_unique": 15746
+      },
+      "mean_words": 9.2396,
+      "short_le2": 0,
+      "NLL": 2.1845894570908313
+    },
+    "clip_object_fixed": {
+      "CIDEr": 1.2444234927491966,
+      "BLEU_1": 0.7829449285029229,
+      "BLEU_4": 0.37611802160991153,
+      "METEOR": 0.29402566325647717,
+      "SPICE": 0.22722916852157626,
+      "ROUGE_L": 0.5841249795987795,
+      "CHAIRs": 0.0418,
+      "CHAIRi": 0.02825376062786135,
+      "Recall": 0.45160675727168803,
+      "counts": {
+        "images": 5000,
+        "hallucinated_captions": 209,
+        "hallucinated_mentions": 216,
+        "object_mentions": 7645,
+        "recalled_unique": 7111,
+        "reference_unique": 15746
+      },
+      "mean_words": 9.5948,
+      "short_le2": 0,
+      "NLL": 2.1845894570908313
+    }
+  },
+  "changes": {
+    "changed_captions": 2832,
+    "rank_histogram": {
+      "0": 2168,
+      "1": 1250,
+      "2": 832,
+      "3": 516,
+      "4": 234
+    },
+    "CHAIR_repairs": 71,
+    "CHAIR_new_flags": 37
+  },
+  "selector": {
+    "decoder_weight": 0.3,
+    "clip_weight": 0.4,
+    "object_weight": 0.3,
+    "min_detection_confidence": 0.5,
+    "hallucination_penalty": 1.0,
+    "tie_break": "earlier beam"
+  },
+  "tuned_on_test": false,
+  "oracle_used_for_selection": false,
+  "prior_project_test_exposure": true,
+  "selection": "both prelocked policies reported; no TEST-based fallback",
+  "NLL_note": "same frozen captioner; reranking changes output only, no target-conditioned pass",
+  "seed": 43,
+  "CE_epoch": 8,
+  "CE_source": "ducanh3/notebook7bc83c4c76/232",
+  "new_caption_decoding": true,
+  "zip_sha256": "085902cea313e8fe8c1ff26d3adb19c177b1cdd4afcad0424df568d754ab886d",
+  "evaluation_version": "ducanh3/notebook7bc83c4c76/254",
+  "audit": {
+    "source_hashes": true,
+    "top1_replay": true,
+    "candidates": 25000,
+    "captions": 10000,
+    "CHAIR_Recall": true,
+    "CIDEr_perimage_means": true,
+    "shared_GT": true
+  },
+  "McNemar_exact": {
+    "repairs": 71,
+    "new_flags": 37,
+    "p_two_sided": 0.0013816410213383493,
+    "adjusted": false
+  }
+}
