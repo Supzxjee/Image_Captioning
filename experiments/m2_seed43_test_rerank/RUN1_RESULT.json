@@ -1,0 +1,11 @@
+{
+  "status": "BLOCKED_CHECKPOINT_API_ACCESS",
+  "source": "ducanh3/notebook7bc83c4c76/232",
+  "seed": 43,
+  "no_TEST_or_rerank_results": true,
+  "source_hashes_passed": true,
+  "source_routing_preflight_passed": true,
+  "reason": "Permission kernels.get denied for private/source notebook. This is an access failure before checkpoint load, not a model failure.",
+  "recovery": "Run with a Kaggle Secret authorized for the source notebook, or mount exact best.bin and use CHECKPOINT_ROOT; existing notebook already supports both.",
+  "review_zip_sha256": "3f341841b43599b47a17e0d81eab69dcaed432e30ad9028b88126fab929ba39c"
+}

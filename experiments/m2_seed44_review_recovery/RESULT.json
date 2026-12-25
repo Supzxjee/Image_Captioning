@@ -1,0 +1,180 @@
+{
+  "status": "CE44_PARTIAL_AT_EPOCH10",
+  "source_version": "ducanh3/notebook7bc83c4c76/247",
+  "seed": 44,
+  "completed_epochs": 9,
+  "saved_updates": 164500,
+  "target_updates": 177110,
+  "remaining_updates": 12610,
+  "saved_batch_cursor": 5101,
+  "latest_checkpoint": {
+    "sha256": "135475203549d41e0c076a870a9b052a3fde387a2a1b5c3c20c58064633b2802",
+    "updates": 164500,
+    "epoch": 10,
+    "phase": "train",
+    "training_log_sha256": "7719127f4dc64c230724794dcaebbe6e0323f9e89e6bbb6a7ac9fd5d945362ac"
+  },
+  "best_receipt": {
+    "sha256": "b1da53a59d324d8e01da9febbb3f15af9a3402ae4d3e555ef033576978c0a52e",
+    "epoch": 7,
+    "CIDEr": 1.2201314829610717,
+    "test_used": false
+  },
+  "history": [
+    {
+      "epoch": 1,
+      "CIDEr": 0.9667191138203707,
+      "mean_words": 8.644,
+      "short_le2": 0,
+      "NLL": 2.699831390239905,
+      "TRAIN_online_NLL": 3.4489218107336317,
+      "files_sha256": {
+        "result.json": "8cf7b5ead1a0621b09534bef104fcb73cb4ddd2c77e8502bb9c7f5d556199ea0",
+        "val_rank1.json": "e9310a30bd0aff31be4e99067b8837caff0437171d583b290a010ba137a246e0",
+        "worker1.json": "a85b225b2cf98fca53199183c9c0b5e116e753ab2ed0bd3aed52191b1544eee5",
+        "worker0.json": "7f80f22217da4384a972be5f75fcf3abd80e1b44726751da1a831e4da6bc3aa4",
+        "cider_per_image.json": "4268ff6a3f69d91b749fac289aff06245a57e79d6fa6e9eadad336298bd56763",
+        "val_rank0.json": "9dc85df1540250f5c79d08ca8e0c05a40643fba3d9f7b39f3aeb147c07463392"
+      }
+    },
+    {
+      "epoch": 2,
+      "CIDEr": 1.094425649770343,
+      "mean_words": 8.8976,
+      "short_le2": 0,
+      "NLL": 2.432308938376265,
+      "TRAIN_online_NLL": 2.568890955007741,
+      "files_sha256": {
+        "result.json": "9ae5050763b2d017533f9ced8e4be29d540bd4a7c080f28ca9998eca62028952",
+        "val_rank1.json": "6ce98e4bf8e969d94864a39f81716c1e502e5b870ef6515be928be53d165d195",
+        "worker1.json": "89bfb505b1d22045fccc62f79c1a82a9e3cf807734b15f2d5a53e532504fe977",
+        "worker0.json": "fc83e97b97e49cb0b5e40095eca311e75c22abb8a9a48d49de37767ed41aa049",
+        "cider_per_image.json": "d53f9cd283f1d6ae45cf55c67e9d5c8545c5b124e651ac10203119c4eef57bda",
+        "val_rank0.json": "d409ba8a0ff1fd4bb3b9b2dbd0d9964aacf5e7e67c785c26cd982aaa67ac57bc"
+      }
+    },
+    {
+      "epoch": 3,
+      "CIDEr": 1.1368743207122156,
+      "mean_words": 8.8806,
+      "short_le2": 0,
+      "NLL": 2.3325552269155416,
+      "TRAIN_online_NLL": 2.38529824662046,
+      "files_sha256": {
+        "result.json": "0d42d2105704fb20cc1f5a4419f9cffc9fa25268f0bda8b3f5610597f3177b40",
+        "val_rank1.json": "8497825fbd7c393c90f6f380c2c81bfaa46348bbdcf23380ca7bb9927c42b607",
+        "worker1.json": "b12fc9085ce6d103261afcf7f63ab0cbe1733ebb4632aeaca35525cec54e9077",
+        "worker0.json": "57f8aab18547dea54ccd67e5a59b35054bf1490e5968b5dda0a6c26459a2c763",
+        "cider_per_image.json": "1a254d939706f7b45e86fbfef5c9b87041036c617fb0294336ef71aac64f2ad4",
+        "val_rank0.json": "3149b32bcd392779e4b3fd88ffe9faa4ee89a3543956f46709af9c40d765cb02"
+      }
+    },
+    {
+      "epoch": 4,
+      "CIDEr": 1.1561763750005298,
+      "mean_words": 9.069,
+      "short_le2": 0,
+      "NLL": 2.2724458312078726,
+      "TRAIN_online_NLL": 2.2805380237657835,
+      "files_sha256": {
+        "result.json": "2431f9f3a009b4566cb49927857084f6959abf3ff3468ad62c264c94cb2775e5",
+        "val_rank1.json": "3110a9270d3dbb6567ff369474b5900cb18d4daf49eb55c1400bf4d3dd7359bb",
+        "worker1.json": "8dbbea0eb75f5c41f41de1f89ea84802bddbffa0e9b6ca08a082ccc0213aab54",
+        "worker0.json": "4e90ee671bfcb939ec54b609d2c0c70db960992315ce2ec8a401daf11344ecfa",
+        "cider_per_image.json": "f3dd17cc7e465e9aae8929fbd55ff5850f7ff41acc6bd2d0c14c262f85e6a76f",
+        "val_rank0.json": "6b3cec3024037ac4789be5f54add611f1c372c29aaf855ef3fdd9ddaf903acfa"
+      }
+    },
+    {
+      "epoch": 5,
+      "CIDEr": 1.1512519516522963,
+      "mean_words": 9.1054,
+      "short_le2": 0,
+      "NLL": 2.2290901240915995,
+      "TRAIN_online_NLL": 2.196762592289432,
+      "files_sha256": {
+        "result.json": "f36d5230b59d99c7f477c5a9daddbc19cb91dc3b4798653d6d694e75e56c1d57",
+        "val_rank1.json": "050c008d8933ef6c5a0987645acfc1798b7013d663fc2707da998ca1dd6169e7",
+        "worker1.json": "c736727996c17f86c393e8f0a5124dc336ca2335ada60ee63595cb07d7428b5b",
+        "worker0.json": "507cc21209d2950d63296d1066bd9d5fe8e7ddbe664bd6b2183d57a042073670",
+        "cider_per_image.json": "bcb3200c644a370a96a905ab7bcd9b9dabf17dd92f4ea68ff4c4662d07e58a91",
+        "val_rank0.json": "da67fcfeaf6924d389687950d58f2dcb1fc5b7422c226f8ceb71198c83c2841f"
+      }
+    },
+    {
+      "epoch": 6,
+      "CIDEr": 1.1888710990500788,
+      "mean_words": 9.0606,
+      "short_le2": 0,
+      "NLL": 2.196326503875136,
+      "TRAIN_online_NLL": 2.122988790633226,
+      "files_sha256": {
+        "result.json": "fe27de9343f9d46b833320089e3083106ecb533e824dca745a0656b8d8567544",
+        "val_rank1.json": "e1bf95e4b9c1877106bff4eb85a6102dd42c790584580b03a85d85b0eece8312",
+        "worker1.json": "f2817ec4f859330143c9d4d0474058e2c2d12db0a7fdd5330f530026b6ad2992",
+        "worker0.json": "ebce66bc41a02d325253b9bfca7d54eaf8eede1ba6351dc10849d77790a27a56",
+        "cider_per_image.json": "8e0a5cba4c884e69c7de05961e92490bad89ca34a450ff57288075d244cec50f",
+        "val_rank0.json": "77ed30a0ecb61d5981a5302700ec32d65d188d543b07eceabade4ea7c589bae1"
+      }
+    },
+    {
+      "epoch": 7,
+      "CIDEr": 1.2201314829610717,
+      "mean_words": 9.1628,
+      "short_le2": 0,
+      "NLL": 2.1794934990055554,
+      "TRAIN_online_NLL": 2.054339031953961,
+      "files_sha256": {
+        "result.json": "4fd9a76b9f7a2294974635ae0902c19121159d6b7cdc74e668bcc8084daabc89",
+        "val_rank1.json": "d2d27970f1ca142c2e2c0598771c403fbc74de0322515d945f0f0be2afed94e0",
+        "worker1.json": "13023a9bfe7c053c45ea52e79a394b754c26262c695010a78db144a3c9591ccb",
+        "worker0.json": "35972dc0b7a6d4b3da9ed6549257ad3db2d9cb42dc67674a367dd90ff8036af0",
+        "cider_per_image.json": "6771a52f121f77438ad720999b1e8a0d67e72a08673cdc5d12edf384c130431c",
+        "val_rank0.json": "dbfb0a587d4e4f2f0e9db940c0653b1ba93d7ed979a6e9928b266fa8fcfcf85e"
+      }
+    },
+    {
+      "epoch": 8,
+      "CIDEr": 1.189005219244448,
+      "mean_words": 9.162,
+      "short_le2": 0,
+      "NLL": 2.171758594041739,
+      "TRAIN_online_NLL": 1.9945265161191426,
+      "files_sha256": {
+        "result.json": "29bcfbcbe7df3ccbcd8fb7f8957b3015e1d3f280fed418b2cdb59dc8c8dbdc42",
+        "val_rank1.json": "6e2dcf7049961882e09b536d6267243630528d9b707000592da1e2cf47405d6b",
+        "worker1.json": "5c67c11a514a659f145964014009418570c6b8d99f0dbbfd5fa226c98a2cc463",
+        "worker0.json": "6379b9652d22ffd2b9d9e9c960a80ea358f7ed9ab8be9d547fbcfbd2645fc66a",
+        "cider_per_image.json": "50b405d3b9caa4166663e9c5aff913ba1119906c539f10b505a869c6c2e9aff8",
+        "val_rank0.json": "c8c516f99191abb6fc4c50e85741c3762c009f19cb7961fdd1b2e57a4dc7aa3f"
+      }
+    },
+    {
+      "epoch": 9,
+      "CIDEr": 1.2008663508248938,
+      "mean_words": 9.306,
+      "short_le2": 0,
+      "NLL": 2.169862370344904,
+      "TRAIN_online_NLL": 1.9473611805722586,
+      "files_sha256": {
+        "result.json": "9fc30d2f5cbfc1e438cddde5ef3208a44046c821bc8d46e04e133ce721bf559c",
+        "val_rank1.json": "3d881002f480fdbf910d592df3d53e184b10ea50abf4bc26d21da3190381c086",
+        "worker1.json": "2bf8397f5ca9fe3eba8e7eecd60e4846dbd07267ace7c476ac6c526d1728e8ca",
+        "worker0.json": "3381373ce473ec0cf6ac2efa3fe9c6b6cf79f2cef50ff993c67d6adb829686d2",
+        "cider_per_image.json": "391cf5626c3cbda38ef45164a17b66918c08ae5656e62ad3cddcacd0cb231d31",
+        "val_rank0.json": "6286e903a6d5b5320923e4aaeb7cc985c424d182203a13605d74b8e636fe15a7"
+      }
+    }
+  ],
+  "review_zip_sha256": "4e9cccc99bc9153dfd9487423e8653451fe6d2f011d6c6120ae98b7ea0017105",
+  "audit": {
+    "inventory_hashes": true,
+    "source_hashes": true,
+    "identity": true,
+    "cursor": true,
+    "VALID_means_epochs": 9,
+    "weights_not_downloaded": true
+  },
+  "explanation": "Kernel log ends around 43201 seconds before parent finally, consistent with an externally stopped session. Exact stop reason not established.",
+  "conclusion": "Not complete CE10. Best7 VALID122.0131 is provisional, not TEST. Continue from saved checkpoint to finish schedule if user accepts continuation."
+}
