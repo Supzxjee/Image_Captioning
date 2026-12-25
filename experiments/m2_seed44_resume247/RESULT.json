@@ -1,0 +1,141 @@
+{
+  "status": "BANK_ONLY_PARALLEL3_XE10_COMPLETE",
+  "epochs": 10,
+  "updates": 177110,
+  "caption_events": 5667470,
+  "train_images": 113287,
+  "validation_images": 5000,
+  "method": "bank_only_parallel3_xe10_v1",
+  "best_epoch": 7,
+  "metrics_by_epoch": {
+    "7": {
+      "epoch": 7,
+      "CIDEr": 1.2201314829610717,
+      "BLEU_1": 0.786880518476274,
+      "BLEU_4": 0.38826944481082565,
+      "ROUGE_L": 0.5849342272127457,
+      "CHAIRs": 0.0546,
+      "CHAIRi": 0.03838875371722087,
+      "Recall": 0.43106479156202915,
+      "counts": {
+        "images": 5000,
+        "hallucinated_captions": 273,
+        "hallucinated_mentions": 284,
+        "object_mentions": 7398,
+        "recalled_unique": 6866,
+        "reference_unique": 15928
+      },
+      "NLL": 2.1794934990055554,
+      "mean_words": 9.1628,
+      "short_le2": 0
+    },
+    "10": {
+      "epoch": 10,
+      "CIDEr": 1.2037752827810508,
+      "BLEU_1": 0.7763107406451751,
+      "BLEU_4": 0.3813770103281839,
+      "ROUGE_L": 0.578669481021182,
+      "CHAIRs": 0.0476,
+      "CHAIRi": 0.03390764989662302,
+      "Recall": 0.425414364640884,
+      "counts": {
+        "images": 5000,
+        "hallucinated_captions": 238,
+        "hallucinated_mentions": 246,
+        "object_mentions": 7255,
+        "recalled_unique": 6776,
+        "reference_unique": 15928
+      },
+      "NLL": 2.1740885966797454,
+      "mean_words": 9.2774,
+      "short_le2": 0
+    }
+  },
+  "receipts": {
+    "best_receipt.json": {
+      "sha256": "b1da53a59d324d8e01da9febbb3f15af9a3402ae4d3e555ef033576978c0a52e",
+      "epoch": 7,
+      "CIDEr": 1.2201314829610717,
+      "test_used": false
+    },
+    "checkpoint_receipt.json": {
+      "sha256": "d513e9d2a6d1c1c1ce7b13471b7440427e16ec5d54330fdbb19dac810031f74d",
+      "updates": 177110,
+      "epoch": 11,
+      "phase": "train",
+      "training_log_sha256": "fb50cc8cab9e79f24c1cf1109d9b12f4a8dd4388ed1ebd34d1cd36bf45ff8c2a"
+    }
+  },
+  "test_used": false,
+  "SCST": false,
+  "reranking": false,
+  "metrics_not_measured": [
+    "METEOR",
+    "SPICE",
+    "TEST metrics"
+  ],
+  "selection": "maxVALID CIDEr among fixed10epochs; earlier ties; all metrics use same saved checkpoint captions",
+  "limits": [
+    "One seed and reused VALID; TEST not evaluated.",
+    "M1/M2 retained; only the two image-specific M3 adapters removed.",
+    "49,239,288 expected parameters versus full53,183,736; not capacity matched.",
+    "Historical fullseed42 patch staging differs; direct H5 matches the new baseline/zero-text arms."
+  ],
+  "framework": "Accelerate1.15.0",
+  "precision": "FP32",
+  "feature_sharing": false,
+  "sampler": "image_grouped_44_plus_epoch",
+  "seed": 44,
+  "bank_only_contract": {
+    "passed": true,
+    "seed": 44,
+    "trainable_parameters": 49239288,
+    "full_parameters": 53183736,
+    "removed_M3_parameters": 3944448,
+    "state_tensor_count": 166,
+    "retained_initial_sha256": "f1ad3f27ee9767a2e4ecb5c5a5c85fc821123767fb8b83d87cc6b2c9fee786eb",
+    "retained_initialization_equal": true,
+    "M1_M2_retained": true,
+    "M3_removed": true,
+    "image_specific_inputs_ignored": true,
+    "memories_equal_original_M2": true,
+    "decoder_implementation_equal": true,
+    "bank_conditioning_mean_memory_difference": 0.00011702461051754653,
+    "original_state_unchanged": true,
+    "synthetic_inputs": true,
+    "trained_checkpoint_loaded": false
+  },
+  "bank_stage": {
+    "method": "bank_only_v130",
+    "bank_cache": {
+      "semantic_banks.npz": "e77608563fb23622d52d27ada06f49e6e578ef573c9fe41861878c36357fa698",
+      "cache_manifest.json": "1fe9b24391bc580acf13cf488224e92a187389d680fa40293d0f22ce15b1d8ea",
+      "cache_receipt.json": "a50d8a43ab4eb0f69f1bf91644054c4a6b30da65cb54194f804815793868de24",
+      "smoke_summary.json": "d59ffc2496f71ac5c65c995ab19d60affa28865c58c71eb624bb9257ebaefc90",
+      "notebook.log": "2c0bb4ffab63bad3993a379797d05583472bdffa7ee2c99c4df5feaf1d7d20ca",
+      "source_receipt.json": "5e26da5acd1d597441e0497763ef3c0afcf0e19e90731e9a2ad8717afc75c537"
+    },
+    "text_model": "openai/clip-vit-base-patch16",
+    "text_revision": "57c216476eefef5ab752ec549e440a49ae4ae5f3",
+    "TRAIN_only": true,
+    "image_specific_prompts": false,
+    "files_sha256": {
+      "sem_noun_bank.npy": "9aba5e19c15b0a8e8e312a078cc46121beeeb84e73b4ccd8e8e89bb27536cfc6",
+      "sem_verb_bank.npy": "61f818d736ed735e8ea1fc95880e4fb0629b0c4af0b2cae9feb329a1ede69238"
+    }
+  },
+  "image_specific_prompts": false,
+  "source_version": "ducanh3/notebook7bc83c4c76/250",
+  "checkpoint_sha256": "b1da53a59d324d8e01da9febbb3f15af9a3402ae4d3e555ef033576978c0a52e",
+  "zip_sha256": "b96be78bcc23f9c68d7b54ee32c86a3cbf3c76b6050290b3a9325c26c9990ea1",
+  "audit": {
+    "source_identity_hashes": true,
+    "all10_VALID_means": true,
+    "history9_preserved": true,
+    "training_log_prefix": true,
+    "latest_log_hash": true,
+    "CHAIR_Recall": true,
+    "binary_weights_loaded": false
+  },
+  "TEST_metrics_available": false
+}
