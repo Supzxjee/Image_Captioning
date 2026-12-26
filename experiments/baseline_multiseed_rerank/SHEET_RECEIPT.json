@@ -1,0 +1,38 @@
+{
+  "spreadsheet_id": "1XZ5iuyCs5JP8VE6dT7AYdVTiY1_nK4C_QdXs5ppw6FA",
+  "url": "https://docs.google.com/spreadsheets/d/1XZ5iuyCs5JP8VE6dT7AYdVTiY1_nK4C_QdXs5ppw6FA/edit",
+  "sheet": "Kết quả mới",
+  "sheetId": 20261105,
+  "range": "A762:P764",
+  "code_commit": "b320c69",
+  "written_rows": [
+    [
+      "Baseline CE43 TEST5000 + rerank · PREPARED",
+      "",
+      "CE43 đã hoàn tất: ducanh2403/baseline-ce-seed43-fresh-ce10/3, best8 SHA1014204e…. Chưa chạy TEST/RR. Notebook BASELINE_CE_SEED43_TEST5000_RERANK_2GPU.ipynb; T4x2, Internet, visual-cache + mscoco-2014 JSON/JPEG + objectdetectionecache; Secret có quyền đọc exact v3 hoặc whole completed CE output. FP32/beam5/max20/TEST5000/DCO=.3/.4/.3 như M2. Ghi top1 và rerank cùng cohort. Static/metadata/mock PASS, chưa model/CUDA/scorer. Code b320c69, experiments/baseline_multiseed_rerank; giữ toàn Output và gửi review + Save Version.",
+      "",
+      ""
+    ],
+    [
+      "Baseline CE44 fresh CE10 · PREPARED, chưa train",
+      "",
+      "Người dùng xác nhận CE44 chưa train. BASELINE_CE_SEED44_FULL10_2GPU.ipynb, fresh44/10epoch/177110updates, CLIP B16/parallel3/dropout.2/FP32/global32/per-caption/H5 direct như baseline42/43; 29,553,424 tham số. T4x2/Internet, visual-cache + mscoco-2014, không Secret. Cap mã20h không kéo dài giới hạn phiên Kaggle. Chọn first max VALID CIDEr; chưa biết best epoch hoặc nguồn Save Version. Training payload giữ nguyên, static/mock PASS; chưa có kết quả mới. Code b320c69.",
+      "",
+      ""
+    ],
+    [
+      "Baseline CE44 TEST5000 + rerank · PREPARED, chờ CE44",
+      "",
+      "BASELINE_CE_SEED44_TEST5000_RERANK_2GPU.ipynb để trống SOURCE_VERSION; chỉ điền exact owner/notebook/version sau CE44 hoàn tất hoặc mount whole completed output (không chỉ best.bin). Binding kiểm seed/recipe/source hashes/CE10/best+latest SHA và best epoch động. Top1 + rerank giữ TEST5000/beam5/max20/FP32/DCO=.3/.4/.3 cùng M2; không tuning TEST. T4x2/Internet/3 Dataset như eval43. source_receipt và runtime_source_receipt phân biệt payload/runtime; NLL captioner ghi riêng. Static/metadata/mock PASS, chưa GPU/scorer/kết quả hoặc SD baseline3seed. Code b320c69.",
+      "",
+      ""
+    ]
+  ],
+  "exact_values_readback": true,
+  "metric_columns_F_P_blank": true,
+  "formats_match_previous_row": true,
+  "neighbor_row761_label": "M2 CE ba seed42/43/44 TEST · COMPLETE mean±SD",
+  "native_visual_fit_verified": false,
+  "visual_limitation": "Connector values/format metadata verified; no browser opened per handoff workflow.",
+  "status": "PREPARED_NOT_USER_RUN"
+}
