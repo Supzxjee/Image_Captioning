@@ -34,5 +34,41 @@
   "neighbor_row761_label": "M2 CE ba seed42/43/44 TEST · COMPLETE mean±SD",
   "native_visual_fit_verified": false,
   "visual_limitation": "Connector values/format metadata verified; no browser opened per handoff workflow.",
-  "status": "PREPARED_NOT_USER_RUN"
+  "status": "PREPARED_NOT_USER_RUN",
+  "integration_update": {
+  "code_commit": "c1d99fc",
+  "cells": [
+    "A763",
+    "C763",
+    "A764",
+    "C764"
+  ],
+  "exact_readback": true,
+  "formats_and_other_cells_unchanged": true,
+  "new_rows_added": false,
+  "status": "PREPARED_NOT_USER_RUN",
+  "native_visual_fit_verified": false,
+  "updates": [
+    {
+      "row": 762,
+      "col": 0,
+      "text": "Baseline CE44 train10 → TEST top1 → rerank · PREPARED"
+    },
+    {
+      "row": 762,
+      "col": 2,
+      "text": "Theo yêu cầu mới, BASELINE_CE_SEED44_FULL10_2GPU.ipynb đã tích hợp train fresh CE10 → best max VALID CIDEr → TEST top1 + DCO rerank tại chỗ. T4x2/Internet, gắn đủ visual-cache + mscoco-2014 JSON/JPEG + objectdetectionecache từ đầu; không Secret/SOURCE_VERSION. Giữ payload train/recipe/FP32/global32/vocab10000/beam5/max20/DCO=.3/.4/.3. Cap tổng20h, eval tối đa4h trong thời gian còn lại; không kéo dài phiên Kaggle. Notebook915425bytes, eval nén/SHA khớp eval rời. Static/metadata/mock PASS, chưa user-run/model/scorer/kết quả. Code c1d99fc; gửi baseline_ce_seed44_full10_test_rerank_review.zip kèm Save Version, giữ cả CE và TEST Output."
+    },
+    {
+      "row": 763,
+      "col": 0,
+      "text": "Baseline CE44 TEST/RR · tích hợp sau train, bản rời để phục hồi"
+    },
+    {
+      "row": 763,
+      "col": 2,
+      "text": "Luồng chính đã gộp vào BASELINE_CE_SEED44_FULL10_2GPU.ipynb: tự bind whole completed CE output trong cùng phiên, chọn best theo VALID rồi TEST5000 top1 và rerank. Không chấm nếu CE chưa đủ hoặc hết giờ. Nếu eval lỗi sau CE10, giữ weights/captions/logs và dùng BASELINE_CE_SEED44_TEST5000_RERANK_2GPU.ipynb để chấm riêng; bản rời mới cần SOURCE_VERSION hoặc mounted whole output. Không train lại vì lỗi chấm. Best/latest/source/runtime hashes và NLL captioner riêng giữ nguyên. Static/mock success/failure/deadline/incomplete-CE PASS, chưa GPU/scorer hoặc số liệu mới. Code c1d99fc."
+    }
+  ]
+}
 }
