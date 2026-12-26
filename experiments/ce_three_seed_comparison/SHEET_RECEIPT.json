@@ -1,0 +1,35 @@
+{
+  "spreadsheet_id": "1XZ5iuyCs5JP8VE6dT7AYdVTiY1_nK4C_QdXs5ppw6FA",
+  "url": "https://docs.google.com/spreadsheets/d/1XZ5iuyCs5JP8VE6dT7AYdVTiY1_nK4C_QdXs5ppw6FA/edit",
+  "sheet": "Kết quả mới",
+  "sheetId": 20261105,
+  "seed43_cells": [
+    "A762",
+    "C762"
+  ],
+  "summary_range": "A765:P765",
+  "code_commit": "7abde74",
+  "exact_readback": true,
+  "source_format_copied_and_verified": true,
+  "neighbor44_unchanged": true,
+  "native_visual_fit_verified": false,
+  "updates": [
+    {
+      "row": 761,
+      "col": 0,
+      "text": "Baseline CE43 TEST/RR V2 v292 · COMPLETE/AUDITED"
+    },
+    {
+      "row": 761,
+      "col": 2,
+      "text": "Useroutput ducanh2403/2-vi-cai-kia-qua-nhieu/292; CEducanh2403/baseline-ce-seed43-fresh-ce10/3 best8SHA1014204e…. ZIP16c79e9b…111files complete. Top1→RR: B177.7209→78.2461;B437.6262→37.5729;M28.3440→29.0577;RL57.7915→58.1245;CIDEr120.1079→123.2461;SPICE21.3987→22.3753;CHs5.88→4.74%;CHi4.0941→3.2449%;Recall43.1538→44.8241%. 102repair45new McNemarp2.93868e-6raw. 190225metadata/arithmeticchecksPASS source/runtime/V2boundguard/5000IDs/25kscores/10kcaps/token-text/normalization/CHAIRRecall/CIDErmeans/sameM2assetsrefsGT. Traincu130/infercu128 strictweights+2rankGPUbeamchecksPASS; bitwiseunknown. NoTorch/model/scorerhost. ĐủBaseline3seed. RESULT experiments/baseline_multiseed_rerank/seed43,code7abde74."
+    }
+  ],
+  "summary": [
+    "CE Baseline/M1+M2 ba seed42/43/44 · COMPLETE mean±sampleSD",
+    "",
+    "Đủ4cấu hình; cùngTEST5000/refs/vocab/scorerJava/CLIP/imageSHA/detectorGT/beam5max20FP32/DCO.3/.4/.3,163cross-runchecksPASS. Thứ tự Baseline/BaselineRR/M2/M2RR: CIDEr119.52±.89/122.77±.61/121.64±.24/123.82±.55;CHs5.71±.43/4.59±.14/4.86±.16/3.95±.21%;CHi4.01±.29/3.14±.10/3.41±.11/2.68±.12%;Recall43.11±.12/44.63±.23/43.70±.22/44.98±.17%;B177.61±.22/78.15±.11/77.77±.23/78.16±.20;B437.43±.44/37.38±.25/38.05±.11/37.52±.22;M28.31±.15/28.94±.15/28.76±.11/29.29±.14;RL57.75±.19/58.06±.12/58.02±.07/58.29±.11;S21.37±.04/22.27±.10/21.81±.09/22.63±.14. Matchedpolicy M2−Baseline top1+2.1152C/-.8467ppCHs,RR+1.0534C/-.64ppCHs; cùngchiều từngseed, chưa significanceclaim. Fullprecision/ddof1/n3,SDseedkhôngCIảnh/khôngpool15k; khôngmọimetricRRtăng. CE44fulltrainZIPchưaauditđộclập,CE43crossCUDA/TESTexposurelimitsgiữ. Files RESULT.json/md,3CSV,TABLE.tex experiments/ce_three_seed_comparison; no model/scorerhost/manuscriptedit. Code7abde74.",
+    "",
+    ""
+  ]
+}
