@@ -1,0 +1,25 @@
+{
+  "spreadsheet_id": "1XZ5iuyCs5JP8VE6dT7AYdVTiY1_nK4C_QdXs5ppw6FA",
+  "url": "https://docs.google.com/spreadsheets/d/1XZ5iuyCs5JP8VE6dT7AYdVTiY1_nK4C_QdXs5ppw6FA/edit",
+  "sheet": "Kết quả mới",
+  "sheetId": 20261105,
+  "cells": [
+    "A762",
+    "C762"
+  ],
+  "code_commit": "5a2d1ec",
+  "exact_readback": true,
+  "formats_and_other_cells_unchanged": true,
+  "new_rows_added": false,
+  "native_visual_fit_verified": false,
+  "updates": [
+    {
+      "col": 0,
+      "text": "Baseline CE43 TEST/RR · guard lỗi; RUNTIME V2 READY"
+    },
+    {
+      "col": 2,
+      "text": "Nguồn CE43 ducanh2403/baseline-ce-seed43-fresh-ce10/3 best8SHA1014204e…. Userlog mới đã tải full output và qua binding/validate checkpoint, dừng checkpoint_preflight: guard kế thừa chỉ nhận training2.11.0+cu128 nhưng real CE43 training2.11.0+cu130. Chưa TEST/RR hoặc điểm mới. READY BASELINE_CE_SEED43_TEST5000_RERANK_RUNTIME_V2_2GPU.ipynb344819bytes; chỉ sửa bound runtime policy của exactCE43best8, nhận inferenceCUDA2.11.0cu128/cu130, giữ strictload/GPUbeamchecks/model/vocab/FP32/beam5max20/scorer/DCO.3/.4/.3. KhôngcàiTorch/retrain. Outputmới runtime_v2_run1; reuse wholeinput_source đã tải nếu còn. Static/metadata/mock PASS: tái hiện oldguard,2builds/9negative,sourcehash/parity; actualGPU/model/scorerpending. Code5a2d1ec; RUNTIME_V2_BUILD/CHECKS/DECISION experiments/baseline_multiseed_rerank."
+    }
+  ]
+}
