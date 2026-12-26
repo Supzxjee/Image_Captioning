@@ -1,0 +1,151 @@
+{
+  "status": "BASELINE_CE_TEST5000_RERANK_COMPLETE",
+  "images": 5000,
+  "test_used": true,
+  "training": false,
+  "checkpoint_sha256": "1014204eb9b33ca0e3fcd9afadbab10711e18f812535bcbb74f6ed057005dadc",
+  "metrics": {
+    "decoder_rank0": {
+      "CIDEr": 1.201079361815902,
+      "BLEU_1": 0.7772089743513692,
+      "BLEU_4": 0.37626229613700196,
+      "METEOR": 0.2834396475340149,
+      "SPICE": 0.2139866998278855,
+      "ROUGE_L": 0.5779151974130691,
+      "CHAIRs": 0.0588,
+      "CHAIRi": 0.04094124047878128,
+      "Recall": 0.43153816842372666,
+      "counts": {
+        "images": 5000,
+        "hallucinated_captions": 294,
+        "hallucinated_mentions": 301,
+        "object_mentions": 7352,
+        "recalled_unique": 6795,
+        "reference_unique": 15746
+      },
+      "mean_words": 9.1108,
+      "short_le2": 0,
+      "NLL": 2.217746681620753
+    },
+    "clip_object_fixed": {
+      "CIDEr": 1.232461012386384,
+      "BLEU_1": 0.7824613117170064,
+      "BLEU_4": 0.3757290897780541,
+      "METEOR": 0.2905770673014203,
+      "SPICE": 0.2237525717838965,
+      "ROUGE_L": 0.5812453074539771,
+      "CHAIRs": 0.0474,
+      "CHAIRi": 0.032448765107724646,
+      "Recall": 0.4482408230661755,
+      "counts": {
+        "images": 5000,
+        "hallucinated_captions": 237,
+        "hallucinated_mentions": 247,
+        "object_mentions": 7612,
+        "recalled_unique": 7058,
+        "reference_unique": 15746
+      },
+      "mean_words": 9.499,
+      "short_le2": 0
+    }
+  },
+  "changes": {
+    "changed_captions": 2835,
+    "rank_histogram": {
+      "0": 2165,
+      "1": 1221,
+      "2": 841,
+      "3": 553,
+      "4": 220
+    },
+    "CHAIR_repairs": 102,
+    "CHAIR_new_flags": 45
+  },
+  "selector": {
+    "decoder_weight": 0.3,
+    "clip_weight": 0.4,
+    "object_weight": 0.3,
+    "min_detection_confidence": 0.5,
+    "hallucination_penalty": 1.0,
+    "tie_break": "earlier beam"
+  },
+  "tuned_on_test": false,
+  "oracle_used_for_selection": false,
+  "prior_project_test_exposure": true,
+  "selection": "both prelocked policies reported; no TEST-based fallback",
+  "NLL_note": "captioner_NLL and decoder_rank0.NLL belong to the frozen captioner; selected reranked-caption NLL was not evaluated",
+  "captioner_NLL": 2.217746681620753,
+  "seed": 43,
+  "CE_epoch": 8,
+  "CE_source": "ducanh2403/baseline-ce-seed43-fresh-ce10/3",
+  "new_caption_decoding": true,
+  "evaluation_version": "ducanh2403/2-vi-cai-kia-qua-nhieu/292",
+  "version_evidence": "user confirmation",
+  "zip_sha256": "16c79e9beda9c24888e948fcadc614449569b7539ba3da25d0c3762aa53075be",
+  "archive_files": 111,
+  "VALID_best_CIDEr": 1.1839830018748132,
+  "VALID_history": [
+    {
+      "epoch": 1,
+      "CIDEr": 0.9496765850298194
+    },
+    {
+      "epoch": 2,
+      "CIDEr": 1.0922236168177417
+    },
+    {
+      "epoch": 3,
+      "CIDEr": 1.1335333506475385
+    },
+    {
+      "epoch": 4,
+      "CIDEr": 1.153509413396456
+    },
+    {
+      "epoch": 5,
+      "CIDEr": 1.1491418666578057
+    },
+    {
+      "epoch": 6,
+      "CIDEr": 1.1619816151109927
+    },
+    {
+      "epoch": 7,
+      "CIDEr": 1.1776662642571856
+    },
+    {
+      "epoch": 8,
+      "CIDEr": 1.1839830018748132
+    },
+    {
+      "epoch": 9,
+      "CIDEr": 1.1771489098279546
+    },
+    {
+      "epoch": 10,
+      "CIDEr": 1.1816891717923201
+    }
+  ],
+  "audit": {
+    "passed": true,
+    "assertions": 190225,
+    "source_and_runtime_hashes": true,
+    "bound_CE10_history": true,
+    "top1_replay": true,
+    "candidates": 25000,
+    "captions": 10000,
+    "score_normalization": true,
+    "CHAIR_Recall_recomputed": true,
+    "CIDEr_per_image_means": true,
+    "same_M2_reference_vocab_scorers_CLIP_images": true,
+    "local_model_or_scorer_executed": false,
+    "checkpoint_binary_independently_hashed": false,
+    "full_CE_training_review_received": true
+  },
+  "McNemar_exact": {
+    "repairs": 102,
+    "new_flags": 45,
+    "p_two_sided": 2.938675814329142e-06,
+    "adjusted": false
+  }
+}
