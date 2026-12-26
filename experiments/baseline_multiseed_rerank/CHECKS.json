@@ -13,6 +13,9 @@
   "runtime_receipts_and_tamper_rejections": true,
   "NLL_captioner_separated": true,
   "rerank_policy_matches_M2": true,
+  "integrated_eval_matches_standalone": true,
+  "integrated_mock_success_and_failure": true,
+  "integrated_shared_deadline_and_incomplete_train_guards": true,
   "Torch_imported": false,
   "models_executed": false
 }

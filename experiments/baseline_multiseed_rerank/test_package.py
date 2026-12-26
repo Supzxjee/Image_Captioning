@@ -1,5 +1,5 @@
 """Stdlib/metadata fixtures only, no Torch/model/scorer."""
-import ast,json,hashlib,tempfile,sys,importlib.util,copy
+import ast,json,hashlib,tempfile,sys,importlib.util,copy,zlib,base64,zipfile
 from pathlib import Path
 from types import SimpleNamespace
 from unittest.mock import patch
@@ -19,6 +19,17 @@ for name,h in manifest.items():
   original=json.loads((R/'experiments/multiseed_completion/BASELINE_CE_SEED44_RUN1_2GPU.ipynb').read_text())
   assert payload==val(''.join(original['cells'][1]['source']),'SOURCE_PAYLOADS')
   assert val(s,'SEED')==44 and val(s,'WALL_HOURS')==20
+  assert n['cells'][2]==original['cells'][2] and n['cells'][3]==original['cells'][3]
+  tail=''.join(n['cells'][-1]['source'])
+  evaluation=zlib.decompress(base64.b64decode(val(tail,'EVALUATION_ZLIB_BASE64'))).decode('utf-8')
+  assert hashlib.sha256(evaluation.encode()).hexdigest()==val(tail,'EVALUATION_SHA256')
+  standalone=json.loads((P/'BASELINE_CE_SEED44_TEST5000_RERANK_2GPU.ipynb').read_bytes())
+  setup=''.join(standalone['cells'][1]['source']).replace("CHECKPOINT_ROOT=''","CHECKPOINT_ROOT=os.environ['BASELINE_COMPLETED_CE_ROOT']").replace('WALL_HOURS=4',"WALL_HOURS=float(os.environ['BASELINE_EVAL_HOURS'])")
+  expected='\n\n'.join(setup if i==1 else ''.join(c['source']) for i,c in enumerate(standalone['cells']) if c['cell_type']=='code')
+  assert evaluation==expected
+  compile(evaluation,'integrated_evaluation','exec')
+  assert "run_after_training(OUTPUT,complete,PARENT_DEADLINE" in tail
+  assert 'Attach objectdetectionecache BEFORE training' in s
   continue
  seed=val(s,'SEED');assert seed in [43,44]
  assert val(s,'WALL_HOURS')==4
@@ -105,10 +116,44 @@ for name,h in manifest.items():
   bad=dict(locked,seed=42)
   try:mod.validate_lock(bad);raise AssertionError('foreign seed accepted')
   except ValueError:pass
+# Exercise only orchestration, replacing the evaluator with a metadata mock.
+driver={};exec(compile((P/'integrated_driver.py').read_text(encoding='utf-8'),'integrated_driver','exec'),driver)
+with tempfile.TemporaryDirectory() as tmp:
+ root=Path(tmp);train=root/'train';train.mkdir();test=root/'test'
+ state=dict(updates=177110,epoch=11,phase='train',caption_events=5667470)
+ identity=dict(seed=44,method='matched_visual_parallel3_xe10_v1')
+ for f,obj in {'progress.json':state,'identity.json':identity,'result.json':dict(status='MATCHED_VISUAL_PARALLEL3_XE10_COMPLETE'),'best_receipt.json':dict(epoch=3,sha256='bestfixture')}.items():(train/f).write_text(json.dumps(obj))
+ (train/'best.bin').write_bytes(b'fixture, never loaded')
+ code='# metadata mock only\n';digest=hashlib.sha256(code.encode()).hexdigest();calls=[]
+ def mock_run(args,timeout,env):
+  assert Path(args[-1]).read_bytes()==code.encode()
+  assert env['BASELINE_COMPLETED_CE_ROOT']==str(train) and 0<float(env['BASELINE_EVAL_HOURS'])<=4
+  calls.append((timeout,env));test.mkdir(exist_ok=True)
+  (test/'result.json').write_text(json.dumps(dict(status='BASELINE_CE_TEST5000_RERANK_COMPLETE',seed=44,CE_epoch=3,checkpoint_sha256='bestfixture')))
+ with patch.dict(driver,{'time':SimpleNamespace(monotonic=lambda:100)}):
+  result=driver['run_after_training'](train,True,1000,code,digest,mock_run,test)
+  assert result['test_rerank_complete'] and result['evaluation_seconds_cap']==840
+  with zipfile.ZipFile(root/'baseline_ce_seed44_full10_test_rerank_review.zip') as z:
+   assert 'train/progress.json' in z.namelist() and 'test/result.json' in z.namelist()
+   assert not any(p.endswith('.bin') for p in z.namelist())
+  def rejected(done,deadline,sha=digest):
+   before=len(calls)
+   try:driver['run_after_training'](train,done,deadline,code,sha,mock_run,test);raise AssertionError('Invalid integrated run accepted')
+   except (ValueError,TimeoutError):pass
+   assert len(calls)==before
+  rejected(False,1000);rejected(True,200);rejected(True,1000,'wrongsha')
+  state['updates']-=1;(train/'progress.json').write_text(json.dumps(state));rejected(True,1000)
+  state['updates']+=1;(train/'progress.json').write_text(json.dumps(state))
+  def failed_run(*args):raise RuntimeError('Mock scorer failure')
+  try:driver['run_after_training'](train,True,1000,code,digest,failed_run,test);raise AssertionError('Eval failure swallowed')
+  except RuntimeError:pass
+  assert (train/'best.bin').read_bytes()==b'fixture, never loaded'
+  assert not json.loads((train/'post_training/pipeline_status.json').read_text())['test_rerank_complete']
 checks=dict(passed=True,notebooks=3,syntax_two_readers=True,payload_hashes=True,train44_payload_unchanged=True,
  baseline43_real_completed_metadata_binding=True,dynamic_best_epoch44_fixture=True,wrong_seed_cursor_rejected=True,
  earliest_VALID_tie_and_incomplete_CE_rejected=True,whole_checkpoint_root_comment=True,exact_source43_v3_blank44=True,
  runtime_receipts_and_tamper_rejections=True,NLL_captioner_separated=True,
- rerank_policy_matches_M2=True,Torch_imported=('torch' in sys.modules),models_executed=False)
+ rerank_policy_matches_M2=True,integrated_eval_matches_standalone=True,integrated_mock_success_and_failure=True,
+ integrated_shared_deadline_and_incomplete_train_guards=True,Torch_imported=('torch' in sys.modules),models_executed=False)
 assert not checks['Torch_imported']
 (P/'CHECKS.json').write_text(json.dumps(checks,indent=2));print(checks)

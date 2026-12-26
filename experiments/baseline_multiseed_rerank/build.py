@@ -1,4 +1,4 @@
-import ast,json,hashlib,copy,shutil,zipfile
+import ast,json,hashlib,copy,shutil,zipfile,zlib,base64
 from pathlib import Path
 P=Path(__file__).resolve().parent;R=P.parents[1];D=Path.home()/'Downloads'
 def val(s,k):return ast.literal_eval(next(n.value for n in ast.parse(s).body if isinstance(n,ast.Assign) and getattr(n.targets[0],'id','')==k))
@@ -25,7 +25,6 @@ Giữ recipe seed 42/43: parallel decoder 3 lớp, dropout 0.2, FP32, global bat
 
 Giữ toàn bộ Output. Gửi `baseline_matched_parallel3_seed44_full10_review.zip` kèm nguồn Save Version. Lượt này chưa chấm TEST. Agent chỉ kiểm tra static/metadata/mock, chưa chạy mô hình/GPU/scorer.
 '''.splitlines(True)
-emit(train,'BASELINE_CE_SEED44_FULL10_2GPU.ipynb')
 parent=R/'experiments/matched_visual_baseline/BASELINE_MATCHED_PARALLEL3_V188_TEST5000_API_2GPU.ipynb';template=json.loads(parent.read_bytes())
 rrnb=json.loads((R/'experiments/m2_seed43_test_rerank/M2_CE43_V232_TEST5000_RERANK_2GPU.ipynb').read_bytes());rr=val(''.join(rrnb['cells'][1]['source']),'SOURCE_PAYLOADS')
 extra=''.join(rrnb['cells'][3]['source']);a=extra.index('    top1=json.loads');b=extra.index('except BaseException:',a);extension=extra[a:b]
@@ -84,8 +83,50 @@ Cap 4 giờ trong mã. Giữ toàn bộ Output và gửi `baseline_ce_seed{seed}
  for n,s in payload.items():
   if n.endswith('.py'):compile(s,n,'exec')
  emit(nb,f'BASELINE_CE_SEED{seed}_TEST5000_RERANK_2GPU.ipynb')
+# Append the reviewed CE44 evaluator in a separate interpreter, using the
+# completed local output and the remaining original 20h parent budget.
+evaluation=copy.deepcopy(nb)
+setup=''.join(evaluation['cells'][1]['source'])
+setup=setup.replace("CHECKPOINT_ROOT=''", "CHECKPOINT_ROOT=os.environ['BASELINE_COMPLETED_CE_ROOT']")
+setup=setup.replace('WALL_HOURS=4', "WALL_HOURS=float(os.environ['BASELINE_EVAL_HOURS'])")
+evaluation['cells'][1]['source']=setup.splitlines(True)
+code='\n\n'.join(''.join(c['source']) for c in evaluation['cells'] if c['cell_type']=='code')
+compile(code,'integrated_ce44_evaluation','exec')
+packed=base64.b64encode(zlib.compress(code.encode(),9)).decode()
+driver=(P/'integrated_driver.py').read_text(encoding='utf-8')
+tail=driver+'\nEVALUATION_SHA256='+repr(hashlib.sha256(code.encode()).hexdigest())+'\nEVALUATION_ZLIB_BASE64='+repr(packed)+'''\nimport base64,zlib
+evaluation_code=zlib.decompress(base64.b64decode(EVALUATION_ZLIB_BASE64)).decode('utf-8')
+pipeline_status=run_after_training(OUTPUT,complete,PARENT_DEADLINE,evaluation_code,EVALUATION_SHA256,run,
+    '/kaggle/working/baseline_ce_seed44_test5000_rerank_run1')
+'''
+train['cells'].append(dict(cell_type='markdown',metadata={},source=['## TEST top1 và rerank sau CE10\n','Chạy tự động bằng best VALID của lượt train phía trên; không cần Secret hoặc điền nguồn checkpoint.\n']))
+train['cells'].append(dict(cell_type='code',metadata={},source=tail.splitlines(True),outputs=[],execution_count=None))
+train_setup=''.join(train['cells'][1]['source'])
+needle="if OUTPUT.exists():raise RuntimeError('Preserve previous output; use a fresh runtime/output path')"
+assert needle in train_setup
+train_setup=train_setup.replace(needle,"if not Path('/kaggle/input/datasets/ducanh2403/objectdetectionecache/objectdetectioncache.json').is_file():raise FileNotFoundError('Attach objectdetectionecache BEFORE training for integrated rerank')\nif Path('/kaggle/working/baseline_ce_seed44_test5000_rerank_run1').exists():raise RuntimeError('Preserve previous TEST output; use a fresh session')\n"+needle)
+train['cells'][1]['source']=train_setup.splitlines(True)
+train['cells'][0]['source']='''# Baseline CE seed 44 — train10 → TEST top1 → rerank
+
+Chọn T4 × 2, bật Internet. Gắn đủ ba Dataset từ đầu: `ducanh2403/visual-cache`, `vuthetam/mscoco-2014` (JSON + JPEG) và `ducanh2403/objectdetectionecache`. Không cần Secret hoặc điền SOURCE_VERSION.
+
+Run All: train fresh CE đủ 10 epoch → chọn best theo max VALID CIDEr → tự chấm TEST5000 top1 và D/C/O rerank (0.3/0.4/0.3) bằng best vừa tạo. Giữ parallel3/dropout0.2/FP32/global32/vocab10000/beam5/max20 như đối chứng cũ.
+
+Cap tổng trong mã là 20 giờ; eval tối đa 4 giờ trong thời gian còn lại. Cap mã không kéo dài giới hạn phiên Kaggle. Nếu train chưa đủ hoặc hết giờ, giữ CE output và dùng notebook eval rời; không train lại chỉ vì lỗi chấm.
+
+Gửi `baseline_ce_seed44_full10_test_rerank_review.zip` kèm Save Version. Giữ cả hai thư mục Output (CE weights và TEST/rerank). Nếu phiên dừng trước cell cuối, gửi review CE hiện có. Agent chỉ kiểm tra static/metadata/mock, chưa chạy model/GPU/scorer.
+'''.splitlines(True)
+emit(train,'BASELINE_CE_SEED44_FULL10_2GPU.ipynb')
 (P/'BUILD.json').write_text(json.dumps(build,indent=2))
 with zipfile.ZipFile(D/'BASELINE_CE43_44_TRAIN_TEST_RERANK.zip','w',zipfile.ZIP_DEFLATED) as z:
  for name in build:z.write(P/name,name)
  z.write(P/'GUIDE.md','HUONG_DAN.md')
+archive=D/'BASELINE_CE43_44_TRAIN_TEST_RERANK.zip'
+delivery=dict(passed=True,files={name:dict(path=str(D/name),**entry) for name,entry in build.items()},
+ archive=dict(path=str(archive),bytes=archive.stat().st_size,sha256=hashlib.sha256(archive.read_bytes()).hexdigest()),
+ archive_entries_match=True,checks='CHECKS.json',status='PREPARED_NOT_USER_RUN',train44_includes_test_rerank=True)
+with zipfile.ZipFile(archive) as z:
+ for name in build:assert (P/name).read_bytes()==(D/name).read_bytes()==z.read(name)
+ assert z.read('HUONG_DAN.md')==(P/'GUIDE.md').read_bytes()
+(P/'DELIVERY.json').write_text(json.dumps(delivery,ensure_ascii=False,indent=2),encoding='utf-8')
 print(build)

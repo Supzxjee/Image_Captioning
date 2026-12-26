@@ -13,3 +13,9 @@ NếuBaseline44chưatrain, notebookfresh44FULL10cap20h là lựa chọn đãchu�
 - Giữ source_receipt.json mô tả payload nhúng ban đầu. Sau khi ghi CE_BINDING.json và thay REPLAY_RECEIPTS.json bằng SHA checkpoint đã bind, ghi runtime_source_receipt.json: SHA thực tế của từng file trong SOURCE và bản bảo tồn Output/source. Kiểm file ngoài hai metadata binding không bị đổi. Hash runtime không bị trình bày thành hash payload ban đầu.
 - NLL lưu riêng ở captioner_NLL, chỉ gắn NLL trong policy decoder_rank0 để tương thích top1. Không gắn NLL captioner vào clip_object_fixed: chưa có lượt NLL cho câu rerank được chọn.
 - Kiểm stdlib/static/metadata/mock trước phát hành; không tự chạy Torch, mô hình, CUDA, Kaggle hoặc scorer. Thêm protocol vào Sheet với trạng thái PREPARED, chưa có số thực nghiệm mới.
+
+## Amendment — gộp train44 và TEST/rerank theo yêu cầu người dùng
+
+Người dùng yêu cầu tích hợp rerank vào file train. Notebook train44 sẽ tự chạy TEST top1 và DCO rerank sau CE10 hoàn tất, bind best theo VALID từ output vừa tạo trong cùng phiên. Giữ nguyên payload training và evaluation đã kiểm; chạy evaluation trong Python subprocess riêng để không lẫn module/cache giữa hai giai đoạn. Không tải lại checkpoint qua API, không cần Secret; thêm Dataset objectdetectionecache và JPEG từ đầu. Phần eval nén kèm SHA để notebook dưới 1 MB.
+
+Giữ cap tổng20h đã giao; eval dùng tối đa4h và không vượt thời gian còn lại. Đây không phải cam kết Kaggle cấp phiên20h. Nếu CE chưa đủ hoặc hết giờ, không chấm checkpoint dở; giữ output/review CE và dùng notebook eval rời khi cần. Nếu eval lỗi, giữ CE10/best và các artifact eval, không train lại. Xuất review gộp có prefix train/test và trạng thái tách biệt; chưa có thực nghiệm mới. Cập nhật hai dòng PREPARED44 hiện có trên Sheet, không tạo lượt mới.

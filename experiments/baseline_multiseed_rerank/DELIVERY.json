@@ -1,11 +1,6 @@
 {
   "passed": true,
   "files": {
-    "BASELINE_CE_SEED44_FULL10_2GPU.ipynb": {
-      "path": "C:\\Users\\leduc\\Downloads\\BASELINE_CE_SEED44_FULL10_2GPU.ipynb",
-      "bytes": 767412,
-      "sha256": "b3ecbac6488c01db1fcf0dd52c2e13226d822589a49e0ef7466a2b976bd35fe0"
-    },
     "BASELINE_CE_SEED43_TEST5000_RERANK_2GPU.ipynb": {
       "path": "C:\\Users\\leduc\\Downloads\\BASELINE_CE_SEED43_TEST5000_RERANK_2GPU.ipynb",
       "bytes": 342759,
@@ -15,14 +10,20 @@
       "path": "C:\\Users\\leduc\\Downloads\\BASELINE_CE_SEED44_TEST5000_RERANK_2GPU.ipynb",
       "bytes": 342789,
       "sha256": "c4d6642745f8989223c04e414283e79eee73be8f647acd41d8fa95ec0acdbe84"
+    },
+    "BASELINE_CE_SEED44_FULL10_2GPU.ipynb": {
+      "path": "C:\\Users\\leduc\\Downloads\\BASELINE_CE_SEED44_FULL10_2GPU.ipynb",
+      "bytes": 915425,
+      "sha256": "4ef8293adea6a551f1617b0799350f52566b3aaf4f4216a259a663bdbeb5ce68"
     }
   },
   "archive": {
     "path": "C:\\Users\\leduc\\Downloads\\BASELINE_CE43_44_TRAIN_TEST_RERANK.zip",
-    "bytes": 355681,
-    "sha256": "562d12d57649e1e505db54cc8373e983a278b0241975f3d2a6b356436fefb716"
+    "bytes": 465807,
+    "sha256": "3c37d200aa98cc21a84a53f0f432a29b4af5c4724a474b37b53923250f850a50"
   },
   "archive_entries_match": true,
   "checks": "CHECKS.json",
-  "status": "PREPARED_NOT_USER_RUN"
+  "status": "PREPARED_NOT_USER_RUN",
+  "train44_includes_test_rerank": true
 }
