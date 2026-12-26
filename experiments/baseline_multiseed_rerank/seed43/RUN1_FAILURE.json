@@ -1,0 +1,19 @@
+{
+  "status": "INCOMPLETE_OLD_RUNTIME_GUARD_FAILURE",
+  "zip_sha256": "144ed2417f42709ef81753a225d77d1803362c4ecd537de636f96418e0f947c3",
+  "archive_files": 147,
+  "source_version": "ducanh2403/baseline-ce-seed43-fresh-ce10/3",
+  "checkpoint_sha256": "1014204eb9b33ca0e3fcd9afadbab10711e18f812535bcbb74f6ed057005dadc",
+  "best_epoch": 8,
+  "training_torch": "2.11.0+cu130",
+  "inference_torch": "2.11.0+cu128",
+  "two_GPUs_NCCL_metadata_pass": true,
+  "TEST_or_rerank_results_present": false,
+  "embedded_sources_match_original_not_V2": true,
+  "source_runtime_hashes_verified": true,
+  "V2_metadata_policy_accepts_observed_pair": true,
+  "cache": ".git/baseline_ce43_rr_review_cache.json",
+  "recovery_notebook": "BASELINE_CE_SEED43_TEST5000_RERANK_RUNTIME_V2_2GPU.ipynb",
+  "expected_new_review": "baseline_ce_seed43_test5000_rerank_runtime_v2_run1_review.zip",
+  "models_or_scorers_executed_locally": false
+}
