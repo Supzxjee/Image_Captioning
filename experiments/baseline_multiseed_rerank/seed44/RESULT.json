@@ -1,0 +1,151 @@
+{
+  "status": "BASELINE_CE_TEST5000_RERANK_COMPLETE",
+  "images": 5000,
+  "test_used": true,
+  "training": false,
+  "checkpoint_sha256": "e77379f1aae71e934d256ffb99bf354d73b5c336ef0df2c4bc77d07cf6c57d03",
+  "metrics": {
+    "decoder_rank0": {
+      "CIDEr": 1.18494566200321,
+      "BLEU_1": 0.7735127161163997,
+      "BLEU_4": 0.36920901516203625,
+      "METEOR": 0.2814809114820396,
+      "SPICE": 0.2131776246998499,
+      "ROUGE_L": 0.5754558849282951,
+      "CHAIRs": 0.0602,
+      "CHAIRi": 0.04241767177124271,
+      "Recall": 0.4319192175790677,
+      "counts": {
+        "images": 5000,
+        "hallucinated_captions": 301,
+        "hallucinated_mentions": 313,
+        "object_mentions": 7379,
+        "recalled_unique": 6801,
+        "reference_unique": 15746
+      },
+      "mean_words": 9.1398,
+      "short_le2": 0,
+      "NLL": 2.2263060207637535
+    },
+    "clip_object_fixed": {
+      "CIDEr": 1.2207700471119598,
+      "BLEU_1": 0.7802504938427105,
+      "BLEU_4": 0.37098748422757377,
+      "METEOR": 0.2876395637191344,
+      "SPICE": 0.22171901501782362,
+      "ROUGE_L": 0.5792042230886384,
+      "CHAIRs": 0.0456,
+      "CHAIRi": 0.031229410989590197,
+      "Recall": 0.44671662644481136,
+      "counts": {
+        "images": 5000,
+        "hallucinated_captions": 228,
+        "hallucinated_mentions": 237,
+        "object_mentions": 7589,
+        "recalled_unique": 7034,
+        "reference_unique": 15746
+      },
+      "mean_words": 9.5172,
+      "short_le2": 0
+    }
+  },
+  "changes": {
+    "changed_captions": 2871,
+    "rank_histogram": {
+      "0": 2129,
+      "1": 1300,
+      "2": 811,
+      "3": 553,
+      "4": 207
+    },
+    "CHAIR_repairs": 112,
+    "CHAIR_new_flags": 39
+  },
+  "selector": {
+    "decoder_weight": 0.3,
+    "clip_weight": 0.4,
+    "object_weight": 0.3,
+    "min_detection_confidence": 0.5,
+    "hallucination_penalty": 1.0,
+    "tie_break": "earlier beam"
+  },
+  "tuned_on_test": false,
+  "oracle_used_for_selection": false,
+  "prior_project_test_exposure": true,
+  "selection": "both prelocked policies reported; no TEST-based fallback",
+  "NLL_note": "captioner_NLL and decoder_rank0.NLL belong to the frozen captioner; selected reranked-caption NLL was not evaluated",
+  "captioner_NLL": 2.2263060207637535,
+  "seed": 44,
+  "CE_epoch": 7,
+  "CE_source": "mounted_completed_CE_seed44",
+  "new_caption_decoding": true,
+  "evaluation_version": "ducanh3/notebook7bc83c4c76/260",
+  "version_evidence": "user confirmation",
+  "zip_sha256": "6bc4e6322404561d4e7c1e9a954fe121a286c8a9d1b6692861c43bcbd0ba4ddb",
+  "archive_files": 110,
+  "VALID_best_CIDEr": 1.186496936252732,
+  "VALID_history": [
+    {
+      "epoch": 1,
+      "CIDEr": 0.9687067029536276
+    },
+    {
+      "epoch": 2,
+      "CIDEr": 1.1026014780168365
+    },
+    {
+      "epoch": 3,
+      "CIDEr": 1.114895127775136
+    },
+    {
+      "epoch": 4,
+      "CIDEr": 1.1358470740922872
+    },
+    {
+      "epoch": 5,
+      "CIDEr": 1.1310304273755423
+    },
+    {
+      "epoch": 6,
+      "CIDEr": 1.1594771039266045
+    },
+    {
+      "epoch": 7,
+      "CIDEr": 1.186496936252732
+    },
+    {
+      "epoch": 8,
+      "CIDEr": 1.167120861679983
+    },
+    {
+      "epoch": 9,
+      "CIDEr": 1.1725891985779606
+    },
+    {
+      "epoch": 10,
+      "CIDEr": 1.1819534351113885
+    }
+  ],
+  "audit": {
+    "passed": true,
+    "assertions": 190216,
+    "source_and_runtime_hashes": true,
+    "bound_CE10_history": true,
+    "top1_replay": true,
+    "candidates": 25000,
+    "captions": 10000,
+    "score_normalization": true,
+    "CHAIR_Recall_recomputed": true,
+    "CIDEr_per_image_means": true,
+    "same_M2_reference_vocab_scorers_CLIP_images": true,
+    "local_model_or_scorer_executed": false,
+    "checkpoint_binary_independently_hashed": false,
+    "full_CE_training_review_received": false
+  },
+  "McNemar_exact": {
+    "repairs": 112,
+    "new_flags": 39,
+    "p_two_sided": 2.271450283600249e-09,
+    "adjusted": false
+  }
+}
