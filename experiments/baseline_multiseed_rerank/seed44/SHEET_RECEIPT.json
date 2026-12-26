@@ -1,0 +1,38 @@
+{
+  "spreadsheet_id": "1XZ5iuyCs5JP8VE6dT7AYdVTiY1_nK4C_QdXs5ppw6FA",
+  "url": "https://docs.google.com/spreadsheets/d/1XZ5iuyCs5JP8VE6dT7AYdVTiY1_nK4C_QdXs5ppw6FA/edit",
+  "sheet": "Kết quả mới",
+  "sheetId": 20261105,
+  "cells": [
+    "A763",
+    "C763",
+    "A764",
+    "C764"
+  ],
+  "code_commit": "40f7f94",
+  "exact_readback": true,
+  "formats_and_other_cells_unchanged": true,
+  "native_visual_fit_verified": false,
+  "updates": [
+    {
+      "row": 762,
+      "col": 0,
+      "text": "Baseline CE44 v260 · best7, CE10 theo binding"
+    },
+    {
+      "row": 762,
+      "col": 2,
+      "text": "User xác nhận ducanh3/notebook7bc83c4c76/260. TEST ZIP chứa CE_BINDING từ output train44 cùng phiên: recipe baselineparallel3/FP32/global32/dropout.2/vocab10000/sourceSHA khớp, lịch VALID đủ10epoch, firstmax best7 CIDEr118.6497, checkpointSHAe77379f1…. Runtime binding kiểm completeCE10 và best/latest trước eval. Chưa nhận ZIP train/review gộp nên chưa audit độc lập progress/latest/binary/logTRAIN-VALID; không yêu cầu retrain. TEST/RR đã hoàn tất (hàng764). Nguồn chi tiết experiments/baseline_multiseed_rerank/seed44/RESULT.json/md, code40f7f94."
+    },
+    {
+      "row": 763,
+      "col": 0,
+      "text": "Baseline CE44 TEST/RR v260 · COMPLETE/AUDITED"
+    },
+    {
+      "row": 763,
+      "col": 2,
+      "text": "ZIP6bc4e632…110files; useroutputducanh3/notebook7bc83c4c76/260, best7SHAe77379f1…. Top1→RR: B177.3513→78.0250;B436.9209→37.0987;M28.1481→28.7640;RL57.5456→57.9204;CIDEr118.4946→122.0770;SPICE21.3178→22.1719;CHs6.02→4.56%;CHi4.2418→3.1229%;Recall43.1919→44.6717%. 112repair39new McNemarp2.27145e-9raw. 190216 metadata/arithmetic assertions PASS: source/runtimeSHA/top1/5000IDs/25000scores/10000caps/token-text/CHAIRRecall/CIDErmeans/scorecompleteness/sameM2assetsrefsGTbeamselector. M2RR44 hơn+1.5312C/-.66ppCHs. No model/scorer host. Baseline43TEST/RR còn thiếu; chưaSD3seed. RESULT.json/md/COMPARISON.csv experiments/baseline_multiseed_rerank/seed44. Code40f7f94."
+    }
+  ]
+}
