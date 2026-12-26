@@ -1,0 +1,2 @@
+# Preserve notebook bytes used by BUILD.json across Windows checkouts.
+*.ipynb text eol=lf

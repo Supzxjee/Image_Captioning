@@ -1,0 +1,18 @@
+{
+  "passed": true,
+  "notebooks": 3,
+  "syntax_two_readers": true,
+  "payload_hashes": true,
+  "train44_payload_unchanged": true,
+  "baseline43_real_completed_metadata_binding": true,
+  "dynamic_best_epoch44_fixture": true,
+  "wrong_seed_cursor_rejected": true,
+  "earliest_VALID_tie_and_incomplete_CE_rejected": true,
+  "whole_checkpoint_root_comment": true,
+  "exact_source43_v3_blank44": true,
+  "runtime_receipts_and_tamper_rejections": true,
+  "NLL_captioner_separated": true,
+  "rerank_policy_matches_M2": true,
+  "Torch_imported": false,
+  "models_executed": false
+}

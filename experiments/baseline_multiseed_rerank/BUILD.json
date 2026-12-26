@@ -1,0 +1,14 @@
+{
+  "BASELINE_CE_SEED44_FULL10_2GPU.ipynb": {
+    "bytes": 767412,
+    "sha256": "b3ecbac6488c01db1fcf0dd52c2e13226d822589a49e0ef7466a2b976bd35fe0"
+  },
+  "BASELINE_CE_SEED43_TEST5000_RERANK_2GPU.ipynb": {
+    "bytes": 342759,
+    "sha256": "296f26842349b4e7dc3b7d90c5c9890fd23f0f9f4a59539a2e1c06218e80e18b"
+  },
+  "BASELINE_CE_SEED44_TEST5000_RERANK_2GPU.ipynb": {
+    "bytes": 342789,
+    "sha256": "c4d6642745f8989223c04e414283e79eee73be8f647acd41d8fa95ec0acdbe84"
+  }
+}
