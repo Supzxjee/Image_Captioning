@@ -1,0 +1,16 @@
+{
+  "passed": true,
+  "syntax_two_readers": true,
+  "hashes_and_Downloads": true,
+  "real_CE43_training_cuda130_confirmed": true,
+  "inherited_guard_failure_reproduced": true,
+  "accepted_exact_cuda128_cuda130_inference": true,
+  "negative_cases": 9,
+  "old_model_scorer_selector_payloads_unchanged": true,
+  "original_notebooks_unchanged": true,
+  "existing_strict_state_and_GPU_beam_checks_unchanged": true,
+  "prior_CE_output_reuse": true,
+  "Torch_imported": false,
+  "models_executed": false,
+  "CUDA_executed": false
+}
